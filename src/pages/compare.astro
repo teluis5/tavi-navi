@@ -1,0 +1,998 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+import { PREFECTURES } from '../data/prefectures';
+import { getArticleSlug } from '../utils/slug';
+import { loadCourseTimelineFromFile, type QuickCourseSummary } from '../utils/extractTimelines';
+
+const allArticles = await getCollection('articles', ({ data }) => {
+  return data.lang === 'ja' && !data.draft;
+});
+
+const courses: QuickCourseSummary[] = [];
+
+for (const art of allArticles) {
+  const { days, budget } = loadCourseTimelineFromFile(art.id);
+  if (days.length === 0) continue;
+
+  const slug = getArticleSlug(art.id, art.data.pref);
+  const url = `/${art.data.pref}/${slug}/`;
+  const tags = art.data.tags || [];
+  const duration = art.data.duration || (days.length === 1 ? '日帰り' : `${days.length - 1}泊${days.length}日`);
+  const titleStr = art.data.displayTitle || art.data.title;
+
+  courses.push({
+    id: slug,
+    slug,
+    url,
+    title: titleStr,
+    description: art.data.description,
+    pref: art.data.pref,
+    duration,
+    season: art.data.season,
+    departure: art.data.departure,
+    heroImage: art.data.heroImage,
+    tags,
+    isDokokani:
+      art.id.includes('dokokani') ||
+      titleStr.includes('どこかにビューーン') ||
+      tags.some((t) => t.includes('どこかにビューーン')),
+    isOnsen:
+      titleStr.includes('温泉') ||
+      tags.some((t) => t.includes('温泉')) ||
+      days.some((d) => d.steps.some((s) => s.title.includes('温泉'))),
+    isNoCar:
+      titleStr.includes('車なし') ||
+      tags.some((t) => t.includes('車なし')) ||
+      art.id.includes('no-car') ||
+      art.id.includes('dokokani'),
+    days,
+    budget,
+  });
+}
+
+// Sort: Akita first, then Aomori, then others; within same pref, shorter duration or newer
+courses.sort((a, b) => {
+  if (a.pref !== b.pref) {
+    const order = ['akita', 'aomori', 'shizuoka', 'hokkaido'];
+    const ai = order.indexOf(a.pref);
+    const bi = order.indexOf(b.pref);
+    return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
+  }
+  return a.days.length - b.days.length || a.title.localeCompare(b.title, 'ja');
+});
+
+const prefIds = Array.from(new Set(courses.map((c) => c.pref)));
+const prefOptions = prefIds.map((id) => {
+  const found = PREFECTURES.find((p) => p.id === id);
+  return { id, nameJa: found ? found.nameJa : id };
+});
+
+const durationOptions = ['日帰り', '1泊2日', '2泊3日'].filter((d) =>
+  courses.some((c) => c.duration === d)
+);
+
+const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa || id;
+---
+
+<Layout
+  title="モデルコース・タイムライン クイックビュー比較 - tavi-navi"
+  description="秋田・青森・北海道・静岡などの車なしモデルコースのタイムライン（DAY 1〜DAY 3の流れ・立ち寄りスポット・移動手段）を1画面で並べてクイック比較できます。"
+  lang="ja"
+  fullWidth={true}
+>
+  <section class="qv-hero">
+    <div class="qv-container">
+      <div class="qv-hero-head">
+        <span class="qv-kicker">TIMELINE QUICK VIEW</span>
+        <h1 class="qv-title">モデルコース・タイムライン クイック比較</h1>
+        <p class="qv-lead">
+          全{courses.length}コースの行程（DAY 1〜DAY 3の立ち寄り先・移動手段・宿の候補）をコンパクトに一覧比較。気になるコースを最大3つ選んで並べて見比べられます。
+        </p>
+      </div>
+
+      <!-- フィルターバー -->
+      <div class="qv-filter-panel" aria-label="コースの絞り込み">
+        <div class="qv-filter-group">
+          <span class="qv-filter-label">エリア</span>
+          <div class="qv-chip-row" data-filter-group="pref">
+            <button type="button" class="qv-chip is-active" data-filter-pref="all">すべて ({courses.length})</button>
+            {prefOptions.map((p) => (
+              <button type="button" class="qv-chip" data-filter-pref={p.id}>
+                {p.nameJa} ({courses.filter((c) => c.pref === p.id).length})
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div class="qv-filter-group">
+          <span class="qv-filter-label">日数</span>
+          <div class="qv-chip-row" data-filter-group="duration">
+            <button type="button" class="qv-chip is-active" data-filter-duration="all">すべて</button>
+            {durationOptions.map((d) => (
+              <button type="button" class="qv-chip" data-filter-duration={d}>{d}</button>
+            ))}
+          </div>
+        </div>
+
+        <div class="qv-filter-group">
+          <span class="qv-filter-label">条件</span>
+          <div class="qv-chip-row">
+            <button type="button" class="qv-chip qv-toggle-chip" data-filter-flag="dokokani" aria-pressed="false">
+              どこかにビューーン！
+            </button>
+            <button type="button" class="qv-chip qv-toggle-chip" data-filter-flag="onsen" aria-pressed="false">
+              温泉あり
+            </button>
+            <button type="button" class="qv-chip qv-toggle-chip" data-filter-flag="nocar" aria-pressed="false">
+              車なしOK
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 比較トレイ ＆ 表示モード切替バー（スクロール追従） -->
+  <div class="qv-toolbar-sticky">
+    <div class="qv-container qv-toolbar-inner">
+      <div class="qv-toolbar-left">
+        <span class="qv-count-text" id="qv-visible-count">{courses.length}件を表示中</span>
+        <div class="qv-pinned-pills" id="qv-pinned-pills"></div>
+      </div>
+
+      <div class="qv-toolbar-right">
+        <button type="button" class="qv-action-btn" id="qv-compare-only-btn" disabled aria-pressed="false">
+          <span>選択中だけ比較</span>
+          <span class="qv-badge-num" id="qv-pinned-count">0</span>
+        </button>
+        <button type="button" class="qv-clear-btn" id="qv-clear-pins-btn" hidden>解除</button>
+        <button type="button" class="qv-layout-btn" id="qv-swipe-toggle-btn" aria-pressed="false" title="横並びスワイプ表示に切替">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="7" height="16" rx="1"></rect>
+            <rect x="14" y="4" width="7" height="16" rx="1"></rect>
+          </svg>
+          <span id="qv-swipe-label">横スワイプ比較</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- メイン：タイムライン・クイックビューボード -->
+  <section class="qv-board-section">
+    <div class="qv-container">
+      <div class="qv-empty-state" id="qv-empty-state" hidden>
+        <p>条件に一致するモデルコースがありません。フィルターを少し緩めてお試しください。</p>
+        <button type="button" class="qv-reset-btn" id="qv-reset-all-btn">フィルターをリセット</button>
+      </div>
+
+      <div class="qv-grid" id="qv-course-grid">
+        {courses.map((course) => (
+          <article
+            class="qv-card"
+            data-course-id={course.id}
+            data-pref={course.pref}
+            data-duration={course.duration}
+            data-dokokani={course.isDokokani ? '1' : '0'}
+            data-onsen={course.isOnsen ? '1' : '0'}
+            data-nocar={course.isNoCar ? '1' : '0'}
+          >
+            <!-- カード上部：メタ＋タイトル＋比較ピンボタン -->
+            <header class="qv-card-header">
+              <div class="qv-card-top-row">
+                <div class="qv-card-badges">
+                  <span class="qv-badge qv-badge-pref">{getPrefName(course.pref)}</span>
+                  <span class="qv-badge qv-badge-dur">{course.duration}</span>
+                  {course.isDokokani && <span class="qv-badge qv-badge-sub">どこかにビューーン！</span>}
+                </div>
+                <button
+                  type="button"
+                  class="qv-pin-btn"
+                  data-pin-id={course.id}
+                  data-pin-title={course.title}
+                  aria-pressed="false"
+                >
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                  </svg>
+                  <span class="qv-pin-label">比較に追加</span>
+                </button>
+              </div>
+
+              <h2 class="qv-card-title">
+                <a href={course.url}>{course.title}</a>
+              </h2>
+
+              {course.budget && (
+                <div class="qv-budget-strip">
+                  {course.budget.shinkansen && <span>新幹線 {course.budget.shinkansen}</span>}
+                  {course.budget.hotel && <span>宿 {course.budget.hotel}</span>}
+                  {course.budget.localTransit && <span>現地交通 {course.budget.localTransit}</span>}
+                </div>
+              )}
+            </header>
+
+            <!-- コンパクトタイムライン本体 -->
+            <div class="qv-timeline-body">
+              {course.days.map((day) => (
+                <div class="qv-day-block">
+                  <div class="qv-day-head">
+                    <span class="qv-day-pill">DAY {day.dayNumber}</span>
+                    <span class="qv-day-title">{day.title}</span>
+                  </div>
+
+                  <ol class="qv-step-list">
+                    {day.steps.map((step, idx) => (
+                      <li class={`qv-step-item ${step.isHotel ? 'is-hotel' : ''}`}>
+                        <div class="qv-step-rail" aria-hidden="true">
+                          <span class="qv-step-dot"></span>
+                          {idx < day.steps.length - 1 && <span class="qv-step-line"></span>}
+                        </div>
+                        <div class="qv-step-content">
+                          <div class="qv-step-main-line">
+                            {step.time && <span class="qv-step-time">{step.time}</span>}
+                            <span class="qv-step-name">{step.title}</span>
+                            {step.categoryLabel && !step.alternativesCount && (
+                              <span class="qv-step-cat">{step.categoryLabel}</span>
+                            )}
+                          </div>
+
+                          {step.alternativeLabels && step.alternativeLabels.length > 0 && (
+                            <div class="qv-alt-row">
+                              <span class="qv-alt-prefix">候補:</span>
+                              {step.alternativeLabels.map((lbl) => (
+                                <span class="qv-alt-chip">{lbl}</span>
+                              ))}
+                            </div>
+                          )}
+
+                          {step.transitMethod && idx < day.steps.length - 1 && (
+                            <div class="qv-transit-line">
+                              <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <polyline points="19 12 12 19 5 12"></polyline>
+                              </svg>
+                              <span>{step.transitMethod}</span>
+                            </div>
+                          )}
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </div>
+
+            <!-- カード下部：元のタイムライン記事へ遷移 -->
+            <footer class="qv-card-footer">
+              <a href={course.url} class="qv-detail-link">
+                <span>写真・時刻表つき詳細記事を見る</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </footer>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  const state = {
+    pref: 'all',
+    duration: 'all',
+    dokokani: false,
+    onsen: false,
+    nocar: false,
+    compareOnly: false,
+    swipeMode: false,
+    pinned: new Map<string, string>(),
+  };
+
+  const MAX_PINS = 3;
+  const grid = document.getElementById('qv-course-grid');
+  const cards = Array.from(document.querySelectorAll<HTMLElement>('.qv-card'));
+  const visibleCountEl = document.getElementById('qv-visible-count');
+  const emptyStateEl = document.getElementById('qv-empty-state');
+  const compareOnlyBtn = document.getElementById('qv-compare-only-btn') as HTMLButtonElement | null;
+  const pinnedCountEl = document.getElementById('qv-pinned-count');
+  const pinnedPillsEl = document.getElementById('qv-pinned-pills');
+  const clearPinsBtn = document.getElementById('qv-clear-pins-btn') as HTMLButtonElement | null;
+  const swipeToggleBtn = document.getElementById('qv-swipe-toggle-btn') as HTMLButtonElement | null;
+  const swipeLabelEl = document.getElementById('qv-swipe-label');
+  const resetAllBtn = document.getElementById('qv-reset-all-btn');
+
+  function updatePinnedUI() {
+    const count = state.pinned.size;
+    if (pinnedCountEl) pinnedCountEl.textContent = String(count);
+    if (compareOnlyBtn) {
+      compareOnlyBtn.disabled = count === 0;
+      if (count === 0) state.compareOnly = false;
+      compareOnlyBtn.classList.toggle('is-active', state.compareOnly);
+      compareOnlyBtn.setAttribute('aria-pressed', String(state.compareOnly));
+    }
+    if (clearPinsBtn) clearPinsBtn.hidden = count === 0;
+
+    if (pinnedPillsEl) {
+      pinnedPillsEl.replaceChildren();
+      state.pinned.forEach((title, id) => {
+        const pill = document.createElement('span');
+        pill.className = 'qv-pinned-tag';
+        const shortTitle = title.length > 16 ? title.slice(0, 16) + '…' : title;
+        pill.textContent = shortTitle;
+        const rm = document.createElement('button');
+        rm.type = 'button';
+        rm.className = 'qv-pinned-remove';
+        rm.setAttribute('aria-label', `${title}を比較から外す`);
+        rm.textContent = '×';
+        rm.addEventListener('click', () => togglePin(id, title));
+        pill.appendChild(rm);
+        pinnedPillsEl.appendChild(pill);
+      });
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('[data-pin-id]').forEach((btn) => {
+      const id = btn.dataset.pinId || '';
+      const isPinned = state.pinned.has(id);
+      btn.classList.toggle('is-pinned', isPinned);
+      btn.setAttribute('aria-pressed', String(isPinned));
+      const lbl = btn.querySelector('.qv-pin-label');
+      if (lbl) lbl.textContent = isPinned ? '比較中' : '比較に追加';
+    });
+  }
+
+  function applyFilters() {
+    let visible = 0;
+    cards.forEach((card) => {
+      const id = card.dataset.courseId || '';
+      let show = true;
+
+      if (state.compareOnly) {
+        show = state.pinned.has(id);
+      } else {
+        if (state.pref !== 'all' && card.dataset.pref !== state.pref) show = false;
+        if (state.duration !== 'all' && card.dataset.duration !== state.duration) show = false;
+        if (state.dokokani && card.dataset.dokokani !== '1') show = false;
+        if (state.onsen && card.dataset.onsen !== '1') show = false;
+        if (state.nocar && card.dataset.nocar !== '1') show = false;
+      }
+
+      card.hidden = !show;
+      if (show) visible++;
+    });
+
+    if (visibleCountEl) {
+      visibleCountEl.textContent = state.compareOnly
+        ? `選択中の${visible}コースを比較中`
+        : `${visible}件を表示中`;
+    }
+    if (emptyStateEl) emptyStateEl.hidden = visible > 0;
+    if (grid) {
+      grid.classList.toggle('is-compare-focus', state.compareOnly);
+      grid.classList.toggle('is-swipe-mode', state.swipeMode);
+    }
+  }
+
+  function togglePin(id: string, title: string) {
+    if (state.pinned.has(id)) {
+      state.pinned.delete(id);
+    } else {
+      if (state.pinned.size >= MAX_PINS) {
+        const firstKey = state.pinned.keys().next().value;
+        if (firstKey) state.pinned.delete(firstKey);
+      }
+      state.pinned.set(id, title);
+    }
+    updatePinnedUI();
+    applyFilters();
+  }
+
+  // Event bindings
+  document.querySelectorAll<HTMLButtonElement>('[data-filter-pref]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.pref = btn.dataset.filterPref || 'all';
+      state.compareOnly = false;
+      document.querySelectorAll('[data-filter-pref]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      updatePinnedUI();
+      applyFilters();
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-filter-duration]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.duration = btn.dataset.filterDuration || 'all';
+      state.compareOnly = false;
+      document.querySelectorAll('[data-filter-duration]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      updatePinnedUI();
+      applyFilters();
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-filter-flag]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const flag = btn.dataset.filterFlag as 'dokokani' | 'onsen' | 'nocar';
+      state[flag] = !state[flag];
+      state.compareOnly = false;
+      btn.classList.toggle('is-active', state[flag]);
+      btn.setAttribute('aria-pressed', String(state[flag]));
+      updatePinnedUI();
+      applyFilters();
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-pin-id]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      togglePin(btn.dataset.pinId || '', btn.dataset.pinTitle || '');
+    });
+  });
+
+  compareOnlyBtn?.addEventListener('click', () => {
+    if (state.pinned.size === 0) return;
+    state.compareOnly = !state.compareOnly;
+    updatePinnedUI();
+    applyFilters();
+  });
+
+  clearPinsBtn?.addEventListener('click', () => {
+    state.pinned.clear();
+    state.compareOnly = false;
+    updatePinnedUI();
+    applyFilters();
+  });
+
+  swipeToggleBtn?.addEventListener('click', () => {
+    state.swipeMode = !state.swipeMode;
+    swipeToggleBtn.classList.toggle('is-active', state.swipeMode);
+    swipeToggleBtn.setAttribute('aria-pressed', String(state.swipeMode));
+    if (swipeLabelEl) swipeLabelEl.textContent = state.swipeMode ? 'グリッド表示に戻す' : '横スワイプ比較';
+    applyFilters();
+  });
+
+  resetAllBtn?.addEventListener('click', () => {
+    state.pref = 'all';
+    state.duration = 'all';
+    state.dokokani = false;
+    state.onsen = false;
+    state.nocar = false;
+    state.compareOnly = false;
+    document.querySelectorAll('[data-filter-pref]').forEach((b) => b.classList.toggle('is-active', b.getAttribute('data-filter-pref') === 'all'));
+    document.querySelectorAll('[data-filter-duration]').forEach((b) => b.classList.toggle('is-active', b.getAttribute('data-filter-duration') === 'all'));
+    document.querySelectorAll('[data-filter-flag]').forEach((b) => {
+      b.classList.remove('is-active');
+      b.setAttribute('aria-pressed', 'false');
+    });
+    updatePinnedUI();
+    applyFilters();
+  });
+</script>
+
+<style>
+  .qv-container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+
+  /* ヒーロー＆フィルター */
+  .qv-hero {
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 2rem 0 1.5rem;
+  }
+  .qv-kicker {
+    display: inline-block;
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: var(--theme-accent, #0284c7);
+    margin-bottom: 0.35rem;
+  }
+  .qv-title {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+    font-weight: 900;
+    color: #0f172a;
+    letter-spacing: -0.02em;
+  }
+  .qv-lead {
+    margin: 0 0 1.35rem;
+    font-size: 0.92rem;
+    line-height: 1.7;
+    color: #475569;
+    max-width: 760px;
+  }
+
+  .qv-filter-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem 1.15rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+  }
+  .qv-filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.75rem;
+  }
+  .qv-filter-label {
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: #64748b;
+    min-width: 44px;
+  }
+  .qv-chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .qv-chip {
+    padding: 0.3rem 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 9999px;
+    background: #ffffff;
+    color: #334155;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .qv-chip:hover {
+    border-color: var(--theme-accent, #0284c7);
+    color: var(--theme-accent, #0284c7);
+  }
+  .qv-chip.is-active {
+    background: var(--theme-accent, #0284c7);
+    border-color: var(--theme-accent, #0284c7);
+    color: #ffffff;
+  }
+
+  /* 追従ツールバー */
+  .qv-toolbar-sticky {
+    position: sticky;
+    top: 64px;
+    z-index: 30;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.65rem 0;
+  }
+  .qv-toolbar-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem 1rem;
+  }
+  .qv-toolbar-left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+  }
+  .qv-count-text {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: #0f172a;
+  }
+  .qv-pinned-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .qv-pinned-pills :global(.qv-pinned-tag) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.18rem 0.5rem;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.72rem;
+    font-weight: 700;
+    border-radius: 4px;
+  }
+  .qv-pinned-pills :global(.qv-pinned-remove) {
+    border: none;
+    background: transparent;
+    color: #0369a1;
+    font-weight: 800;
+    cursor: pointer;
+    padding: 0 0.1rem;
+    line-height: 1;
+  }
+
+  .qv-toolbar-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .qv-action-btn,
+  .qv-layout-btn,
+  .qv-clear-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.38rem 0.8rem;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .qv-action-btn {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  .qv-action-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .qv-action-btn.is-active {
+    background: #0f172a;
+    border-color: #0f172a;
+    color: #ffffff;
+  }
+  .qv-badge-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    border-radius: 9999px;
+    background: var(--theme-accent, #0284c7);
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 800;
+  }
+  .qv-clear-btn {
+    border: none;
+    background: transparent;
+    color: #64748b;
+    padding: 0.38rem 0.5rem;
+  }
+  .qv-clear-btn:hover {
+    color: #0f172a;
+  }
+  .qv-layout-btn {
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+  }
+  .qv-layout-btn.is-active {
+    background: #e0f2fe;
+    border-color: var(--theme-accent, #0284c7);
+    color: #0369a1;
+  }
+
+  /* ボード本体 */
+  .qv-board-section {
+    padding: 1.75rem 0 3.5rem;
+    background: #f8fafc;
+  }
+  .qv-empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    color: #475569;
+  }
+  .qv-reset-btn {
+    margin-top: 0.75rem;
+    padding: 0.45rem 1rem;
+    border: 1px solid var(--theme-accent, #0284c7);
+    border-radius: 9999px;
+    background: #ffffff;
+    color: var(--theme-accent, #0284c7);
+    font: inherit;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .qv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 1.25rem;
+    align-items: start;
+  }
+  .qv-grid.is-compare-focus {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  }
+  .qv-grid.is-swipe-mode {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 1rem;
+    padding-bottom: 0.75rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  .qv-grid.is-swipe-mode .qv-card {
+    flex: 0 0 360px;
+    scroll-snap-align: start;
+  }
+
+  /* コースカード */
+  .qv-card {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+  }
+  .qv-card[hidden] {
+    display: none;
+  }
+  .qv-card-header {
+    padding: 1rem 1.1rem 0.85rem;
+    border-bottom: 1px solid #e2e8f0;
+    background: #ffffff;
+  }
+  .qv-card-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.55rem;
+  }
+  .qv-card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+  }
+  .qv-badge {
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 0.14rem 0.5rem;
+    border-radius: 4px;
+  }
+  .qv-badge-pref {
+    background: #e0f2fe;
+    color: #0369a1;
+  }
+  .qv-badge-dur {
+    background: #0f172a;
+    color: #ffffff;
+  }
+  .qv-badge-sub {
+    background: #f1f5f9;
+    color: #475569;
+  }
+
+  .qv-pin-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.24rem 0.58rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 9999px;
+    background: #ffffff;
+    color: #334155;
+    font: inherit;
+    font-size: 0.72rem;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.15s ease;
+  }
+  .qv-pin-btn:hover {
+    border-color: var(--theme-accent, #0284c7);
+    color: var(--theme-accent, #0284c7);
+  }
+  .qv-pin-btn.is-pinned {
+    background: var(--theme-accent, #0284c7);
+    border-color: var(--theme-accent, #0284c7);
+    color: #ffffff;
+  }
+
+  .qv-card-title {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 800;
+    line-height: 1.45;
+  }
+  .qv-card-title a {
+    color: #0f172a;
+    text-decoration: none;
+  }
+  .qv-card-title a:hover {
+    color: var(--theme-accent, #0284c7);
+  }
+
+  .qv-budget-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.65rem;
+    margin-top: 0.55rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed #e2e8f0;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #475569;
+  }
+
+  /* コンパクトタイムライン */
+  .qv-timeline-body {
+    padding: 0.9rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex: 1;
+  }
+  .qv-day-head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.45rem;
+    margin-bottom: 0.55rem;
+  }
+  .qv-day-pill {
+    font-size: 0.68rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    padding: 0.12rem 0.45rem;
+    border-radius: 4px;
+    background: #f1f5f9;
+    color: #0f172a;
+    flex-shrink: 0;
+  }
+  .qv-day-title {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: #334155;
+    line-height: 1.35;
+  }
+
+  .qv-step-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .qv-step-item {
+    display: flex;
+    align-items: stretch;
+    gap: 0.6rem;
+  }
+  .qv-step-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 10px;
+    flex-shrink: 0;
+    padding-top: 0.35rem;
+  }
+  .qv-step-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 9999px;
+    background: var(--theme-accent, #0284c7);
+    flex-shrink: 0;
+  }
+  .qv-step-item.is-hotel .qv-step-dot {
+    background: #0f172a;
+  }
+  .qv-step-line {
+    width: 1.5px;
+    flex: 1;
+    min-height: 16px;
+    background: #cbd5e1;
+    margin-top: 3px;
+  }
+
+  .qv-step-content {
+    flex: 1;
+    min-width: 0;
+    padding-bottom: 0.55rem;
+  }
+  .qv-step-item:last-child .qv-step-content {
+    padding-bottom: 0.1rem;
+  }
+  .qv-step-main-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.4rem;
+    line-height: 1.4;
+  }
+  .qv-step-time {
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--theme-accent, #0284c7);
+    font-variant-numeric: tabular-nums;
+  }
+  .qv-step-name {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .qv-step-cat {
+    font-size: 0.68rem;
+    color: #64748b;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 0.05rem 0.38rem;
+    border-radius: 4px;
+  }
+
+  .qv-alt-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem;
+    margin-top: 0.28rem;
+  }
+  .qv-alt-prefix {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #64748b;
+  }
+  .qv-alt-chip {
+    font-size: 0.69rem;
+    font-weight: 600;
+    color: #334155;
+    background: #f1f5f9;
+    padding: 0.08rem 0.42rem;
+    border-radius: 4px;
+  }
+
+  .qv-transit-line {
+    display: flex;
+    align-items: center;
+    gap: 0.28rem;
+    margin-top: 0.3rem;
+    font-size: 0.72rem;
+    color: #64748b;
+    line-height: 1.35;
+  }
+  .qv-transit-line svg {
+    flex-shrink: 0;
+    color: #94a3b8;
+  }
+
+  /* カードフッター */
+  .qv-card-footer {
+    padding: 0.75rem 1.1rem;
+    border-top: 1px solid #f1f5f9;
+    background: #fafcff;
+  }
+  .qv-detail-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: var(--theme-accent, #0284c7);
+    text-decoration: none;
+  }
+  .qv-detail-link:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 640px) {
+    .qv-container {
+      padding: 0 0.9rem;
+    }
+    .qv-hero {
+      padding: 1.35rem 0 1.15rem;
+    }
+    .qv-grid {
+      grid-template-columns: 1fr;
+    }
+    .qv-grid.is-swipe-mode .qv-card {
+      flex: 0 0 86vw;
+    }
+  }
+</style>
