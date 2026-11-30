@@ -7,7 +7,7 @@ const { sources } = Astro.props;
   <ol>
     {sources.map((source, index) => (
       <li id={'reference-' + (index + 1)}>
-        <span aria-hidden="true">［{index + 1}］</span>
+        <span aria-hidden="true">[{index + 1}]</span>
         <a href={source.url}>{source.title}</a>
       </li>
     ))}

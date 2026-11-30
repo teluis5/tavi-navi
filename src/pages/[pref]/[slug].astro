@@ -482,6 +482,14 @@ if (props.pageType === 'article') {
 </script>
 
 <style>
+  .prose :global(a[href^="#reference-"]) {
+    font-size: max(.75em, .75rem);
+    vertical-align: super;
+    line-height: 0;
+    white-space: nowrap;
+    margin-inline-start: .12em;
+    font-variant-numeric: tabular-nums;
+  }
   .e-hero-section {
     padding-top: 0;
     margin-bottom: 2rem;

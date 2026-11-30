@@ -2,42 +2,43 @@
   <figcaption>カルデラ湖ができるまで <small>模式断面図</small></figcaption>
   <ol>
     <li>
-      <strong>地下にマグマがたまる</strong>
-      <svg viewBox="0 0 300 160" aria-hidden="true">
-        <path class="land" d="M0 87 40 77 Q150 33 256 78 L300 87 V160 H0Z"/>
-        <path class="magma" d="M79 131 Q83 114 117 109 T175 107 Q210 109 221 129 Q223 144 175 146 T99 144 Q75 143 79 131Z"/>
-        <text class="on-magma" x="150" y="134" text-anchor="middle">マグマだまり</text>
+      <strong>噴火前｜地下にマグマがたまる</strong>
+      <svg viewBox="0 0 300 200" aria-hidden="true">
+        <path class="land" d="M0 87 40 77 Q150 33 256 78 L300 87 V200 H0Z"/>
+        <path class="magma" transform="translate(0 34)" d="M79 131 Q83 114 117 109 T175 107 Q210 109 221 129 Q223 144 175 146 T99 144 Q75 143 79 131Z"/>
+        <text class="on-magma" x="150" y="168" text-anchor="middle">マグマだまり</text>
       </svg>
       <p>火山の地下で、マグマが集まった場所を「マグマだまり」と呼びます。</p>
     </li>
     <li>
-      <strong>マグマが上昇し、噴火する</strong>
-      <svg viewBox="0 0 300 160" aria-hidden="true">
-        <path class="land" d="M0 87 40 77 Q150 33 256 78 L300 87 V160 H0Z"/>
-        <path class="magma" d="M90 135 Q98 117 138 117 L146 88 144 56 H153 L156 88 150 117 Q204 115 214 134 Q211 146 153 146 T90 135Z"/>
+      <strong>噴火中｜マグマが地表へ出る</strong>
+      <svg viewBox="0 0 300 200" aria-hidden="true">
+        <path class="land" d="M0 87 40 77 Q150 33 256 78 L300 87 V200 H0Z"/>
+        <path class="magma" d="M88 169 Q100 152 138 151 L146 100 144 56 H153 L156 100 150 151 Q200 151 212 167 Q212 180 151 180 T88 169Z"/>
         <path fill="#65717a" d="M146 55 Q143 45 137 38 Q127 42 123 34 Q107 38 107 28 Q95 24 105 17 Q108 8 120 13 Q127 2 139 10 Q150 0 159 10 Q171 4 177 13 Q190 10 193 20 Q202 27 190 33 Q183 40 174 34 Q166 41 160 37 Q153 46 152 55Z"/>
         <text x="202" y="33">噴煙</text>
         <path class="arrow" d="M148 106 150 83 m-5 6 5 -6 4 7"/>
       </svg>
-      <p>マグマが地下の通り道を上り、火山灰などが噴き出します。</p>
+      <p>マグマが地下の通り道を上り、火山灰などが噴き出します。地下に残るマグマの量は減っていきます。</p>
     </li>
     <li>
-      <strong>大規模な噴火で地面が沈む</strong>
-      <svg viewBox="0 0 300 160" aria-hidden="true">
-        <path class="land" d="M0 56 40 32 75 95 Q97 134 151 136 Q201 136 224 97 L256 34 300 55 V160 H0Z"/>
-        <path class="former" d="M40 32 Q142 7 256 34"/>
-        <text x="150" y="16" text-anchor="middle">噴火前の地表</text>
-        <path class="arrow" d="M150 40 V99 m-8 -10 8 10 8 -10"/>
+      <strong>陥没｜マグマだまりの上が沈む</strong>
+      <svg viewBox="0 0 300 200" aria-hidden="true">
+        <path class="land" d="M0 87 40 77 80 115 Q106 140 150 140 Q196 140 220 115 L256 78 300 87 V200 H0Z"/>
+        <path class="magma" d="M96 173 Q147 158 204 171 Q198 181 150 181 T96 173Z"/>
+        <path class="former" d="M40 77 Q150 33 256 78"/>
+        <text x="150" y="44" text-anchor="middle">噴火前の地表</text>
+        <path class="arrow" d="M150 57 V137 m-8 -10 8 10 8 -10"/>
       </svg>
-      <p>地下から大量のマグマが噴き出すと、その上の地面が陥没し、大きなくぼみができます。</p>
+      <p>大量のマグマが出て地下からの支えが弱まると、その上の岩盤が沈みます。破線は噴火前の地表、矢印は地表が下がった向きです。</p>
     </li>
     <li>
-      <strong>くぼみに水がたまり、湖になる</strong>
-      <svg viewBox="0 0 300 160" aria-hidden="true">
-        <path class="land" d="M0 56 40 32 75 95 Q97 134 151 136 Q201 136 224 97 L256 34 300 55 V160 H0Z"/>
-        <path class="water" d="M55 59 H243 L224 97 Q201 136 151 136 Q97 134 75 95Z"/>
-        <path class="arrow" d="M150 60 V134 M144 67 150 60 156 67 M144 127 150 134 156 127"/>
-        <text x="161" y="104">最大水深</text>
+      <strong>湖の形成｜くぼみに水がたまる</strong>
+      <svg viewBox="0 0 300 200" aria-hidden="true">
+        <path class="land" d="M0 87 40 77 80 115 Q106 140 150 140 Q196 140 220 115 L256 78 300 87 V200 H0Z"/>
+        <path class="water" d="M60 96 H239 L220 115 Q196 140 150 140 Q106 140 80 115Z"/>
+        <path class="arrow" d="M150 96 V139 M144 103 150 96 156 103 M144 132 150 139 156 132"/>
+        <text x="158" y="118">最大水深</text>
       </svg>
       <p>湖面からくぼみの最も低いところまでの距離が、湖の最大水深です。</p>
     </li>
