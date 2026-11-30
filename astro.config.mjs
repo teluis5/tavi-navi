@@ -73,7 +73,7 @@ export default defineConfig({
 		},
 	},
 	build: {
-		inlineStylesheets: 'always',
+		inlineStylesheets: 'auto',
 	},
 	integrations: [
 		mdx(),
