@@ -14,6 +14,23 @@ const historyArticles = (
   return dateB - dateA;
 });
 
+function getThemeInfo(tags: string[] = []): { id: string; label: string } {
+  if (tags.includes('温泉の科学')) return { id: 'science', label: '♨️ 温泉の科学' };
+  if (tags.includes('ご当地グルメ')) return { id: 'gourmet', label: '🍲 ご当地グルメの由来' };
+  if (tags.some((t) => ['地形', 'カルデラ', '日本の湖'].includes(t))) {
+    return { id: 'nature', label: '🏔️ 地形・自然のなぜ' };
+  }
+  return { id: 'history', label: '🏛️ 歴史・文化' };
+}
+
+const themeOrder = [
+  { id: 'all', label: 'すべて' },
+  { id: 'nature', label: '🏔️ 地形・自然のなぜ' },
+  { id: 'science', label: '♨️ 温泉の科学' },
+  { id: 'history', label: '🏛️ 歴史・文化' },
+  { id: 'gourmet', label: '🍲 ご当地グルメの由来' },
+];
+
 // 都道府県ごとにグループ化（件数が多い順）
 const prefMap = new Map<string, typeof historyArticles>();
 for (const article of historyArticles) {
@@ -31,23 +48,23 @@ const prefGroups = Array.from(prefMap.entries()).map(([prefId, items]) => {
   };
 });
 
-const pageTitle = '旅先の自然・歴史ガイド｜成り立ち・地形・文化を学ぶ | tavi-navi';
+const pageTitle = '旅を豊かにする小ネタ図鑑｜自然・温泉の科学・歴史・グルメの由来 | tavi-navi';
 const pageDescription =
-  '田沢湖のカルデラとクニマス、角館の武家屋敷の町割り、乳頭温泉郷の湯治場文化、十和田湖・奥入瀬渓流の成り立ちなど、日本各地の観光地の自然と歴史を一次資料をもとにわかりやすく解説するハブページです。';
+  '知ってから行くと景色や温泉、ご当地グルメが3倍面白くなる「旅の小ネタ図鑑」。田沢湖や十和田湖の成り立ち、玉川温泉の強酸性・乳頭温泉の白濁の仕組み、角館の町割り、秋田グルメの由来まで公的資料をもとにわかりやすく解説します。';
 
 const breadcrumbSchema = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'ホーム', item: 'https://tavi-navi.net/' },
-    { '@type': 'ListItem', position: 2, name: '自然・歴史ガイド', item: 'https://tavi-navi.net/history/' },
+    { '@type': 'ListItem', position: 2, name: '旅の小ネタ図鑑', item: 'https://tavi-navi.net/history/' },
   ],
 };
 
 const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: '旅先の自然・歴史ガイド',
+  name: '旅を豊かにする小ネタ図鑑',
   description: pageDescription,
   url: 'https://tavi-navi.net/history/',
   mainEntity: {
@@ -71,14 +88,27 @@ const collectionSchema = {
       <nav class="history-breadcrumb" aria-label="パンくずリスト">
         <a href="/">ホーム</a>
         <span aria-hidden="true">/</span>
-        <span aria-current="page">自然・歴史ガイド</span>
+        <span aria-current="page">旅の小ネタ図鑑</span>
       </nav>
-      <span class="history-kicker">自然・歴史ハブ</span>
-      <h1 class="history-title">旅先の自然・歴史・成り立ちを学ぶ</h1>
+      <span class="history-kicker">💡 旅の予習・現地で読み返す図鑑</span>
+      <h1 class="history-title">旅を豊かにする小ネタ図鑑</h1>
       <p class="history-lead">
-        湖はどうやってできたのか、城下町や秘湯はどんな歴史をたどってきたのか。
-        公的資料や研究をもとに、旅の前に知っておくと景色がぐっと深まる背景をまとめました。
+        「なぜ日本一深いのか？」「なぜ温泉は白く濁るのか？」「なぜこの町並みなのか？」
+        公的資料や研究をもとに、知ってから行くと景色や食事がぐっと面白くなる旅の小ネタと観察ポイントをまとめました。
       </p>
+
+      <div class="history-filter-bar" role="group" aria-label="テーマで絞り込む">
+        {themeOrder.map((th, idx) => (
+          <button
+            type="button"
+            class={`history-filter-btn ${idx === 0 ? 'is-active' : ''}`}
+            data-theme-filter={th.id}
+          >
+            {th.label}
+          </button>
+        ))}
+      </div>
+
       {prefGroups.length > 0 && (
         <div class="history-pref-pills" aria-label="エリア別ショートカット">
           {prefGroups.map((group) => (
@@ -93,9 +123,9 @@ const collectionSchema = {
 
   <div class="container history-main">
     {prefGroups.map((group) => (
-      <section class="history-pref-section" id={`pref-${group.id}`}>
+      <section class="history-pref-section" id={`pref-${group.id}`} data-pref-section>
         <div class="history-section-head">
-          <h2>{group.nameJa}の自然・歴史</h2>
+          <h2>{group.nameJa}の旅の小ネタ</h2>
           <a href={`/${group.id}/`} class="history-pref-link">
             {group.nameJa}の旅行ガイドを見る &rarr;
           </a>
@@ -107,12 +137,13 @@ const collectionSchema = {
             const url = `/${post.data.pref}/${slug}/`;
             const displayDate = (post.data.updatedDate ?? post.data.pubDate).toLocaleDateString('ja-JP');
             const tags = (post.data.tags || []).slice(0, 4);
+            const theme = getThemeInfo(post.data.tags);
             return (
-              <article class="history-card">
+              <article class="history-card" data-theme={theme.id}>
                 <a href={url} class="history-card-link">
                   <div class="history-card-meta">
+                    <span class="history-theme-badge">{theme.label}</span>
                     <span class="history-card-pref">{group.nameJa}</span>
-                    <span aria-hidden="true">•</span>
                     <time datetime={(post.data.updatedDate ?? post.data.pubDate).toISOString()}>
                       {displayDate}
                     </time>
@@ -126,7 +157,7 @@ const collectionSchema = {
                       ))}
                     </div>
                   )}
-                  <span class="history-card-cta">記事を読む &rarr;</span>
+                  <span class="history-card-cta">小ネタと観察ポイントを読む &rarr;</span>
                 </a>
               </article>
             );
@@ -137,7 +168,7 @@ const collectionSchema = {
 
     <section class="history-next-cta" aria-labelledby="history-next-title">
       <div>
-        <p class="history-next-label">歴史を知ったら、現地へ</p>
+        <p class="history-next-label">小ネタを知ったら、現地へ</p>
         <h2 id="history-next-title">モデルコースで実際の旅程を組み立てる</h2>
         <p class="history-next-desc">
           新幹線や路線バスで巡れる1泊2日・日帰りモデルコースや、「どこかにビューーン！」攻略ガイドもあわせてご覧ください。
@@ -150,6 +181,32 @@ const collectionSchema = {
     </section>
   </div>
 </Layout>
+
+<script is:inline>
+  (function () {
+    const buttons = document.querySelectorAll('[data-theme-filter]');
+    const cards = document.querySelectorAll('.history-card[data-theme]');
+    const sections = document.querySelectorAll('[data-pref-section]');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-theme-filter');
+        buttons.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+
+        cards.forEach((card) => {
+          const cardTheme = card.getAttribute('data-theme');
+          card.style.display = target === 'all' || cardTheme === target ? '' : 'none';
+        });
+
+        sections.forEach((sec) => {
+          const visible = sec.querySelectorAll('.history-card:not([style*="display: none"])').length;
+          sec.style.display = visible > 0 ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>
 
 <style>
   .history-hero {
@@ -199,35 +256,65 @@ const collectionSchema = {
 
   .history-lead {
     margin: 0;
-    max-width: 720px;
+    max-width: 740px;
     font-size: 0.98rem;
     line-height: 1.75;
     color: rgba(241, 245, 249, 0.92);
   }
 
+  .history-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.4rem;
+  }
+
+  .history-filter-btn {
+    appearance: none;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 0.84rem;
+    font-weight: 700;
+    padding: 0.42rem 0.95rem;
+    border-radius: 999px;
+    transition: background 0.16s ease, color 0.16s ease;
+  }
+
+  .history-filter-btn:hover {
+    background: rgba(255, 255, 255, 0.22);
+  }
+
+  .history-filter-btn.is-active {
+    background: #ffffff;
+    color: #0f172a;
+    border-color: #ffffff;
+  }
+
   .history-pref-pills {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.6rem;
-    margin-top: 1.5rem;
+    gap: 0.5rem;
+    margin-top: 0.9rem;
   }
 
   .history-pref-pill {
     display: inline-flex;
     align-items: center;
-    padding: 0.4rem 0.95rem;
+    padding: 0.3rem 0.8rem;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.14);
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    color: #ffffff;
-    font-size: 0.85rem;
+    background: rgba(15, 23, 42, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #e2e8f0;
+    font-size: 0.8rem;
     font-weight: 700;
     text-decoration: none;
-    transition: background 0.18s ease;
   }
 
   .history-pref-pill:hover {
-    background: rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
   }
 
   .history-main {
@@ -298,16 +385,27 @@ const collectionSchema = {
 
   .history-card-meta {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 0.45rem;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     color: #64748b;
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .history-theme-badge {
+    display: inline-block;
+    background: #e0f2fe;
+    color: #0369a1;
+    font-weight: 800;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
   }
 
   .history-card-pref {
     font-weight: 700;
-    color: #0369a1;
+    color: #334155;
   }
 
   .history-card-title {

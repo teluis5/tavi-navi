@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "hokkaido_3979",
+  "provider": {
+    "id": "hokkaido_tourism_org",
+    "nameJa": "公益社団法人 北海道観光機構",
+    "nameEn": "Hokkaido Tourism Organization",
+    "libraryName": "HOKKAIDO LOVE! フォトライブラリー",
+    "sourceUrl": "https://travel-navi.visit-hokkaido.jp/listpage/?photoId=3979"
+  },
+  "subject": {
+    "photoId": "3979",
+    "titleJa": "摩周湖カムイテラスからの絶景",
+    "titleEn": "Stunning View from Lake Mashu Kamuy Terrace",
+    "prefecture": "北海道",
+    "city": "弟子屈町",
+    "cityEn": "弟子屈 Town",
+    "area": "道東",
+    "region": "釧路・阿寒湖・摩周湖・根室近郊",
+    "season": "summer",
+    "categories": [
+      "自然・風景"
+    ],
+    "shootDate": "20250919",
+    "rawTitleJa": "摩周湖カムイテラス",
+    "months": [
+      7,
+      8,
+      9
+    ],
+    "seasonalHighlight": "summer_nature",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "摩周湖",
+      "カムイテラス",
+      "カルデラ湖",
+      "青空"
+    ],
+    "tags": [
+      "摩周湖",
+      "カムイテラス",
+      "弟子屈町",
+      "北海道",
+      "絶景",
+      "カルデラ湖",
+      "夏旅",
+      "北海道旅行"
+    ],
+    "tagsEn": [
+      "Lake Mashu",
+      "Kamuy Terrace",
+      "Hokkaido",
+      "Teshikaga",
+      "Scenic View",
+      "Caldera Lake"
+    ]
+  },
+  "specs": {
+    "width": 2560,
+    "height": 1707,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 1013225,
+    "sha256": "5fd8d00cb9e6e5ef1c38d39cd214faf7fa06110ac4c84f717f3cc1e245cdb464",
+    "filename": "hokkaido_3979.jpg",
+    "originalFilename": "摩周湖カムイテラス.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "摩周湖カムイテラスからの絶景（北海道）- 摩周湖カムイテラスから望む青く輝く湖面と雄大なカルデラの大パノラマ。白い雲が広がる美しい夏景色です。",
+      "caption": "摩周湖カムイテラスから望む青く輝く湖面と雄大なカルデラの大パノラマ。白い雲が広がる美しい夏景色です。（写真提供：公益社団法人 北海道観光機構「HOKKAIDO LOVE!」）",
+      "credit": "写真提供：公益社団法人 北海道観光機構「HOKKAIDO LOVE!」"
+    },
+    "en": {
+      "alt": "Stunning View from Lake Mashu Kamuy Terrace - A breathtaking panoramic view of the deep blue caldera lake and white clouds from Lake Mashu Kamuy Terrace in Hokkaido.",
+      "caption": "A breathtaking panoramic view of the deep blue caldera lake and white clouds from Lake Mashu Kamuy Terrace in Hokkaido. (Photo courtesy of Hokkaido Tourism Organization (HOKKAIDO LOVE!))",
+      "credit": "Photo courtesy of Hokkaido Tourism Organization (HOKKAIDO LOVE!)"
+    }
+  },
+  "downloadedAt": "2026-11-09T17:28:59+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/hokkaido_3979.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 72966,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "摩周湖カムイテラスから望む青く輝く湖面と雄大なカルデラの大パノラマ。白い雲が広がる美しい夏景色です。",
+    "descriptionEn": "A breathtaking panoramic view of the deep blue caldera lake and white clouds from Lake Mashu Kamuy Terrace in Hokkaido.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "bottom",
+      "top"
+    ],
+    "satoriTemplate": "travel_model_course",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "majestic",
+      "serene",
+      "vibrant"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "北海道の絶景スポット紹介",
+      "摩周湖カムイテラスの観光ガイド",
+      "ドライブ旅のハイライト"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+---
+export interface Props {
+  title?: string;
+  lead?: string;
+  points: string[];
+}
+
+const {
+  title = '現地でここを見てみよう！',
+  lead = 'この小ネタを知ったうえで現地に行くと、こんなポイントが面白くなります。',
+  points = [],
+} = Astro.props;
+---
+
+{points.length > 0 && (
+  <aside class="field-watch-box" aria-label={title}>
+    <div class="field-watch-head">
+      <span class="field-watch-badge">観察ポイント</span>
+      <h3 class="field-watch-title">{title}</h3>
+    </div>
+    {lead && <p class="field-watch-lead">{lead}</p>}
+    <ul class="field-watch-list">
+      {points.map((pt) => (
+        <li>{pt}</li>
+      ))}
+    </ul>
+  </aside>
+)}
+
+<style>
+  .field-watch-box {
+    margin: 2rem 0;
+    padding: 1.35rem 1.5rem;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-left: 4px solid #0284c7;
+    border-radius: 12px;
+  }
+
+  .field-watch-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .field-watch-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: #ffffff;
+    background: #0284c7;
+    padding: 0.18rem 0.6rem;
+    border-radius: 999px;
+  }
+
+  .field-watch-title {
+    margin: 0 !important;
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #0c4a6e;
+    line-height: 1.35;
+  }
+
+  .field-watch-lead {
+    margin: 0 0 0.8rem !important;
+    font-size: 0.88rem;
+    color: #334155;
+    line-height: 1.6;
+  }
+
+  .field-watch-list {
+    margin: 0;
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .field-watch-list li {
+    font-size: 0.94rem;
+    line-height: 1.65;
+    color: #0f172a;
+  }
+</style>
