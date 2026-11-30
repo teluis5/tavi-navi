@@ -1,9 +1,30 @@
 ---
+import type { ImageMetadata } from 'astro';
 import Layout from '../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 import { PREFECTURES } from '../data/prefectures';
 import { getArticleSlug } from '../utils/slug';
 import { loadCourseTimelineFromFile, type QuickCourseSummary } from '../utils/extractTimelines';
+
+// ビルド軽量化のため、圧縮済みアセットと記事専用フォルダのみ glob 解決
+const localAssetModules = import.meta.glob<{ default: ImageMetadata }>(
+  [
+    '/src/assets/photos/akita_compressed/**/*.{jpg,jpeg,png,webp,avif}',
+    '/src/content/blog/**/*.{jpg,jpeg,png,webp,avif}',
+  ],
+  { eager: true }
+);
+
+function resolveImageUrl(rawPath?: string): string | undefined {
+  if (!rawPath) return undefined;
+  if (rawPath.startsWith('http://') || rawPath.startsWith('https://')) return rawPath;
+  if (rawPath.startsWith('/src/')) {
+    const mod = localAssetModules[rawPath];
+    return mod?.default?.src;
+  }
+  if (rawPath.startsWith('/')) return rawPath;
+  return undefined;
+}
 
 const allArticles = await getCollection('articles', ({ data }) => {
   return data.lang === 'ja' && !data.draft;
@@ -12,13 +33,57 @@ const allArticles = await getCollection('articles', ({ data }) => {
 const courses: QuickCourseSummary[] = [];
 
 for (const art of allArticles) {
-  const { days, budget } = loadCourseTimelineFromFile(art.id);
-  if (days.length === 0) continue;
+  const { days: rawDays, budget, importedPhotos } = loadCourseTimelineFromFile(art.id);
+  if (rawDays.length === 0) continue;
+
+  // 各ステップの画像パスを配信URLへ解決
+  const resolvedDays = rawDays.map((day) => ({
+    ...day,
+    steps: day.steps.map((step) => ({
+      ...step,
+      image: resolveImageUrl(step.image),
+      extraImages: step.extraImages
+        ?.map((p) => resolveImageUrl(p))
+        .filter((u): u is string => Boolean(u)),
+      alternativeThumbs: step.alternativeThumbs
+        ?.map((t) => ({ label: t.label, image: resolveImageUrl(t.image) || '' }))
+        .filter((t) => Boolean(t.image)),
+    })),
+  }));
+
+  // コース上部の3枚モザイクカバー用ギャラリーを自動収集（新幹線より観光・温泉・グルメ写真を優先）
+  const galleryPool: string[] = [];
+  const addGallery = (u?: string) => {
+    if (!u) return;
+    if (!galleryPool.includes(u)) galleryPool.push(u);
+  };
+
+  // 1. まずステップ写真（新幹線・出発以外を優先）
+  for (const d of resolvedDays) {
+    for (const s of d.steps) {
+      const isTrain = s.title.includes('新幹線') || s.title.includes('こまち');
+      if (!isTrain) {
+        addGallery(s.image);
+        s.extraImages?.forEach(addGallery);
+        s.alternativeThumbs?.forEach((t) => addGallery(t.image));
+      }
+    }
+  }
+  // 2. まだ足りなければ heroImage・インポート写真・新幹線写真で補完
+  addGallery(resolveImageUrl(art.data.heroImage));
+  for (const rawImp of importedPhotos) {
+    addGallery(resolveImageUrl(rawImp));
+  }
+  for (const d of resolvedDays) {
+    for (const s of d.steps) {
+      addGallery(s.image);
+    }
+  }
 
   const slug = getArticleSlug(art.id, art.data.pref);
   const url = `/${art.data.pref}/${slug}/`;
   const tags = art.data.tags || [];
-  const duration = art.data.duration || (days.length === 1 ? '日帰り' : `${days.length - 1}泊${days.length}日`);
+  const duration = art.data.duration || (resolvedDays.length === 1 ? '日帰り' : `${resolvedDays.length - 1}泊${resolvedDays.length}日`);
   const titleStr = art.data.displayTitle || art.data.title;
 
   courses.push({
@@ -31,7 +96,8 @@ for (const art of allArticles) {
     duration,
     season: art.data.season,
     departure: art.data.departure,
-    heroImage: art.data.heroImage,
+    heroImage: resolveImageUrl(art.data.heroImage),
+    galleryImages: galleryPool.slice(0, 3),
     tags,
     isDokokani:
       art.id.includes('dokokani') ||
@@ -40,18 +106,18 @@ for (const art of allArticles) {
     isOnsen:
       titleStr.includes('温泉') ||
       tags.some((t) => t.includes('温泉')) ||
-      days.some((d) => d.steps.some((s) => s.title.includes('温泉'))),
+      resolvedDays.some((d) => d.steps.some((s) => s.title.includes('温泉'))),
     isNoCar:
       titleStr.includes('車なし') ||
       tags.some((t) => t.includes('車なし')) ||
       art.id.includes('no-car') ||
       art.id.includes('dokokani'),
-    days,
+    days: resolvedDays,
     budget,
   });
 }
 
-// Sort: Akita first, then Aomori, then others; within same pref, shorter duration or newer
+// 写真豊富なコースを先頭に、エリア・日数順で整理
 courses.sort((a, b) => {
   if (a.pref !== b.pref) {
     const order = ['akita', 'aomori', 'shizuoka', 'hokkaido'];
@@ -59,6 +125,8 @@ courses.sort((a, b) => {
     const bi = order.indexOf(b.pref);
     return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
   }
+  const photoDiff = b.galleryImages.length - a.galleryImages.length;
+  if (photoDiff !== 0) return photoDiff;
   return a.days.length - b.days.length || a.title.localeCompare(b.title, 'ja');
 });
 
@@ -77,7 +145,7 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
 
 <Layout
   title="モデルコース・タイムライン クイックビュー比較 - tavi-navi"
-  description="秋田・青森・北海道・静岡などの車なしモデルコースのタイムライン（DAY 1〜DAY 3の流れ・立ち寄りスポット・移動手段）を1画面で並べてクイック比較できます。"
+  description="秋田・青森・北海道・静岡などの車なしモデルコースのタイムライン（DAY 1〜DAY 3の立ち寄り写真・移動手段・宿の候補）を1画面で並べてクイック比較できます。"
   lang="ja"
   fullWidth={true}
 >
@@ -87,11 +155,10 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
         <span class="qv-kicker">TIMELINE QUICK VIEW</span>
         <h1 class="qv-title">モデルコース・タイムライン クイック比較</h1>
         <p class="qv-lead">
-          全{courses.length}コースの行程（DAY 1〜DAY 3の立ち寄り先・移動手段・宿の候補）をコンパクトに一覧比較。気になるコースを最大3つ選んで並べて見比べられます。
+          全{courses.length}コースの行程とスポット写真を1画面で一覧比較。気になるコースを最大3つ選んで、写真と流れを見比べながら週末の行き先を決められます。
         </p>
       </div>
 
-      <!-- フィルターバー -->
       <div class="qv-filter-panel" aria-label="コースの絞り込み">
         <div class="qv-filter-group">
           <span class="qv-filter-label">エリア</span>
@@ -177,6 +244,36 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
             data-onsen={course.isOnsen ? '1' : '0'}
             data-nocar={course.isNoCar ? '1' : '0'}
           >
+            <!-- コース代表写真モザイクカバー（3枚 / 2枚 / 1枚に自動対応） -->
+            {course.galleryImages.length > 0 && (
+              <a href={course.url} class={`qv-photo-mosaic count-${course.galleryImages.length}`} aria-label={`${course.title}の写真を見る`}>
+                {course.galleryImages.length >= 3 ? (
+                  <>
+                    <div class="qv-mosaic-main">
+                      <img src={course.galleryImages[0]} alt={course.title} loading="lazy" />
+                    </div>
+                    <div class="qv-mosaic-side">
+                      <img src={course.galleryImages[1]} alt={`${course.title} スポット写真2`} loading="lazy" />
+                      <img src={course.galleryImages[2]} alt={`${course.title} スポット写真3`} loading="lazy" />
+                    </div>
+                  </>
+                ) : course.galleryImages.length === 2 ? (
+                  <>
+                    <div class="qv-mosaic-half">
+                      <img src={course.galleryImages[0]} alt={course.title} loading="lazy" />
+                    </div>
+                    <div class="qv-mosaic-half">
+                      <img src={course.galleryImages[1]} alt={`${course.title} スポット写真2`} loading="lazy" />
+                    </div>
+                  </>
+                ) : (
+                  <div class="qv-mosaic-single">
+                    <img src={course.galleryImages[0]} alt={course.title} loading="lazy" />
+                  </div>
+                )}
+              </a>
+            )}
+
             <!-- カード上部：メタ＋タイトル＋比較ピンボタン -->
             <header class="qv-card-header">
               <div class="qv-card-top-row">
@@ -213,7 +310,7 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
               )}
             </header>
 
-            <!-- コンパクトタイムライン本体 -->
+            <!-- 写真付きコンパクトタイムライン本体 -->
             <div class="qv-timeline-body">
               {course.days.map((day) => (
                 <div class="qv-day-block">
@@ -230,19 +327,54 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
                           {idx < day.steps.length - 1 && <span class="qv-step-line"></span>}
                         </div>
                         <div class="qv-step-content">
-                          <div class="qv-step-main-line">
-                            {step.time && <span class="qv-step-time">{step.time}</span>}
-                            <span class="qv-step-name">{step.title}</span>
-                            {step.categoryLabel && !step.alternativesCount && (
-                              <span class="qv-step-cat">{step.categoryLabel}</span>
+                          <div class="qv-step-flex">
+                            <div class="qv-step-text-col">
+                              <div class="qv-step-main-line">
+                                {step.time && <span class="qv-step-time">{step.time}</span>}
+                                <span class="qv-step-name">{step.title}</span>
+                                {step.categoryLabel && !step.alternativesCount && (
+                                  <span class="qv-step-cat">{step.categoryLabel}</span>
+                                )}
+                              </div>
+
+                              {/* 複数候補の写真がない場合はテキストチップ表示 */}
+                              {(!step.alternativeThumbs || step.alternativeThumbs.length === 0) &&
+                                step.alternativeLabels &&
+                                step.alternativeLabels.length > 0 && (
+                                  <div class="qv-alt-row">
+                                    <span class="qv-alt-prefix">候補:</span>
+                                    {step.alternativeLabels.map((lbl) => (
+                                      <span class="qv-alt-chip">{lbl}</span>
+                                    ))}
+                                  </div>
+                                )}
+                            </div>
+
+                            {/* 単独スポットのサムネイル写真 */}
+                            {step.image && (!step.alternativeThumbs || step.alternativeThumbs.length === 0) && (
+                              <div class="qv-step-thumb-wrap">
+                                <img src={step.image} alt={step.title} loading="lazy" class="qv-step-thumb" />
+                              </div>
                             )}
                           </div>
 
-                          {step.alternativeLabels && step.alternativeLabels.length > 0 && (
-                            <div class="qv-alt-row">
-                              <span class="qv-alt-prefix">候補:</span>
-                              {step.alternativeLabels.map((lbl) => (
-                                <span class="qv-alt-chip">{lbl}</span>
+                          {/* 代替候補（宿・ランチ等）の写真ストリップ */}
+                          {step.alternativeThumbs && step.alternativeThumbs.length > 0 && (
+                            <div class="qv-alt-thumbs-row">
+                              {step.alternativeThumbs.map((alt) => (
+                                <div class="qv-alt-thumb-card">
+                                  <img src={alt.image} alt={alt.label} loading="lazy" />
+                                  <span>{alt.label}</span>
+                                </div>
+                              ))}
+                            </div>
+                          )}
+
+                          {/* 複数写真（grid-2等）の追加ミニ写真 */}
+                          {step.extraImages && step.extraImages.length > 0 && (!step.alternativeThumbs || step.alternativeThumbs.length === 0) && (
+                            <div class="qv-extra-thumbs">
+                              {step.extraImages.map((imgUrl, eIdx) => (
+                                <img src={imgUrl} alt={`${step.title} 写真${eIdx + 2}`} loading="lazy" />
                               ))}
                             </div>
                           )}
@@ -264,7 +396,6 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
               ))}
             </div>
 
-            <!-- カード下部：元のタイムライン記事へ遷移 -->
             <footer class="qv-card-footer">
               <a href={course.url} class="qv-detail-link">
                 <span>写真・時刻表つき詳細記事を見る</span>
@@ -391,7 +522,6 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     applyFilters();
   }
 
-  // Event bindings
   document.querySelectorAll<HTMLButtonElement>('[data-filter-pref]').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.pref = btn.dataset.filterPref || 'all';
@@ -477,7 +607,6 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     padding: 0 1.25rem;
   }
 
-  /* ヒーロー＆フィルター */
   .qv-hero {
     background: #ffffff;
     border-bottom: 1px solid #e2e8f0;
@@ -554,7 +683,6 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     color: #ffffff;
   }
 
-  /* 追従ツールバー */
   .qv-toolbar-sticky {
     position: sticky;
     top: 64px;
@@ -675,7 +803,6 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     color: #0369a1;
   }
 
-  /* ボード本体 */
   .qv-board-section {
     padding: 1.75rem 0 3.5rem;
     background: #f8fafc;
@@ -703,12 +830,12 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
 
   .qv-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 1.35rem;
     align-items: start;
   }
   .qv-grid.is-compare-focus {
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
   }
   .qv-grid.is-swipe-mode {
     display: flex;
@@ -732,13 +859,56 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     border: 1px solid #e2e8f0;
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
   }
   .qv-card[hidden] {
     display: none;
   }
+
+  /* 3枚モザイクカバー */
+  .qv-photo-mosaic {
+    display: grid;
+    height: 172px;
+    gap: 2px;
+    background: #e2e8f0;
+    overflow: hidden;
+    text-decoration: none;
+  }
+  .qv-photo-mosaic.count-3 {
+    grid-template-columns: 1.55fr 1fr;
+  }
+  .qv-photo-mosaic.count-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .qv-photo-mosaic.count-1 {
+    grid-template-columns: 1fr;
+  }
+  .qv-mosaic-main,
+  .qv-mosaic-half,
+  .qv-mosaic-single {
+    overflow: hidden;
+    height: 100%;
+  }
+  .qv-mosaic-side {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 2px;
+    height: 100%;
+    overflow: hidden;
+  }
+  .qv-photo-mosaic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+  .qv-photo-mosaic:hover img {
+    transform: scale(1.03);
+  }
+
   .qv-card-header {
-    padding: 1rem 1.1rem 0.85rem;
+    padding: 0.95rem 1.1rem 0.85rem;
     border-bottom: 1px solid #e2e8f0;
     background: #ffffff;
   }
@@ -747,7 +917,7 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     align-items: center;
     justify-content: space-between;
     gap: 0.5rem;
-    margin-bottom: 0.55rem;
+    margin-bottom: 0.5rem;
   }
   .qv-card-badges {
     display: flex;
@@ -825,19 +995,19 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     color: #475569;
   }
 
-  /* コンパクトタイムライン */
+  /* 写真付きコンパクトタイムライン */
   .qv-timeline-body {
-    padding: 0.9rem 1.1rem;
+    padding: 0.95rem 1.1rem;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: 1.05rem;
     flex: 1;
   }
   .qv-day-head {
     display: flex;
     align-items: baseline;
     gap: 0.45rem;
-    margin-bottom: 0.55rem;
+    margin-bottom: 0.6rem;
   }
   .qv-day-pill {
     font-size: 0.68rem;
@@ -887,7 +1057,7 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
   .qv-step-line {
     width: 1.5px;
     flex: 1;
-    min-height: 16px;
+    min-height: 18px;
     background: #cbd5e1;
     margin-top: 3px;
   }
@@ -895,11 +1065,38 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
   .qv-step-content {
     flex: 1;
     min-width: 0;
-    padding-bottom: 0.55rem;
+    padding-bottom: 0.7rem;
   }
   .qv-step-item:last-child .qv-step-content {
     padding-bottom: 0.1rem;
   }
+
+  .qv-step-flex {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+  .qv-step-text-col {
+    flex: 1;
+    min-width: 0;
+  }
+  .qv-step-thumb-wrap {
+    width: 72px;
+    height: 52px;
+    border-radius: 6px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #e2e8f0;
+    border: 1px solid #e2e8f0;
+  }
+  .qv-step-thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
   .qv-step-main-line {
     display: flex;
     flex-wrap: wrap;
@@ -927,6 +1124,51 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     border-radius: 4px;
   }
 
+  /* 代替候補（宿・ランチ等）の写真ストリップ */
+  .qv-alt-thumbs-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+    gap: 0.4rem;
+    margin-top: 0.42rem;
+  }
+  .qv-alt-thumb-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    min-width: 0;
+  }
+  .qv-alt-thumb-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #e2e8f0;
+    display: block;
+  }
+  .qv-alt-thumb-card span {
+    font-size: 0.66rem;
+    font-weight: 600;
+    color: #475569;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .qv-extra-thumbs {
+    display: flex;
+    gap: 0.35rem;
+    margin-top: 0.38rem;
+  }
+  .qv-extra-thumbs img {
+    width: 68px;
+    height: 46px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #e2e8f0;
+    display: block;
+  }
+
   .qv-alt-row {
     display: flex;
     flex-wrap: wrap;
@@ -952,7 +1194,7 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     display: flex;
     align-items: center;
     gap: 0.28rem;
-    margin-top: 0.3rem;
+    margin-top: 0.35rem;
     font-size: 0.72rem;
     color: #64748b;
     line-height: 1.35;
@@ -962,7 +1204,6 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     color: #94a3b8;
   }
 
-  /* カードフッター */
   .qv-card-footer {
     padding: 0.75rem 1.1rem;
     border-top: 1px solid #f1f5f9;
@@ -987,6 +1228,9 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
     }
     .qv-hero {
       padding: 1.35rem 0 1.15rem;
+    }
+    .qv-photo-mosaic {
+      height: 152px;
     }
     .qv-grid {
       grid-template-columns: 1fr;
