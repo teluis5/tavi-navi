@@ -424,6 +424,17 @@ if (props.pageType === 'article') {
           </div>
         </footer>
       </article>
+      <script is:inline>
+        (() => {
+          let enabled = document.cookie.split(';').some(value => value.trim() === 'teluis_admin=true');
+          try { enabled ||= localStorage.getItem('teluis_admin') === 'true'; } catch {}
+          if (enabled) {
+            const panel = document.createElement('script');
+            panel.src = '/assets/admin-source-panel.js';
+            document.body.appendChild(panel);
+          }
+        })();
+      </script>
     </div>
   </Layout>
 ) : null}

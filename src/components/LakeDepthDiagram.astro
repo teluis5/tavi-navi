@@ -1,0 +1,33 @@
+<figure class="lake-depth">
+  <figcaption>田沢湖の深さを、湖面の高さから見てみる</figcaption>
+  <div class="lake-depth__body">
+    <div class="lake-depth__labels">
+      <div><span>湖面の標高</span><strong>249 <small>m</small></strong></div>
+      <div><span>最大水深</span><strong>423.4 <small>m</small></strong></div>
+      <div><span>最深部の標高</span><strong>海面下 約174 <small>m</small></strong></div>
+    </div>
+    <div class="lake-depth__visual" aria-hidden="true">
+      <div class="lake-depth__surface">湖面</div>
+      <div class="lake-depth__water"><span>最大水深<br /><b>423.4m</b></span></div>
+      <div class="lake-depth__bottom">湖底</div>
+    </div>
+  </div>
+  <p>湖面の標高から最大水深を引いた概算です。図は模式図で、実際の湖底の形や縮尺を示すものではありません。 <a href="#reference-1">［1］</a><a href="#reference-2">［2］</a></p>
+</figure>
+
+<style>
+  .lake-depth { margin: 2.5rem 0; padding: clamp(1.25rem, 4vw, 2rem); background: #f1f7f8; color: #193c4a; border-radius: 12px; }
+  figcaption { font-size: clamp(1.1rem, 2vw, 1.3rem); font-weight: 700; line-height: 1.5; margin-bottom: 1.5rem; }
+  .lake-depth__body { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: stretch; }
+  .lake-depth__labels { display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; }
+  .lake-depth__labels span { display: block; font-size: .9rem; }
+  strong { display: block; font-size: clamp(1.25rem, 3vw, 1.8rem); line-height: 1.3; font-variant-numeric: tabular-nums; }
+  small { font-size: .65em; }
+  .lake-depth__visual { display: flex; flex-direction: column; min-height: 210px; }
+  .lake-depth__surface, .lake-depth__bottom { font-size: .8rem; font-weight: 700; }
+  .lake-depth__water { flex: 1; display: grid; place-items: center; margin: .4rem 0; background: #14617c; border-radius: 0 0 45% 45%; color: white; text-align: center; line-height: 1.5; }
+  .lake-depth__water b { font-size: 1.4rem; }
+  .lake-depth > p { margin: 1.25rem 0 0; font-size: .85rem; line-height: 1.7; }
+  a:focus-visible { outline: 3px solid #14617c; outline-offset: 3px; }
+  @media (max-width: 400px) { .lake-depth__body { gap: .75rem; } .lake-depth__water b { font-size: 1.1rem; } }
+</style>
