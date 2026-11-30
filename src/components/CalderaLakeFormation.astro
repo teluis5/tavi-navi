@@ -2,6 +2,26 @@
   <figcaption>カルデラ湖ができるまで <small>模式断面図</small></figcaption>
   <ol>
     <li>
+      <strong>地下にマグマがたまる</strong>
+      <svg viewBox="0 0 300 160" aria-hidden="true">
+        <path class="land" d="M0 87 40 77 Q150 33 256 78 L300 87 V160 H0Z"/>
+        <path class="magma" d="M79 131 Q83 114 117 109 T175 107 Q210 109 221 129 Q223 144 175 146 T99 144 Q75 143 79 131Z"/>
+        <text class="on-magma" x="150" y="134" text-anchor="middle">マグマだまり</text>
+      </svg>
+      <p>火山の地下で、マグマが集まった場所を「マグマだまり」と呼びます。</p>
+    </li>
+    <li>
+      <strong>マグマが上昇し、噴火する</strong>
+      <svg viewBox="0 0 300 160" aria-hidden="true">
+        <path class="land" d="M0 87 40 77 Q150 33 256 78 L300 87 V160 H0Z"/>
+        <path class="magma" d="M90 135 Q98 117 138 117 L146 88 144 56 H153 L156 88 150 117 Q204 115 214 134 Q211 146 153 146 T90 135Z"/>
+        <path fill="#65717a" d="M146 55 Q143 45 137 38 Q127 42 123 34 Q107 38 107 28 Q95 24 105 17 Q108 8 120 13 Q127 2 139 10 Q150 0 159 10 Q171 4 177 13 Q190 10 193 20 Q202 27 190 33 Q183 40 174 34 Q166 41 160 37 Q153 46 152 55Z"/>
+        <text x="202" y="33">噴煙</text>
+        <path class="arrow" d="M148 106 150 83 m-5 6 5 -6 4 7"/>
+      </svg>
+      <p>マグマが地下の通り道を上り、火山灰などが噴き出します。</p>
+    </li>
+    <li>
       <strong>大規模な噴火で地面が沈む</strong>
       <svg viewBox="0 0 300 160" aria-hidden="true">
         <path class="land" d="M0 56 40 32 75 95 Q97 134 151 136 Q201 136 224 97 L256 34 300 55 V160 H0Z"/>
@@ -24,15 +44,20 @@
   </ol>
 </figure>
 <style>
-  .caldera { margin: 2rem 0; color: #193c47; }
+  .caldera { margin: 2rem 0; color: #193c47; container-type: inline-size; }
   figcaption { font-size: 1.25rem; font-weight: 700; }
   small { display: inline-block; font-size: .875rem; font-weight: 400; }
-  .caldera ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.25rem; padding: 0; margin: 1rem 0; list-style: none; }
+  .caldera ol { display: grid; gap: 1.25rem; padding: 0; margin: 1rem 0; list-style: none; }
+  @container (min-width: 32rem) {
+    .caldera ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
   .caldera li { padding: 0; margin: 0; }
   strong { display: block; margin-bottom: .5rem; }
   svg { display: block; width: 100%; height: auto; background: #f4f7f5; }
   .land { fill: #bda88c; }
   .water { fill: #85ccdc; }
+  .magma { fill: #a64021; }
+  text.on-magma { fill: white; }
   .former, .arrow { fill: none; stroke: currentColor; stroke-width: 2; }
   .former { stroke-dasharray: 5 4; }
   text { fill: currentColor; font: 16px sans-serif; }
