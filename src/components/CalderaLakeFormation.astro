@@ -1,0 +1,40 @@
+<figure class="caldera">
+  <figcaption>カルデラ湖ができるまで <small>模式断面図</small></figcaption>
+  <ol>
+    <li>
+      <strong>大規模な噴火で地面が沈む</strong>
+      <svg viewBox="0 0 300 160" aria-hidden="true">
+        <path class="land" d="M0 56 40 32 75 95 Q97 134 151 136 Q201 136 224 97 L256 34 300 55 V160 H0Z"/>
+        <path class="former" d="M40 32 Q142 7 256 34"/>
+        <text x="150" y="16" text-anchor="middle">噴火前の地表</text>
+        <path class="arrow" d="M150 40 V99 m-8 -10 8 10 8 -10"/>
+      </svg>
+      <p>地下から大量のマグマが噴き出すと、その上の地面が陥没し、大きなくぼみができます。</p>
+    </li>
+    <li>
+      <strong>くぼみに水がたまり、湖になる</strong>
+      <svg viewBox="0 0 300 160" aria-hidden="true">
+        <path class="land" d="M0 56 40 32 75 95 Q97 134 151 136 Q201 136 224 97 L256 34 300 55 V160 H0Z"/>
+        <path class="water" d="M55 59 H243 L224 97 Q201 136 151 136 Q97 134 75 95Z"/>
+        <path class="arrow" d="M150 60 V134 M144 67 150 60 156 67 M144 127 150 134 156 127"/>
+        <text x="161" y="104">最大水深</text>
+      </svg>
+      <p>湖面からくぼみの最も低いところまでの距離が、湖の最大水深です。</p>
+    </li>
+  </ol>
+</figure>
+<style>
+  .caldera { margin: 2rem 0; color: #193c47; }
+  figcaption { font-size: 1.25rem; font-weight: 700; }
+  small { display: inline-block; font-size: .875rem; font-weight: 400; }
+  .caldera ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.25rem; padding: 0; margin: 1rem 0; list-style: none; }
+  .caldera li { padding: 0; margin: 0; }
+  strong { display: block; margin-bottom: .5rem; }
+  svg { display: block; width: 100%; height: auto; background: #f4f7f5; }
+  .land { fill: #bda88c; }
+  .water { fill: #85ccdc; }
+  .former, .arrow { fill: none; stroke: currentColor; stroke-width: 2; }
+  .former { stroke-dasharray: 5 4; }
+  text { fill: currentColor; font: 16px sans-serif; }
+  .caldera p { margin: .6rem 0 0; line-height: 1.7; }
+</style>

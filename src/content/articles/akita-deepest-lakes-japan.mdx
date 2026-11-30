@@ -12,6 +12,7 @@ tags: ["日本の湖", "田沢湖", "十和田湖", "カルデラ", "地形", "�
 ---
 import SpotFaq from '../../components/SpotFaq.astro';
 import ArticleReferences from '../../components/ArticleReferences.astro';
+import CalderaLakeFormation from '../../components/CalderaLakeFormation.astro';
 import LakeDepthComparison from '../../components/LakeDepthComparison.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import TourismPhoto from '../../components/TourismPhoto.astro';
@@ -47,11 +48,9 @@ import photoTowadako from '../../assets/photos/aomori/aomori_4006.jpg';
 
 ## なぜ上位はすべて「カルデラ湖」なのか？
 
-川がせき止められてできた湖や海跡湖ではなく、カルデラ湖ばかりが200m〜400m超という深さを保てるのには、共通する3つの地形的理由があります。
+ランキング上位の5湖に共通するのは、水がたまる前に火山活動が深いくぼみをつくったことです。代表的なカルデラ湖のでき方を、同じ場所の断面で見てみましょう。[［2］](#reference-2)
 
-1. **最初から「深い器」として誕生する**：巨大噴火で地下のマグマが一気に抜けると、山体や地表がすり鉢状・お椀状に大きく陥没するため、スタート時点から桁違いの深さが生まれます。
-2. **大きな川が流れ込まず土砂で埋まらない**：カルデラ湖は外輪山に囲まれた高い位置にあることが多く、大量の土砂を運ぶ大河川が直接流れ込みません。そのため、何万年経っても底が浅くなりにくいのです。
-3. **豊富な水量で「不凍湖」になりやすい**：北国にある田沢湖・支笏湖・十和田湖は、水深が深く大量の水を蓄えているため冬でも水温が下がりきらず、厳冬期でも湖面が全面結氷しにくい<strong>不凍湖</strong>として知られています。
+<CalderaLakeFormation />
 
 <TourismPhoto
   src={photoTowadako}
@@ -70,7 +69,7 @@ import photoTowadako from '../../assets/photos/aomori/aomori_4006.jpg';
 ## 覚えておきたい3つのこと
 
 1. 日本の深い湖TOP5（田沢湖・支笏湖・十和田湖・池田湖・摩周湖）は、すべて火山活動による**カルデラ湖**です。
-2. 大きな陥没地形に加え、土砂を運ぶ大きな流入河川が少ないことが、何万年もの間深さを保てる理由です。
+2. 火山活動でできたくぼみに水がたまると、湖面と湖底の間に大きな高低差が生まれます。
 3. 深い湖は膨大な水量を蓄えるため、東北や北海道の厳しい冬でも凍りにくい「不凍湖」になりやすい特徴があります。
 
 <FieldWatchBox
@@ -118,6 +117,10 @@ import photoTowadako from '../../assets/photos/aomori/aomori_4006.jpg';
   {
     "title": "国土地理院の日本の主な湖沼",
     "url": "https://www.gsi.go.jp/kankyochiri/koshouchousa-list.html"
+  },
+  {
+    "title": "産総研 地質調査総合センター「絵で見る地球科学：カルデラ」",
+    "url": "https://gbank.gsj.jp/geowords/picture/illust/caldera.html"
   }
 ]} />
 
