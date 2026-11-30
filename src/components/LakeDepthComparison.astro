@@ -1,0 +1,33 @@
+---
+const lakes = [
+  { name: '田沢湖', depth: 423.4 },
+  { name: '支笏湖', depth: 360.1 },
+  { name: '十和田湖', depth: 326.8 },
+  { name: '池田湖', depth: 233.0 },
+  { name: '摩周湖', depth: 211.4 },
+];
+---
+<figure class="depth-comparison">
+  <figcaption>日本の湖を深さで比べる</figcaption>
+  <p>最大水深（メートル）</p>
+  <ol>
+    {lakes.map((lake) => (
+      <li>
+        <span>{lake.name}</span>
+        <span class="bar-track" aria-hidden="true"><span class="bar" style={'width: ' + lake.depth / 423.4 * 100 + '%'}></span></span>
+        <strong>{lake.depth.toFixed(1)} m</strong>
+      </li>
+    ))}
+  </ol>
+  <p>出典 <a href="#reference-1">［1］</a></p>
+</figure>
+<style>
+  .depth-comparison { margin: 2.5rem 0; padding: clamp(1.25rem, 4vw, 2rem); background: #f1f7f8; border-radius: 8px; color: #193c4a; }
+  figcaption { font-size: 1.25rem; font-weight: 700; line-height: 1.5; }
+  p { font-size: .875rem; margin: .5rem 0 1.25rem; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li { display: grid; grid-template-columns: 4.5em minmax(2rem, 1fr) 5em; gap: .75rem; align-items: center; margin: .8rem 0; font-size: .95rem; }
+  .bar-track { background: #d7e8ec; border-radius: 4px; height: 1rem; overflow: hidden; }
+  .bar { display: block; height: 100%; background: #17617c; }
+  strong { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+</style>

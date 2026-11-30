@@ -11,6 +11,7 @@ heroImage: "/thumbnails/trivia/tamagawa-science.jpg"
 tags: ["秋田", "仙北市", "玉川温泉", "温泉の科学", "強酸性", "北投石"]
 ---
 import SpotFaq from '../../components/SpotFaq.astro';
+import ArticleReferences from '../../components/ArticleReferences.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import TourismPhoto from '../../components/TourismPhoto.astro';
 import FieldWatchBox from '../../components/FieldWatchBox.astro';
@@ -66,7 +67,7 @@ pHは0〜14の数値で表され、7が中性、数値が小さいほど酸性�
 - **世界でもごく限られた産地**：台湾の北投温泉と日本の玉川温泉など、極めて限られた環境でしか生成されません。
 - **国の特別天然記念物**：微量のラジウムを含み放射性を示す希少な鉱物として、採取が厳しく禁じられ、1952年に国の特別天然記念物に指定されました。
 
-自然研究路の周辺では、地熱によって温められた地面にゴザを敷いて横になる天然岩盤浴が古くから湯治客に親しまれています。詳細は[秋田県立博物館の解説](https://www.akihaku.jp/)や[玉川温泉の公式案内](https://www.tamagawa-onsen.jp/)でも確認できます。
+自然研究路の周辺では、地熱によって温められた地面にゴザを敷いて横になる天然岩盤浴が古くから湯治客に親しまれています。詳細は秋田県立博物館の解説[［1］](#reference-1)や玉川温泉の公式案内[［2］](#reference-2)でも確認できます。
 
 <TourismPhoto
   src={photoBedrock}
@@ -80,7 +81,7 @@ pHは0〜14の数値で表され、7が中性、数値が小さいほど酸性�
 
 大噴から毎分約9,000リットルも湧き出す強酸性の温泉水は、川（渋黒川・玉川）へと流れ出します。1940年（昭和15年）以降、発電や農業用水の確保のために玉川の水が田沢湖へ導かれた結果、田沢湖の酸性化が進み、固有種クニマスなど生態系に大きな影響を与えました。
 
-これを受け、現在では玉川温泉の下流に<strong>「玉川酸性水中和処理施設」</strong>が設けられ、石灰石の粉末を混ぜて酸性水を中和し続ける取り組みが24時間体制で行われています。中和の仕組みや水質の推移は[国土交通省・玉川ダム管理所の中和事業解説](https://www.thr.mlit.go.jp/tamagawa/01dam/04tyuwagaiyo/index.html)で公開されています。
+これを受け、現在では玉川温泉の下流に<strong>「玉川酸性水中和処理施設」</strong>が設けられ、石灰石の粉末を混ぜて酸性水を中和し続ける取り組みが24時間体制で行われています。中和の仕組みや水質の推移は国土交通省・玉川ダム管理所の中和事業解説[［3］](#reference-3)で公開されています。
 
 ## 覚えておきたい3つのこと
 
@@ -128,5 +129,20 @@ pHは0〜14の数値で表され、7が中性、数値が小さいほど酸性�
     "akita-dokokanibyun-tazawako-no-car"
   ]}
 />
+
+<ArticleReferences sources={[
+  {
+    "title": "秋田県立博物館の解説",
+    "url": "https://www.akihaku.jp/"
+  },
+  {
+    "title": "玉川温泉の公式案内",
+    "url": "https://www.tamagawa-onsen.jp/"
+  },
+  {
+    "title": "国土交通省・玉川ダム管理所の中和事業解説",
+    "url": "https://www.thr.mlit.go.jp/tamagawa/01dam/04tyuwagaiyo/index.html"
+  }
+]} />
 
 *資料確認日：2026年11月30日。現地取材ではなく、公的資料・公式案内などをもとに構成しています。*

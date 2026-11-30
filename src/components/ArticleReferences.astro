@@ -1,0 +1,25 @@
+---
+interface Props { sources: { title: string; url: string }[]; }
+const { sources } = Astro.props;
+---
+<section class="article-references" aria-label="参考資料">
+  <h2 id="references">参考資料</h2>
+  <ol>
+    {sources.map((source, index) => (
+      <li id={'reference-' + (index + 1)}>
+        <span aria-hidden="true">［{index + 1}］</span>
+        <a href={source.url}>{source.title}</a>
+      </li>
+    ))}
+  </ol>
+</section>
+<style>
+  .article-references { margin: 3rem 0; padding: 1.5rem; background: #f6f8f9; border-radius: 8px; }
+  h2 { margin-top: 0; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; gap: .5rem; padding: .65rem 0; line-height: 1.7; border-bottom: 1px solid #d7e1e5; scroll-margin-top: 6rem; }
+  li:last-child { border-bottom: 0; }
+  li span { flex: none; font-variant-numeric: tabular-nums; }
+  a { overflow-wrap: anywhere; }
+  a:focus-visible { outline: 3px solid #17617c; outline-offset: 3px; }
+</style>

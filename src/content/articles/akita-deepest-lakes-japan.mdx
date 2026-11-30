@@ -11,6 +11,8 @@ heroImage: "/thumbnails/trivia/deepest-lakes.jpg"
 tags: ["日本の湖", "田沢湖", "十和田湖", "カルデラ", "地形", "旅の小ネタ"]
 ---
 import SpotFaq from '../../components/SpotFaq.astro';
+import ArticleReferences from '../../components/ArticleReferences.astro';
+import LakeDepthComparison from '../../components/LakeDepthComparison.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import TourismPhoto from '../../components/TourismPhoto.astro';
 import FieldWatchBox from '../../components/FieldWatchBox.astro';
@@ -39,7 +41,9 @@ import photoTowadako from '../../assets/photos/aomori/aomori_4006.jpg';
 | **4位** | 池田湖 | 鹿児島県指宿市 | **233.0m** | カルデラ湖 |
 | **5位** | 摩周湖（ましゅうこ） | 北海道弟子屈町 | **211.4m** | カルデラ湖 |
 
-ちなみに、日本一広い琵琶湖の最大水深は約103.6mです。1位の田沢湖は東京タワー（333m）がまるごと沈んでもまだ約90m余裕がある計算になり、面積の大きさとはまったく別のスケールで深さが突き抜けていることがわかります。数値は[国土地理院の日本の主な湖沼](https://www.gsi.go.jp/)などにもとづいています。
+ちなみに、日本一広い琵琶湖の最大水深は約103.6mです。1位の田沢湖は東京タワー（333m）がまるごと沈んでもまだ約90m余裕がある計算になり、面積の大きさとはまったく別のスケールで深さが突き抜けていることがわかります。数値は国土地理院の日本の主な湖沼[［1］](#reference-1)などにもとづいています。
+
+<LakeDepthComparison />
 
 ## なぜ上位はすべて「カルデラ湖」なのか？
 
@@ -109,5 +113,12 @@ import photoTowadako from '../../assets/photos/aomori/aomori_4006.jpg';
     "akita-dokokanibyun-tazawako-no-car"
   ]}
 />
+
+<ArticleReferences sources={[
+  {
+    "title": "国土地理院の日本の主な湖沼",
+    "url": "https://www.gsi.go.jp/kankyochiri/koshouchousa-list.html"
+  }
+]} />
 
 *資料確認日：2026年11月30日。現地取材ではなく、国土地理院などの公的資料をもとに構成しています。*

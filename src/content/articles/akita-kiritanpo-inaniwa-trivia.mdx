@@ -11,6 +11,7 @@ heroImage: "/thumbnails/trivia/akita-gourmet.webp"
 tags: ["秋田", "ご当地グルメ", "きりたんぽ", "だまこ鍋", "稲庭うどん", "旅の小ネタ"]
 ---
 import SpotFaq from '../../components/SpotFaq.astro';
+import ArticleReferences from '../../components/ArticleReferences.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import TourismPhoto from '../../components/TourismPhoto.astro';
 import FieldWatchBox from '../../components/FieldWatchBox.astro';
@@ -68,7 +69,7 @@ import photoOyakodon from '../../assets/photos/akita_compressed/03比内地鶏�
 
 きりたんぽ鍋やだまこ鍋のスープに欠かせないのが、日本三大美味鶏の一つである<strong>比内地鶏（ひないじどり）</strong>です。もともと秋田県北部で飼われていた国の天然記念物「比内鶏」を原種とし、食肉向けに改良されたブランド鶏で、噛むほどに濃い旨みと脂の甘みが出るのが特徴です。
 
-鍋の出汁としてだけでなく、炭火焼きやとろとろの親子丼でも秋田の定番グルメとして親しまれています。詳しい背景は[農林水産省「うちの郷土料理」（秋田県）](https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/akita.html)でも解説されています。
+鍋の出汁としてだけでなく、炭火焼きやとろとろの親子丼でも秋田の定番グルメとして親しまれています。詳しい背景は農林水産省「うちの郷土料理」（秋田県）[［1］](#reference-1)でも解説されています。
 
 <TourismPhoto
   src={photoOyakodon}
@@ -124,5 +125,12 @@ import photoOyakodon from '../../assets/photos/akita_compressed/03比内地鶏�
     "akita-dokokanibyun-tazawako-no-car"
   ]}
 />
+
+<ArticleReferences sources={[
+  {
+    "title": "農林水産省「うちの郷土料理」（秋田県）",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/akita.html"
+  }
+]} />
 
 *資料確認日：2026年11月30日。現地取材ではなく、農林水産省「うちの郷土料理」などの公的資料をもとに構成しています。*

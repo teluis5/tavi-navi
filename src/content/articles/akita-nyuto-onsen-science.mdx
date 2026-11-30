@@ -11,6 +11,7 @@ heroImage: "/thumbnails/trivia/nyuto-science.jpg"
 tags: ["秋田", "仙北市", "乳頭温泉郷", "温泉の科学", "白濁湯", "硫黄泉"]
 ---
 import SpotFaq from '../../components/SpotFaq.astro';
+import ArticleReferences from '../../components/ArticleReferences.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import TourismPhoto from '../../components/TourismPhoto.astro';
 import FieldWatchBox from '../../components/FieldWatchBox.astro';
@@ -45,7 +46,7 @@ import photoMagoroku from '../../assets/photos/akita/01乳頭温泉郷　孫六�
 
 ## 環境省の定義でみる「硫黄泉」と他の泉質
 
-日本の温泉は、[環境省の鉱泉分析法指針](https://www.env.go.jp/nature/onsen/)にもとづき、含まれる成分の種類と量によって10種類の療養泉（単純温泉、塩化物泉、炭酸水素塩泉、硫酸塩泉、二酸化炭素泉、含鉄泉、酸性泉、含よう素泉、硫黄泉、放射能泉）に分類されます。
+日本の温泉は、環境省の鉱泉分析法指針[［1］](#reference-1)にもとづき、含まれる成分の種類と量によって10種類の療養泉（単純温泉、塩化物泉、炭酸水素塩泉、硫酸塩泉、二酸化炭素泉、含鉄泉、酸性泉、含よう素泉、硫黄泉、放射能泉）に分類されます。
 
 このうち**硫黄泉**は、温泉水1kg中に総硫黄を**2mg以上**含むものが療養泉として定義され（温泉法上の温泉基準は1mg以上）、特有のゆで卵のような香り（硫化水素臭）を持ちます。酸性に傾いたお湯ほど硫化水素が酸化してコロイド硫黄ができやすく、濃い白濁になりやすい性質があります。
 
@@ -129,5 +130,12 @@ import photoMagoroku from '../../assets/photos/akita/01乳頭温泉郷　孫六�
     "akita-nyuto-onsen-history"
   ]}
 />
+
+<ArticleReferences sources={[
+  {
+    "title": "環境省の鉱泉分析法指針",
+    "url": "https://www.env.go.jp/nature/onsen/"
+  }
+]} />
 
 *資料確認日：2026年11月30日。現地取材ではなく、公的資料・公式案内などをもとに構成しています。*

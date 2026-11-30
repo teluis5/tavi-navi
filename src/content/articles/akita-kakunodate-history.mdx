@@ -11,6 +11,7 @@ heroImage: "/thumbnails/trivia/kakunodate-history.webp"
 tags: ["秋田", "仙北市", "角館", "武家屋敷", "歴史", "城下町"]
 ---
 import SpotFaq from '../../components/SpotFaq.astro';
+import ArticleReferences from '../../components/ArticleReferences.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import TourismPhoto from '../../components/TourismPhoto.astro';
 import FieldWatchBox from '../../components/FieldWatchBox.astro';
@@ -74,7 +75,7 @@ import photoAoyagi from '../../assets/photos/akita_compressed/01角館歴史村 
 | 1656年 | 佐竹北家が角館に入り、明治まで約200年間統治 |
 | 1976年 | 武家屋敷通り一帯が国の「重要伝統的建造物群保存地区」に選定 |
 
-角館は近代の大きな戦災や大規模な区画整理を免れたことに加え、地域住民が黒板塀や門構え、大木のある屋敷林を大切に守り続けてきました。1976年には国の**重要伝統的建造物群保存地区**に選定され、現在も石黒家や青柳家などの武家屋敷が公開されています。詳細は[文化庁の文化財データベース](https://kunishitei.bunka.go.jp/)や[仙北市の観光案内](https://www.city.semboku.akita.jp/sightseeing/)でも確認できます。
+角館は近代の大きな戦災や大規模な区画整理を免れたことに加え、地域住民が黒板塀や門構え、大木のある屋敷林を大切に守り続けてきました。1976年には国の**重要伝統的建造物群保存地区**に選定され、現在も石黒家や青柳家などの武家屋敷が公開されています。詳細は文化庁の文化財データベース[［1］](#reference-1)や仙北市の観光案内[［2］](#reference-2)でも確認できます。
 
 <TourismPhoto
   src={photoIshiguro}
@@ -142,5 +143,16 @@ import photoAoyagi from '../../assets/photos/akita_compressed/01角館歴史村 
     "akita-winter-kakunodate-nyuto-onsen"
   ]}
 />
+
+<ArticleReferences sources={[
+  {
+    "title": "文化庁の文化財データベース",
+    "url": "https://kunishitei.bunka.go.jp/"
+  },
+  {
+    "title": "仙北市の観光案内",
+    "url": "https://www.city.semboku.akita.jp/sightseeing/"
+  }
+]} />
 
 *資料確認日：2026年11月30日。現地取材ではなく、公的資料・文化財解説などをもとに構成しています。*
