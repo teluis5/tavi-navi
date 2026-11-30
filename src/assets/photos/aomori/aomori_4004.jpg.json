@@ -1,0 +1,150 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_4004",
+  "asset_id": "aomori_4004",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_4004.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_4004.html",
+    "raw_id": "4004",
+    "photoId": "4004"
+  },
+  "subject": {
+    "photoId": "4004",
+    "titleJa": "奥入瀬渓流の新緑と清流",
+    "titleEn": "Fresh Greenery and Clear Stream of Oirase Gorge",
+    "title_ja": "奥入瀬渓流",
+    "title_en": "奥入瀬渓流",
+    "prefecture": "青森県",
+    "city": "十和田市",
+    "cityEn": "十和田 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "自然・景観"
+    ],
+    "category": "自然・景観",
+    "description": "神秘の湖・十和田湖から流れ出る、深い自然林におおわれた奥入瀬渓流。千変万化の美しい水の流れや様々な奇岩・奇勝が見事な渓流美をつくりだし、渓流沿いにはいくつもの滝が点在しており、多くの景勝地がある。車道とともに約14kmの遊歩道が整備されており、美しいとされる新緑や紅葉も楽しめる。",
+    "orientation": "横",
+    "rawTitleJa": "奥入瀬渓流",
+    "season": "spring",
+    "months": [
+      5,
+      6
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "奥入瀬渓流",
+      "新緑",
+      "清流",
+      "苔"
+    ],
+    "tags": [
+      "奥入瀬渓流",
+      "十和田",
+      "青森",
+      "新緑",
+      "渓流",
+      "清流",
+      "自然",
+      "絶景",
+      "トレッキング"
+    ],
+    "tagsEn": [
+      "Oirase Gorge",
+      "Towada",
+      "Aomori",
+      "fresh green",
+      "stream",
+      "nature",
+      "scenic"
+    ]
+  },
+  "specs": {
+    "width": 4256,
+    "height": 2832,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 6251050,
+    "sha256": "a526432846ad5257f989c86d02a025a6b5f936a5633567fe3ba1bc7e9c861685",
+    "filename": "aomori_4004.jpg",
+    "originalFilename": "4004_奥入瀬渓流.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "奥入瀬渓流の新緑と清流（青森県）- 鮮やかな新緑に包まれた奥入瀬渓流。苔むす岩と白く泡立つ清流が織りなす、初夏ならではの美しい風景です。",
+      "caption": "鮮やかな新緑に包まれた奥入瀬渓流。苔むす岩と白く泡立つ清流が織りなす、初夏ならではの美しい風景です。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Fresh Greenery and Clear Stream of Oirase Gorge - The Oirase Gorge wrapped in vibrant fresh greenery. Moss-covered rocks and a clear stream create a beautiful early summer landscape.",
+      "caption": "The Oirase Gorge wrapped in vibrant fresh greenery. Moss-covered rocks and a clear stream create a beautiful early summer landscape."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_4004.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 97280,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "鮮やかな新緑に包まれた奥入瀬渓流。苔むす岩と白く泡立つ清流が織りなす、初夏ならではの美しい風景です。",
+    "descriptionEn": "The Oirase Gorge wrapped in vibrant fresh greenery. Moss-covered rocks and a clear stream create a beautiful early summer landscape.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "green",
+    "mood": [
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "東北の自然・絶景スポット紹介",
+      "新緑・初夏の旅特集",
+      "奥入瀬渓流トレッキングガイド",
+      "マイナスイオンを感じる癒やしの旅"
+    ]
+  }
+}

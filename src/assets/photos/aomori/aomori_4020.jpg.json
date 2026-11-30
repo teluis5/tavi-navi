@@ -1,0 +1,149 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_4020",
+  "asset_id": "aomori_4020",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_4020.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_4020.html",
+    "raw_id": "4020",
+    "photoId": "4020"
+  },
+  "subject": {
+    "photoId": "4020",
+    "titleJa": "冬の十和田湖の雪景色",
+    "titleEn": "Winter Snow Scenery of Lake Towada",
+    "title_ja": "十和田湖",
+    "title_en": "十和田湖",
+    "prefecture": "青森県",
+    "city": "十和田市",
+    "cityEn": "十和田 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "自然・景観"
+    ],
+    "category": "自然・景観",
+    "description": "奥入瀬渓流が流れ出る十和田湖。大きな湖のため、雪深い青森でも冬だからといって全面が凍ることはない。湖岸と湖は雪に覆われ、冬ならではの幻想的な雪化粧をした十和田湖を楽しめる。十和田湖冬物語のまつり期間は、地元の方々とのふれあいが楽しめる他、イベントの特設会場と休屋中がライトアップされて幻想的な空間が広がる。",
+    "orientation": "横",
+    "rawTitleJa": "十和田湖",
+    "season": "winter",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "seasonalHighlight": "snow_scape",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "十和田湖",
+      "雪景色",
+      "山々",
+      "樹氷"
+    ],
+    "tags": [
+      "十和田湖",
+      "青森県",
+      "冬",
+      "雪景色",
+      "絶景",
+      "湖",
+      "東北旅行",
+      "自然"
+    ],
+    "tagsEn": [
+      "Lake Towada",
+      "Aomori",
+      "Winter",
+      "Snow scenery",
+      "Scenic view",
+      "Tohoku"
+    ]
+  },
+  "specs": {
+    "width": 4272,
+    "height": 2852,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 5092856,
+    "sha256": "1df304fb8a3a692e2c84c6f4b991470536acb254a4a2c489bd96f72d17056037",
+    "filename": "aomori_4020.jpg",
+    "originalFilename": "4020_十和田湖.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "冬の十和田湖の雪景色（青森県）- 雪化粧をした木々と青く澄んだ水面が美しい、冬の十和田湖の雄大な雪景色です。",
+      "caption": "雪化粧をした木々と青く澄んだ水面が美しい、冬の十和田湖の雄大な雪景色です。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Winter Snow Scenery of Lake Towada - A majestic winter view of Lake Towada, featuring snow-covered trees and deep blue water under a clear sky.",
+      "caption": "A majestic winter view of Lake Towada, featuring snow-covered trees and deep blue water under a clear sky."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_4020.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 58146,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "雪化粧をした木々と青く澄んだ水面が美しい、冬の十和田湖の雄大な雪景色です。",
+    "descriptionEn": "A majestic winter view of Lake Towada, featuring snow-covered trees and deep blue water under a clear sky.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "majestic",
+      "serene"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "冬の東北旅行のハイライト",
+      "十和田湖の絶景スポット紹介",
+      "日本の美しい冬景色"
+    ]
+  }
+}

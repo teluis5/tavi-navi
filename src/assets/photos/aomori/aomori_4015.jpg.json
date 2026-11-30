@@ -1,0 +1,154 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_4015",
+  "asset_id": "aomori_4015",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_4015.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_4015.html",
+    "raw_id": "4015",
+    "photoId": "4015"
+  },
+  "subject": {
+    "photoId": "4015",
+    "titleJa": "奥入瀬渓流の紅葉",
+    "titleEn": "Autumn Leaves at Oirase Gorge",
+    "title_ja": "奥入瀬渓流：紅葉",
+    "title_en": "奥入瀬渓流：紅葉",
+    "prefecture": "青森県",
+    "city": "十和田市",
+    "cityEn": "十和田 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "自然・景観"
+    ],
+    "category": "自然・景観",
+    "description": "神秘の湖・十和田湖から流れ出る、深い自然林におおわれた奥入瀬渓流。千変万化の美しい水の流れや様々な奇岩・奇勝が見事な渓流美をつくりだし、渓流沿いにはいくつもの滝が点在しており、多くの景勝地がある。車道とともに約14kmの遊歩道が整備されており、美しいとされる新緑や紅葉も楽しめる。",
+    "orientation": "横",
+    "rawTitleJa": "奥入瀬渓流：紅葉",
+    "season": "autumn",
+    "months": [
+      10,
+      11
+    ],
+    "seasonalHighlight": "autumn_leaves",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "渓流",
+      "紅葉",
+      "森林",
+      "苔むした岩"
+    ],
+    "tags": [
+      "奥入瀬渓流",
+      "紅葉",
+      "青森県",
+      "十和田市",
+      "渓谷",
+      "滝",
+      "自然",
+      "東北旅行",
+      "秋の絶景",
+      "ハイキング"
+    ],
+    "tagsEn": [
+      "Oirase Gorge",
+      "Autumn Leaves",
+      "Aomori",
+      "Towada",
+      "Stream",
+      "Nature",
+      "Tohoku",
+      "Fall foliage"
+    ]
+  },
+  "specs": {
+    "width": 5616,
+    "height": 3744,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 10300992,
+    "sha256": "e05fda86117e703804ef339463c684bfd20d30d69af4a9dbf2c7ce25ff236b61",
+    "filename": "aomori_4015.jpg",
+    "originalFilename": "4015_奥入瀬渓流：紅葉.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "奥入瀬渓流の紅葉（青森県）- 鮮やかな黄葉や紅葉に彩られた木々と、清らかに流れる渓流が織りなす奥入瀬渓流の美しい秋の絶景。",
+      "caption": "鮮やかな黄葉や紅葉に彩られた木々と、清らかに流れる渓流が織りなす奥入瀬渓流の美しい秋の絶景。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Autumn Leaves at Oirase Gorge - The stunning autumn scenery of Oirase Gorge, featuring vibrant yellow and red foliage along a crystal-clear mountain stream.",
+      "caption": "The stunning autumn scenery of Oirase Gorge, featuring vibrant yellow and red foliage along a crystal-clear mountain stream."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_4015.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 148460,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "鮮やかな黄葉や紅葉に彩られた木々と、清らかに流れる渓流が織りなす奥入瀬渓流の美しい秋の絶景。",
+    "descriptionEn": "The stunning autumn scenery of Oirase Gorge, featuring vibrant yellow and red foliage along a crystal-clear mountain stream.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "記事のアイキャッチ画像",
+      "東北の紅葉スポット紹介",
+      "奥入瀬渓流のハイキングガイド",
+      "自然・絶景巡りの旅程提案"
+    ]
+  }
+}
