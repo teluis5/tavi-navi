@@ -33,7 +33,7 @@ const allArticles = await getCollection('articles', ({ data }) => {
 const courses: QuickCourseSummary[] = [];
 
 for (const art of allArticles) {
-  const { days: rawDays, budget, importedPhotos } = loadCourseTimelineFromFile(art.id);
+  const { days: rawDays, budget, importedPhotos, credits, hasSampleImage } = loadCourseTimelineFromFile(art.id);
   if (rawDays.length === 0) continue;
 
   // 各ステップの画像パスを配信URLへ解決
@@ -46,7 +46,7 @@ for (const art of allArticles) {
         ?.map((p) => resolveImageUrl(p))
         .filter((u): u is string => Boolean(u)),
       alternativeThumbs: step.alternativeThumbs
-        ?.map((t) => ({ label: t.label, image: resolveImageUrl(t.image) || '' }))
+        ?.map((t) => ({ label: t.label, image: resolveImageUrl(t.image) || '', credit: t.credit }))
         .filter((t) => Boolean(t.image)),
     })),
   }));
@@ -98,6 +98,8 @@ for (const art of allArticles) {
     departure: art.data.departure,
     heroImage: resolveImageUrl(art.data.heroImage),
     galleryImages: galleryPool.slice(0, 3),
+    credits: credits.length > 0 ? credits : galleryPool.length > 0 && art.data.pref === 'akita' ? ['一般社団法人 秋田県観光連盟'] : [],
+    hasSampleImage,
     tags,
     isDokokani:
       art.id.includes('dokokani') ||
@@ -353,7 +355,13 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
                             {/* 単独スポットのサムネイル写真 */}
                             {step.image && (!step.alternativeThumbs || step.alternativeThumbs.length === 0) && (
                               <div class="qv-step-thumb-wrap">
-                                <img src={step.image} alt={step.title} loading="lazy" class="qv-step-thumb" />
+                                <img
+                                  src={step.image}
+                                  alt={step.title}
+                                  title={step.imageCredit ? `写真提供：${step.imageCredit}` : undefined}
+                                  loading="lazy"
+                                  class="qv-step-thumb"
+                                />
                               </div>
                             )}
                           </div>
@@ -363,7 +371,12 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
                             <div class="qv-alt-thumbs-row">
                               {step.alternativeThumbs.map((alt) => (
                                 <div class="qv-alt-thumb-card">
-                                  <img src={alt.image} alt={alt.label} loading="lazy" />
+                                  <img
+                                    src={alt.image}
+                                    alt={alt.label}
+                                    title={alt.credit ? `写真提供：${alt.credit}` : undefined}
+                                    loading="lazy"
+                                  />
                                   <span>{alt.label}</span>
                                 </div>
                               ))}
@@ -374,7 +387,12 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
                           {step.extraImages && step.extraImages.length > 0 && (!step.alternativeThumbs || step.alternativeThumbs.length === 0) && (
                             <div class="qv-extra-thumbs">
                               {step.extraImages.map((imgUrl, eIdx) => (
-                                <img src={imgUrl} alt={`${step.title} 写真${eIdx + 2}`} loading="lazy" />
+                                <img
+                                  src={imgUrl}
+                                  alt={`${step.title} 写真${eIdx + 2}`}
+                                  title={step.imageCredit ? `写真提供：${step.imageCredit}` : undefined}
+                                  loading="lazy"
+                                />
                               ))}
                             </div>
                           )}
@@ -396,6 +414,12 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
               ))}
             </div>
 
+            {course.credits.length > 0 && (
+              <div class="qv-card-credits">
+                写真提供：{course.credits.join('、')}{course.hasSampleImage ? '（一部イメージ）' : ''}
+              </div>
+            )}
+
             <footer class="qv-card-footer">
               <a href={course.url} class="qv-detail-link">
                 <span>写真・時刻表つき詳細記事を見る</span>
@@ -408,6 +432,10 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
           </article>
         ))}
       </div>
+
+      <p class="qv-global-credit-note">
+        ※掲載写真の個別クレジットおよび出典の詳細は、各モデルコースの詳細記事内に記載しています（PCでは写真にマウスを合わせると提供元を確認できます）。
+      </p>
     </div>
   </section>
 </Layout>
@@ -1202,6 +1230,23 @@ const getPrefName = (id: string) => PREFECTURES.find((p) => p.id === id)?.nameJa
   .qv-transit-line svg {
     flex-shrink: 0;
     color: #94a3b8;
+  }
+
+  .qv-card-credits {
+    padding: 0.45rem 1.1rem 0.5rem;
+    font-size: 0.67rem;
+    line-height: 1.45;
+    color: #94a3b8;
+    border-top: 1px solid #f1f5f9;
+    background: #ffffff;
+  }
+
+  .qv-global-credit-note {
+    margin: 1.5rem 0 0;
+    font-size: 0.75rem;
+    color: #64748b;
+    text-align: center;
+    line-height: 1.6;
   }
 
   .qv-card-footer {

@@ -8,10 +8,11 @@ export interface QuickStep {
   categoryLabel?: string;
   areaLabel?: string;
   image?: string;
+  imageCredit?: string;
   extraImages?: string[];
   alternativesCount?: number;
   alternativeLabels?: string[];
-  alternativeThumbs?: { label: string; image: string }[];
+  alternativeThumbs?: { label: string; image: string; credit?: string }[];
   transitMethod?: string;
   isHotel?: boolean;
 }
@@ -41,6 +42,8 @@ export interface QuickCourseSummary {
   departure?: string;
   heroImage?: string;
   galleryImages: string[];
+  credits: string[];
+  hasSampleImage: boolean;
   tags: string[];
   isDokokani: boolean;
   isOnsen: boolean;
@@ -156,20 +159,49 @@ function pickImageStrings(raw: any): string[] {
   return out;
 }
 
-function normalizeStep(raw: any): QuickStep {
+function normalizeCreditName(raw?: string, imgUrl?: string): string | undefined {
+  if (imgUrl && imgUrl.includes('rakuten.co.jp')) {
+    return '楽天トラベル';
+  }
+  if (!raw) return undefined;
+  const cleaned = raw.replace(/^写真提供[：:]\s*/u, '').trim();
+  if (!cleaned) return undefined;
+  if (cleaned === 'Akita Prefecture' || cleaned.includes('秋田県観光連盟')) {
+    return '一般社団法人 秋田県観光連盟';
+  }
+  if (cleaned.includes('JR東日本') && cleaned.includes('イメージ')) {
+    return '一般社団法人 秋田県観光連盟';
+  }
+  return cleaned;
+}
+
+function normalizeStep(raw: any): { step: QuickStep; credits: string[]; hasSample: boolean } {
   const alts: any[] = Array.isArray(raw?.alternatives) ? raw.alternatives : [];
   const altLabels = alts
     .map((a) => String(a?.alternativeLabel || a?.title || '').trim())
     .filter(Boolean);
 
+  const collectedCredits: string[] = [];
+  const addCredit = (c?: string) => {
+    if (c && !collectedCredits.includes(c)) collectedCredits.push(c);
+  };
+  let hasSample = Boolean(raw?.isImageSample);
+
   const ownImgs = pickImageStrings(raw);
-  const altThumbs: { label: string; image: string }[] = [];
+  const stepCredit = normalizeCreditName(raw?.imageCredit, ownImgs[0]);
+  if (ownImgs.length > 0) addCredit(stepCredit);
+
+  const altThumbs: { label: string; image: string; credit?: string }[] = [];
   for (const a of alts) {
+    if (a?.isImageSample) hasSample = true;
     const imgs = pickImageStrings(a);
     if (imgs.length > 0) {
+      const c = normalizeCreditName(a?.imageCredit || raw?.imageCredit, imgs[0]);
+      addCredit(c);
       altThumbs.push({
         label: String(a?.alternativeLabel || a?.title || '').trim(),
         image: imgs[0],
+        credit: c,
       });
     }
   }
@@ -193,18 +225,23 @@ function normalizeStep(raw: any): QuickStep {
   );
 
   return {
-    time: raw?.time ? String(raw.time).trim() : raw?.duration ? String(raw.duration).trim() : undefined,
-    title: String(raw?.title || raw?.leadHeading || '').trim(),
-    leadHeading: raw?.leadHeading ? String(raw.leadHeading).trim() : undefined,
-    categoryLabel: raw?.categoryLabel ? String(raw.categoryLabel).trim() : undefined,
-    areaLabel: raw?.areaLabel ? String(raw.areaLabel).trim() : undefined,
-    image: ownImgs[0] || undefined,
-    extraImages: ownImgs.length > 1 ? ownImgs.slice(1, 3) : undefined,
-    alternativesCount: alts.length > 0 ? alts.length : undefined,
-    alternativeLabels: altLabels.length > 0 ? altLabels.slice(0, 4) : undefined,
-    alternativeThumbs: altThumbs.length > 0 ? altThumbs.slice(0, 4) : undefined,
-    transitMethod: cleanTransit || undefined,
-    isHotel,
+    step: {
+      time: raw?.time ? String(raw.time).trim() : raw?.duration ? String(raw.duration).trim() : undefined,
+      title: String(raw?.title || raw?.leadHeading || '').trim(),
+      leadHeading: raw?.leadHeading ? String(raw.leadHeading).trim() : undefined,
+      categoryLabel: raw?.categoryLabel ? String(raw.categoryLabel).trim() : undefined,
+      areaLabel: raw?.areaLabel ? String(raw.areaLabel).trim() : undefined,
+      image: ownImgs[0] || undefined,
+      imageCredit: stepCredit,
+      extraImages: ownImgs.length > 1 ? ownImgs.slice(1, 3) : undefined,
+      alternativesCount: alts.length > 0 ? alts.length : undefined,
+      alternativeLabels: altLabels.length > 0 ? altLabels.slice(0, 4) : undefined,
+      alternativeThumbs: altThumbs.length > 0 ? altThumbs.slice(0, 4) : undefined,
+      transitMethod: cleanTransit || undefined,
+      isHotel,
+    },
+    credits: collectedCredits,
+    hasSample,
   };
 }
 
@@ -231,8 +268,19 @@ function extractBudgetFromMdx(mdx: string): QuickBudget | undefined {
   return budget;
 }
 
-export function extractDaysFromMdx(mdx: string, importMap: Record<string, string> = {}): QuickDay[] {
+export function extractDaysFromMdx(
+  mdx: string,
+  importMap: Record<string, string> = {}
+): { days: QuickDay[]; credits: string[]; hasSampleImage: boolean } {
   const days: QuickDay[] = [];
+  const allCredits: string[] = [];
+  let hasSampleImage = false;
+
+  const pushCredits = (arr: string[]) => {
+    for (const c of arr) {
+      if (c && !allCredits.includes(c)) allCredits.push(c);
+    }
+  };
 
   const daysRegex = /<TravelTimeline\b[^>]*?\bdays\s*=\s*\{/g;
   let match: RegExpExecArray | null;
@@ -246,16 +294,21 @@ export function extractDaysFromMdx(mdx: string, importMap: Record<string, string
       for (let i = 0; i < parsed.length; i++) {
         const d = parsed[i];
         const rawSteps = Array.isArray(d?.steps) ? d.steps : [];
+        const normalized = rawSteps.map(normalizeStep);
+        normalized.forEach((n: { credits: string[]; hasSample: boolean }) => {
+          pushCredits(n.credits);
+          if (n.hasSample) hasSampleImage = true;
+        });
         days.push({
           dayNumber: Number(d?.dayNumber || days.length + 1),
           title: String(d?.title || `DAY ${days.length + 1}`).trim(),
-          steps: rawSteps.map(normalizeStep).filter((s: QuickStep) => s.title),
+          steps: normalized.map((n: { step: QuickStep }) => n.step).filter((s: QuickStep) => s.title),
         });
       }
     }
   }
 
-  if (days.length > 0) return days;
+  if (days.length > 0) return { days, credits: allCredits, hasSampleImage };
 
   const stepsRegex = /<TravelTimeline\b([\s\S]*?)\bsteps\s*=\s*\{/g;
   while ((match = stepsRegex.exec(mdx)) !== null) {
@@ -268,21 +321,28 @@ export function extractDaysFromMdx(mdx: string, importMap: Record<string, string
     if (!arrStr) continue;
     const parsed = evalJsLiteral(arrStr, importMap);
     if (Array.isArray(parsed)) {
+      const normalized = parsed.map(normalizeStep);
+      normalized.forEach((n: { credits: string[]; hasSample: boolean }) => {
+        pushCredits(n.credits);
+        if (n.hasSample) hasSampleImage = true;
+      });
       days.push({
         dayNumber: days.length + 1,
         title: dayTitle.replace(/^DAY\s*\d+\s*[:：｜|]?\s*/i, '').trim() || dayTitle,
-        steps: parsed.map(normalizeStep).filter((s: QuickStep) => s.title),
+        steps: normalized.map((n: { step: QuickStep }) => n.step).filter((s: QuickStep) => s.title),
       });
     }
   }
 
-  return days;
+  return { days, credits: allCredits, hasSampleImage };
 }
 
 export function loadCourseTimelineFromFile(articleId: string): {
   days: QuickDay[];
   budget?: QuickBudget;
   importedPhotos: string[];
+  credits: string[];
+  hasSampleImage: boolean;
 } {
   const articlesDir = path.resolve(process.cwd(), 'src/content/articles');
   const candidates = [
@@ -292,16 +352,19 @@ export function loadCourseTimelineFromFile(articleId: string): {
   ];
 
   const filePath = candidates.find((p) => fs.existsSync(p));
-  if (!filePath) return { days: [], importedPhotos: [] };
+  if (!filePath) return { days: [], importedPhotos: [], credits: [], hasSampleImage: false };
 
   const mdx = fs.readFileSync(filePath, 'utf-8');
-  if (!mdx.includes('TravelTimeline')) return { days: [], importedPhotos: [] };
+  if (!mdx.includes('TravelTimeline')) return { days: [], importedPhotos: [], credits: [], hasSampleImage: false };
 
   const importMap = parseImageImports(mdx, filePath);
+  const { days, credits, hasSampleImage } = extractDaysFromMdx(mdx, importMap);
 
   return {
-    days: extractDaysFromMdx(mdx, importMap),
+    days,
     budget: extractBudgetFromMdx(mdx),
     importedPhotos: Object.values(importMap),
+    credits,
+    hasSampleImage,
   };
 }
