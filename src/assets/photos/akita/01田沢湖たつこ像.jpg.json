@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1525",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1525",
+    "titleJa": "田沢湖のシンボル 黄金のたつこ像",
+    "titleEn": "Golden Statue of Tatsuko at Lake Tazawa",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "spring",
+    "genre": "自然・景勝地",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "sceneType": "historic",
+    "primaryEntities": [
+      "たつこ像",
+      "田沢湖",
+      "秋田駒ヶ岳",
+      "残雪の山々"
+    ],
+    "tags": [
+      "田沢湖",
+      "たつこ像",
+      "仙北市",
+      "秋田観光",
+      "パワースポット",
+      "絶景",
+      "湖畔",
+      "残雪",
+      "東北旅行",
+      "絶景スポット",
+      "金色の像",
+      "湖",
+      "辰子姫"
+    ],
+    "rawTitleJa": "01田沢湖たつこ像",
+    "seasonalHighlight": "snow_scape",
+    "environment": "outdoor",
+    "tagsEn": [
+      "Lake Tazawa",
+      "Statue of Tatsuko",
+      "Semboku",
+      "Akita",
+      "Tohoku",
+      "Scenic Lake",
+      "Gold Statue"
+    ]
+  },
+  "specs": {
+    "width": 2893,
+    "height": 4368,
+    "orientation": "portrait",
+    "aspectRatio": "0.66:1",
+    "fileSizeBytes": 6425288,
+    "sha256": "a2e101ecf1f8182d11e1a7ec08840be929e42d61eb1430cdd4d7724d998d37cb",
+    "filename": "01田沢湖たつこ像.jpg",
+    "originalFilename": "01田沢湖たつこ像.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "田沢湖のシンボル 黄金のたつこ像（秋田県）- 深いコバルトブルーの田沢湖畔に立つ黄金のたつこ像。背後にそびえる残雪の美しい山並みと青空が織りなす、秋田屈指の象徴的景観です。",
+      "caption": "深いコバルトブルーの田沢湖畔に立つ黄金のたつこ像。背後にそびえる残雪の美しい山並みと青空が織りなす、秋田屈指の象徴的景観です。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Golden Statue of Tatsuko at Lake Tazawa - The golden Statue of Tatsuko standing gracefully against the sapphire waters of Lake Tazawa and snow-capped mountain peaks in Akita.",
+      "caption": "The golden Statue of Tatsuko standing gracefully against the sapphire waters of Lake Tazawa and snow-capped mountain peaks in Akita. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T19:13:24+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/01田沢湖たつこ像.webp",
+    "format": "webp",
+    "width": 508,
+    "height": 768,
+    "fileSizeBytes": 56834,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "深いコバルトブルーの田沢湖畔に立つ黄金のたつこ像。背後にそびえる残雪の美しい山並みと青空が織りなす、秋田屈指の象徴的景観です。",
+    "descriptionEn": "The golden Statue of Tatsuko standing gracefully against the sapphire waters of Lake Tazawa and snow-capped mountain peaks in Akita.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "left",
+      "right",
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "田沢湖観光モデルコース",
+      "仙北市の定番名所紹介",
+      "東北の絶景パワースポット特集"
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1495",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1495",
+    "titleJa": "田沢湖畔に佇む御座石神社の朱塗りの鳥居",
+    "titleEn": "Red Torii Gate of Gozanoishi Shrine at Lake Tazawa",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "autumn",
+    "genre": "自然・景勝地",
+    "rawTitleJa": "04田沢湖",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "seasonalHighlight": "autumn_leaves",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "御座石神社の鳥居",
+      "田沢湖",
+      "秋田駒ヶ岳",
+      "湖畔"
+    ],
+    "tags": [
+      "田沢湖",
+      "御座石神社",
+      "仙北市",
+      "秋田観光",
+      "鳥居",
+      "パワースポット",
+      "絶景",
+      "湖畔景観"
+    ],
+    "tagsEn": [
+      "Lake Tazawa",
+      "Gozanoishi Shrine",
+      "Torii gate",
+      "Akita travel",
+      "scenic lake",
+      "Tohoku"
+    ]
+  },
+  "specs": {
+    "width": 4368,
+    "height": 2912,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 5977041,
+    "sha256": "04ed6462865cb7965c2b40f4531db4f9849145a07db7e1c3cb4ce8a5899b3e6b",
+    "filename": "04田沢湖.jpg",
+    "originalFilename": "04田沢湖.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "田沢湖畔に佇む御座石神社の朱塗りの鳥居（秋田県）- 日本一の深さを誇る田沢湖の碧い水面と、湖畔に美しく映える御座石神社の朱色の鳥居が織りなす神秘的な絶景。",
+      "caption": "日本一の深さを誇る田沢湖の碧い水面と、湖畔に美しく映える御座石神社の朱色の鳥居が織りなす神秘的な絶景。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Red Torii Gate of Gozanoishi Shrine at Lake Tazawa - The striking vermilion torii gate of Gozanoishi Shrine stands along the serene shores of Lake Tazawa, Japan's deepest lake.",
+      "caption": "The striking vermilion torii gate of Gozanoishi Shrine stands along the serene shores of Lake Tazawa, Japan's deepest lake. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:54:50+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/04田沢湖.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 58172,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "日本一の深さを誇る田沢湖の碧い水面と、湖畔に美しく映える御座石神社の朱色の鳥居が織りなす神秘的な絶景。",
+    "descriptionEn": "The striking vermilion torii gate of Gozanoishi Shrine stands along the serene shores of Lake Tazawa, Japan's deepest lake.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "left",
+    "textSafeArea": [
+      "top",
+      "right"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "田沢湖・角館の絶景パワースポット特集",
+      "秋田県を代表する名所ガイドのアイキャッチ",
+      "東北ドライブ旅のハイライトスポット紹介"
+    ]
+  }
+}

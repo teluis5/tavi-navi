@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1513",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1513",
+    "titleJa": "冬の静寂に包まれる雪の田沢湖",
+    "titleEn": "Serene Winter Scenery of Lake Tazawa",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "winter",
+    "genre": "自然・景勝地",
+    "rawTitleJa": "08田沢湖",
+    "months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "seasonalHighlight": "snow_scape",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "田沢湖",
+      "雪木立",
+      "雪景色",
+      "湖面"
+    ],
+    "tags": [
+      "秋田県",
+      "仙北市",
+      "田沢湖",
+      "雪景色",
+      "冬の絶景",
+      "白銀の世界",
+      "湖畔",
+      "東北の冬"
+    ],
+    "tagsEn": [
+      "Lake Tazawa",
+      "Akita",
+      "winter landscape",
+      "snow scape",
+      "lake view",
+      "Tohoku"
+    ]
+  },
+  "specs": {
+    "width": 4368,
+    "height": 2912,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 5390335,
+    "sha256": "f58c854bfe0eebeeabcb8359d2cfcb39cac843251f2e16a95061ee53d280c260",
+    "filename": "08田沢湖.jpg",
+    "originalFilename": "08田沢湖.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "冬の静寂に包まれる雪の田沢湖（秋田県）- 雪化粧をまとった木々の枝越しに広がる静寂の田沢湖。澄みわたる冷涼な空気と穏やかな水面が、冬の秋田ならではの神秘的な美しさを醸し出します。",
+      "caption": "雪化粧をまとった木々の枝越しに広がる静寂の田沢湖。澄みわたる冷涼な空気と穏やかな水面が、冬の秋田ならではの神秘的な美しさを醸し出します。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Serene Winter Scenery of Lake Tazawa - Snow-draped tree branches frame the tranquil waters of Lake Tazawa, revealing the mystical and serene winter atmosphere of Akita.",
+      "caption": "Snow-draped tree branches frame the tranquil waters of Lake Tazawa, revealing the mystical and serene winter atmosphere of Akita. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:38:28+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/08田沢湖.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 68258,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "雪化粧をまとった木々の枝越しに広がる静寂の田沢湖。澄みわたる冷涼な空気と穏やかな水面が、冬の秋田ならではの神秘的な美しさを醸し出します。",
+    "descriptionEn": "Snow-draped tree branches frame the tranquil waters of Lake Tazawa, revealing the mystical and serene winter atmosphere of Akita.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "left",
+    "textSafeArea": [
+      "right",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "冬の秋田・田沢湖を巡るモデルコース記事のアイキャッチ",
+      "静寂と白銀の絶景をテーマにした東北特集のメインビジュアル",
+      "冬の田沢湖周辺観光スポット紹介セクションの導入"
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1469",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1469",
+    "titleJa": "田沢湖の澄み渡る碧い湖面と遊覧船乗り場",
+    "titleEn": "Serene Azure Waters of Lake Tazawa with Sightseeing Boat Pier",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "summer",
+    "genre": "自然・景勝地",
+    "rawTitleJa": "02田沢湖",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonalHighlight": "summer_nature",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "田沢湖",
+      "遊覧船",
+      "桟橋",
+      "松の木"
+    ],
+    "tags": [
+      "秋田",
+      "仙北市",
+      "田沢湖",
+      "カルデラ湖",
+      "遊覧船",
+      "絶景",
+      "湖畔",
+      "ドライブ",
+      "透明度",
+      "東北観光"
+    ],
+    "tagsEn": [
+      "Lake Tazawa",
+      "Akita",
+      "Semboku",
+      "Sightseeing boat",
+      "Tohoku",
+      "Nature scenic"
+    ]
+  },
+  "specs": {
+    "width": 4368,
+    "height": 2912,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 6035191,
+    "sha256": "c36647e31ef6f2d6aee39cf6295beeeeebb0a7d75c87185ba3a23b462a136c23",
+    "filename": "02田沢湖.jpg",
+    "originalFilename": "02田沢湖.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "田沢湖の澄み渡る碧い湖面と遊覧船乗り場（秋田県）- 日本一の深さを誇る田沢湖。コバルトブルーからエメラルドグリーンへ移ろう透明な湖水と、緑の松越しに望む穏やかな桟橋が旅情を誘います。",
+      "caption": "日本一の深さを誇る田沢湖。コバルトブルーからエメラルドグリーンへ移ろう透明な湖水と、緑の松越しに望む穏やかな桟橋が旅情を誘います。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Serene Azure Waters of Lake Tazawa with Sightseeing Boat Pier - Gaze over the crystal-clear azure waters of Lake Tazawa, Japan's deepest lake, framed by verdant pine branches and a peaceful boat pier.",
+      "caption": "Gaze over the crystal-clear azure waters of Lake Tazawa, Japan's deepest lake, framed by verdant pine branches and a peaceful boat pier. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:54:50+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/02田沢湖.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 66826,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "日本一の深さを誇る田沢湖。コバルトブルーからエメラルドグリーンへ移ろう透明な湖水と、緑の松越しに望む穏やかな桟橋が旅情を誘います。",
+    "descriptionEn": "Gaze over the crystal-clear azure waters of Lake Tazawa, Japan's deepest lake, framed by verdant pine branches and a peaceful boat pier.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "right",
+    "textSafeArea": [
+      "left",
+      "top"
+    ],
+    "satoriTemplate": "split_left",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "田沢湖・角館エリアのモデルコース特集",
+      "東北の絶景湖沼まとめ",
+      "秋田の夏の爽快ドライブルート紹介"
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1458",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1458",
+    "titleJa": "紅葉に彩られる田沢湖と青空の絶景",
+    "titleEn": "Autumn Foliage and the Deep Blue Waters of Lake Tazawa",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "autumn",
+    "genre": "自然・景勝地",
+    "months": [
+      10,
+      11
+    ],
+    "sceneType": "nature",
+    "primaryEntities": [
+      "田沢湖",
+      "秋田駒ヶ岳",
+      "紅葉",
+      "湖畔の木々"
+    ],
+    "tags": [
+      "田沢湖",
+      "秋田県",
+      "仙北市",
+      "田沢湖ブルー",
+      "紅葉",
+      "カルデラ湖",
+      "秋田駒ヶ岳",
+      "絶景",
+      "自然景観",
+      "青空",
+      "秋田観光",
+      "湖"
+    ],
+    "rawTitleJa": "01田沢湖",
+    "seasonalHighlight": "autumn_leaves",
+    "environment": "outdoor",
+    "tagsEn": [
+      "Lake Tazawa",
+      "Akita",
+      "autumn foliage",
+      "crater lake",
+      "Tazawa Blue",
+      "scenic nature"
+    ]
+  },
+  "specs": {
+    "width": 4368,
+    "height": 2907,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 8160227,
+    "sha256": "e124c87c890b7027d8666316ca3a4b091fd858d71c3d0a13baaa1f1443fe9057",
+    "filename": "01田沢湖.jpg",
+    "originalFilename": "01田沢湖.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "紅葉に彩られる田沢湖と青空の絶景（秋田県）- 日本一の深さを誇る田沢湖の鮮やかなルリ色の湖面と、黄葉に染まる山林が澄んだ青空の下で織りなす秋の絶景。",
+      "caption": "日本一の深さを誇る田沢湖の鮮やかなルリ色の湖面と、黄葉に染まる山林が澄んだ青空の下で織りなす秋の絶景。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Autumn Foliage and the Deep Blue Waters of Lake Tazawa - The vivid cobalt-blue waters of Lake Tazawa framed by brilliant autumn foliage and distant mountains under a clear sky in Akita.",
+      "caption": "The vivid cobalt-blue waters of Lake Tazawa framed by brilliant autumn foliage and distant mountains under a clear sky in Akita. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T19:13:25+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/01田沢湖.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 74574,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "日本一の深さを誇る田沢湖の鮮やかなルリ色の湖面と、黄葉に染まる山林が澄んだ青空の下で織りなす秋の絶景。",
+    "descriptionEn": "The vivid cobalt-blue waters of Lake Tazawa framed by brilliant autumn foliage and distant mountains under a clear sky in Akita.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "left"
+    ],
+    "satoriTemplate": "travel_model_course",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "秋田の紅葉・絶景ドライブ特集",
+      "田沢湖・角館モデルコースのアイキャッチ",
+      "東北の自然と湖沼巡りガイド"
+    ]
+  }
+}
