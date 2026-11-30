@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1654",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1654",
+    "titleJa": "乳頭温泉郷 鶴の湯温泉の本陣と紅葉",
+    "titleEn": "Autumn Foliage at Tsurunoyu Onsen in Nyuto Hot Spring Village",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "autumn",
+    "genre": "温泉・宿泊施設",
+    "rawTitleJa": "05乳頭温泉郷　鶴の湯温泉",
+    "months": [
+      10,
+      11
+    ],
+    "seasonalHighlight": "autumn_leaves",
+    "sceneType": "onsen",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "鶴の湯温泉の門",
+      "本陣の茅葺き屋根",
+      "紅葉の山肌",
+      "砂利道の参道"
+    ],
+    "tags": [
+      "乳頭温泉郷",
+      "鶴の湯温泉",
+      "秘湯",
+      "紅葉",
+      "秋田県",
+      "仙北市",
+      "茅葺き屋根",
+      "温泉宿",
+      "歴史的建造物",
+      "東北旅行"
+    ],
+    "tagsEn": [
+      "Nyuto Onsen",
+      "Tsurunoyu Onsen",
+      "Autumn Leaves",
+      "Hot Spring",
+      "Akita",
+      "Tohoku Travel",
+      "Traditional Ryokan"
+    ]
+  },
+  "specs": {
+    "width": 2067,
+    "height": 1378,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 3197098,
+    "sha256": "8810b91033962c5cbcb4cb4a053ddb4cc872883be666476ce4431dc2252c9850",
+    "filename": "05乳頭温泉郷　鶴の湯温泉.jpg",
+    "originalFilename": "05乳頭温泉郷　鶴の湯温泉.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "乳頭温泉郷 鶴の湯温泉の本陣と紅葉（秋田県）- 鮮やかな紅葉を背に佇む、乳頭温泉郷で最も歴史ある「鶴の湯温泉」。茅葺き屋根の本陣と木造の門構えが、日本の原風景ともいえる風情ある旅情を醸し出しています。",
+      "caption": "鮮やかな紅葉を背に佇む、乳頭温泉郷で最も歴史ある「鶴の湯温泉」。茅葺き屋根の本陣と木造の門構えが、日本の原風景ともいえる風情ある旅情を醸し出しています。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Autumn Foliage at Tsurunoyu Onsen in Nyuto Hot Spring Village - Traditional thatched-roof buildings and a rustic wooden entrance of historic Tsurunoyu Onsen, framed by vibrant autumn foliage in Akita's secluded mountains.",
+      "caption": "Traditional thatched-roof buildings and a rustic wooden entrance of historic Tsurunoyu Onsen, framed by vibrant autumn foliage in Akita's secluded mountains. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:23:30+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/05乳頭温泉郷　鶴の湯温泉.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 126844,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "鮮やかな紅葉を背に佇む、乳頭温泉郷で最も歴史ある「鶴の湯温泉」。茅葺き屋根の本陣と木造の門構えが、日本の原風景ともいえる風情ある旅情を醸し出しています。",
+    "descriptionEn": "Traditional thatched-roof buildings and a rustic wooden entrance of historic Tsurunoyu Onsen, framed by vibrant autumn foliage in Akita's secluded mountains.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": true,
+    "peopleStyle": "silhouette_or_back",
+    "dominantColor": "warm",
+    "mood": [
+      "nostalgic",
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "乳頭温泉郷の特集トップ",
+      "秋の東北紅葉温泉モデルコース",
+      "日本の秘湯巡りガイド",
+      "伝統建築と自然を愉しむ旅"
+    ]
+  }
+}

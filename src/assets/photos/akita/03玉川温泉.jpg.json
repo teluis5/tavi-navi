@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1371",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1371",
+    "titleJa": "歴史ある木造大浴場が広がる玉川温泉",
+    "titleEn": "Tamagawa Onsen's Historic Wooden Bathhouse in Semboku, Akita",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "all_year",
+    "genre": "温泉・宿泊施設",
+    "rawTitleJa": "03玉川温泉",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "onsen",
+    "environment": "indoor",
+    "primaryEntities": [
+      "玉川温泉",
+      "木造大浴場",
+      "源泉浴槽",
+      "ヒバの柱梁"
+    ],
+    "tags": [
+      "玉川温泉",
+      "秋田",
+      "仙北",
+      "湯治",
+      "秘湯",
+      "源泉かけ流し",
+      "木造建築",
+      "酸性泉",
+      "温泉旅行"
+    ],
+    "tagsEn": [
+      "Tamagawa Onsen",
+      "hot spring",
+      "Akita",
+      "Semboku",
+      "wooden bathhouse",
+      "toji hot spring therapy"
+    ]
+  },
+  "specs": {
+    "width": 5616,
+    "height": 3744,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 19595921,
+    "sha256": "1f4e1dedd3a460cc9c2d3b00230c94e2f6fb658a65842bc8d431fcc6c53662ed",
+    "filename": "03玉川温泉.jpg",
+    "originalFilename": "03玉川温泉.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "歴史ある木造大浴場が広がる玉川温泉（秋田県）- ヒバ材がふんだんに使われた圧巻の木造空間。日本屈指の強酸性泉を誇る玉川温泉の、歴史と温もりを感じさせる風情ある大浴場です。",
+      "caption": "ヒバ材がふんだんに使われた圧巻の木造空間。日本屈指の強酸性泉を誇る玉川温泉の、歴史と温もりを感じさせる風情ある大浴場です。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Tamagawa Onsen's Historic Wooden Bathhouse in Semboku, Akita - The magnificent wooden bathhouse of Tamagawa Onsen, renowned for its healing acidic waters and authentic, historic therapeutic atmosphere.",
+      "caption": "The magnificent wooden bathhouse of Tamagawa Onsen, renowned for its healing acidic waters and authentic, historic therapeutic atmosphere. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:21:39+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/03玉川温泉.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 57270,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "ヒバ材がふんだんに使われた圧巻の木造空間。日本屈指の強酸性泉を誇る玉川温泉の、歴史と温もりを感じさせる風情ある大浴場です。",
+    "descriptionEn": "The magnificent wooden bathhouse of Tamagawa Onsen, renowned for its healing acidic waters and authentic, historic therapeutic atmosphere.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "interior",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "nostalgic",
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "秋田の秘湯・湯治場特集",
+      "玉川温泉の効能と入浴法ガイド",
+      "日本の名湯・歴史的温泉旅館紹介"
+    ]
+  }
+}

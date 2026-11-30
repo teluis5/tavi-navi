@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1607",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1607",
+    "titleJa": "乳頭温泉郷 黒湯温泉の露天風呂と紅葉",
+    "titleEn": "Open-Air Bath with Autumn Foliage at Kuroyu Onsen, Nyuto Onsenkyo",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "autumn",
+    "genre": "温泉・宿泊施設",
+    "rawTitleJa": "04乳頭温泉郷　黒湯温泉",
+    "months": [
+      10,
+      11
+    ],
+    "seasonalHighlight": "autumn_leaves",
+    "sceneType": "onsen",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "露天風呂",
+      "紅葉",
+      "乳頭温泉郷 黒湯温泉",
+      "木造湯船"
+    ],
+    "tags": [
+      "乳頭温泉郷",
+      "黒湯温泉",
+      "仙北市",
+      "秋田県",
+      "露天風呂",
+      "秘湯",
+      "紅葉温泉",
+      "源泉かけ流し",
+      "秋旅"
+    ],
+    "tagsEn": [
+      "Nyuto Onsenkyo",
+      "Kuroyu Onsen",
+      "Hot Spring",
+      "Onsen",
+      "Autumn Leaves",
+      "Akita"
+    ]
+  },
+  "specs": {
+    "width": 3140,
+    "height": 2048,
+    "orientation": "landscape",
+    "aspectRatio": "1.53:1",
+    "fileSizeBytes": 5213603,
+    "sha256": "59c7a9b429611828359a17631197e86cd0f27b176194997ee57d95f4e51133c5",
+    "filename": "04乳頭温泉郷　黒湯温泉.jpg",
+    "originalFilename": "04乳頭温泉郷　黒湯温泉.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "乳頭温泉郷 黒湯温泉の露天風呂と紅葉（秋田県）- 鮮やかに色づく紅葉の山懐に抱かれた、乳頭温泉郷・黒湯温泉の開放的な露天風呂。秘湯ならではの風情と澄んだ秋の空気が心地よく漂います。",
+      "caption": "鮮やかに色づく紅葉の山懐に抱かれた、乳頭温泉郷・黒湯温泉の開放的な露天風呂。秘湯ならではの風情と澄んだ秋の空気が心地よく漂います。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Open-Air Bath with Autumn Foliage at Kuroyu Onsen, Nyuto Onsenkyo - An open-air hot spring bath at Kuroyu Onsen in Nyuto Onsenkyo, surrounded by magnificent autumn foliage in the mountains of Akita.",
+      "caption": "An open-air hot spring bath at Kuroyu Onsen in Nyuto Onsenkyo, surrounded by magnificent autumn foliage in the mountains of Akita. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:25:20+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/04乳頭温泉郷　黒湯温泉.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 500,
+    "fileSizeBytes": 90688,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "鮮やかに色づく紅葉の山懐に抱かれた、乳頭温泉郷・黒湯温泉の開放的な露天風呂。秘湯ならではの風情と澄んだ秋の空気が心地よく漂います。",
+    "descriptionEn": "An open-air hot spring bath at Kuroyu Onsen in Nyuto Onsenkyo, surrounded by magnificent autumn foliage in the mountains of Akita.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "majestic",
+      "nostalgic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "秋の東北秘湯めぐり特集",
+      "紅葉と絶景露天風呂特集",
+      "乳頭温泉郷パーフェクトガイド"
+    ]
+  }
+}

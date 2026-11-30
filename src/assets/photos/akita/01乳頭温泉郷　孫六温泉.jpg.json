@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1612",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1612",
+    "titleJa": "乳頭温泉郷 孫六温泉の雪景色",
+    "titleEn": "Magoroku Onsen in Nyuto Onsenkyo Covered in Snow",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "winter",
+    "genre": "温泉・宿泊施設",
+    "months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "sceneType": "onsen",
+    "primaryEntities": [
+      "孫六温泉の木造建築",
+      "豪雪・積雪",
+      "雪山"
+    ],
+    "tags": [
+      "秋田県",
+      "仙北市",
+      "乳頭温泉郷",
+      "孫六温泉",
+      "秘湯",
+      "雪景色",
+      "雪見風呂",
+      "冬旅",
+      "温泉宿",
+      "豪雪",
+      "湯治場"
+    ],
+    "rawTitleJa": "01乳頭温泉郷　孫六温泉",
+    "seasonalHighlight": "snow_scape",
+    "environment": "outdoor",
+    "tagsEn": [
+      "Nyuto Onsenkyo",
+      "Magoroku Onsen",
+      "Akita",
+      "hot spring",
+      "snowscape",
+      "winter Japan",
+      "hidden onsen"
+    ]
+  },
+  "specs": {
+    "width": 4368,
+    "height": 2912,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 5934089,
+    "sha256": "4a515a4f31dec9f2ccc9ef899764047a943c6671c260f12a10d02415fd2e0640",
+    "filename": "01乳頭温泉郷　孫六温泉.jpg",
+    "originalFilename": "01乳頭温泉郷　孫六温泉.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "乳頭温泉郷 孫六温泉の雪景色（秋田県）- 降りしきる雪に包まれた乳頭温泉郷・孫六温泉。黒塗りの風情ある木造建築と豊かな積雪が織りなす、東北屈指の秘湯ならではの静寂と風情あふれる冬景色。",
+      "caption": "降りしきる雪に包まれた乳頭温泉郷・孫六温泉。黒塗りの風情ある木造建築と豊かな積雪が織りなす、東北屈指の秘湯ならではの静寂と風情あふれる冬景色。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Magoroku Onsen in Nyuto Onsenkyo Covered in Snow - Deep snow softly blankets the historic wooden lodges of Magoroku Onsen in Nyuto Onsenkyo, showcasing the ultimate serene atmosphere of a winter hot spring in Akita.",
+      "caption": "Deep snow softly blankets the historic wooden lodges of Magoroku Onsen in Nyuto Onsenkyo, showcasing the ultimate serene atmosphere of a winter hot spring in Akita. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:23:29+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/01乳頭温泉郷　孫六温泉.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 59186,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "降りしきる雪に包まれた乳頭温泉郷・孫六温泉。黒塗りの風情ある木造建築と豊かな積雪が織りなす、東北屈指の秘湯ならではの静寂と風情あふれる冬景色。",
+    "descriptionEn": "Deep snow softly blankets the historic wooden lodges of Magoroku Onsen in Nyuto Onsenkyo, showcasing the ultimate serene atmosphere of a winter hot spring in Akita.",
+    "timeOfDay": "daytime",
+    "weather": "snowy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "white",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "乳頭温泉郷の秘湯めぐり特集",
+      "冬の雪見温泉おすすめガイド",
+      "秋田の豪雪・冬の絶景モデルコース"
+    ]
+  }
+}
