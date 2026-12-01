@@ -64,6 +64,11 @@ const stationName = origin.replace(/前$/, '');
           const destination = stopSelector?.value || widget.dataset.destination || '乳頭蟹場温泉';
           results.replaceChildren();
           const key = selectedDate.replaceAll('-', '');
+          if (destination === '新玉川温泉' && key >= '20261201' && key <= '20261211') {
+            periods.replaceChildren();
+            status.textContent = '12月1日〜11日は臨時減便のため、通常の時刻表を表示していません。記事内の減便時刻表をご確認ください。';
+            return;
+          }
           const version = versions.find((v) => v.start <= key && key <= v.end);
           periods.replaceChildren();
           for (const item of options.length > 1 ? options : []) {
