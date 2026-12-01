@@ -2,10 +2,77 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import icon from 'astro-icon';
 import { defineConfig, fontProviders } from 'astro/config';
+
+// Generate display derivatives only in the build output; original URLs remain valid.
+function optimizePublishedImages() {
+	return {
+		name: 'optimize-published-images',
+		hooks: {
+			'astro:build:done': async ({ dir, logger }) => {
+				const sharp = (await import('sharp')).default;
+				const root = path.resolve(fileURLToPath(dir));
+				const generated = new Map();
+				let count = 0;
+				async function optimize(src) {
+					if (!src.startsWith('/') || src.startsWith('//') || !/\.(?:jpe?g|png)$/i.test(src)) return null;
+					let decoded;
+					try { decoded = decodeURIComponent(src); } catch { return null; }
+					const input = path.resolve(root, '.' + decoded);
+					if (!input.startsWith(root + path.sep)) return null;
+					if (generated.has(input)) return generated.get(input);
+					try {
+						const original = await fs.promises.readFile(input);
+						if (original.length < 200_000) { generated.set(input, null); return null; }
+						const meta = await sharp(original, { animated: true }).metadata();
+						if ((meta.pages || 1) > 1) { generated.set(input, null); return null; }
+						const result = await sharp(original).rotate().resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true }).webp({ quality: 82 }).toBuffer();
+						if (result.length >= original.length) { generated.set(input, null); return null; }
+						const hash = createHash('sha256').update(original).update('1600-webp-q82-v1').digest('hex').slice(0, 24);
+						const output = path.join(root, '_optimized', `${hash}.webp`);
+						await fs.promises.mkdir(path.dirname(output), { recursive: true });
+						await fs.promises.writeFile(output, result);
+						const url = `/_optimized/${hash}.webp`;
+						generated.set(input, url);
+						count++;
+						return url;
+					} catch (error) {
+						logger.warn(`Image optimization skipped for ${src}: ${error.message}`);
+						generated.set(input, null);
+						return null;
+					}
+				}
+				async function visit(folder) {
+					for (const entry of await fs.promises.readdir(folder, { withFileTypes: true })) {
+						const file = path.join(folder, entry.name);
+						if (entry.isDirectory()) { if (entry.name !== '_optimized') await visit(file); continue; }
+						if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
+						const html = await fs.promises.readFile(file, 'utf8');
+						let next = '', last = 0;
+						for (const match of html.matchAll(/<img\b[^>]*>/gi)) {
+							const tag = match[0];
+							if (/\s(?:srcset|usemap)\s*=/i.test(tag)) continue;
+							const src = tag.match(/\ssrc=(['"])([^'"]+)\1/i);
+							if (!src) continue;
+							const optimized = await optimize(src[2]);
+							if (!optimized) continue;
+							next += html.slice(last, match.index) + tag.replace(src[0], ` src=${src[1]}${optimized}${src[1]}`);
+							last = match.index + tag.length;
+						}
+						if (last) await fs.promises.writeFile(file, next + html.slice(last));
+					}
+				}
+				await visit(root);
+				logger.info(`Generated ${count} WebP display images.`);
+			},
+		},
+	};
+}
 
 // 公開済み日本語記事が存在する都道府県・月・市町村パスを自動集計（サイトマップの薄いページ除外用）
 const activePrefs = new Set();
@@ -77,6 +144,7 @@ export default defineConfig({
 	},
 	integrations: [
 		mdx(),
+		optimizePublishedImages(),
 		sitemap({
 			filter: (page) => {
 				const pathname = new URL(page).pathname;
