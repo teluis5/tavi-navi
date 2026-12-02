@@ -64,11 +64,6 @@ const stationName = origin.replace(/前$/, '');
           const destination = stopSelector?.value || widget.dataset.destination || '乳頭蟹場温泉';
           results.replaceChildren();
           const key = selectedDate.replaceAll('-', '');
-          if (destination === '新玉川温泉' && key >= '20261201' && key <= '20261211') {
-            periods.replaceChildren();
-            status.textContent = '12月1日〜11日は臨時減便のため、通常の時刻表を表示していません。記事内の減便時刻表をご確認ください。';
-            return;
-          }
           const version = versions.find((v) => v.start <= key && key <= v.end);
           periods.replaceChildren();
           for (const item of options.length > 1 ? options : []) {
@@ -98,6 +93,13 @@ const stationName = origin.replace(/前$/, '');
           }
           const checkDate = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', dateStyle: 'medium' }).format(checked);
           status.textContent = '';
+          if (destination === '新玉川温泉' && key >= '20261201' && key <= '20261211') {
+            status.append('12月1日〜11日は臨時減便です。以下は通常ダイヤのため、実際の運行は');
+            const notice = document.createElement('a');
+            notice.href = 'https://tazawako-kakunodate.com/wp-content/uploads/2026/11/shintamagawa_info202612.pdf';
+            notice.textContent = '臨時減便の時刻表';
+            status.append(notice, 'をご確認ください。');
+          }
           widget.querySelector<HTMLElement>('[data-updated]')!.textContent = `${checkDate}更新`;
           for (const [from, to, heading] of [[station, destination, '行き'], [destination, station, '帰り']]) {
             if (widget.dataset.direction === 'outbound' && heading === '帰り') continue;
