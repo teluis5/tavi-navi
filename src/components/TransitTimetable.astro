@@ -143,7 +143,7 @@ const stationName = origin.replace(/前$/, '');
                 for (const cell of body.querySelectorAll<HTMLElement>('[data-train-cutoff]')) {
                   const cutoff = cell.dataset.trainCutoff;
                   const bus = cutoff ? rows.find((row) => row.departure >= minutes(cutoff) + 10) : undefined;
-                  cell.textContent = bus ? `${formatMinutes(bus.departure)}発 → ${formatMinutes(bus.arrival)}着` : '後続便を要確認';
+                  cell.textContent = bus ? `${formatMinutes(bus.departure)} → ${formatMinutes(bus.arrival)} → ${bus.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival)}` : '後続便を要確認';
                   if (bus) used.add(bus.departure);
                 }
                 for (const bus of [...rows].reverse()) {
@@ -162,7 +162,7 @@ const stationName = origin.replace(/前$/, '');
                   }
                   const cell = document.createElement('td');
                   cell.dataset.busCell = '';
-                  cell.textContent = `${formatMinutes(bus.departure)}発 → ${formatMinutes(bus.arrival)}着`;
+                  cell.textContent = `${formatMinutes(bus.departure)} → ${formatMinutes(bus.arrival)} → ${bus.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival)}`;
                   row.append(cell);
                   body.prepend(row);
                 }
