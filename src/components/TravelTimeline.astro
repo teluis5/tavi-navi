@@ -4,6 +4,7 @@ import SpotCard, { type SpotData, type SpotAmenity } from './SpotCard.astro';
 import SpotUnit from './SpotUnit.astro';
 import SpotCarousel from './SpotCarousel.astro';
 import TransitStepBlock from './TransitStepBlock.astro';
+import ShinkansenBusConnections from './ShinkansenBusConnections.astro';
 
 export interface TimelineHotelData {
   rating?: string;        // e.g. "4.4"
@@ -66,6 +67,7 @@ export interface TimelineStep {
   transitDetail?: TimelineTransitDetail;
   transitBadge?: string;
   timetable?: { destination: string; destinations?: string[]; finalStop?: string; direction: 'outbound' | 'return' | 'both' };
+  connectionGuide?: 'tokyo-tazawako';
 
   // 横スワイプ候補（カルーセル）機能
   alternativeLabel?: string; // 短縮ラベル推奨（例: "海鮮丼", "静岡牛", "イタリアン"）
@@ -171,6 +173,7 @@ timelineDays.forEach(day => {
                 )}
               </div>
 
+              {step.connectionGuide === 'tokyo-tazawako' && <ShinkansenBusConnections />}
               {!isLast && (
                 <TransitStepBlock
                   transitDetail={step.transitDetail}

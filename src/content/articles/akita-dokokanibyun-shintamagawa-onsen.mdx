@@ -19,7 +19,6 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import CourseBudget from '../../components/CourseBudget.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import ShinkansenBusConnections from '../../components/ShinkansenBusConnections.astro';
 import photoHanazen from '../blog/tazawako-shared/hanazen-torimeshi.jpg';
 import photoSoba from '../blog/tazawako-shared/akita-soba.jpg';
 import photoOyakodon from '../blog/tazawako-shared/hinai-oyakodon.jpg';
@@ -61,6 +60,7 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
             "申込前に候補となる列車とバスの接続を確認し、列車決定後にも再確認",
             "列車は指定できず、臨時列車の運転日や対象列車は申込画面で確認"
           ],
+          connectionGuide: "tokyo-tazawako",
           timetable: { destination: "新玉川温泉", finalStop: "玉川温泉", direction: "outbound" },
           transitDetail: {
             method: "田沢湖駅前から新玉川温泉行きバス",
@@ -265,8 +265,6 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
   ]}
 />
 
-
-<ShinkansenBusConnections />
 
 ## 予約前に必ず確認
 

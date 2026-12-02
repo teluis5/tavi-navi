@@ -54,9 +54,9 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   {(['平日', '土休日'] as const).map((day) => (
     <details open={day === '平日'} class="day-schedule">
       <summary>{day}の列車</summary>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label={`${day}の列車とバスの接続表`}>
         <table>
-          <thead><tr><th>列車</th><th>東京発</th><th>田沢湖発</th><th>接続バス</th></tr></thead>
+          <thead><tr><th scope="col">列車</th><th scope="col">東京発</th><th scope="col">田沢湖発</th><th scope="col">接続バス</th></tr></thead>
           <tbody>
             {rows.filter((row) => row.day === day).map((row) => (
               <tr>
@@ -85,14 +85,22 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
 </script>
 
 <style>
-  .connections { margin: 2.5rem 0; }
+  .connections { margin: 2rem 0; min-width: 0; }
   .connections p { font-size: .9rem; line-height: 1.7; }
-  .day-schedule { margin: .75rem 0; border: 1px solid #d6e5e6; border-radius: 8px; }
-  summary { padding: .7rem .85rem; font-weight: 700; cursor: pointer; }
+  .day-schedule { margin: .75rem 0; border: 1px solid #d6e5e6; border-radius: 10px; overflow: hidden; background: #fff; }
+  summary { padding: .85rem 1rem; color: #123d50; font-weight: 700; cursor: pointer; }
+  summary:focus-visible, .table-wrap:focus-visible { outline: 2px solid #12627c; outline-offset: -2px; }
   .table-wrap { overflow-x: auto; }
-  table { width: 100%; min-width: 440px; margin: 0; border-collapse: collapse; font-size: .88rem; }
-  th, td { padding: .65rem .5rem; text-align: left; border-top: 1px solid #e2e8f0; }
-  th { white-space: nowrap; }
-  .connections thead th { position: static; box-shadow: none; }
-  small { display: block; color: #526676; white-space: normal; }
+  .connections table { width: 100%; min-width: 340px; margin: 0; border-collapse: collapse; font-size: .88rem; font-variant-numeric: tabular-nums; }
+  .connections th, .connections td { padding: .8rem .6rem; text-align: left; vertical-align: top; border: 0; border-bottom: 1px solid #e2e8f0; overflow-wrap: normal; word-break: normal; }
+  .connections thead th { position: static; box-shadow: none; background: #f1f7f8; color: #365563; font-size: .76rem; white-space: nowrap; }
+  .connections tbody th { background: transparent; color: #123d50; font-size: .86rem; white-space: nowrap; }
+  .connections tbody tr:last-child th, .connections tbody tr:last-child td { border-bottom: 0; }
+  .connections tbody td:nth-child(2), .connections tbody td:nth-child(3) { white-space: nowrap; }
+  .connections tbody td:last-child { color: #12627c; font-weight: 700; }
+  .connections small { display: block; margin-top: .2rem; color: #526676; font-size: .72rem; font-weight: 400; line-height: 1.4; white-space: normal; }
+  @media (max-width: 480px) {
+    .connections th, .connections td { padding: .7rem .4rem; }
+    .connections table { font-size: .82rem; }
+  }
 </style>
