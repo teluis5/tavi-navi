@@ -69,7 +69,7 @@ const displayRows = rows.map((row, index) => ({
           <tbody>
             {displayRows.filter((row) => row.day === day).map((row) => (
               <tr>
-                <th scope="row">{row.name}{row.runDay?.includes('臨時') && '(臨時)'}{row.runDay?.includes('時変') && <small>時刻変更あり</small>}</th>
+                <th scope="row">{row.name}{row.runDay?.includes('臨時') && '(臨時)'}{row.changedTimes.length > 0 && <small>時刻変更あり</small>}</th>
                 <td>{row.departure}</td>
                 <td>{row.station}{row.changedTimes.length > 0 && <small>変更時 {Array.from(new Set(row.changedTimes)).join('・')}</small>}</td>
                 <td data-bus-cell data-bus-part="departure" data-train-cutoff={row.cutoff} data-last-train={row.name === 'こまち13号' ? 'true' : undefined}>{row.duplicateBus ? '' : row.bus ? format(row.bus.departure) : buses.length ? (row.name === 'こまち13号' ? '13号以降接続なし' : '接続なし') : '要確認'}</td>
