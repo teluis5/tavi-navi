@@ -134,11 +134,45 @@ const stationName = origin.replace(/前$/, '');
               }
             }
             rows.sort((a, b) => a.departure - b.departure);
+            if (heading === '行き' && connectionGuide) {
+              const caption = connectionGuide.querySelector<HTMLElement>('[data-bus-caption]');
+              if (caption) caption.textContent = `バス欄は${selectedDate}の通常ダイヤに基づく参考例です。`;
+              for (const body of connectionGuide.querySelectorAll<HTMLTableSectionElement>('tbody')) {
+                body.querySelectorAll('[data-bus-only]').forEach((row) => row.remove());
+                const used = new Set<number>();
+                for (const cell of body.querySelectorAll<HTMLElement>('[data-train-cutoff]')) {
+                  const cutoff = cell.dataset.trainCutoff;
+                  const bus = cutoff ? rows.find((row) => row.departure >= minutes(cutoff) + 10) : undefined;
+                  cell.textContent = bus ? `${formatMinutes(bus.departure)}発 → ${formatMinutes(bus.arrival)}着` : '後続便を要確認';
+                  if (bus) used.add(bus.departure);
+                }
+                for (const bus of [...rows].reverse()) {
+                  if (used.has(bus.departure)) continue;
+                  used.add(bus.departure);
+                  const row = document.createElement('tr');
+                  row.dataset.busOnly = '';
+                  const headingCell = document.createElement('th');
+                  headingCell.scope = 'row';
+                  headingCell.textContent = 'バスのみ';
+                  row.append(headingCell);
+                  for (let i = 0; i < 2; i++) {
+                    const cell = document.createElement('td');
+                    cell.textContent = '—';
+                    row.append(cell);
+                  }
+                  const cell = document.createElement('td');
+                  cell.dataset.busCell = '';
+                  cell.textContent = `${formatMinutes(bus.departure)}発 → ${formatMinutes(bus.arrival)}着`;
+                  row.append(cell);
+                  body.prepend(row);
+                }
+              }
+            }
             if (!rows.length) {
               const empty = document.createElement('p');
               empty.textContent = 'この日の直通便は確認できません。';
               section.append(empty);
-            } else {
+            } else if (!(heading === '行き' && connectionGuide)) {
               const list = document.createElement('ul');
               list.className = 'departures';
               for (const row of rows) {

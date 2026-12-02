@@ -43,17 +43,19 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   const changedTimes = (train.time_changed_stops || []).filter((s) => s.station === '田沢湖' && s.type === '発').map((s) => s.time);
   const latest = [station.time, ...changedTimes].sort().at(-1)!;
   const bus = buses.find((b) => minutes(b.departure) >= minutes(latest) + 10);
-  return [{ day: v.day_type, name: train.train_name + '号', departure: departure.time, station: station.time, changedTimes, runDay: train.run_day, bus }];
+  return [{ day: v.day_type, name: train.train_name + '号', departure: departure.time, station: station.time, changedTimes, runDay: train.run_day, bus, cutoff: latest }];
 }));
 ---
 
 <section class="connections" aria-labelledby="connections-heading" data-bus-date={today} data-bus-checked={busFeed.checkedAt}>
   <h4 id="connections-heading">こまちからの接続目安</h4>
   <p>田沢湖の新幹線時刻は<strong>到着ではなく発車時刻</strong>です。発車時刻から10分以上後の通常バスを表示します。臨時変更・遅延は反映されません。</p>
-  <p>新幹線は{referenceDate}基準です。臨時列車の運転日と時刻変更日は確認してください。</p>
+  <p>新幹線は{referenceDate}基準です。平日・土休日は列車の切替です。バスは下記の日付の時刻を表示します。臨時列車の運転日と時刻変更日は確認してください。</p>
+  <div class="day-chips" role="group" aria-label="列車の曜日区分">
+    {(['平日', '土休日'] as const).map((day) => <button type="button" data-day-choice={day} aria-pressed={day === '平日' ? 'true' : 'false'}>{day}</button>)}
+  </div>
   {(['平日', '土休日'] as const).map((day) => (
-    <details open={day === '平日'} class="day-schedule">
-      <summary>{day}の列車</summary>
+    <div class="day-schedule" data-day-panel={day} hidden={day !== '平日'}>
       <div class="table-wrap" tabindex="0" role="region" aria-label={`${day}の列車とバスの接続表`}>
         <table>
           <thead><tr><th scope="col">列車</th><th scope="col">東京発</th><th scope="col">田沢湖発</th><th scope="col">接続バス</th></tr></thead>
@@ -63,19 +65,26 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
                 <th scope="row">{row.name}{row.runDay?.includes('臨時') && <small>臨時・運転日確認</small>}{row.runDay?.includes('時変') && <small>時刻変更あり</small>}</th>
                 <td>{row.departure}</td>
                 <td>{row.station}{row.changedTimes.length > 0 && <small>変更時 {Array.from(new Set(row.changedTimes)).join('・')}</small>}</td>
-                <td data-bus-cell>{row.bus ? `${format(row.bus.departure)}発 → ${format(row.bus.arrival)}着` : fresh && busVersion ? '後続便を要確認' : 'データ未確認'}</td>
+                <td data-bus-cell data-train-cutoff={row.cutoff}>{row.bus ? `${format(row.bus.departure)}発 → ${format(row.bus.arrival)}着` : fresh && busVersion ? '後続便を要確認' : 'データ未確認'}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
-    </details>
+    </div>
   ))}
-  <p>バス欄は{today}の通常ダイヤに基づく参考例です。旅行日によって異なります。<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本の時刻表</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通の時刻表</a>をご確認ください。</p>
+  <p><span data-bus-caption>バス欄は{today}の通常ダイヤに基づく参考例です。</span> 旅行日によって異なります。<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本の時刻表</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通の時刻表</a>をご確認ください。</p>
 </section>
 
 <script>
   for (const section of document.querySelectorAll<HTMLElement>('.connections[data-bus-date]')) {
+    for (const button of section.querySelectorAll<HTMLButtonElement>('[data-day-choice]')) {
+      button.addEventListener('click', () => {
+        const day = button.dataset.dayChoice;
+        section.querySelectorAll<HTMLButtonElement>('[data-day-choice]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+        section.querySelectorAll<HTMLElement>('[data-day-panel]').forEach((panel) => { panel.hidden = panel.dataset.dayPanel !== day; });
+      });
+    }
     const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
     const checked = Date.parse(section.dataset.busChecked || '');
     if (today !== section.dataset.busDate || !Number.isFinite(checked) || Date.now() - checked > 48 * 60 * 60 * 1000 || Date.now() < checked) {
@@ -88,9 +97,11 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   .connections { margin: .75rem 0 1rem; min-width: 0; }
   .connections h4 { margin: 0 0 .4rem; font-size: .95rem; color: #123d50; }
   .connections p { font-size: .8rem; line-height: 1.6; }
+  .day-chips { display: flex; gap: 6px; margin: .75rem 0; }
+  .day-chips button { padding: 7px 9px; border: 1px solid #aac3c3; border-radius: 20px; background: #fff; color: #24545b; font: inherit; font-size: .8rem; cursor: pointer; }
+  .day-chips button[aria-pressed="true"] { background: #24545b; color: #fff; }
   .day-schedule { margin: .75rem 0; border: 1px solid #d6e5e6; border-radius: 10px; overflow: hidden; background: #fff; }
-  summary { padding: .85rem 1rem; color: #123d50; font-weight: 700; cursor: pointer; }
-  summary:focus-visible, .table-wrap:focus-visible { outline: 2px solid #12627c; outline-offset: -2px; }
+  .day-chips button:focus-visible, .table-wrap:focus-visible { outline: 2px solid #12627c; outline-offset: -2px; }
   .table-wrap { overflow-x: auto; }
   .connections table { width: 100%; min-width: 340px; margin: 0; border-collapse: collapse; font-size: .88rem; font-variant-numeric: tabular-nums; }
   .connections th, .connections td { padding: .8rem .6rem; text-align: left; vertical-align: top; border: 0; border-bottom: 1px solid #e2e8f0; overflow-wrap: normal; word-break: normal; }
@@ -99,6 +110,8 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   .connections tbody tr:last-child th, .connections tbody tr:last-child td { border-bottom: 0; }
   .connections tbody td:nth-child(2), .connections tbody td:nth-child(3) { white-space: nowrap; }
   .connections tbody td:last-child { color: #12627c; font-weight: 700; }
+  .connections :global([data-bus-only] th), .connections :global([data-bus-only] td) { padding: .8rem .6rem; text-align: left; vertical-align: top; border: 0; border-bottom: 1px solid #e2e8f0; background: transparent; }
+  .connections :global([data-bus-only] td:last-child) { color: #12627c; font-weight: 700; }
   .connections small { display: block; margin-top: .2rem; color: #526676; font-size: .72rem; font-weight: 400; line-height: 1.4; white-space: normal; }
   @media (max-width: 480px) {
     .connections th, .connections td { padding: .7rem .4rem; }
