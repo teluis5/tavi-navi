@@ -48,9 +48,9 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
 ---
 
 <section class="connections" aria-labelledby="connections-heading" data-bus-date={today} data-bus-checked={busFeed.checkedAt}>
-  <h2 id="connections-heading">東京から新玉川温泉へ｜列車とバスの接続目安</h2>
-  <p>田沢湖駅の新幹線時刻は<strong>到着ではなく発車時刻</strong>です。その発車時刻から10分以上後の通常バスを候補として表示します。遅延や臨時変更は反映されません。</p>
-  <p>新幹線は{referenceDate}基準の手動登録データです。臨時列車の運転日と時刻変更日は未判定です。旅行日の列車とバスを公式案内で確認してください。</p>
+  <h4 id="connections-heading">こまちからの接続目安</h4>
+  <p>田沢湖の新幹線時刻は<strong>到着ではなく発車時刻</strong>です。発車時刻から10分以上後の通常バスを表示します。臨時変更・遅延は反映されません。</p>
+  <p>新幹線は{referenceDate}基準です。臨時列車の運転日と時刻変更日は確認してください。</p>
   {(['平日', '土休日'] as const).map((day) => (
     <details open={day === '平日'} class="day-schedule">
       <summary>{day}の列車</summary>
@@ -85,8 +85,9 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
 </script>
 
 <style>
-  .connections { margin: 2rem 0; min-width: 0; }
-  .connections p { font-size: .9rem; line-height: 1.7; }
+  .connections { margin: .75rem 0 1rem; min-width: 0; }
+  .connections h4 { margin: 0 0 .4rem; font-size: .95rem; color: #123d50; }
+  .connections p { font-size: .8rem; line-height: 1.6; }
   .day-schedule { margin: .75rem 0; border: 1px solid #d6e5e6; border-radius: 10px; overflow: hidden; background: #fff; }
   summary { padding: .85rem 1rem; color: #123d50; font-weight: 700; cursor: pointer; }
   summary:focus-visible, .table-wrap:focus-visible { outline: 2px solid #12627c; outline-offset: -2px; }

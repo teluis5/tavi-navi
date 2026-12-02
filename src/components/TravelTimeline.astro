@@ -4,7 +4,6 @@ import SpotCard, { type SpotData, type SpotAmenity } from './SpotCard.astro';
 import SpotUnit from './SpotUnit.astro';
 import SpotCarousel from './SpotCarousel.astro';
 import TransitStepBlock from './TransitStepBlock.astro';
-import ShinkansenBusConnections from './ShinkansenBusConnections.astro';
 
 export interface TimelineHotelData {
   rating?: string;        // e.g. "4.4"
@@ -173,7 +172,6 @@ timelineDays.forEach(day => {
                 )}
               </div>
 
-              {step.connectionGuide === 'tokyo-tazawako' && <ShinkansenBusConnections />}
               {!isLast && (
                 <TransitStepBlock
                   transitDetail={step.transitDetail}
@@ -182,6 +180,7 @@ timelineDays.forEach(day => {
                   transitRoute={step.transitRoute}
                   transitSpecs={step.transitSpecs}
                   timetable={step.timetable}
+                  connectionGuide={step.connectionGuide}
                 />
               )}
             </div>

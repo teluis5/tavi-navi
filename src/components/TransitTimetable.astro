@@ -1,4 +1,5 @@
 ---
+import ShinkansenBusConnections from './ShinkansenBusConnections.astro';
 interface Props {
   destination?: string;
   origin?: string;
@@ -6,8 +7,9 @@ interface Props {
   direction?: 'outbound' | 'return' | 'both';
   destinations?: string[];
   finalStop?: string;
+  connectionGuide?: 'tokyo-tazawako';
 }
-const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop } = Astro.props;
+const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop, connectionGuide } = Astro.props;
 const stationName = origin.replace(/前$/, '');
 ---
 <section class="timetable" data-timetable data-feed={feed} data-origin-name={origin} data-station-name={stationName} data-destination={destination} data-direction={direction} data-final-stop={finalStop}>
@@ -15,6 +17,7 @@ const stationName = origin.replace(/前$/, '');
   <div data-periods class="periods" aria-label="ダイヤの期間"></div>
   <p class="status" data-status role="status">バスの時刻表を読み込んでいます。</p>
   <div data-results></div>
+  {connectionGuide === 'tokyo-tazawako' && <div data-connection-guide><ShinkansenBusConnections /></div>}
   <p class="credit">出典：<span data-publisher>羽後交通株式会社</span>（<a href="https://creativecommons.org/licenses/by/4.0/" data-license>CC BY 4.0</a>）・<a href="https://gtfs-data.jp/search?agencyId=ugokotsu" data-source>GTFS</a> <span data-updated></span></p>
 </section>
 
@@ -37,6 +40,7 @@ const stationName = origin.replace(/前$/, '');
     const periods = widget.querySelector<HTMLElement>('[data-periods]')!;
     const status = widget.querySelector<HTMLElement>('[data-status]')!;
     const results = widget.querySelector<HTMLElement>('[data-results]')!;
+    const connectionGuide = widget.querySelector<HTMLElement>('[data-connection-guide]');
     const station = widget.dataset.originName || '田沢湖駅前';
     const stopSelector = widget.querySelector<HTMLSelectElement>('[data-stop]');
     const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
@@ -62,6 +66,7 @@ const stationName = origin.replace(/前$/, '');
         const options = [...(current ? [current] : []), ...future];
         const render = () => {
           const destination = stopSelector?.value || widget.dataset.destination || '乳頭蟹場温泉';
+          if (connectionGuide) widget.insertBefore(connectionGuide, results.nextSibling);
           results.replaceChildren();
           const key = selectedDate.replaceAll('-', '');
           const version = versions.find((v) => v.start <= key && key <= v.end);
@@ -112,6 +117,7 @@ const stationName = origin.replace(/前$/, '');
               ? `${heading}　${finalStop} → ${from} → ${to}`
               : `${heading}　${from} → ${to}${finalStop ? ` → ${finalStop}` : ''}`;
             section.append(title);
+            if (heading === '行き' && connectionGuide) section.append(connectionGuide);
             const fromIds = new Set(version.stops.filter((s) => s.name === from).map((s) => s.id));
             const toIds = new Set(version.stops.filter((s) => s.name === to).map((s) => s.id));
             const finalIds = new Set(version.stops.filter((s) => s.name === finalStop).map((s) => s.id));

@@ -12,6 +12,7 @@ export interface Props {
   transitBadge?: string;
   transitRoute?: string;
   transitSpecs?: string[];
+  connectionGuide?: 'tokyo-tazawako';
   timetable?: {
     destination?: string;
     finalStop?: string;
@@ -29,6 +30,7 @@ const {
   transitRoute,
   transitSpecs,
   timetable,
+  connectionGuide,
 } = Astro.props;
 
 function cleanText(text?: string): string {
@@ -95,7 +97,7 @@ const hasContent = !!(method || route || specs.length > 0 || timetable || transi
         </ul>
       )}
 
-      {timetable && <TransitTimetable {...timetable} />}
+      {timetable && <TransitTimetable {...timetable} connectionGuide={connectionGuide} />}
 
       {transitDetail?.links && transitDetail.links.length > 0 && (
         <p class="transit-links">
