@@ -90,8 +90,9 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   .day-schedule { margin: .75rem 0; border: 1px solid #d6e5e6; border-radius: 8px; }
   summary { padding: .7rem .85rem; font-weight: 700; cursor: pointer; }
   .table-wrap { overflow-x: auto; }
-  table { width: 100%; min-width: 440px; border-collapse: collapse; font-size: .88rem; }
+  table { width: 100%; min-width: 440px; margin: 0; border-collapse: collapse; font-size: .88rem; }
   th, td { padding: .65rem .5rem; text-align: left; border-top: 1px solid #e2e8f0; }
   th { white-space: nowrap; }
+  .connections thead th { position: static; box-shadow: none; }
   small { display: block; color: #526676; white-space: normal; }
 </style>
