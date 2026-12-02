@@ -1,0 +1,97 @@
+---
+import timetable from '../data/shinkansen-timetables.json';
+import { readFileSync } from 'node:fs';
+const busFeed = JSON.parse(readFileSync('public/data/transit/ugokotsu-tazawako.json', 'utf8'));
+
+// The source contains the reference date, not an effective date range.
+const referenceKey = timetable.versions[0]?.target_date || '';
+const referenceDate = /^\d{8}$/.test(referenceKey) ? `${referenceKey.slice(0, 4)}年${Number(referenceKey.slice(4, 6))}月${Number(referenceKey.slice(6, 8))}日` : '不明';
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const key = today.replaceAll('-', '');
+const busVersion = busFeed.versions.find((version) => version.start <= key && key <= version.end);
+const checkedAt = new Date(busFeed.checkedAt).getTime();
+const fresh = Number.isFinite(checkedAt) && Date.now() - checkedAt <= 48 * 60 * 60 * 1000 && Date.now() >= checkedAt;
+const minutes = (value: string) => { const [h, m] = value.split(':').map(Number); return h * 60 + m; };
+const format = (value: string) => value.slice(0, 5);
+const weekday = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'][new Date(`${today}T12:00:00Z`).getUTCDay()];
+let buses: { departure: string; arrival: string }[] = [];
+if (busVersion && fresh) {
+  const active = new Set(busVersion.calendar.filter((c) => c.start_date <= key && key <= c.end_date && c[weekday as keyof typeof c] === '1').map((c) => c.service_id));
+  for (const exception of busVersion.exceptions.filter((e) => e.date === key)) {
+    if (exception.exception_type === '1') active.add(exception.service_id);
+    if (exception.exception_type === '2') active.delete(exception.service_id);
+  }
+  const fromIds = new Set(busVersion.stops.filter((s) => s.name === '田沢湖駅前').map((s) => s.id));
+  const toIds = new Set(busVersion.stops.filter((s) => s.name === '新玉川温泉').map((s) => s.id));
+  for (const trip of busVersion.trips.filter((t) => active.has(t.service))) {
+    const times = busVersion.times.filter((t) => t.trip === trip.id).sort((a, b) => a.sequence - b.sequence);
+    for (const from of times.filter((t) => fromIds.has(t.stop) && t.pickup !== '1' && t.departure)) {
+      const to = times.find((t) => t.sequence > from.sequence && toIds.has(t.stop) && t.dropoff !== '1' && t.arrival);
+      if (to) buses.push({ departure: from.departure, arrival: to.arrival });
+    }
+  }
+  buses.sort((a, b) => minutes(a.departure) - minutes(b.departure));
+}
+
+// Both weekday and holiday data are retained; these examples are not a promise of service on a given date.
+const versions = timetable.versions.filter((v) => v.direction === '下り');
+const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
+  if (!/^こまち\d+$/.test(train.train_name)) return [];
+  const departure = train.stops.find((s) => s.station === '東京' && s.type === '発');
+  const station = train.stops.find((s) => s.station === '田沢湖' && s.type === '発');
+  if (!departure || !station || departure.time < '06:00' || departure.time >= '10:00') return [];
+  const changedTimes = (train.time_changed_stops || []).filter((s) => s.station === '田沢湖' && s.type === '発').map((s) => s.time);
+  const latest = [station.time, ...changedTimes].sort().at(-1)!;
+  const bus = buses.find((b) => minutes(b.departure) >= minutes(latest) + 10);
+  return [{ day: v.day_type, name: train.train_name + '号', departure: departure.time, station: station.time, changedTimes, runDay: train.run_day, bus }];
+}));
+---
+
+<section class="connections" aria-labelledby="connections-heading" data-bus-date={today} data-bus-checked={busFeed.checkedAt}>
+  <h2 id="connections-heading">東京から新玉川温泉へ｜列車とバスの接続目安</h2>
+  <p>田沢湖駅の新幹線時刻は<strong>到着ではなく発車時刻</strong>です。その発車時刻から10分以上後の通常バスを候補として表示します。遅延や臨時変更は反映されません。</p>
+  <p>新幹線は{referenceDate}基準の手動登録データです。臨時列車の運転日と時刻変更日は未判定です。旅行日の列車とバスを公式案内で確認してください。</p>
+  {(['平日', '土休日'] as const).map((day) => (
+    <details open={day === '平日'} class="day-schedule">
+      <summary>{day}の列車</summary>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>列車</th><th>東京発</th><th>田沢湖発</th><th>接続バス</th></tr></thead>
+          <tbody>
+            {rows.filter((row) => row.day === day).map((row) => (
+              <tr>
+                <th scope="row">{row.name}{row.runDay?.includes('臨時') && <small>臨時・運転日確認</small>}{row.runDay?.includes('時変') && <small>時刻変更あり</small>}</th>
+                <td>{row.departure}</td>
+                <td>{row.station}{row.changedTimes.length > 0 && <small>変更時 {Array.from(new Set(row.changedTimes)).join('・')}</small>}</td>
+                <td data-bus-cell>{row.bus ? `${format(row.bus.departure)}発 → ${format(row.bus.arrival)}着` : fresh && busVersion ? '後続便を要確認' : 'データ未確認'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  ))}
+  <p>バス欄は{today}の通常ダイヤに基づく参考例です。旅行日によって異なります。<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本の時刻表</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通の時刻表</a>をご確認ください。</p>
+</section>
+
+<script>
+  for (const section of document.querySelectorAll<HTMLElement>('.connections[data-bus-date]')) {
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    const checked = Date.parse(section.dataset.busChecked || '');
+    if (today !== section.dataset.busDate || !Number.isFinite(checked) || Date.now() - checked > 48 * 60 * 60 * 1000 || Date.now() < checked) {
+      section.querySelectorAll<HTMLElement>('[data-bus-cell]').forEach((cell) => { cell.textContent = '最新ダイヤを要確認'; });
+    }
+  }
+</script>
+
+<style>
+  .connections { margin: 2.5rem 0; }
+  .connections p { font-size: .9rem; line-height: 1.7; }
+  .day-schedule { margin: .75rem 0; border: 1px solid #d6e5e6; border-radius: 8px; }
+  summary { padding: .7rem .85rem; font-weight: 700; cursor: pointer; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; min-width: 440px; border-collapse: collapse; font-size: .88rem; }
+  th, td { padding: .65rem .5rem; text-align: left; border-top: 1px solid #e2e8f0; }
+  th { white-space: nowrap; }
+  small { display: block; color: #526676; white-space: normal; }
+</style>
