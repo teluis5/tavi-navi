@@ -140,15 +140,16 @@ const stationName = origin.replace(/前$/, '');
               for (const body of connectionGuide.querySelectorAll<HTMLTableSectionElement>('tbody')) {
                 body.querySelectorAll('[data-bus-only]').forEach((row) => row.remove());
                 const used = new Set<number>();
-                for (const cell of body.querySelectorAll<HTMLElement>('[data-train-cutoff]')) {
+                for (const cell of [...body.querySelectorAll<HTMLElement>('[data-train-cutoff]')].reverse()) {
                   const cutoff = cell.dataset.trainCutoff;
                   const bus = cutoff ? rows.find((row) => row.departure >= minutes(cutoff) + 10) : undefined;
-                  cell.textContent = bus ? formatMinutes(bus.departure) : '要確認';
+                  const duplicate = !!bus && used.has(bus.departure);
+                  cell.textContent = duplicate ? '' : bus ? formatMinutes(bus.departure) : '要確認';
                   const trainRow = cell.parentElement;
                   const arrivalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="arrival"]');
                   const finalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="final"]');
-                  if (arrivalCell) arrivalCell.textContent = bus ? formatMinutes(bus.arrival) : '—';
-                  if (finalCell) finalCell.textContent = bus?.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival);
+                  if (arrivalCell) arrivalCell.textContent = duplicate ? '' : bus ? formatMinutes(bus.arrival) : '—';
+                  if (finalCell) finalCell.textContent = duplicate ? '' : bus?.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival);
                   if (bus) used.add(bus.departure);
                 }
                 for (const bus of [...rows].reverse()) {
@@ -237,3 +238,4 @@ const stationName = origin.replace(/前$/, '');
   .stop-selector select { max-width: 100%; margin-left: 4px; padding: 5px; }
   .timetable .credit { color: #526676; font-size: .75rem; }
 </style>
+

@@ -49,6 +49,10 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   const bus = buses.find((b) => minutes(b.departure) >= minutes(latest) + 10);
   return [{ day: v.day_type, name: train.train_name + '号', departure: departure.time, station: station.time, changedTimes, runDay: train.run_day, bus, cutoff: latest }];
 }));
+const displayRows = rows.map((row, index) => ({
+  ...row,
+  duplicateBus: !!row.bus && rows.slice(index + 1).some((next) => next.day === row.day && next.bus?.departure === row.bus?.departure),
+}));
 ---
 
 <section class="connections" aria-labelledby="connections-heading" data-bus-date={today} data-bus-checked={busFeed.checkedAt}>
@@ -66,14 +70,14 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
             <tr><th scope="col">東京発</th><th scope="col">田沢湖発</th><th scope="col">田沢湖駅前発</th><th scope="col">新玉川温泉着</th><th scope="col">玉川温泉着</th></tr>
           </thead>
           <tbody>
-            {rows.filter((row) => row.day === day).map((row) => (
+            {displayRows.filter((row) => row.day === day).map((row) => (
               <tr>
                 <th scope="row">{row.name}{row.runDay?.includes('臨時') && <small>臨時・運転日確認</small>}{row.runDay?.includes('時変') && <small>時刻変更あり</small>}</th>
                 <td>{row.departure}</td>
                 <td>{row.station}{row.changedTimes.length > 0 && <small>変更時 {Array.from(new Set(row.changedTimes)).join('・')}</small>}</td>
-                <td data-bus-cell data-bus-part="departure" data-train-cutoff={row.cutoff}>{row.bus ? format(row.bus.departure) : fresh && busVersion ? '要確認' : '—'}</td>
-                <td data-bus-cell data-bus-part="arrival">{row.bus ? format(row.bus.arrival) : '—'}</td>
-                <td data-bus-cell data-bus-part="final">{row.bus?.finalArrival ? format(row.bus.finalArrival) : '—'}</td>
+                <td data-bus-cell data-bus-part="departure" data-train-cutoff={row.cutoff}>{row.duplicateBus ? '' : row.bus ? format(row.bus.departure) : fresh && busVersion ? '要確認' : '—'}</td>
+                <td data-bus-cell data-bus-part="arrival">{row.duplicateBus ? '' : row.bus ? format(row.bus.arrival) : '—'}</td>
+                <td data-bus-cell data-bus-part="final">{row.duplicateBus ? '' : row.bus?.finalArrival ? format(row.bus.finalArrival) : '—'}</td>
               </tr>
             ))}
           </tbody>
@@ -127,3 +131,4 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
     .connections th, .connections td { padding: .5rem .3rem; }
   }
 </style>
+
