@@ -53,22 +53,27 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
 
 <section class="connections" aria-labelledby="connections-heading" data-bus-date={today} data-bus-checked={busFeed.checkedAt}>
   <h4 id="connections-heading">こまちからの接続目安</h4>
-  <p>バス：田沢湖駅前発 → 新玉川温泉着 → 玉川温泉着（— は時刻の記載なし）</p>
   <div class="day-chips" role="group" aria-label="列車の曜日区分">
     {(['平日', '土休日'] as const).map((day) => <button type="button" data-day-choice={day} aria-pressed={day === '平日' ? 'true' : 'false'}>{day}</button>)}
   </div>
+  <p class="scroll-hint">表は横にスクロールできます</p>
   {(['平日', '土休日'] as const).map((day) => (
     <div class="day-schedule" data-day-panel={day} hidden={day !== '平日'}>
       <div class="table-wrap" tabindex="0" role="region" aria-label={`${day}の列車とバスの接続表`}>
         <table>
-          <thead><tr><th scope="col">列車</th><th scope="col">東京発</th><th scope="col">田沢湖発</th><th scope="col">接続バス</th></tr></thead>
+          <thead>
+            <tr><th scope="col" rowspan="2">列車名</th><th scope="colgroup" colspan="2">列車</th><th scope="colgroup" colspan="3">接続バス</th></tr>
+            <tr><th scope="col">東京発</th><th scope="col">田沢湖発</th><th scope="col">田沢湖駅前発</th><th scope="col">新玉川温泉着</th><th scope="col">玉川温泉着</th></tr>
+          </thead>
           <tbody>
             {rows.filter((row) => row.day === day).map((row) => (
               <tr>
                 <th scope="row">{row.name}{row.runDay?.includes('臨時') && <small>臨時・運転日確認</small>}{row.runDay?.includes('時変') && <small>時刻変更あり</small>}</th>
                 <td>{row.departure}</td>
                 <td>{row.station}{row.changedTimes.length > 0 && <small>変更時 {Array.from(new Set(row.changedTimes)).join('・')}</small>}</td>
-                <td data-bus-cell data-train-cutoff={row.cutoff}>{row.bus ? `${format(row.bus.departure)} → ${format(row.bus.arrival)} → ${row.bus.finalArrival ? format(row.bus.finalArrival) : '—'}` : fresh && busVersion ? '後続便を要確認' : 'データ未確認'}</td>
+                <td data-bus-cell data-bus-part="departure" data-train-cutoff={row.cutoff}>{row.bus ? format(row.bus.departure) : fresh && busVersion ? '要確認' : '—'}</td>
+                <td data-bus-cell data-bus-part="arrival">{row.bus ? format(row.bus.arrival) : '—'}</td>
+                <td data-bus-cell data-bus-part="final">{row.bus?.finalArrival ? format(row.bus.finalArrival) : '—'}</td>
               </tr>
             ))}
           </tbody>
@@ -76,7 +81,7 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
       </div>
     </div>
   ))}
-  <p>田沢湖の新幹線は発車時刻。接続バスはその10分以上後の便です。新幹線は{referenceDate}基準、<span data-bus-caption>バスは{today}の通常ダイヤです。</span> 臨時便・時刻変更・遅延は<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通</a>で確認してください。</p>
+  <p>「—」は時刻の記載がない便です。田沢湖の新幹線は発車時刻。接続バスはその10分以上後の便です。新幹線は{referenceDate}基準、<span data-bus-caption>バスは{today}の通常ダイヤです。</span> 臨時便・時刻変更・遅延は<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通</a>で確認してください。</p>
 </section>
 
 <script>
@@ -91,7 +96,7 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
     const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
     const checked = Date.parse(section.dataset.busChecked || '');
     if (today !== section.dataset.busDate || !Number.isFinite(checked) || Date.now() - checked > 48 * 60 * 60 * 1000 || Date.now() < checked) {
-      section.querySelectorAll<HTMLElement>('[data-bus-cell]').forEach((cell) => { cell.textContent = '最新ダイヤを要確認'; });
+      section.querySelectorAll<HTMLElement>('[data-bus-cell]').forEach((cell) => { cell.textContent = cell.dataset.busPart === 'departure' ? '要確認' : '—'; });
     }
   }
 </script>
@@ -101,12 +106,13 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   .connections h4 { margin: 0 0 .4rem; font-size: .95rem; color: #123d50; }
   .connections p { font-size: .8rem; line-height: 1.6; }
   .day-chips { display: flex; gap: 6px; margin: .75rem 0; }
+  .connections .scroll-hint { display: none; color: #526676; font-size: .75rem; }
   .day-chips button { padding: 7px 9px; border: 1px solid #aac3c3; border-radius: 20px; background: #fff; color: #24545b; font: inherit; font-size: .8rem; cursor: pointer; }
   .day-chips button[aria-pressed="true"] { background: #24545b; color: #fff; }
   .day-schedule { margin: .75rem 0; border: 1px solid #d6e5e6; border-radius: 10px; overflow: hidden; background: #fff; }
   .day-chips button:focus-visible, .table-wrap:focus-visible { outline: 2px solid #12627c; outline-offset: -2px; }
   .table-wrap { overflow-x: auto; }
-  .connections table { width: 100%; min-width: 340px; margin: 0; border-collapse: collapse; font-size: .8rem; font-variant-numeric: tabular-nums; }
+  .connections table { width: 100%; min-width: 560px; margin: 0; border-collapse: collapse; font-size: .8rem; font-variant-numeric: tabular-nums; }
   .connections th, .connections td { padding: .5rem .4rem; text-align: left; vertical-align: top; border: 0; border-bottom: 1px solid #e2e8f0; overflow-wrap: normal; word-break: normal; }
   .connections thead th { position: static; box-shadow: none; background: #f1f7f8; color: #365563; font-size: .75rem; white-space: nowrap; }
   .connections tbody th { background: transparent; color: #123d50; font-size: .8rem; white-space: nowrap; }
@@ -117,6 +123,7 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   .connections :global([data-bus-only] td:last-child) { color: #12627c; font-weight: 700; }
   .connections small { display: block; margin-top: .2rem; color: #526676; font-size: .72rem; font-weight: 400; line-height: 1.4; white-space: normal; }
   @media (max-width: 480px) {
+    .connections .scroll-hint { display: block; }
     .connections th, .connections td { padding: .5rem .3rem; }
   }
 </style>

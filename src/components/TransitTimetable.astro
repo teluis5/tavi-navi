@@ -143,7 +143,12 @@ const stationName = origin.replace(/前$/, '');
                 for (const cell of body.querySelectorAll<HTMLElement>('[data-train-cutoff]')) {
                   const cutoff = cell.dataset.trainCutoff;
                   const bus = cutoff ? rows.find((row) => row.departure >= minutes(cutoff) + 10) : undefined;
-                  cell.textContent = bus ? `${formatMinutes(bus.departure)} → ${formatMinutes(bus.arrival)} → ${bus.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival)}` : '後続便を要確認';
+                  cell.textContent = bus ? formatMinutes(bus.departure) : '要確認';
+                  const trainRow = cell.parentElement;
+                  const arrivalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="arrival"]');
+                  const finalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="final"]');
+                  if (arrivalCell) arrivalCell.textContent = bus ? formatMinutes(bus.arrival) : '—';
+                  if (finalCell) finalCell.textContent = bus?.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival);
                   if (bus) used.add(bus.departure);
                 }
                 for (const bus of [...rows].reverse()) {
@@ -160,10 +165,13 @@ const stationName = origin.replace(/前$/, '');
                     cell.textContent = '—';
                     row.append(cell);
                   }
-                  const cell = document.createElement('td');
-                  cell.dataset.busCell = '';
-                  cell.textContent = `${formatMinutes(bus.departure)} → ${formatMinutes(bus.arrival)} → ${bus.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival)}`;
-                  row.append(cell);
+                  for (const [part, value] of [['departure', formatMinutes(bus.departure)], ['arrival', formatMinutes(bus.arrival)], ['final', bus.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival)]]) {
+                    const cell = document.createElement('td');
+                    cell.dataset.busCell = '';
+                    cell.dataset.busPart = part;
+                    cell.textContent = value;
+                    row.append(cell);
+                  }
                   body.prepend(row);
                 }
               }
