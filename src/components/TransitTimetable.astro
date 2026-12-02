@@ -135,8 +135,6 @@ const stationName = origin.replace(/前$/, '');
             }
             rows.sort((a, b) => a.departure - b.departure);
             if (heading === '行き' && connectionGuide) {
-              const caption = connectionGuide.querySelector<HTMLElement>('[data-bus-caption]');
-              if (caption) caption.textContent = `バスは${selectedDate}の通常ダイヤです。`;
               for (const body of connectionGuide.querySelectorAll<HTMLTableSectionElement>('tbody')) {
                 body.querySelectorAll('[data-bus-only]').forEach((row) => row.remove());
                 const used = new Set<number>();
@@ -144,7 +142,7 @@ const stationName = origin.replace(/前$/, '');
                   const cutoff = cell.dataset.trainCutoff;
                   const bus = cutoff ? rows.find((row) => row.departure >= minutes(cutoff) + 10) : undefined;
                   const duplicate = !!bus && used.has(bus.departure);
-                  cell.textContent = duplicate ? '' : bus ? formatMinutes(bus.departure) : '要確認';
+                  cell.textContent = duplicate ? '' : bus ? formatMinutes(bus.departure) : rows.length ? (cell.dataset.lastTrain === 'true' ? '13号以降接続なし' : '接続なし') : '要確認';
                   const trainRow = cell.parentElement;
                   const arrivalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="arrival"]');
                   const finalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="final"]');

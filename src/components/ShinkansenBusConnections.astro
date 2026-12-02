@@ -3,9 +3,6 @@ import timetable from '../data/shinkansen-timetables.json';
 import { readFileSync } from 'node:fs';
 const busFeed = JSON.parse(readFileSync('public/data/transit/ugokotsu-tazawako.json', 'utf8'));
 
-// The source contains the reference date, not an effective date range.
-const referenceKey = timetable.versions[0]?.target_date || '';
-const referenceDate = /^\d{8}$/.test(referenceKey) ? `${referenceKey.slice(0, 4)}年${Number(referenceKey.slice(4, 6))}月${Number(referenceKey.slice(6, 8))}日` : '不明';
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 const key = today.replaceAll('-', '');
 const busVersion = busFeed.versions.find((version) => version.start <= key && key <= version.end);
@@ -43,7 +40,7 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
   if (!/^こまち\d+$/.test(train.train_name)) return [];
   const departure = train.stops.find((s) => s.station === '東京' && s.type === '発');
   const station = train.stops.find((s) => s.station === '田沢湖' && s.type === '発');
-  if (!departure || !station || departure.time < '06:00' || departure.time >= '10:00') return [];
+  if (!departure || !station || departure.time < '06:00' || (departure.time >= '10:00' && train.train_name !== 'こまち13')) return [];
   const changedTimes = (train.time_changed_stops || []).filter((s) => s.station === '田沢湖' && s.type === '発').map((s) => s.time);
   const latest = [station.time, ...changedTimes].sort().at(-1)!;
   const bus = buses.find((b) => minutes(b.departure) >= minutes(latest) + 10);
@@ -72,10 +69,10 @@ const displayRows = rows.map((row, index) => ({
           <tbody>
             {displayRows.filter((row) => row.day === day).map((row) => (
               <tr>
-                <th scope="row">{row.name}{row.runDay?.includes('臨時') && <small>臨時・運転日確認</small>}{row.runDay?.includes('時変') && <small>時刻変更あり</small>}</th>
+                <th scope="row">{row.name}{row.runDay?.includes('臨時') && '(臨時)'}{row.runDay?.includes('時変') && <small>時刻変更あり</small>}</th>
                 <td>{row.departure}</td>
                 <td>{row.station}{row.changedTimes.length > 0 && <small>変更時 {Array.from(new Set(row.changedTimes)).join('・')}</small>}</td>
-                <td data-bus-cell data-bus-part="departure" data-train-cutoff={row.cutoff}>{row.duplicateBus ? '' : row.bus ? format(row.bus.departure) : fresh && busVersion ? '要確認' : '—'}</td>
+                <td data-bus-cell data-bus-part="departure" data-train-cutoff={row.cutoff} data-last-train={row.name === 'こまち13号' ? 'true' : undefined}>{row.duplicateBus ? '' : row.bus ? format(row.bus.departure) : buses.length ? (row.name === 'こまち13号' ? '13号以降接続なし' : '接続なし') : '要確認'}</td>
                 <td data-bus-cell data-bus-part="arrival">{row.duplicateBus ? '' : row.bus ? format(row.bus.arrival) : '—'}</td>
                 <td data-bus-cell data-bus-part="final">{row.duplicateBus ? '' : row.bus?.finalArrival ? format(row.bus.finalArrival) : '—'}</td>
               </tr>
@@ -85,7 +82,7 @@ const displayRows = rows.map((row, index) => ({
       </div>
     </div>
   ))}
-  <p>「—」は時刻の記載がない便です。田沢湖の新幹線は発車時刻。接続バスはその10分以上後の便です。新幹線は{referenceDate}基準、<span data-bus-caption>バスは{today}の通常ダイヤです。</span> 臨時便・時刻変更・遅延は<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通</a>で確認してください。</p>
+  <p>臨時便・時刻変更・遅延は<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通</a>で確認してください。</p>
 </section>
 
 <script>
