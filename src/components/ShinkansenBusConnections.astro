@@ -53,9 +53,7 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
 
 <section class="connections" aria-labelledby="connections-heading" data-bus-date={today} data-bus-checked={busFeed.checkedAt}>
   <h4 id="connections-heading">こまちからの接続目安</h4>
-  <p>田沢湖の新幹線時刻は<strong>発車時刻</strong>です。10分以上後の通常バスを表示します。臨時変更・遅延は未反映です。</p>
-  <p>バス：田沢湖駅前発 → 新玉川温泉着 → 玉川温泉着。「—」は時刻の記載がない便です。</p>
-  <p>新幹線は{referenceDate}基準です。チップは列車の曜日区分を切り替えます。臨時列車の運転日と時刻変更日は確認してください。</p>
+  <p>バス：田沢湖駅前発 → 新玉川温泉着 → 玉川温泉着（— は時刻の記載なし）</p>
   <div class="day-chips" role="group" aria-label="列車の曜日区分">
     {(['平日', '土休日'] as const).map((day) => <button type="button" data-day-choice={day} aria-pressed={day === '平日' ? 'true' : 'false'}>{day}</button>)}
   </div>
@@ -78,7 +76,7 @@ const rows = versions.flatMap((v) => v.trains.flatMap((train) => {
       </div>
     </div>
   ))}
-  <p><span data-bus-caption>バス欄は{today}の通常ダイヤに基づく参考例です。</span> 旅行日によって異なります。<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本の時刻表</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通の時刻表</a>をご確認ください。</p>
+  <p>田沢湖の新幹線は発車時刻。接続バスはその10分以上後の便です。新幹線は{referenceDate}基準、<span data-bus-caption>バスは{today}の通常ダイヤです。</span> 臨時便・時刻変更・遅延は<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通</a>で確認してください。</p>
 </section>
 
 <script>

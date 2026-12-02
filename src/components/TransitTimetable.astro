@@ -136,7 +136,7 @@ const stationName = origin.replace(/前$/, '');
             rows.sort((a, b) => a.departure - b.departure);
             if (heading === '行き' && connectionGuide) {
               const caption = connectionGuide.querySelector<HTMLElement>('[data-bus-caption]');
-              if (caption) caption.textContent = `バス欄は${selectedDate}の通常ダイヤに基づく参考例です。`;
+              if (caption) caption.textContent = `バスは${selectedDate}の通常ダイヤです。`;
               for (const body of connectionGuide.querySelectorAll<HTMLTableSectionElement>('tbody')) {
                 body.querySelectorAll('[data-bus-only]').forEach((row) => row.remove());
                 const used = new Set<number>();
