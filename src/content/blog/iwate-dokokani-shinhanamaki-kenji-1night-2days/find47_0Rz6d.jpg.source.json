@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_0Rz6d",
+  "provider": {
+    "nameJa": "SQUAREZERO",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/0Rz6d.html"
+  },
+  "subject": {
+    "titleJa": "めがね橋を走るSL銀河",
+    "sourceFields": {
+      "photoNo": "NO.00002693",
+      "h1Raw": "岩手県 めがね橋を走るSL銀河",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "「めがね橋」の愛称で親しまれている岩手県遠野市の宮守川橋梁は、延長107mの5連アーチ橋。\n不定期運行の観光列車「SL銀河」が走る風景は「銀河鉄道の夜」を彷彿とさせる。\nJR東日本宮守駅から徒歩10分。",
+      "photographerUrl": "https://app.find47.jp/ja/u/MGBho",
+      "shootingProfile": {
+        "カメラ": "NIKON CORPORATION NIKON D3S",
+        "撮影日時": "2014-05-31 11:36:03 +0900",
+        "ISO感度": "400",
+        "露出時間": "1/1250",
+        "露光補正値": "+2/3",
+        "絞り": "5.6",
+        "焦点距離": "50 mm",
+        "ホワイトバランス": "Sunny"
+      },
+      "views": 398,
+      "downloads": 2691,
+      "latitude": 39.3472091,
+      "longitude": 141.3495908,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.3472091,141.3495908&ll=39.3472091,141.3495908&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 851 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/693/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1277 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/693/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_0Rz6d.jpg",
+    "width": 1920,
+    "height": 1277,
+    "fileSizeBytes": 2010077,
+    "sha256": "c460246e1bdc720bf107459f1b787a6013edc4f0bd7a38b6d5815397347da50e"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "めがね橋を走るSL銀河、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "めがね橋を走るSL銀河（©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/0Rz6d.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=9.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/002/693/m.jpg",
+    "retrievedAt": "2026-11-30T06:56:08.272066+00:00"
+  }
+}
