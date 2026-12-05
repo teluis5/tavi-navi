@@ -105,7 +105,9 @@
     "name": "南部ホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1668/1668.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1668",
-    "sourceHotelNo": "1668"
+    "sourceHotelNo": "1668",
+    "yahooUrl": "https://travel.yahoo.co.jp/00911066/",
+    "jalanUrl": "https://www.jalan.net/yad357918/"
   },
   "hotel395": {
     "name": "ホテルメトロポリタン盛岡　本館",
@@ -517,5 +519,13 @@
     "sourceHotelNo": "17757",
     "yahooUrl": "https://travel.yahoo.co.jp/00908711/",
     "jalanUrl": "https://www.jalan.net/yad320576/"
+  },
+  "hotel76399": {
+    "name": "コンフォートホテル北上",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76399/76399.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D76399",
+    "sourceHotelNo": "76399",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080183/",
+    "jalanUrl": "https://www.jalan.net/yad366585/"
   }
 }
