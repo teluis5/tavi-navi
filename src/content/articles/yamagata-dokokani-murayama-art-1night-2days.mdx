@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "村山駅", "最上川美術館"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -24,6 +26,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 1. 東京駅から山形新幹線で村山駅へ。駅西口の目の前にある「村山西口ホテル」に泊まり、駅周辺で夕食の店を探します。
 2. 翌日のタクシーを手配し、美術館とそば店の営業を確認します。駅に近い宿なので翌朝の出発や帰りの荷物の受け取りも組みやすい行程です。
+
+<SpotUnit title="村山西口ホテル" image={rakutenHotels.hotel165978.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel165978} />
 
 ## 2日目：絵画と板そば
 

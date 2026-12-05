@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "大石田駅", "聴禽書屋"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -24,6 +26,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 1. 東京駅から指定列車で大石田駅へ。駅周辺で食事をとります。
 2. タクシーで大石田温泉「あったまりランド深堀」の宿泊施設・虹の館へ。温泉と宿の食事を楽しみます。宿からの帰りの車も予約時に相談しましょう。
+
+<SpotUnit title="あったまりランド深堀 虹の館" image={rakutenHotels.hotel19279.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel19279} />
 
 ## 2日目：資料館と町歩き
 

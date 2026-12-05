@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "さくらんぼ東根駅", "果物狩り"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -25,6 +27,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 1. 東京駅から指定列車でさくらんぼ東根駅へ。駅周辺で昼食をとります。
 2. タクシーでみのる果樹園へ。駅東口から約10分です。果物狩りの品種・実施期間・予約方法は事前に園へ確認します。
 3. あらかじめ配車を手配し、さくらんぼ東根温泉の「のゝか本郷館」へ。こはく色の温泉に入り、予約した宿の食事を楽しみます。
+
+<SpotUnit title="のゝか本郷館" image={rakutenHotels.hotel11339.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel11339} />
 
 ## 2日目：駅周辺で買い物
 

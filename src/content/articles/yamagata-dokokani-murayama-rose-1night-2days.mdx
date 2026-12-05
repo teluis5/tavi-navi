@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "村山駅", "東沢バラ公園"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -25,6 +27,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 1. 東京駅から指定列車で村山駅へ。昼食をとり、東沢バラ公園まで徒歩約20分、またはタクシーで向かいます。
 2. 公園のバラ園と池の周りを散策。園内の売店やバラまつりの開催日は事前に確認します。
 3. タクシーでクアハウス碁点へ移動して宿泊。最上川を望む温泉と、予約したプランの食事を楽しみます。公園から宿への迎えは配車を依頼してください。
+
+<SpotUnit title="クアハウス碁点" image={rakutenHotels.hotel38446.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel38446} />
 
 ## 2日目：川辺の朝と駅への帰路
 

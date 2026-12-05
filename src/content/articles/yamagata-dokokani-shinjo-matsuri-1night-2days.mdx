@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "新庄駅", "新庄まつり"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import TourismPhoto from '../../components/TourismPhoto.astro';
@@ -28,6 +30,8 @@ import photoShinjoCastle from '../blog/dokokani-shinjo-matsuri-1night-2days/yama
 
 1. 東京駅から指定列車で新庄駅へ。駅に併設された「ゆめりあ」で最上地方の情報や土産を探します。
 2. 新庄駅東口から徒歩約1分のホテルルートイン新庄駅前にチェックイン。駅に近く、翌朝の出発や帰りの荷物の受け取りに便利です。夕食は市街地の飲食店へ。店の営業日は事前に確認しましょう。
+
+<SpotUnit title="ホテルルートイン新庄駅前" image={rakutenHotels.hotel44176.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel44176} />
 
 ## 2日目：山車と城跡
 

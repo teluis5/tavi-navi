@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "さくらんぼ東根駅", "東の杜"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -24,6 +26,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 1. 東京駅から指定列車でさくらんぼ東根駅へ。駅周辺で昼食と買い物を楽しみます。
 2. 駅から徒歩約5分の「スーパーホテル山形・さくらんぼ東根駅前」へチェックイン。天然温泉「桜桃の湯」で移動の疲れを癒やします。翌朝は駅からタクシーを呼びやすい立地です。
+
+<SpotUnit title="スーパーホテル山形・さくらんぼ東根駅前" image={rakutenHotels.hotel167461.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel167461} />
 
 ## 2日目：東の杜と大ケヤキ
 

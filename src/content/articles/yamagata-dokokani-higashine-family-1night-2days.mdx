@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "さくらんぼ東根駅", "親子旅"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -24,6 +26,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 1. 東京駅から指定列車でさくらんぼ東根駅へ。駅周辺で食事をとります。
 2. 駅から徒歩約5分の「スーパーホテル山形・さくらんぼ東根駅前」にチェックイン。翌日のタクシーと、遊んだ後の迎えを手配します。子どもの宿泊条件や部屋の広さは予約時に確認してください。
+
+<SpotUnit title="スーパーホテル山形・さくらんぼ東根駅前" image={rakutenHotels.hotel167461.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel167461} />
 
 ## 2日目：自然の中で遊ぶ
 

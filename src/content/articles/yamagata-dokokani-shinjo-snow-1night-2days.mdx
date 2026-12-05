@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "新庄駅", "雪の里情報館"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -25,6 +27,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 1. 東京駅から指定列車で新庄駅へ。荷物を宿へ預け、雪の里情報館まで徒歩約15分。積雪時は足元に注意し、必要に応じてタクシーを利用します。
 2. 雪の結晶や生活の資料を見学。登録有形文化財の旧調査所庁舎で、雪国の暮らしを考えます。
 3. 新庄駅東口から徒歩約1分のホテルルートイン新庄駅前に宿泊し、市内で食事を楽しみます。駅に近く、翌日の買い物後に荷物を受け取りやすい立地です。午後遅い到着の場合は見学を翌日に回してください。
+
+<SpotUnit title="ホテルルートイン新庄駅前" image={rakutenHotels.hotel44176.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel44176} />
 
 ## 2日目：駅で鉄道と地域の品を探す
 

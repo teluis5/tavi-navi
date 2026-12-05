@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "大石田駅", "大石田そば街道"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -24,6 +26,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 1. 東京駅から山形新幹線で大石田駅へ。翌日訪ねる店の営業と、タクシーの配車を確認します。
 2. タクシーであったまりランド深堀の「虹の館」へ。温泉と食事を楽しみます。
+
+<SpotUnit title="あったまりランド深堀 虹の館" image={rakutenHotels.hotel19279.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel19279} />
 
 ## 2日目：そば街道を訪ねる
 
