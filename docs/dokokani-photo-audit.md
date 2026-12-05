@@ -3,7 +3,7 @@
 確認日：2026-12-05。駅別モデルコースの記事ファイルを対象に、観光写真の参照を機械的に点検した暫定一覧です。ホテル画像だけでは観光写真ありと数えません。
 
 記事名に `dokokani` を含み、カテゴリが「モデルコース」で非下書きのものを抽出。`TourismPhoto`、記事写真の相対インポート、または既存の観光写真フォルダへのインポートを手掛かりに確認しています。この方法は全形式を網羅せず、写真ありと判定された記事も内容・季節・権利・表示の目視確認が必要です。
-対象候補 100 件、写真参照を検出 80 件、未検出 20 件。
+対象候補 100 件、写真参照を検出 82 件、未検出 18 件。
 
 ## 写真参照が未検出の記事
 
@@ -13,8 +13,6 @@
 - `fukushima-dokokani-shinshirakawa-komine-1night-2days.mdx`
 - `fukushima-dokokani-shinshirakawa-nanko-1night-2days.mdx`
 - `fukushima-dokokani-shinshirakawa-seki-1night-2days.mdx`
-- `iwate-dokokani-iwatenumakunai-art-1night-2days.mdx`
-- `iwate-dokokani-iwatenumakunai-okunakayama-1night-2days.mdx`
 - `iwate-dokokani-iwatenumakunai-yuhazu-1night-2days.mdx`
 - `iwate-dokokani-mizusawaesashi-choei-1night-2days.mdx`
 - `iwate-dokokani-mizusawaesashi-fujiwara-1night-2days.mdx`

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_EnhYT",
+  "provider": {
+    "nameJa": "intiraymi7",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/EnhYT.html"
+  },
+  "subject": {
+    "titleJa": "天峰山",
+    "sourceFields": {
+      "photoNo": "NO.00002353",
+      "h1Raw": "岩手県 天峰山",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "天峰山からの岩手山",
+      "photographerUrl": "https://app.find47.jp/ja/u/GAcyP",
+      "shootingProfile": {
+        "カメラ": "SONY ILCE-7RM3",
+        "レンズ": "E 28-75mm F2.8-2.8",
+        "撮影日時": "2020-05-30 10:06:06 +0900",
+        "ISO感度": "100",
+        "露出時間": "1/500",
+        "露光補正値": "-0.7",
+        "絞り": "8.0",
+        "焦点距離": "38 mm"
+      },
+      "views": 371,
+      "downloads": 5049,
+      "latitude": 39.802120903417,
+      "longitude": 141.260037892629,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.802120903417,141.260037892629&ll=39.802120903417,141.260037892629&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 854 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/353/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1281 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/353/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2340 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/353/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "7952 x 5304 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/353/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_EnhYT.jpg",
+    "width": 7952,
+    "height": 5304,
+    "fileSizeBytes": 26824843,
+    "sha256": "6129ae012b08798704c01c46aac2a81cf6e519bf025d54db28e1351c9240086b"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "天峰山、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "天峰山（©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/EnhYT.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=7.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/002/353/xl.jpg",
+    "retrievedAt": "2026-11-30T06:54:16.659327+00:00"
+  }
+}

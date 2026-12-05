@@ -11,11 +11,17 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "いわて沼宮内駅", "石神の丘美術館", "車なし"]
 draft: false
 ---
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/iwate-dokokani-iwatenumakunai-art-1night-2days/find47_EnhYT.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 岩手町の石神の丘へ。駅近くで一泊し、自然の中の彫刻と美術館の企画展示を楽しみます。
+
+<TourismPhoto src={regionalPhoto} alt="天峰山から望む岩手山" caption="天峰山から望む岩手山（5月撮影）。撮影地はこの行程に含まれません。" credit="天峰山／intiraymi7（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/EnhYT.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
 
 <TrainCondition text="東京〜いわて沼宮内は指定された直通新幹線です。美術館は原則月曜（祝日は翌日）と年末年始が休館。野外展示の利用条件や展示替え、降雪時の足元を確認してください。" />
 

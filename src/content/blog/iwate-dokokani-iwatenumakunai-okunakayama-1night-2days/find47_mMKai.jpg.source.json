@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_mMKai",
+  "provider": {
+    "nameJa": "intiraymi7",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/mMKai.html"
+  },
+  "subject": {
+    "titleJa": "岩手山",
+    "sourceFields": {
+      "photoNo": "NO.00001844",
+      "h1Raw": "岩手県 岩手山",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "盛岡市玉山から撮りました。",
+      "photographerUrl": "https://app.find47.jp/ja/u/GAcyP",
+      "shootingProfile": {
+        "カメラ": "SONY ILCE-7RM3",
+        "レンズ": "E 28-75mm F2.8-2.8",
+        "撮影日時": "2019-09-12 08:10:55 +0900",
+        "ISO感度": "100",
+        "露出時間": "1/1250",
+        "露光補正値": "-0.7",
+        "絞り": "5.6",
+        "焦点距離": "65 mm"
+      },
+      "views": 383,
+      "downloads": 5844,
+      "latitude": 39.819515058729,
+      "longitude": 141.16433358881,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.819515058729,141.16433358881&ll=39.819515058729,141.16433358881&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 854 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/844/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1281 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/844/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2340 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/844/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "7952 x 5304 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/844/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_mMKai.jpg",
+    "width": 7952,
+    "height": 5304,
+    "fileSizeBytes": 22188754,
+    "sha256": "62e74b4ce286c71656e637e6ea0eecf477b0a64c3d1473e54a429021e8dee221"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "岩手山、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "岩手山（©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/mMKai.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=6.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/001/844/xl.jpg",
+    "retrievedAt": "2026-11-30T06:53:31.008527+00:00"
+  }
+}
