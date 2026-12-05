@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "赤湯駅", "赤湯温泉", "烏帽子山公園"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import yamagataPhoto1534 from '../blog/yamagata-dokokani-akayu-onsen-1night-2days/yamagata_1534.jpg';
 import TourismPhoto from '../../components/TourismPhoto.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -31,6 +33,12 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '指定列車で赤湯駅に到着', points: ['予約した迎え、またはタクシーで温泉街へ。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '赤湯駅 → 櫻湯 山茱萸', specs: ['温泉街まではタクシー約5分。送迎は前日までに要予約。'] }, links: [{ label: '旅館公式：送迎の条件', href: 'https://sansyuyu.jp/sp/access/' }] },
   { title: '櫻湯 山茱萸に宿泊', points: ['到着後は温泉と夕食を楽しみます。宿泊料金・食事開始時刻は予約時に確認。'], links: [{ label: '櫻湯 山茱萸公式', href: 'https://sansyuyu.jp/sp/access/' }] }
 ]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel18448, note: '赤湯温泉街の宿。赤湯駅からの移動や送迎条件は事前に確認しましょう。' },
+  { ...rakutenHotels.hotel13459, note: '赤湯温泉街の宿。10歳以下の子どもの宿泊条件と、送迎の予約方法を確認しましょう。' }
+]} />
 
 ## 2日目：公園と温泉街を散策
 

@@ -477,5 +477,21 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D51245",
     "yahooUrl": "https://travel.yahoo.co.jp/00080189/",
     "jalanUrl": "https://www.jalan.net/yad319852/"
+  },
+  "hotel18448": {
+    "sourceHotelNo": "18448",
+    "name": "赤湯温泉　上杉の御湯　御殿守",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/18448/18448.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D18448",
+    "yahooUrl": "https://travel.yahoo.co.jp/00031058/",
+    "jalanUrl": "https://www.jalan.net/yad321384/"
+  },
+  "hotel13459": {
+    "sourceHotelNo": "13459",
+    "name": "山形座　瀧波",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13459/13459.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13459",
+    "yahooUrl": "https://travel.yahoo.co.jp/00002496/",
+    "jalanUrl": "https://www.jalan.net/yad346918/"
   }
 }

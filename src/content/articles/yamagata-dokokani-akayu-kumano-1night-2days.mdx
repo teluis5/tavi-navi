@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "赤湯駅", "熊野大社", "フラワー長井線"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import yamagataPhoto177 from '../blog/yamagata-dokokani-akayu-kumano-1night-2days/yamagata_177.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -28,6 +30,12 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '赤湯駅から温泉街へ', points: ['指定列車の到着後、旅館に向かいます。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '赤湯駅 → 櫻湯 山茱萸', specs: ['送迎は前日までに要予約。迎えは13時20分〜17時。'] }, links: [{ label: '旅館公式：送迎', href: 'https://sansyuyu.jp/sp/access/' }] },
   { title: '櫻湯 山茱萸に宿泊', points: ['宿の夕食と温泉を楽しみます。指定列車の到着時刻に合わせ、食事とチェックインの条件を確認。'], links: [{ label: '旅館公式', href: 'https://sansyuyu.jp/sp/access/' }] }
 ]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel18448, note: '赤湯温泉街の宿。赤湯駅からの移動や送迎条件は事前に確認しましょう。' },
+  { ...rakutenHotels.hotel13459, note: '赤湯温泉街の宿。10歳以下の子どもの宿泊条件と、送迎の予約方法を確認しましょう。' }
+]} />
 
 ## 2日目：宮内の熊野大社へ
 
