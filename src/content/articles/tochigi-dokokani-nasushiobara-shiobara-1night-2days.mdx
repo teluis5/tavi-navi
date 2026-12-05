@@ -12,11 +12,17 @@ tags: ["どこかにビューーン！", "那須塩原駅", "塩原温泉", "紅
 draft: false
 ---
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/tochigi-dokokani-nasushiobara-shiobara-1night-2days/find47_G9zmJ.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 那須塩原駅から渓谷沿いの塩原温泉へ。宿の湯で一夜を過ごし、温泉街の歴史と箒川の景色を楽しみます。
+
+<TourismPhoto src={regionalPhoto} alt="秋の紅葉に包まれた那須岳" caption="秋の那須岳。写真は塩原温泉街ではなく、この行程には含まれません。" credit="秋燃ゆる那須岳／9689tatsuya（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/G9zmJ.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
 
 <TrainCondition text="東京〜那須塩原は指定された直通新幹線。宿の無料送迎は宿泊日前日8時までの予約が必要です。送迎時刻と指定列車が合わない場合は、路線バスやタクシーを別料金で利用します。" />
 
