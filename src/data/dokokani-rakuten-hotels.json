@@ -1,260 +1,260 @@
 {
   "casaShinshirakawa": {
-    "hotelNo": "141267",
     "name": "カーサホテル新白河",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/141267/141267.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D141267"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D141267",
+    "sourceHotelNo": "141267"
   },
   "matsunokaIchinoseki": {
-    "hotelNo": "72754",
     "name": "ホテル松の薫一関",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72754/72754.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72754"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72754",
+    "sourceHotelNo": "72754"
   },
   "routeInnOshu": {
-    "hotelNo": "147636",
     "name": "ホテルルートイン奥州",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147636/147636.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D147636"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D147636",
+    "sourceHotelNo": "147636"
   },
   "ninohePark": {
-    "hotelNo": "32073",
     "name": "二戸パークホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32073/32073.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D32073"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D32073",
+    "sourceHotelNo": "32073"
   },
   "hotelEpoca": {
-    "hotelNo": "16180",
     "name": "ホテル エポカ",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16180/16180.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16180"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16180",
+    "sourceHotelNo": "16180"
   },
   "hayamakan": {
-    "hotelNo": "31208",
     "name": "かみのやま温泉 葉山舘",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31208/31208.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31208"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31208",
+    "sourceHotelNo": "31208"
   },
   "folkloroTakahata": {
-    "hotelNo": "1721",
     "name": "ホテルフォルクローロ高畠",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1721/1721.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1721"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1721",
+    "sourceHotelNo": "1721"
   },
   "tendoHotel": {
-    "hotelNo": "5954",
     "name": "天童ホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5954/5954.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5954"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5954",
+    "sourceHotelNo": "5954"
   },
   "metropolitanSendai": {
-    "hotelNo": "389",
     "name": "ホテルメトロポリタン仙台",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/389/389.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D389"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D389",
+    "sourceHotelNo": "389"
   },
   "hotel8538": {
-    "hotelNo": "8538",
     "name": "横手プラザホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8538/8538.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8538"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8538",
+    "sourceHotelNo": "8538"
   },
   "hotel16115": {
-    "hotelNo": "16115",
     "name": "ＪＲ東日本ホテルメッツ八戸",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16115/16115.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16115"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16115",
+    "sourceHotelNo": "16115"
   },
   "hotel196217": {
-    "hotelNo": "196217",
     "name": "ピースワン七戸十和田",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196217/196217.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D196217"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D196217",
+    "sourceHotelNo": "196217"
   },
   "hotel53174": {
-    "hotelNo": "53174",
     "name": "ホテルグローバルビュー郡山",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53174/53174.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D53174"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D53174",
+    "sourceHotelNo": "53174"
   },
   "hotel1668": {
-    "hotelNo": "1668",
     "name": "南部ホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1668/1668.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1668"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1668",
+    "sourceHotelNo": "1668"
   },
   "hotel395": {
-    "hotelNo": "395",
     "name": "ホテルメトロポリタン盛岡　本館",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/395/395.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D395"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D395",
+    "sourceHotelNo": "395"
   },
   "hotel8533": {
-    "hotelNo": "8533",
     "name": "ホテルグランシェール花巻",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8533/8533.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8533"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8533",
+    "sourceHotelNo": "8533"
   },
   "hotel7163": {
-    "hotelNo": "7163",
     "name": "スマイルホテル古川（旧プラザホテル古川）",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7163/7163.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7163"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7163",
+    "sourceHotelNo": "7163"
   },
   "hotel20502": {
-    "hotelNo": "20502",
     "name": "ベネシアンホテル白石蔵王",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20502/20502.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20502"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20502",
+    "sourceHotelNo": "20502"
   },
   "hotel198329": {
-    "hotelNo": "198329",
     "name": "東横ＩＮＮ那須塩原駅西口",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/198329/198329.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D198329"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D198329",
+    "sourceHotelNo": "198329"
   },
   "hotel1701": {
-    "hotelNo": "1701",
     "name": "ホテルメトロポリタン山形",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1701/1701.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1701"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1701",
+    "sourceHotelNo": "1701"
   },
   "hotel31472": {
-    "hotelNo": "31472",
     "name": "東横ＩＮＮ米沢駅前",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31472/31472.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31472"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31472",
+    "sourceHotelNo": "31472"
   },
   "hotel15988": {
-    "hotelNo": "15988",
     "name": "磐梯熱海温泉　ホテル華の湯",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15988/15988.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15988"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15988",
+    "sourceHotelNo": "15988"
   },
   "hotel42001": {
-    "hotelNo": "42001",
     "name": "ＪＲ東日本ホテルメッツ福島",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/42001/42001.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D42001"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D42001",
+    "sourceHotelNo": "42001"
   },
   "hotel164673": {
-    "hotelNo": "164673",
     "name": "ホテル奥中山高原",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/164673/164673.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D164673"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D164673",
+    "sourceHotelNo": "164673"
   },
   "hotel10629": {
-    "hotelNo": "10629",
     "name": "盛岡つなぎ温泉　ホテル紫苑",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/10629/10629.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D10629"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D10629",
+    "sourceHotelNo": "10629"
   },
   "hotel13485": {
-    "hotelNo": "13485",
     "name": "花巻温泉　ホテル花巻",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13485/13485.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13485"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13485",
+    "sourceHotelNo": "13485"
   },
   "hotel9300": {
-    "hotelNo": "9300",
     "name": "鳴子温泉　源蔵の湯　鳴子観光ホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9300/9300.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9300"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D9300",
+    "sourceHotelNo": "9300"
   },
   "hotel29475": {
-    "hotelNo": "29475",
     "name": "秋保温泉　ホテルニュー水戸屋",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29475/29475.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D29475"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D29475",
+    "sourceHotelNo": "29475"
   },
   "hotel27978": {
-    "hotelNo": "27978",
     "name": "時音の宿　湯主一條",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/27978/27978.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27978"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27978",
+    "sourceHotelNo": "27978"
   },
   "hotel182177": {
-    "hotelNo": "182177",
     "name": "那須塩原温泉タキガワテラス｜旧ゆとりろ那須塩原",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/182177/182177.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D182177"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D182177",
+    "sourceHotelNo": "182177"
   },
   "hotel109154": {
-    "hotelNo": "109154",
     "name": "小野川温泉　うめや旅館＜山形県＞",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109154/109154.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D109154"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D109154",
+    "sourceHotelNo": "109154"
   },
   "hotel5722": {
-    "hotelNo": "5722",
     "name": "蔵王温泉　おおみや旅館",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5722/5722.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5722"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5722",
+    "sourceHotelNo": "5722"
   },
   "hotel1720": {
-    "hotelNo": "1720",
     "name": "ホテルＢ４Ｔ角館",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1720/1720.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1720"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1720",
+    "sourceHotelNo": "1720"
   },
   "hotel192183": {
-    "hotelNo": "192183",
     "name": "ＲｅＬａｂｏ　ＭｅｄｉｃａｌＳｐａ＆Ｓｔａｙ",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/192183/192183.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D192183"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D192183",
+    "sourceHotelNo": "192183"
   },
   "hotel11339": {
-    "hotelNo": "11339",
     "name": "さくらんぼ東根温泉　のゝか本郷館(ののか)",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11339/11339.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D11339"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D11339",
+    "sourceHotelNo": "11339"
   },
   "hotel167461": {
-    "hotelNo": "167461",
     "name": "スーパーホテル山形・さくらんぼ東根駅前　天然温泉　桜桃の湯",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/167461/167461.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D167461"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D167461",
+    "sourceHotelNo": "167461"
   },
   "hotel165978": {
-    "hotelNo": "165978",
     "name": "村山西口ホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/165978/165978.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D165978"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D165978",
+    "sourceHotelNo": "165978"
   },
   "hotel38446": {
-    "hotelNo": "38446",
     "name": "碁点温泉　クアハウス碁点",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38446/38446.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D38446"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D38446",
+    "sourceHotelNo": "38446"
   },
   "hotel19279": {
-    "hotelNo": "19279",
     "name": "あったまりランド深堀「虹の館」",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19279/19279.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D19279"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D19279",
+    "sourceHotelNo": "19279"
   },
   "hotel44176": {
-    "hotelNo": "44176",
     "name": "ホテルルートイン新庄駅前",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44176/44176.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D44176"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D44176",
+    "sourceHotelNo": "44176"
   },
   "hotel70310": {
-    "hotelNo": "70310",
     "name": "休暇村　岩手網張温泉",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70310/70310.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70310"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70310",
+    "sourceHotelNo": "70310"
   },
   "hotel30801": {
-    "hotelNo": "30801",
     "name": "雫石プリンスホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30801/30801.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D30801"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D30801",
+    "sourceHotelNo": "30801"
   },
   "hotel67443": {
-    "hotelNo": "67443",
     "name": "鶯宿温泉　竹あかりの宿　加賀助",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67443/67443.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67443"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67443",
+    "sourceHotelNo": "67443"
   }
 }
