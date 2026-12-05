@@ -194,7 +194,9 @@
     "name": "花巻温泉　ホテル花巻",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13485/13485.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13485",
-    "sourceHotelNo": "13485"
+    "sourceHotelNo": "13485",
+    "yahooUrl": "https://travel.yahoo.co.jp/00900477/",
+    "jalanUrl": "https://www.jalan.net/yad305012/"
   },
   "hotel9300": {
     "name": "鳴子温泉　源蔵の湯　鳴子観光ホテル",
@@ -579,5 +581,20 @@
     "sourceHotelNo": "5884",
     "yahooUrl": "https://travel.yahoo.co.jp/00910795/",
     "jalanUrl": "https://www.jalan.net/yad326397/"
+  },
+  "hotel167781": {
+    "name": "ホテル狩野",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/167781/167781.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D167781",
+    "sourceHotelNo": "167781",
+    "jalanUrl": "https://www.jalan.net/yad394888/"
+  },
+  "hotel13483": {
+    "name": "花巻温泉　ホテル紅葉館",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13483/13483.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13483",
+    "sourceHotelNo": "13483",
+    "jalanUrl": "https://www.jalan.net/yad343370/",
+    "yahooUrl": "https://travel.yahoo.co.jp/00900475/"
   }
 }
