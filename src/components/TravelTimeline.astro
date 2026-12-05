@@ -64,6 +64,7 @@ export interface TimelineStep {
   transitRoute?: string;  // 移動区間・道のりイメージ（e.g. "サンビーチ海沿いデッキ → 熱海銀座アーケード"）
   transitSpecs?: string[];// 運行本数・高低差・運賃などの実用ディテール
   transitDetail?: TimelineTransitDetail;
+  incomingTransitDetail?: TimelineTransitDetail; // 候補ごとに異なる前の地点からの移動
   transitBadge?: string;
   timetable?: { destination: string; destinations?: string[]; finalStop?: string; direction: 'outbound' | 'return' | 'both' };
   connectionGuide?: 'tokyo-tazawako';
@@ -130,6 +131,9 @@ timelineDays.forEach(day => {
         {day.steps && day.steps.map((step, index) => {
           const isLast = index === day.steps.length - 1;
           const hasAlternatives = step.alternatives && step.alternatives.length > 0;
+          const previousStep = index > 0 ? day.steps[index - 1] : undefined;
+          const previousHasAlternatives = !!previousStep?.alternatives?.length;
+          const nextHasAlternatives = !!day.steps[index + 1]?.alternatives?.length;
           // 親ステップにalternativeLabelがある場合は親自身も第1候補とし、ない場合はalternatives自体を全候補とする
           const allOptions = hasAlternatives
             ? (step.alternativeLabel ? [step, ...step.alternatives!] : step.alternatives!)
@@ -142,6 +146,8 @@ timelineDays.forEach(day => {
                     options={allOptions}
                     leadHeading={step.leadHeading}
                     trackId={`wide-track-${index}`}
+                    incomingStep={!previousHasAlternatives ? previousStep : undefined}
+                    outgoingStep={!isLast ? step : undefined}
                   />
                 ) : (
                   <div class="single-spot-container">
@@ -172,7 +178,7 @@ timelineDays.forEach(day => {
                 )}
               </div>
 
-              {!isLast && (
+              {!isLast && !hasAlternatives && !nextHasAlternatives && (
                 <TransitStepBlock
                   transitDetail={step.transitDetail}
                   transit={step.transit}

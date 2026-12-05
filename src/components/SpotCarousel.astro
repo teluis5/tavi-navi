@@ -1,15 +1,20 @@
 ---
 import SpotUnit from './SpotUnit.astro';
+import TransitStepBlock from './TransitStepBlock.astro';
 
 export interface Props {
   options: any[];
   leadHeading?: string;
   trackId?: string;
+  incomingStep?: any;
+  outgoingStep?: any;
 }
 
 const {
   options = [],
   leadHeading,
+  incomingStep,
+  outgoingStep,
   trackId = `carousel-track-${Math.random().toString(36).slice(2, 9)}`,
 } = Astro.props;
 
@@ -50,6 +55,17 @@ function cleanText(text?: string): string {
     >
       {options.map((opt, optIdx) => (
         <div class={`carousel-slide-item ${optIdx === 0 ? 'is-active-slide' : ''}`}>
+          {incomingStep && (
+            <TransitStepBlock
+              transitDetail={opt.incomingTransitDetail || incomingStep.transitDetail}
+              transit={incomingStep.transit}
+              transitBadge={incomingStep.transitBadge}
+              transitRoute={incomingStep.transitRoute}
+              transitSpecs={incomingStep.transitSpecs}
+              timetable={incomingStep.timetable}
+              connectionGuide={incomingStep.connectionGuide}
+            />
+          )}
           <SpotUnit
             title={opt.title}
             categoryLabel={opt.categoryLabel}
@@ -68,6 +84,17 @@ function cleanText(text?: string): string {
             spotData={opt.spotData}
             amenities={opt.amenities}
           />
+          {outgoingStep && (
+            <TransitStepBlock
+              transitDetail={opt.transitDetail || outgoingStep.transitDetail}
+              transit={opt.transit || outgoingStep.transit}
+              transitBadge={opt.transitBadge || outgoingStep.transitBadge}
+              transitRoute={opt.transitRoute || outgoingStep.transitRoute}
+              transitSpecs={opt.transitSpecs || outgoingStep.transitSpecs}
+              timetable={opt.timetable || outgoingStep.timetable}
+              connectionGuide={opt.connectionGuide || outgoingStep.connectionGuide}
+            />
+          )}
         </div>
       ))}
     </div>
