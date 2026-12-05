@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_UbH5J",
+  "provider": {
+    "nameJa": "SQUAREZERO",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/UbH5J.html"
+  },
+  "subject": {
+    "titleJa": "猪苗代町 観音寺川の桜",
+    "sourceFields": {
+      "photoNo": "NO.00003362",
+      "h1Raw": "福島県 猪苗代町　観音寺川の桜",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "観音寺川沿いの約1キロの桜回廊。種類はソメイヨシノ、シダレザクラで桜並木のトンネルになります。桜祭り開催中の七色ライトアップされた夜桜も絶景です。",
+      "photographerUrl": "https://app.find47.jp/ja/u/MGBho",
+      "shootingProfile": {
+        "カメラ": "NIKON CORPORATION NIKON D600",
+        "レンズ": "70.0-200.0 mm f/2.8",
+        "撮影日時": "2017-05-02 19:01:12 +0900",
+        "ISO感度": "100",
+        "露出時間": "1",
+        "露光補正値": "-2/3",
+        "絞り": "3.2",
+        "焦点距離": "95 mm",
+        "ホワイトバランス": "Manual"
+      },
+      "views": 164,
+      "downloads": 4177,
+      "latitude": 37.5385868,
+      "longitude": 140.1411335,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=37.5385868,140.1411335&ll=37.5385868,140.1411335&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 854 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/362/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1282 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/362/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2342 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/362/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "6016 x 4016 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/362/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "福島県"
+  },
+  "specs": {
+    "filename": "find47_UbH5J.jpg",
+    "width": 6016,
+    "height": 4016,
+    "fileSizeBytes": 17712393,
+    "sha256": "a9161372aee097693f650144b5ce4ada771058e6925cf6b2106d3181675090f0"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "猪苗代町 観音寺川の桜、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "猪苗代町 観音寺川の桜（©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/UbH5J.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=12.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/003/362/xl.jpg",
+    "retrievedAt": "2026-11-30T06:57:55.519349+00:00"
+  }
+}
