@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "さくらんぼ東根駅", "親子旅"]
 draft: false
 ---
+import yamagataPhoto1515 from '../blog/yamagata-dokokani-higashine-family-1night-2days/yamagata_1515.jpg';
+import TourismPhoto from '../../components/TourismPhoto.astro';
 import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import SpotUnit from '../../components/SpotUnit.astro';
@@ -30,6 +32,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <SpotUnit title="スーパーホテル山形・さくらんぼ東根駅前" image={rakutenHotels.hotel167461.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel167461} />
 
+
+<TourismPhoto src={yamagataPhoto1515} alt="夏の東根温泉" caption="宿泊候補の一つがある東根温泉の風景（夏）。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_1515.html" />
 
 <DokokaniHotelChoices hotels={[
   { ...rakutenHotels.hotel53094, note: 'さくらんぼ東根駅から徒歩約2分。駅を拠点にしたいときの候補です。' },

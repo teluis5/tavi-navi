@@ -461,5 +461,21 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D53094",
     "yahooUrl": "https://travel.yahoo.co.jp/00901953/",
     "jalanUrl": "https://www.jalan.net/yad366170/"
+  },
+  "hotel158751": {
+    "sourceHotelNo": "158751",
+    "name": "ダイワロイネットホテル郡山駅前",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/158751/158751.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D158751",
+    "yahooUrl": "https://travel.yahoo.co.jp/00081246/",
+    "jalanUrl": "https://www.jalan.net/yad340972/"
+  },
+  "hotel51245": {
+    "sourceHotelNo": "51245",
+    "name": "コンフォートホテル郡山",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/51245/51245.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D51245",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080189/",
+    "jalanUrl": "https://www.jalan.net/yad319852/"
   }
 }

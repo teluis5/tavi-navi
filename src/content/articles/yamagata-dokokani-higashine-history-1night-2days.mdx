@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "さくらんぼ東根駅", "東の杜"]
 draft: false
 ---
+import yamagataPhoto1516 from '../blog/yamagata-dokokani-higashine-history-1night-2days/yamagata_1516.jpg';
+import TourismPhoto from '../../components/TourismPhoto.astro';
 import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import SpotUnit from '../../components/SpotUnit.astro';
@@ -30,6 +32,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <SpotUnit title="スーパーホテル山形・さくらんぼ東根駅前" image={rakutenHotels.hotel167461.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel167461} />
 
+
+<TourismPhoto src={yamagataPhoto1516} alt="夏の東根温泉の足湯" caption="宿泊候補の一つがある東根温泉の足湯（夏）。足湯は行程には含まれません。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_1516.html" />
 
 <DokokaniHotelChoices hotels={[
   { ...rakutenHotels.hotel53094, note: 'さくらんぼ東根駅から徒歩約2分。駅を拠点にしたいときの候補です。' },
