@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "水沢江刺駅", "えさし藤原の郷", "奥州"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -28,6 +29,11 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '指定列車で水沢江刺駅へ', points: ['水沢駅方面へのバスは本数を確認。便が合わなければタクシーを利用します。'], transitDetail: { method: '路線バスまたはタクシー', route: '水沢江刺駅 → 水沢駅周辺', specs: ['運賃は新幹線と別。'] }, links: [{ label: '奥州市：バス乗り場案内', href: 'https://www.city.oshu.iwate.jp/kurashi_tetsuzuki/bus/7059.html' }] },
   { title: 'ホテルルートイン奥州に宿泊', image: rakutenHotels.routeInnOshu.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.routeInnOshu, points: ['翌日の藤原の郷への配車・迎えを相談します。宿泊料金・食事条件は予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/' }] }
 ]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel5574, note: '水沢駅から徒歩約1分。客室の浴室設備は予約時に確認しましょう。' },
+  { ...rakutenHotels.hotel5363, note: '水沢駅から徒歩約3分。駅周辺で宿を探すときの候補です。' }
+]} />
 
 ## 2日目：江刺の歴史に触れる
 

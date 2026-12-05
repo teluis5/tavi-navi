@@ -545,5 +545,21 @@
     "sourceHotelNo": "5431",
     "yahooUrl": "https://travel.yahoo.co.jp/00030791/",
     "jalanUrl": "https://www.jalan.net/yad323325/"
+  },
+  "hotel5574": {
+    "name": "水沢グリーンホテル",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5574/5574.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5574",
+    "sourceHotelNo": "5574",
+    "yahooUrl": "https://travel.yahoo.co.jp/00920583/",
+    "jalanUrl": "https://www.jalan.net/yad325801/"
+  },
+  "hotel5363": {
+    "name": "水沢グランドホテル",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5363/5363.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5363",
+    "sourceHotelNo": "5363",
+    "yahooUrl": "https://travel.yahoo.co.jp/00901584/",
+    "jalanUrl": "https://www.jalan.net/yad369632/"
   }
 }
