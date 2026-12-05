@@ -493,5 +493,21 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D13459",
     "yahooUrl": "https://travel.yahoo.co.jp/00002496/",
     "jalanUrl": "https://www.jalan.net/yad346918/"
+  },
+  "hotel78159": {
+    "sourceHotelNo": "78159",
+    "name": "コンフォートホテル八戸",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78159/78159.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D78159",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080182/",
+    "jalanUrl": "https://www.jalan.net/yad310505/"
+  },
+  "hotel142671": {
+    "sourceHotelNo": "142671",
+    "name": "ユートリー　一般財団法人ＶＩＳＩＴはちのへ",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/142671/142671.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D142671",
+    "yahooUrl": "https://travel.yahoo.co.jp/00924604/",
+    "jalanUrl": "https://www.jalan.net/yad326586/"
   }
 }

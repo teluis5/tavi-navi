@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_28",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_28.html"
+  },
+  "subject": {
+    "titleJa": "新庄まつり1",
+    "titleEn": "Shinjo Festival 1",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "28",
+      "カテゴリ": [
+        "文化・歴史 / History and Culture",
+        "祭り / Events"
+      ],
+      "エリア": [
+        "新庄市 / Shinjo"
+      ],
+      "向き": [
+        "横 / Horizontal"
+      ],
+      "季節": [
+        "夏 / Summer"
+      ],
+      "写真サイズ": "6851px×4517px (26MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_28.jpg",
+    "width": 6851,
+    "height": 4517,
+    "fileSizeBytes": 25619656,
+    "sha256": "dda97677bc9768f8259e1c3a060115df00759a44ca21071cce9bb15969d90aee"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_28.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": null
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_28.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=28&type=5",
+    "retrievedAt": "2026-11-25T02:44:35.123834+00:00"
+  }
+}
