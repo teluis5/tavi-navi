@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_oPFGC",
+  "provider": {
+    "nameJa": "SQUAREZERO",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/oPFGC.html"
+  },
+  "subject": {
+    "titleJa": "猪苗代町 達沢不動滝",
+    "sourceFields": {
+      "photoNo": "NO.00003361",
+      "h1Raw": "福島県 猪苗代町　達沢不動滝",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "達沢部落から原生林に囲まれた不動川沿いに５～６分ほど歩くと、その昔修験道の拓離場であった不動滝が見えてくる。荘厳な雰囲気が見る者を圧倒させる。",
+      "photographerUrl": "https://app.find47.jp/ja/u/MGBho",
+      "shootingProfile": {
+        "カメラ": "NIKON CORPORATION NIKON D600",
+        "レンズ": "24.0-85.0 mm f/3.5-4.5",
+        "撮影日時": "2017-06-05 09:33:42 +0900",
+        "ISO感度": "50",
+        "露出時間": "15",
+        "露光補正値": "-2/3",
+        "絞り": "25.0",
+        "焦点距離": "34 mm",
+        "ホワイトバランス": "Manual"
+      },
+      "views": 253,
+      "downloads": 4737,
+      "latitude": 37.5933038,
+      "longitude": 140.2306936,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=37.5933038,140.2306936&ll=37.5933038,140.2306936&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 854 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/361/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1282 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/361/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2342 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/361/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "6016 x 4016 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/361/xl.jpg"
+        }
+      ],
+      "award": {
+        "title": "W PHOTO OF THE WEEK 2021年第13週",
+        "judgeComments": [
+          {
+            "judge": "石川直樹",
+            "comment": "最初にこの写真を見たとき、思わず二度見してしまいました。空間が切り取られているように見えて、昔の人がこの場所を神聖な地に定めた理由がわかる気がしました。"
+          }
+        ]
+      }
+    },
+    "prefecture": "福島県"
+  },
+  "specs": {
+    "filename": "find47_oPFGC.jpg",
+    "width": 6016,
+    "height": 4016,
+    "fileSizeBytes": 13239520,
+    "sha256": "40597cffcd328c19e8eb1dadd3e01ca1cb82b8fd6853db2b87ddf117f70d38a3"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "猪苗代町 達沢不動滝、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "猪苗代町 達沢不動滝（©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/oPFGC.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=12.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/003/361/xl.jpg",
+    "retrievedAt": "2026-11-30T06:57:50.763717+00:00"
+  }
+}

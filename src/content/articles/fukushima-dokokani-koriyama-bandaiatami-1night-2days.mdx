@@ -12,11 +12,17 @@ tags: ["どこかにビューーン！", "郡山駅", "磐梯熱海温泉", "磐
 draft: false
 ---
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/fukushima-dokokani-koriyama-bandaiatami-1night-2days/find47_oPFGC.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 郡山駅から磐越西線に乗り、磐梯熱海温泉へ。駅前の足湯に立ち寄り、温泉宿に泊まる1泊2日です。
+
+<TourismPhoto src={regionalPhoto} alt="猪苗代町の達沢不動滝" caption="猪苗代町の達沢不動滝（6月撮影）。写真の場所は磐梯熱海のこの行程に含まれません。" credit="猪苗代町 達沢不動滝／SQUAREZERO（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/oPFGC.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
 
 <TrainCondition text="磐越西線は新幹線とは別運賃です。宿のチェックイン・夕食に間に合う列車と駅から宿への送迎、翌日の復路新幹線への接続を確認します。足湯の利用条件は季節や整備状況により変わるため事前に確認してください。" />
 
