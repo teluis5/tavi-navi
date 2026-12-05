@@ -1,0 +1,151 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_89",
+  "asset_id": "aomori_89",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_89.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_89.html",
+    "raw_id": "89",
+    "photoId": "89"
+  },
+  "subject": {
+    "photoId": "89",
+    "titleJa": "青函連絡船 メモリアルシップ八甲田丸の外観",
+    "titleEn": "Seikan Ferry Memorial Ship Hakkodamaru Exterior",
+    "title_ja": "青函連絡船 メモリアルシップ八甲田丸：外観",
+    "title_en": "青函連絡船 メモリアルシップ八甲田丸：外観",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "cityEn": "青森 City",
+    "region": "津軽",
+    "area": "津軽",
+    "categories": [
+      "歴史・文化"
+    ],
+    "category": "歴史・文化",
+    "description": "八甲田丸は歴代の青函連絡船の中で現役期間が1番長かった船で、明るい黄色の船体は多くの市民に親しまれ、最終航行船の大役も務めた。「青函連絡船メモリアルシップ 八甲田丸」は、日本初の鉄道連絡船ミュージアム。操舵室やエンジンルーム、鉄道車両を運んだ広大な車両甲板など青函連絡船の歴史や構造などを展示している。",
+    "orientation": "横",
+    "rawTitleJa": "青函連絡船 メモリアルシップ八甲田丸：外観",
+    "season": "all_year",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "八甲田丸",
+      "青函連絡船",
+      "青森ベイブリッジ"
+    ],
+    "tags": [
+      "青函連絡船",
+      "メモリアルシップ八甲田丸",
+      "青森港",
+      "青森ベイブリッジ",
+      "ミュージアム",
+      "歴史的建造物",
+      "観光船",
+      "青森観光"
+    ],
+    "tagsEn": [
+      "Hakkodamaru",
+      "Seikan Ferry",
+      "Aomori Port",
+      "Aomori Bay Bridge",
+      "historic ship"
+    ]
+  },
+  "specs": {
+    "width": 4802,
+    "height": 3159,
+    "orientation": "landscape",
+    "aspectRatio": "1.52:1",
+    "fileSizeBytes": 4348772,
+    "sha256": "6ab09ca51994e7d7e349e5670ec7d061acbaae23931f91011d10fc1b367a332f",
+    "filename": "aomori_89.jpg",
+    "originalFilename": "89_青函連絡船 メモリアルシップ八甲田丸：外観.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "青函連絡船 メモリアルシップ八甲田丸の外観（青森県）- 青森港に係留されている青函連絡船メモリアルシップ八甲田丸。背景には青森ベイブリッジが望める。",
+      "caption": "青森港に係留されている青函連絡船メモリアルシップ八甲田丸。背景には青森ベイブリッジが望める。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Seikan Ferry Memorial Ship Hakkodamaru Exterior - The Seikan Ferry Memorial Ship Hakkodamaru moored at Aomori Port, with the Aomori Bay Bridge in the background.",
+      "caption": "The Seikan Ferry Memorial Ship Hakkodamaru moored at Aomori Port, with the Aomori Bay Bridge in the background."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_89.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 505,
+    "fileSizeBytes": 41384,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青森港に係留されている青函連絡船メモリアルシップ八甲田丸。背景には青森ベイブリッジが望める。",
+    "descriptionEn": "The Seikan Ferry Memorial Ship Hakkodamaru moored at Aomori Port, with the Aomori Bay Bridge in the background.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "nostalgic",
+      "serene"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森港周辺の観光スポット紹介",
+      "歴史的な船・ミュージアム巡り",
+      "青森ベイブリッジ周辺の見どころ"
+    ]
+  }
+}

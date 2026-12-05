@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "七戸十和田駅", "鷹山宇一記念美術館", "道の駅しちのへ"]
 draft: false
 ---
+import aomoriPhoto7325 from '../blog/aomori-dokokani-shichinohe-towada-takayamamuseum-1night-2days/aomori_7325.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -33,7 +34,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 2, title: '七戸十和田駅 → 鷹山宇一記念美術館 → 道の駅しちのへ → 駅', steps: [
   { title: '駅から美術館へ', points: ['駅から徒歩約5分。展示替えの期間は入館できないため事前に確認。'], transitDetail: { method: '徒歩', route: '七戸十和田駅 → 鷹山宇一記念美術館', specs: ['道の駅しちのへ・七戸町文化村内。'] }, links: [{ label: '美術館公式：アクセス', href: 'https://www.takayamamuseum.jp/access/' }] },
-  { title: '鷹山宇一記念美術館', duration: '見学の目安 90分', points: ['七戸ゆかりの美術や収集品に触れます。10〜18時、最終入館17時30分。展示と料金は開催中の案内を確認。'], transitDetail: { method: '徒歩', route: '美術館 → 道の駅しちのへ', specs: ['隣接する施設へ。'] }, links: [{ label: '美術館公式：開館と休館', href: 'https://www.takayamamuseum.jp/guide/' }] },
+  { title: '鷹山宇一記念美術館', image: aomoriPhoto7325, imageCredit: '青森県観光国際交流機構（鷹山宇一記念美術館）', duration: '見学の目安 90分', points: ['七戸ゆかりの美術や収集品に触れます。10〜18時、最終入館17時30分。展示と料金は開催中の案内を確認。'], transitDetail: { method: '徒歩', route: '美術館 → 道の駅しちのへ', specs: ['隣接する施設へ。'] }, links: [{ label: '美術館公式：開館と休館', href: 'https://www.takayamamuseum.jp/guide/' }] },
   { title: '道の駅しちのへ', duration: '買い物の目安 45分', points: ['地元の野菜や加工品を探し、施設のレストランなどで食事を検討します。'], transitDetail: { method: '徒歩', route: '道の駅しちのへ → 七戸十和田駅', specs: ['指定新幹線に余裕を持って戻る。'] }, links: [{ label: '全国道の駅連絡会：しちのへ', href: 'https://www.michi-no-eki.jp/stations/views/18900' }] },
   { title: '七戸十和田駅から指定列車で帰る', points: ['宿に荷物を預けた場合は受け取り時間を確保。'] }
 ]}]} />

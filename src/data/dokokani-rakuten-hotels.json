@@ -385,5 +385,21 @@
     "sourceHotelNo": "55778",
     "yahooUrl": "https://travel.yahoo.co.jp/00001299/",
     "jalanUrl": "https://www.jalan.net/yad302794/"
+  },
+  "hotel78228": {
+    "sourceHotelNo": "78228",
+    "name": "東横ＩＮＮ新白河駅前",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78228/78228.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D78228",
+    "yahooUrl": "https://travel.yahoo.co.jp/00909980/",
+    "jalanUrl": "https://www.jalan.net/yad337920/"
+  },
+  "hotel70337": {
+    "sourceHotelNo": "70337",
+    "name": "スマイルホテル白河",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70337/70337.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70337",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080575/",
+    "jalanUrl": "https://www.jalan.net/yad383810/"
   }
 }

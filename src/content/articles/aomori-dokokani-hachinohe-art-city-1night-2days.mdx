@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "八戸駅", "本八戸駅", "八戸市美術館", "はっち", "車なし"]
 draft: false
 ---
+import aomoriPhoto5075 from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/aomori_5075.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -34,7 +35,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ dayNumber: 2, title: '八戸駅 → 本八戸駅 → 八戸市美術館 → はっち → 八戸駅', steps: [
   { title: '朝食後、八戸線で本八戸へ', points: ['本八戸駅から中心街を歩きます。帰りの八戸線時刻を確認。'], transitDetail: { method: 'JR八戸線・徒歩', route: '八戸駅 → 本八戸駅 → 八戸市美術館', specs: ['八戸線は別運賃。本八戸駅から美術館へ徒歩約10分。'] }, links: [{ label: '八戸市美術館：来館案内', href: 'https://hachinohe-art-museum.jp/visitor/' }] },
   { title: '八戸市美術館', duration: '鑑賞の目安 90分', points: ['企画や展示を鑑賞します。火曜を基本とする休館日には例外があるため、旅行日の年間スケジュール・展示・料金を確認。'], links: [{ label: '美術館：2026年度の開館予定', href: 'https://hachinohe-art-museum.jp/news/1614/' }], transitDetail: { method: '徒歩', route: '八戸市美術館 → 八戸ポータルミュージアム はっち' } },
-  { title: '八戸ポータルミュージアム はっち', duration: '見学の目安 45〜60分', points: ['中心街の文化・交流施設に立ち寄り、その日の展示や企画を確認します。施設の休館と利用時間にも注意。'], links: [{ label: 'はっち公式：アクセスと開館', href: 'https://hacchi.jp/access/' }], transitDetail: { method: '徒歩約10分・JR八戸線', route: 'はっち → 本八戸駅 → 八戸駅', specs: ['列車の待ち時間と新幹線への乗り換えを確保。'] } },
+  { title: '八戸ポータルミュージアム はっち', image: aomoriPhoto5075, imageCredit: '青森県観光国際交流機構（八戸ポータルミュージアム はっち）', duration: '見学の目安 45〜60分', points: ['中心街の文化・交流施設に立ち寄り、その日の展示や企画を確認します。施設の休館と利用時間にも注意。'], links: [{ label: 'はっち公式：アクセスと開館', href: 'https://hacchi.jp/access/' }], transitDetail: { method: '徒歩約10分・JR八戸線', route: 'はっち → 本八戸駅 → 八戸駅', specs: ['列車の待ち時間と新幹線への乗り換えを確保。'] } },
   { title: '八戸駅で食事・買い物をして帰路へ', points: ['荷物を預けた場合は受け取り、指定列車の発車前に改札へ。'] }
 ]}]} />
 

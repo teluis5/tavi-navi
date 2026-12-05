@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "新青森駅", "青森駅", "八甲田丸", "車なし"]
 draft: false
 ---
+import aomoriPhoto89 from '../blog/aomori-dokokani-shinaomori-hakkodamaru-1night-2days/aomori_89.jpg';
 import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -40,7 +41,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 2, title: '青森駅 → 八甲田丸 → 青森港周辺 → 新青森駅', steps: [
   { title: '朝食後、青森駅から八甲田丸へ', points: ['出発前に開館・最終入館と青森駅からの帰りの列車を確認します。'], transitDetail: { method: '徒歩約5分', route: '青森駅 → 青函連絡船メモリアルシップ八甲田丸' }, links: [{ label: '港の施設案内：アクセス', href: 'https://www.waterfront.or.jp/portmuseum/museum/view/26' }] },
-  { title: '青函連絡船メモリアルシップ八甲田丸', duration: '見学の目安 90分', points: ['船内の展示や車両甲板を見学し、青函連絡船が担った交通の歴史をたどります。入館料、季節ごとの開館時間と休館日を確認。'], links: [{ label: '青森市：八甲田丸', href: 'https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/1005009/1005018.html' }, { label: '国土交通省：青森港の案内', href: 'https://www.pa.thr.mlit.go.jp/minato-oasis/010/010/20200101040000.html' }], transitDetail: { method: '徒歩', route: '八甲田丸 → 青森港・青森駅周辺' } },
+  { title: '青函連絡船メモリアルシップ八甲田丸', image: aomoriPhoto89, imageCredit: '青森県観光国際交流機構（八甲田丸）', duration: '見学の目安 90分', points: ['船内の展示や車両甲板を見学し、青函連絡船が担った交通の歴史をたどります。入館料、季節ごとの開館時間と休館日を確認。'], links: [{ label: '青森市：八甲田丸', href: 'https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/1005009/1005018.html' }, { label: '国土交通省：青森港の案内', href: 'https://www.pa.thr.mlit.go.jp/minato-oasis/010/010/20200101040000.html' }], transitDetail: { method: '徒歩', route: '八甲田丸 → 青森港・青森駅周辺' } },
   { title: '港周辺を散歩し、青森駅で昼食・買い物', duration: '目安 90分', points: ['天候に合わせて港を歩き、駅周辺で食事を取ります。荷物を預けた場合は受け取り時間を確保。'], transitDetail: { method: 'JR奥羽本線', route: '青森駅 → 新青森駅', specs: ['列車の待ち時間と新幹線への乗り換えに余裕を取ります。'] } },
   { title: '新青森駅から指定された新幹線で帰路へ', points: ['列車が早い場合は港の散策や食事時間を調整します。'] }
 ]}]} />
