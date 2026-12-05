@@ -316,5 +316,21 @@
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54959/54959.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D54959",
     "jalanUrl": "https://www.jalan.net/yad367176/"
+  },
+  "hotel27923": {
+    "sourceHotelNo": "27923",
+    "name": "かみのやま温泉　日本の宿　古窯",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/27923/27923.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27923",
+    "yahooUrl": "https://travel.yahoo.co.jp/00000807/",
+    "jalanUrl": "https://www.jalan.net/yad315216/"
+  },
+  "hotel5323": {
+    "sourceHotelNo": "5323",
+    "name": "季節のこだわりバイキングと美肌の湯の宿　仙渓園　月岡ホテル",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5323/5323.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5323",
+    "yahooUrl": "https://travel.yahoo.co.jp/00901019/",
+    "jalanUrl": "https://www.jalan.net/yad347512/"
   }
 }

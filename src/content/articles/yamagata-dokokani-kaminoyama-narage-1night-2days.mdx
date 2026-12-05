@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "かみのやま温泉駅", "楢下宿", "こんにゃく番所"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import yamagataPhoto1890 from '../blog/yamagata-dokokani-kaminoyama-narage-1night-2days/yamagata_1890.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -29,6 +30,12 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '指定新幹線でかみのやま温泉駅へ', points: ['宿の迎えは事前予約制。到着が対象時間外の場合はタクシーを検討します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: 'かみのやま温泉駅 → 葉山舘', specs: ['迎えは14時30分〜18時。'] }, links: [{ label: '葉山舘公式：送迎', href: 'https://www.hayamakan.com/access/' }] },
   { title: '葉山舘に宿泊', image: rakutenHotels.hayamakan.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hayamakan, points: ['温泉で休み、翌日に備えます。夕食時刻・料金は予約時に確認。'], links: [{ label: '葉山舘公式', href: 'https://www.hayamakan.com/' }] }
 ]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel27923, note: 'かみのやま温泉駅から車で約6分。送迎の利用条件を宿に確認しましょう。' },
+  { ...rakutenHotels.hotel5323, note: 'かみのやま温泉駅から徒歩約13分。宿の送迎を使う場合は事前に確認しましょう。' }
+]} />
 
 ## 2日目：楢下宿を歩く
 
