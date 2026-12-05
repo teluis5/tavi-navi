@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "古川駅", "吉野作造記念館", "大崎市"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -28,6 +29,10 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '指定列車で古川駅に到着', points: ['翌日の開館と帰りの新幹線を確認。'], transitDetail: { method: '徒歩', route: '古川駅 → スマイルホテル古川', specs: ['駅正面口から徒歩約5分。'] }, links: [{ label: 'スマイルホテル古川公式', href: 'https://smile-hotels.com/hotels/furukawa/' }] },
   { title: 'スマイルホテル古川に宿泊', image: rakutenHotels.hotel7163.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel7163, points: ['駅周辺で食事を選びます。料金・食事条件は予約時に確認。'] }
 ]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel67980, note: '古川駅正面口から徒歩約2分。駅近くで宿を選ぶときの候補です。' }
+]} />
 
 ## 2日目：吉野作造の思想に触れる
 
