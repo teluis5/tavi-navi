@@ -1,0 +1,146 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_7281",
+  "asset_id": "aomori_7281",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_7281.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_7281.html",
+    "raw_id": "7281",
+    "photoId": "7281"
+  },
+  "subject": {
+    "photoId": "7281",
+    "titleJa": "二ツ森貝塚の竪穴建物",
+    "titleEn": "Pit dwellings at Futatsumori Shell Mound in Shichinohe, Aomori",
+    "title_ja": "二ツ森貝塚",
+    "title_en": "二ツ森貝塚",
+    "prefecture": "青森県",
+    "city": "七戸町",
+    "cityEn": "七戸 Town",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "歴史・文化"
+    ],
+    "category": "歴史・文化",
+    "description": "",
+    "orientation": "横",
+    "rawTitleJa": "二ツ森貝塚",
+    "season": "autumn",
+    "months": [
+      9,
+      10,
+      11
+    ],
+    "seasonalHighlight": "autumn_leaves",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "竪穴建物",
+      "貝塚",
+      "史跡",
+      "縄文時代"
+    ],
+    "tags": [
+      "二ツ森貝塚",
+      "七戸町",
+      "青森県",
+      "縄文時代",
+      "世界遺産",
+      "史跡",
+      "竪穴住居",
+      "歴史散歩"
+    ],
+    "tagsEn": [
+      "Futatsumori Shell Mound",
+      "Aomori",
+      "Jomon period",
+      "World Heritage",
+      "historical site"
+    ]
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 5981593,
+    "sha256": "15bf1aa82300287990ebfe0f3b7e0a9d8d7bb47011d8718f57b72134d5324998",
+    "filename": "aomori_7281.jpg",
+    "originalFilename": "7281_二ツ森貝塚.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "二ツ森貝塚の竪穴建物（青森県）- 青森県七戸町にある縄文時代の世界文化遺産「二ツ森貝塚」。再現された竪穴建物が広大な敷地に佇んでいます。",
+      "caption": "青森県七戸町にある縄文時代の世界文化遺産「二ツ森貝塚」。再現された竪穴建物が広大な敷地に佇んでいます。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Pit dwellings at Futatsumori Shell Mound in Shichinohe, Aomori - Reconstructed pit dwellings at the Futatsumori Shell Mound, a Jomon period archaeological site and World Heritage in Shichinohe, Aomori.",
+      "caption": "Reconstructed pit dwellings at the Futatsumori Shell Mound, a Jomon period archaeological site and World Heritage in Shichinohe, Aomori."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_7281.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 100338,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青森県七戸町にある縄文時代の世界文化遺産「二ツ森貝塚」。再現された竪穴建物が広大な敷地に佇んでいます。",
+    "descriptionEn": "Reconstructed pit dwellings at the Futatsumori Shell Mound, a Jomon period archaeological site and World Heritage in Shichinohe, Aomori.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "travel_model_course",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森県の歴史・世界遺産スポット紹介",
+      "縄文文化を学べる観光モデルコース",
+      "秋の史跡めぐりスポット"
+    ]
+  }
+}

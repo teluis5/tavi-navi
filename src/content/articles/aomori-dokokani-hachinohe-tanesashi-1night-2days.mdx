@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "八戸駅", "種差海岸", "八戸線", "車なし"]
 draft: false
 ---
+import aomoriPhoto5012 from '../blog/aomori-dokokani-hachinohe-tanesashi-1night-2days/aomori_5012.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -33,7 +34,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 2, title: '八戸駅 → 種差海岸駅 → 天然芝生地 → 八戸駅', steps: [
   { title: '朝食後、八戸線に乗車', points: ['帰りの八戸線と指定された新幹線を先に確認します。'], transitDetail: { method: 'JR八戸線・徒歩', route: '八戸駅 → 種差海岸駅 → インフォメーションセンター', specs: ['八戸駅から約30分、種差海岸駅から徒歩約3分。'] }, links: [{ label: '種差海岸インフォメーションセンター：アクセス', href: 'https://www.tanesashi.info/access.html' }] },
-  { title: '種差海岸天然芝生地', duration: '散策の目安 60〜90分', points: ['波打ち際まで広がる天然芝生地を歩きます。海からの風や冷えに備え、立入規制や天候に従います。', 'センターの展示を見たい場合は開館日と時間を確認。'], links: [{ label: 'センター公式：施設案内', href: 'https://www.tanesashi.info/facility.html' }], transitDetail: { method: '徒歩・JR八戸線', route: '天然芝生地 → 種差海岸駅 → 八戸駅', specs: ['列車の待ち時間、新幹線への乗り換えを確保します。'] } },
+  { title: '種差海岸天然芝生地', image: aomoriPhoto5012, imageCredit: '青森県観光国際交流機構（夏の種差天然芝生地）', duration: '散策の目安 60〜90分', points: ['波打ち際まで広がる天然芝生地を歩きます。海からの風や冷えに備え、立入規制や天候に従います。', 'センターの展示を見たい場合は開館日と時間を確認。'], links: [{ label: 'センター公式：施設案内', href: 'https://www.tanesashi.info/facility.html' }], transitDetail: { method: '徒歩・JR八戸線', route: '天然芝生地 → 種差海岸駅 → 八戸駅', specs: ['列車の待ち時間、新幹線への乗り換えを確保します。'] } },
   { title: '八戸駅で昼食・買い物をして帰路へ', points: ['預けた荷物を受け取り、指定列車で東京へ。復路が早い場合は散策や食事時間を調整します。'] }
 ]}]} />
 

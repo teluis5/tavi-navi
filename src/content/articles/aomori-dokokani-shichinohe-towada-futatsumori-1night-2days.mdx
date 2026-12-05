@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "七戸十和田駅", "二ツ森貝塚", "縄文"]
 draft: false
 ---
+import aomoriPhoto7281 from '../blog/aomori-dokokani-shichinohe-towada-futatsumori-1night-2days/aomori_7281.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -34,7 +35,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ dayNumber: 2, title: '七戸十和田駅 → 二ツ森貝塚館 → 二ツ森貝塚 → 駅', steps: [
   { title: '駅から二ツ森貝塚館へ', points: ['帰りの迎えを含め、タクシー会社に行程と料金を相談します。'], transitDetail: { method: 'タクシー', route: '七戸十和田駅 → 二ツ森貝塚館', specs: ['貝塚方面は駅から車で約20分が目安。'] }, links: [{ label: '七戸町：二ツ森貝塚について', href: 'https://www.town.shichinohe.lg.jp/gyosei/cultural-sports/sekai/post-166.html' }] },
   { title: '二ツ森貝塚館', duration: '見学の目安 60分', points: ['旧校舎を利用したガイダンス施設で遺跡や出土品を知ります。休館日と展示を事前確認。'], transitDetail: { method: '徒歩またはタクシー', route: '二ツ森貝塚館 → 二ツ森貝塚史跡公園', specs: ['約800m。天候と移動時間に応じて選択。'] }, links: [{ label: '七戸町：貝塚館の利用案内', href: 'https://www.town.shichinohe.lg.jp/gyosei/cultural-sports/sekai/post-166.html' }] },
-  { title: '二ツ森貝塚史跡公園', duration: '散策の目安 45分', points: ['復元された住居や周辺の地形を見ながら縄文の生活に思いを巡らせます。冬季閉鎖と足元に注意。'], transitDetail: { method: 'タクシー', route: '二ツ森貝塚 → 七戸十和田駅', specs: ['帰りの配車を事前予約し、新幹線に余裕を取る。'] }, links: [{ label: '青森県観光情報：二ツ森貝塚', href: 'https://aomori-tourism.com/spot/detail_8654.html' }] },
+  { title: '二ツ森貝塚史跡公園', image: aomoriPhoto7281, imageCredit: '青森県観光国際交流機構（二ツ森貝塚）', duration: '散策の目安 45分', points: ['復元された住居や周辺の地形を見ながら縄文の生活に思いを巡らせます。冬季閉鎖と足元に注意。'], transitDetail: { method: 'タクシー', route: '二ツ森貝塚 → 七戸十和田駅', specs: ['帰りの配車を事前予約し、新幹線に余裕を取る。'] }, links: [{ label: '青森県観光情報：二ツ森貝塚', href: 'https://aomori-tourism.com/spot/detail_8654.html' }] },
   { title: '七戸十和田駅から指定列車で帰る', points: ['宿の荷物は観光前に受け取るか、駅へ戻ってから回収します。'] }
 ]}]} />
 

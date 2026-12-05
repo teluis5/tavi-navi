@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "新青森駅", "三内丸山遺跡", "青森県立美術館", "車なし"]
 draft: false
 ---
+import aomoriPhoto50 from '../blog/aomori-dokokani-shinaomori-jomon-art-1night-2days/aomori_50.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -33,7 +34,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 2, title: '青森駅 → 三内丸山遺跡 → 青森県立美術館 → 新青森駅', steps: [
   { title: '青森駅から三内丸山遺跡へ', points: ['旅行日の往復バスを確認。復路は新青森駅への新幹線乗り換えまで余裕を取ります。'], transitDetail: { method: '青森市営バスなど', route: '青森駅 → 三内丸山遺跡前', specs: ['利用する便・のりば・運行日を施設案内で確認。'] }, links: [{ label: '三内丸山遺跡：交通アクセス', href: 'https://sannaimaruyama.pref.aomori.jp/information/access/' }] },
-  { title: '三内丸山遺跡・縄文時遊館', duration: '見学の目安 90〜120分', points: ['縄文集落の跡と出土品を見学。通常9〜17時、ゴールデンウィークと6〜9月は18時までで、入場は閉館30分前まで。', '一般観覧料500円。第4月曜（祝日の場合は翌日）、年末年始などの休館を確認。'], transitDetail: { method: '徒歩約10分', route: '三内丸山遺跡の外周 → 青森県立美術館', specs: ['敷地内は通り抜けできないため外の道路を歩きます。'] }, links: [{ label: '遺跡公式：利用案内', href: 'https://sannaimaruyama.pref.aomori.jp/information/facility/' }, { label: '遺跡公式：美術館への徒歩', href: 'https://sannaimaruyama.pref.aomori.jp/faq/' }] },
+  { title: '三内丸山遺跡・縄文時遊館', image: aomoriPhoto50, imageCredit: '青森県観光国際交流機構（三内丸山遺跡）', duration: '見学の目安 90〜120分', points: ['縄文集落の跡と出土品を見学。通常9〜17時、ゴールデンウィークと6〜9月は18時までで、入場は閉館30分前まで。', '一般観覧料500円。第4月曜（祝日の場合は翌日）、年末年始などの休館を確認。'], transitDetail: { method: '徒歩約10分', route: '三内丸山遺跡の外周 → 青森県立美術館', specs: ['敷地内は通り抜けできないため外の道路を歩きます。'] }, links: [{ label: '遺跡公式：利用案内', href: 'https://sannaimaruyama.pref.aomori.jp/information/facility/' }, { label: '遺跡公式：美術館への徒歩', href: 'https://sannaimaruyama.pref.aomori.jp/faq/' }] },
   { title: '青森県立美術館', duration: '鑑賞の目安 90分', points: ['展示と建築を楽しみます。休館日、展示替え、料金と最終入館を訪問日に確認。'], transitDetail: { method: 'バスなど', route: '県立美術館 → 新青森駅', specs: ['ねぶたん号などの運行日・停留所・便を確認。施設休館日などの運休に注意。'] }, links: [{ label: '青森県立美術館：利用案内', href: 'https://www.aomori-museum.jp/visit/' }, { label: '青森市：ねぶたん号', href: 'https://www.city.aomori.aomori.jp/kurashi_kankyo/koutsuu/1002259/1002390/1002393.html' }] },
   { title: '新青森駅から指定列車で帰路へ', points: ['昼食、荷物の受け取りと乗り換えの時間を確保。2施設を回る時間が取れない場合は片方に絞ります。'] }
 ]}]} />

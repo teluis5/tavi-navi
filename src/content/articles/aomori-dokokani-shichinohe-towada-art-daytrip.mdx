@@ -11,6 +11,7 @@ duration: "日帰り"
 tags: ["どこかにビューーン！", "七戸十和田駅", "十和田市現代美術館", "車なし", "モデルコース"]
 draft: false
 ---
+import aomoriPhoto4023 from '../blog/aomori-dokokani-shichinohe-towada-art-daytrip/aomori_4023.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -26,7 +27,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ title: '七戸十和田駅 → 十和田市現代美術館 → 七戸十和田駅', steps: [
   { title: '東京から七戸十和田駅へ', points: ['指定列車の到着後、駅南口のバス乗り場へ。'], transitDetail: { method: '十和田観光電鉄バス（平日）', route: '七戸十和田駅 → 十和田市現代美術館前', specs: ['2026年10月1日現在の事業者時刻表では11:12発・11:57着の便があります。駅到着は10:57以前が目安。', '土日祝運休。お盆・年末年始は特別な運行条件があります。'] }, links: [{ label: '十和田観光電鉄：時刻表', href: 'https://www.toutetsu.co.jp/jikoku/shichinohe-towada.html' }] },
   { title: '十和田市現代美術館', duration: '目安 90分', points: ['作品を見ながら館内を巡る。展示替えや休館日、観覧料は訪問日について公式サイトで確認。'], links: [{ label: '美術館の利用案内', href: 'https://towadaartcenter.com/overview/visit/' }], transitDetail: { method: '徒歩で周辺へ', route: '美術館 → 官庁街通り周辺' } },
-  { title: '官庁街通り周辺で昼食と散策', duration: '目安 60分以上', points: ['営業中の店を事前に確認。帰りのバスの時間から逆算して、余裕をもって食事を終える。'], transitDetail: { method: '十和田観光電鉄バス（平日）', route: '十和田市現代美術館前 → 七戸十和田駅', specs: ['2026年10月1日現在の事業者時刻表では15:22発・16:07着。乗り場や当日の運行を確認。', '土日祝運休。駅到着後の新幹線乗換にも15分以上の余裕を確保。'] }, links: [{ label: '十和田観光電鉄：時刻表', href: 'https://www.toutetsu.co.jp/jikoku/shichinohe-towada.html' }] },
+  { title: '官庁街通り周辺で昼食と散策', image: aomoriPhoto4023, imageCredit: '青森県観光国際交流機構（春の官庁街通り）', duration: '目安 60分以上', points: ['営業中の店を事前に確認。帰りのバスの時間から逆算して、余裕をもって食事を終える。'], transitDetail: { method: '十和田観光電鉄バス（平日）', route: '十和田市現代美術館前 → 七戸十和田駅', specs: ['2026年10月1日現在の事業者時刻表では15:22発・16:07着。乗り場や当日の運行を確認。', '土日祝運休。駅到着後の新幹線乗換にも15分以上の余裕を確保。'] }, links: [{ label: '十和田観光電鉄：時刻表', href: 'https://www.toutetsu.co.jp/jikoku/shichinohe-towada.html' }] },
   { title: '七戸十和田駅から指定列車で帰路へ', points: ['天候や道路状況による遅れも考慮。指定列車が早く接続できない場合、この便を使う行程は組めません。'] }
 ]}]} />
 
