@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_XXMcc",
+  "provider": {
+    "nameJa": "K_W_",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/XXMcc.html"
+  },
+  "subject": {
+    "titleJa": "蔵王の御釡",
+    "sourceFields": {
+      "photoNo": "NO.00004508",
+      "h1Raw": "宮城県 蔵王の御釡",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "釜状なので「御釜」という名前がつきました。\n湖面はエメラルドグリーンの水をたたえ、荒々しい火口壁と対比して神秘的な雰囲気。\n冬の樹氷と共に蔵王の象徴となっています。\n\n今まで26回の噴火を繰返し、最近では明治28年2月15日に噴火しました。\n昭和14年に測深した当時は深さが63mありましたが、五色岳断崖の崩壊により年々埋まり、\n昭和43年の測深時には最大深度27.6m、平均深度17.8m、周囲1,080m、東西径325m、南北径325 mでした。\n\n湖水は強酸性のため生物は生息できません。\n水温は表面から10数mの深度で摂氏2度まで下がり、\nそれより深度を増すと温度が高くなる特殊双温水層で、世界でも例がない湖です。\n\n太陽光線の当たり方で様々に色を変えるため、「五色湖」とも呼ばれています。\n南西から流れ出て濁川となり、賽の磧の北側を迂回して太平洋側へ流れ出ています。",
+      "photographerUrl": "https://app.find47.jp/ja/u/AN8f2",
+      "shootingProfile": {
+        "カメラ": "SONY ILCE-7C",
+        "レンズ": "E 28-200mm F2.8-5.6 A071",
+        "撮影日時": "2022-10-15 12:04:24 +0900",
+        "ISO感度": "100",
+        "露出時間": "1/640",
+        "露光補正値": "0",
+        "絞り": "7.1",
+        "焦点距離": "30 mm",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 183,
+      "downloads": 3471,
+      "latitude": 38.127966666667,
+      "longitude": 140.448663888889,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.127966666667,140.448663888889&ll=38.127966666667,140.448663888889&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/508/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/508/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2339 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/508/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "6000 x 4000 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/508/xl.jpg"
+        }
+      ],
+      "award": {
+        "title": "W PHOTO OF THE WEEK 2022年第49週",
+        "judgeComments": [
+          {
+            "judge": "FIND/47事務局",
+            "comment": "雄大な山の造形が捉えられており、自然が生み出した風景を前に神秘さを感じざるを得ません。峰を歩いてみたら、また違った風景が広がるのではないかと想像を掻き立てられます。"
+          }
+        ]
+      }
+    },
+    "prefecture": "宮城県"
+  },
+  "specs": {
+    "filename": "find47_XXMcc.jpg",
+    "width": 6000,
+    "height": 4000,
+    "fileSizeBytes": 6259410,
+    "sha256": "9e02348888bb78cee0c2e3c42db7b1fbe3ef30a95e67a0b310df5e0c7ae71957"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "蔵王の御釡、©K_W_、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "蔵王の御釡（©K_W_、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/XXMcc.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=15.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/004/508/xl.jpg",
+    "retrievedAt": "2026-11-30T07:00:58.608099+00:00"
+  }
+}
