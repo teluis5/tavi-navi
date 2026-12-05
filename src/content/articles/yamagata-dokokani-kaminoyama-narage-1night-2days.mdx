@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "かみのやま温泉駅", "楢下宿", "こんにゃく番所"]
 draft: false
 ---
+import yamagataPhoto1890 from '../blog/yamagata-dokokani-kaminoyama-narage-1night-2days/yamagata_1890.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -34,7 +35,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ dayNumber: 2, title: '葉山舘 → かみのやま温泉駅 → 楢下宿 → 駅', steps: [
   { title: '宿から駅に戻り、楢下宿へ', points: ['宿の送りは事前予約。駅から先のタクシーは帰路も含めて手配します。'], transitDetail: { method: '送迎・タクシー', route: '葉山舘 → かみのやま温泉駅 → 楢下宿', specs: ['楢下宿は駅からタクシー約15分。'] }, links: [{ label: '東北観光推進機構：楢下宿へのアクセス', href: 'https://www.tohokukanko.jp/attractions/detail_1003260.html' }] },
   { title: '楢下宿の古民家を見学', duration: '散策の目安 60分', points: ['旧武田家や大黒屋など、羽州街道の宿場の建物を見学。公開状況は上山市に確認します。'], transitDetail: { method: 'タクシー', route: '楢下宿 → こんにゃく番所', specs: ['施設間の移動と待機・迎えをタクシー会社に相談。'] }, links: [{ label: '上山市：文化財建造物の見学', href: 'https://www.city.kaminoyama.yamagata.jp/soshiki/25/bunka-shisetsu.html' }] },
-  { title: 'こんにゃく番所で昼食', duration: '食事の目安 60分', points: ['こんにゃく料理を味わいます。食事処は11〜15時、土日は15時30分まで。電話予約やラストオーダーを確認。'], transitDetail: { method: 'タクシー', route: 'こんにゃく番所 → かみのやま温泉駅', specs: ['帰りの新幹線に余裕を持ち、配車を予約。'] }, links: [{ label: '丹野こんにゃく公式：料理と営業時間', href: 'https://tannokonnyaku.co.jp/guidance.html' }] },
+  { title: 'こんにゃく番所で昼食', image: yamagataPhoto1890, imageCredit: '山形県（こんにゃく番所）', duration: '食事の目安 60分', points: ['こんにゃく料理を味わいます。食事処は11〜15時、土日は15時30分まで。電話予約やラストオーダーを確認。'], transitDetail: { method: 'タクシー', route: 'こんにゃく番所 → かみのやま温泉駅', specs: ['帰りの新幹線に余裕を持ち、配車を予約。'] }, links: [{ label: '丹野こんにゃく公式：料理と営業時間', href: 'https://tannokonnyaku.co.jp/guidance.html' }] },
   { title: 'かみのやま温泉駅から指定列車で帰る', points: ['宿で預けた荷物は楢下へ出発する前に受け取ります。'] }
 ]}]} />
 

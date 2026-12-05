@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "仙台駅", "瑞鳳殿", "仙台城跡", "車なし"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -29,6 +30,12 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '駅周辺を散歩し、夕食へ', duration: '目安 90分', points: ['仙台駅周辺で夕食や土産を選びます。牛たんを食べたい場合は店舗の営業時間と待ち時間を確認しましょう。'], transitDetail: { method: '徒歩', route: '駅周辺 → ホテルメトロポリタン仙台' } },
   { title: 'ホテルメトロポリタン仙台に宿泊', image: rakutenHotels.metropolitanSendai.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.metropolitanSendai, points: ['仙台駅西口徒歩1分。翌日は駅前から観光バスに乗れます。チェックインは15時から。宿泊費、朝食、荷物の扱いは予約時に確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://sendai.metropolitan.jp/access/' }, { label: 'ホテル公式：宿泊案内', href: 'https://sendai.metropolitan.jp/stay/guide/' }] }
 ]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel160731, note: '仙台駅直結のホテル。翌日の移動の拠点に便利です。' },
+  { ...rakutenHotels.hotel19512, note: '仙台駅から徒歩約3分。温泉スパの利用条件は予約時に確認しましょう。' }
+]} />
 
 ## 2日目：るーぷる仙台で瑞鳳殿と仙台城跡へ
 

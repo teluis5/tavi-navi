@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "高畠駅", "まほろばの緑道", "サイクリング"]
 draft: false
 ---
+import yamagataPhoto1803 from '../blog/yamagata-dokokani-takahata-greenway-1night-2days/yamagata_1803.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -34,7 +35,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ dayNumber: 2, title: '高畠駅 → 旧高畠駅 → 安久津八幡神社 → 高畠駅', steps: [
   { title: '高畠駅で自転車を借りる', points: ['太陽館の観光案内所で地図と道順を確認。普通自転車は1日500円、電動は1日1,000円が目安です。'], transitDetail: { method: 'レンタサイクル', route: '高畠駅 → まほろばの緑道 → 旧高畠駅', specs: ['交通ルールを守り、歩行者に注意。'] }, links: [{ label: '高畠町観光協会：緑道と貸出案内', href: 'https://takahata.info/detail/?no=4435' }] },
   { title: '旧高畠駅舎を見る', duration: '見学の目安 30分', points: ['地元の高畠石を使った駅舎と、旧鉄道の面影をたどります。内部公開の有無は現地で確認。'], transitDetail: { method: 'レンタサイクル', route: '旧高畠駅 → まほろばの緑道 → 安久津八幡神社', specs: ['交差点や一般道では特に周囲に注意。'] }, links: [{ label: '高畠町観光協会：観光スポット', href: 'https://takahata.info/spot/' }] },
-  { title: '安久津八幡神社を訪ねる', duration: '散策の目安 45分', points: ['三重塔のある境内を歩きます。近くの道の駅で休憩し、帰路の体力と時間を確認。'], transitDetail: { method: 'レンタサイクル', route: '安久津八幡神社 → 高畠駅', specs: ['同じ駅の貸出窓口へ17時までに返却。指定列車にはさらに余裕を。'] }, links: [{ label: '高畠町：安久津八幡神社', href: 'https://www.town.takahata.yamagata.jp/soshiki/14/1002.html' }] },
+  { title: '安久津八幡神社を訪ねる', image: yamagataPhoto1803, imageCredit: '山形県（春から夏の安久津八幡神社）', duration: '散策の目安 45分', points: ['三重塔のある境内を歩きます。近くの道の駅で休憩し、帰路の体力と時間を確認。'], transitDetail: { method: 'レンタサイクル', route: '安久津八幡神社 → 高畠駅', specs: ['同じ駅の貸出窓口へ17時までに返却。指定列車にはさらに余裕を。'] }, links: [{ label: '高畠町：安久津八幡神社', href: 'https://www.town.takahata.yamagata.jp/soshiki/14/1002.html' }] },
   { title: '高畠駅から指定された新幹線で帰る', points: ['宿に預けた荷物を受け取り、余裕を持って乗車します。'] }
 ]}]} />
 

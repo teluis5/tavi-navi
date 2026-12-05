@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "米沢駅", "小野川温泉", "温泉宿", "車なし"]
 draft: false
 ---
+import yamagataPhoto1529 from '../blog/yamagata-dokokani-yonezawa-onogawa-1night-2days/yamagata_1529.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -32,7 +33,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 ## 2日目：温泉街を歩き米沢駅へ
 
 <TravelTimeline days={[{ dayNumber: 2, title: 'うめや旅館 → 小野川温泉バス停 → 米沢駅 → 東京駅', steps: [
-  { title: '宿で朝食後、温泉街を散策', duration: '散策の目安 45分', points: ['帰りのバス時刻を確認し、雪や雨の日は足元に注意して歩きます。旅館組合駐車場には足湯と飲泉所があります。'], links: [{ label: 'うめや旅館：周辺案内', href: 'https://onsentamago.com/access.html' }], transitDetail: { method: '徒歩', route: '温泉街 → 小野川温泉バス停' } },
+  { title: '宿で朝食後、温泉街を散策', image: yamagataPhoto1529, imageCredit: '山形県（夏の小野川温泉）', duration: '散策の目安 45分', points: ['帰りのバス時刻を確認し、雪や雨の日は足元に注意して歩きます。旅館組合駐車場には足湯と飲泉所があります。'], links: [{ label: 'うめや旅館：周辺案内', href: 'https://onsentamago.com/access.html' }], transitDetail: { method: '徒歩', route: '温泉街 → 小野川温泉バス停' } },
   { title: '小野川温泉から米沢駅へ', points: ['路線バスで駅に戻り、食事や買い物、新幹線への乗り換えに余裕を取ります。早い復路なら散策を省きます。'], transitDetail: { method: '山交バス', route: '小野川温泉 → 米沢駅前', specs: ['帰りの便と降車場所を旅行日の時刻表で確認。'] }, links: [{ label: '山交バス：時刻表', href: 'https://www.yamagatakotsu.jp/busroute5/yzs1/' }] },
   { title: '米沢駅から指定されたつばさで帰路へ', points: ['荷物と乗り換え時間を確認して改札へ。'] }
 ]}]} />

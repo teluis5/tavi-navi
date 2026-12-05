@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "米沢駅", "上杉神社", "米沢市上杉博物館", "車なし"]
 draft: false
 ---
+import yamagataPhoto1795 from '../blog/yamagata-dokokani-yonezawa-uesugi-1night-2days/yamagata_1795.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -33,7 +34,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 2, title: '米沢駅 → 上杉神社 → 米沢市上杉博物館 → 米沢駅', steps: [
   { title: '朝食後、米沢駅東口から循環バスへ', points: ['冬ダイヤの一例は米沢駅前（東口）9時36分発、上杉神社前9時54分着。2026年12月1日〜2027年3月31日の時刻です。'], transitDetail: { method: '米沢市市街地循環バス・右回り', route: '米沢駅前（東口） → 上杉神社前（上杉城史苑）', specs: ['ほかの季節や旅行日の運行は米沢市の最新時刻表で確認。'] }, links: [{ label: '米沢市：右回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10206.html' }] },
-  { title: '上杉神社と松が岬公園', duration: '散策の目安 45〜60分', points: ['米沢城跡の堀や神社周辺を歩きます。宝物殿などに入る場合は公開日と料金を確認。'], links: [{ label: '上杉神社：アクセス', href: 'https://uesugi-jinja.or.jp/access/' }], transitDetail: { method: '徒歩', route: '上杉神社 → 伝国の杜・米沢市上杉博物館' } },
+  { title: '上杉神社と松が岬公園', image: yamagataPhoto1795, imageCredit: '山形県（夏の上杉神社）', duration: '散策の目安 45〜60分', points: ['米沢城跡の堀や神社周辺を歩きます。宝物殿などに入る場合は公開日と料金を確認。'], links: [{ label: '上杉神社：アクセス', href: 'https://uesugi-jinja.or.jp/access/' }], transitDetail: { method: '徒歩', route: '上杉神社 → 伝国の杜・米沢市上杉博物館' } },
   { title: '米沢市上杉博物館', duration: '見学の目安 90分', points: ['上杉家や米沢の歴史に触れます。所蔵品の公開は時期により異なるため、見たい展示の会期を確認。', '開館9〜17時、最終入館16時30分。4〜11月は第4水曜、12〜3月は毎週月曜を基本とし、祝日・年末年始・臨時休館に注意。'], transitDetail: { method: '徒歩・循環バス左回り', route: '博物館 → 上杉神社前 → 米沢駅前（東口）', specs: ['冬ダイヤの一例は上杉神社前13時26分発、米沢駅前（東口）13時45分着。'] }, links: [{ label: '博物館公式：開館と展示', href: 'https://www.denkoku-no-mori.yonezawa.yamagata.jp/sp/index.html' }, { label: '米沢市：左回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10207.html' }] },
   { title: '米沢駅で昼食・買い物をして帰路へ', points: ['ホテルなどから荷物を受け取り、指定されたつばさに乗車。冬の例は13時45分より後の新幹線に乗り換え時間と食事の余裕がある場合に限ります。'] }
 ]}]} />

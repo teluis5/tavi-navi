@@ -51,7 +51,9 @@
     "name": "ホテルメトロポリタン仙台",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/389/389.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D389",
-    "sourceHotelNo": "389"
+    "sourceHotelNo": "389",
+    "yahooUrl": "https://travel.yahoo.co.jp/00000114/",
+    "jalanUrl": "https://www.jalan.net/yad325517/"
   },
   "hotel8538": {
     "name": "横手プラザホテル",
@@ -237,7 +239,9 @@
     "name": "ホテルルートイン新庄駅前",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44176/44176.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D44176",
-    "sourceHotelNo": "44176"
+    "sourceHotelNo": "44176",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080394/",
+    "jalanUrl": "https://www.jalan.net/yad308782/"
   },
   "hotel70310": {
     "name": "休暇村　岩手網張温泉",
@@ -256,5 +260,21 @@
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67443/67443.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67443",
     "sourceHotelNo": "67443"
+  },
+  "hotel19512": {
+    "sourceHotelNo": "19512",
+    "name": "ホテルモントレ仙台",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19512/19512.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D19512",
+    "yahooUrl": "https://travel.yahoo.co.jp/00000705/",
+    "jalanUrl": "https://www.jalan.net/yad331427/"
+  },
+  "hotel160731": {
+    "sourceHotelNo": "160731",
+    "name": "ホテルメトロポリタン仙台イースト",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/160731/160731.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D160731",
+    "yahooUrl": "https://travel.yahoo.co.jp/00002418/",
+    "jalanUrl": "https://www.jalan.net/yad385642/"
   }
 }

@@ -11,12 +11,16 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "村山駅", "東沢バラ公園"]
 draft: false
 ---
+import yamagataPhoto1601 from '../blog/yamagata-dokokani-murayama-rose-1night-2days/yamagata_1601.jpg';
+import TourismPhoto from '../../components/TourismPhoto.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 池のある広い園内でバラを眺め、最上川沿いの温泉に泊まるプランです。花の時期は年によって変わるため、見頃を確認してから旅程を決めましょう。
+
+<TourismPhoto src={yamagataPhoto1601} alt="夏の東沢バラ公園" caption="夏の東沢バラ公園" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_1601.html" />
 
 <TrainCondition text="東京〜村山は指定された直通の山形新幹線です。駅から先の交通費や宿泊費は別に必要です。" />
 
