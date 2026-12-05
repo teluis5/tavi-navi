@@ -12,11 +12,15 @@ tags: ["どこかにビューーン！", "仙台駅", "秋保温泉", "磊々峡
 draft: false
 ---
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import sendaiView from '../blog/miyagi-dokokani-sendai-akiu-onsen-1night-2days/sendai-city-view.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 仙台駅から名取川沿いの秋保温泉へ。温泉宿に泊まり、翌朝は磊々峡の流れを眺めて仙台駅に戻る1泊2日です。
+
+<TourismPhoto src={sendaiView} alt="仙台城跡から見た仙台市内" caption="仙台城跡から見た市街地（2012年11月撮影）。城跡はこの秋保温泉の行程には含まれません。" credit="写真：Photock" creditUrl="https://photock.jp/photo/view-of-sendai-city-from-the-ruins-of-sendai-castle-2" />
 
 <TrainCondition text="仙台駅から秋保温泉へのバスは新幹線とは別運賃です。宿の夕食・チェックインに間に合う往路と、翌日のバスから復路新幹線への接続を確認してください。渓谷の遊歩道は天候・積雪や通行規制により歩けない場合があります。" />
 
