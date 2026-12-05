@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_p57dB",
+  "provider": {
+    "nameJa": "Cygnus_morioka",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/p57dB.html"
+  },
+  "subject": {
+    "titleJa": "岩手銀行 赤レンガ館",
+    "sourceFields": {
+      "photoNo": "NO.00004539",
+      "h1Raw": "岩手県 岩手銀行 赤レンガ館",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "",
+      "photographerUrl": "https://app.find47.jp/ja/u/KWiFS",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS Kiss X6i",
+        "レンズ": "EF-S18-135mm f/3.5-5.6 IS STM",
+        "撮影日時": "2018-12-14 09:34:21 +0900",
+        "ISO感度": "100",
+        "露出時間": "1/800",
+        "露光補正値": "0",
+        "絞り": "5.6",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 58,
+      "downloads": 1327,
+      "latitude": 39.7019558,
+      "longitude": 141.1543303,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.7019558,141.1543303&ll=39.7019558,141.1543303&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/539/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/539/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_p57dB.jpg",
+    "width": 1920,
+    "height": 1280,
+    "fileSizeBytes": 696802,
+    "sha256": "8c1122c4f1e7780ab4f6f2f90090165188a8f3bc52a8d2c54e0523a0124b65d8"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "岩手銀行 赤レンガ館、©Cygnus_morioka、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "岩手銀行 赤レンガ館（©Cygnus_morioka、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/p57dB.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=16.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/004/539/m.jpg",
+    "retrievedAt": "2026-11-30T07:01:20.751759+00:00"
+  }
+}
