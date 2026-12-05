@@ -614,5 +614,20 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8656",
     "sourceHotelNo": "8656",
     "jalanUrl": "https://www.jalan.net/yad313400/"
+  },
+  "hotel11371": {
+    "name": "ホテルグランドプラザ浦島",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11371/11371.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D11371",
+    "sourceHotelNo": "11371",
+    "yahooUrl": "https://travel.yahoo.co.jp/00081214/",
+    "jalanUrl": "https://www.jalan.net/yad367715/"
+  },
+  "hotel15409": {
+    "name": "ホテル　志ばたや",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15409/15409.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15409",
+    "sourceHotelNo": "15409",
+    "yahooUrl": "https://travel.yahoo.co.jp/00903943/"
   }
 }
