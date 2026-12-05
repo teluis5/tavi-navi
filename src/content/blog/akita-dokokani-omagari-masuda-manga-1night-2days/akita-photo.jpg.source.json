@@ -1,0 +1,149 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_487",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "487",
+    "titleJa": "増田観光物産センター「蔵の駅」の内蔵",
+    "titleEn": "Uchigura Inner Storehouse at Kura-no-Eki in Masuda",
+    "prefecture": "秋田県",
+    "city": "横手市",
+    "cityEn": "横手 City",
+    "season": "all_year",
+    "genre": "観光施設",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sceneType": "historic",
+    "primaryEntities": [
+      "内蔵",
+      "黒漆喰の扉",
+      "格子戸",
+      "蔵の駅"
+    ],
+    "tags": [
+      "秋田県",
+      "横手市",
+      "増田町",
+      "蔵の駅",
+      "内蔵",
+      "重要伝統的建造物群保存地区",
+      "歴史的建造物",
+      "漆喰",
+      "歴史建築",
+      "黒漆喰",
+      "伝統的建造物群保存地区",
+      "増田の町並み",
+      "秋田観光"
+    ],
+    "rawTitleJa": "01増田観光物産センター「蔵の駅」",
+    "seasonalHighlight": "none",
+    "environment": "indoor",
+    "tagsEn": [
+      "Akita",
+      "Yokote",
+      "Masuda",
+      "Uchigura",
+      "Storehouse",
+      "Traditional Architecture"
+    ]
+  },
+  "specs": {
+    "width": 1378,
+    "height": 919,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 2091174,
+    "sha256": "047419d8e22ded2c17baadfe16f906a61c484b8b91c3e3a96a8d6f4d3abcc904",
+    "filename": "01増田観光物産センター「蔵の駅」.jpg",
+    "originalFilename": "01増田観光物産センター「蔵の駅」.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "増田観光物産センター「蔵の駅」の内蔵（秋田県）- 増田の伝統的な商家の内部に佇む重厚な「内蔵」。磨き抜かれた黒漆喰の開き扉と精緻な木工格子の奥に、格式高い座敷空間が静かに広がります。",
+      "caption": "増田の伝統的な商家の内部に佇む重厚な「内蔵」。磨き抜かれた黒漆喰の開き扉と精緻な木工格子の奥に、格式高い座敷空間が静かに広がります。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Uchigura Inner Storehouse at Kura-no-Eki in Masuda - A magnificent Uchigura inner storehouse in Masuda, featuring lustrous black lacquer doors and intricate wooden lattices opening into an elegant traditional room.",
+      "caption": "A magnificent Uchigura inner storehouse in Masuda, featuring lustrous black lacquer doors and intricate wooden lattices opening into an elegant traditional room. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:19:31+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/01増田観光物産センター「蔵の駅」.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 47288,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "増田の伝統的な商家の内部に佇む重厚な「内蔵」。磨き抜かれた黒漆喰の開き扉と精緻な木工格子の奥に、格式高い座敷空間が静かに広がります。",
+    "descriptionEn": "A magnificent Uchigura inner storehouse in Masuda, featuring lustrous black lacquer doors and intricate wooden lattices opening into an elegant traditional room.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "interior",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "dark",
+    "mood": [
+      "serene",
+      "nostalgic",
+      "majestic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "増田の蔵の町並み散策ガイド",
+      "秋田の歴史的建築・内蔵めぐり",
+      "横手市おすすめ観光スポット紹介"
+    ]
+  }
+}

@@ -74,7 +74,9 @@
     "name": "横手プラザホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8538/8538.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8538",
-    "sourceHotelNo": "8538"
+    "sourceHotelNo": "8538",
+    "yahooUrl": "https://travel.yahoo.co.jp/00081476/",
+    "jalanUrl": "https://www.jalan.net/yad358762/"
   },
   "hotel16115": {
     "name": "ＪＲ東日本ホテルメッツ八戸",
@@ -359,5 +361,29 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D167605",
     "yahooUrl": "https://travel.yahoo.co.jp/00081609/",
     "jalanUrl": "https://www.jalan.net/yad304122/"
+  },
+  "hotel12655": {
+    "sourceHotelNo": "12655",
+    "name": "山形駅西口ワシントンホテル",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12655/12655.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D12655",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080288/",
+    "jalanUrl": "https://www.jalan.net/yad319405/"
+  },
+  "hotel182853": {
+    "sourceHotelNo": "182853",
+    "name": "ダイワロイネットホテル山形駅前",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/182853/182853.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D182853",
+    "yahooUrl": "https://travel.yahoo.co.jp/00082311/",
+    "jalanUrl": "https://www.jalan.net/yad326892/"
+  },
+  "hotel55778": {
+    "name": "ホテルプラザアネックス横手",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/55778/55778.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D55778",
+    "sourceHotelNo": "55778",
+    "yahooUrl": "https://travel.yahoo.co.jp/00001299/",
+    "jalanUrl": "https://www.jalan.net/yad302794/"
   }
 }

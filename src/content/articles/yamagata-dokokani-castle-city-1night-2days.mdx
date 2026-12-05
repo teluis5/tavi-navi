@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "山形駅", "霞城公園", "文翔館", "車なし"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import yamagataPhoto1778 from '../blog/yamagata-dokokani-castle-city-1night-2days/yamagata_1778.jpg';
 import yamagataPhoto1776 from '../blog/yamagata-dokokani-castle-city-1night-2days/yamagata_1776.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
@@ -30,6 +31,12 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '東京駅から指定されたつばさで山形駅へ', points: ['翌日の帰りの列車を確認し、駅周辺で夕食を選びます。'], transitDetail: { method: '駅直結', route: '山形駅 → ホテルメトロポリタン山形' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://yamagata.metropolitan.jp/access/' }] },
   { title: 'ホテルメトロポリタン山形に宿泊', image: rakutenHotels.hotel1701.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel1701, points: ['山形駅直結。翌日の散策前に駅から出発しやすい宿です。チェックイン15時、チェックアウト11時。料金や朝食は予約時に確認します。'], links: [{ label: 'JRホテルグループ：施設案内', href: 'https://www.jrhotelgroup.com/jp/108.html' }] }
 ]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel12655, note: '山形駅西口と連絡通路でつながる霞城セントラル内。改札から徒歩約2分です。' },
+  { ...rakutenHotels.hotel182853, note: '山形駅東口から徒歩約3分。食事や市内観光にも便利な立地です。' }
+]} />
 
 ## 2日目：山形城跡から文翔館へ
 

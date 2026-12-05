@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "大曲駅", "横手", "かまくら館", "車なし"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import akitaStockPhoto from '../blog/akita-dokokani-omagari-yokote-1night-2days/akita-photo.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -29,11 +31,16 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '横手プラザホテルに宿泊', image: rakutenHotels.hotel8538.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel8538, points: ['横手駅前の宿に荷物を置き、周辺で夕食。宿泊料金や食事は予約時に確認します。'], links: [{ label: '横手プラザホテル公式', href: 'https://yokote.co.jp/plaza-h/' }] }
 ]}]} />
 
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel55778, note: '横手駅東口から徒歩約2分。温泉を楽しみたいときの候補です。' }
+]} />
+
 ## 2日目：かまくらと城跡の展望を楽しむ
 
 <TravelTimeline days={[{ dayNumber: 2, title: '横手駅 → かまくら館 → 横手公園展望台 → 横手駅 → 大曲駅', steps: [
   { title: '横手駅からかまくら館へ', points: ['駅から徒歩約10分。季節を問わず雪国の文化に触れられます。'], transitDetail: { method: '徒歩', route: '横手駅 → 横手市ふれあいセンター かまくら館', specs: ['歩行時間は約10分。'] } },
-  { title: 'かまくら館', duration: '見学の目安 45分', points: ['展示室で職人が作ったかまくらを見学。9〜17時、12月29日〜1月3日休館。展示室は一般100円、中学生以下無料です。'], transitDetail: { method: 'タクシーまたは徒歩', route: 'かまくら館 → 横手公園展望台', specs: ['展望台へは坂道があります。所要時間と帰りの配車を確認。'] }, links: [{ label: '横手市：かまくら館', href: 'https://www.city.yokote.lg.jp/shisetsu/1001528/1004520.html' }] },
+  { title: 'かまくら館', image: akitaStockPhoto, imageCredit: '秋田県観光連盟（冬のかまくら館）', duration: '見学の目安 45分', points: ['展示室で職人が作ったかまくらを見学。9〜17時、12月29日〜1月3日休館。展示室は一般100円、中学生以下無料です。'], transitDetail: { method: 'タクシーまたは徒歩', route: 'かまくら館 → 横手公園展望台', specs: ['展望台へは坂道があります。所要時間と帰りの配車を確認。'] }, links: [{ label: '横手市：かまくら館', href: 'https://www.city.yokote.lg.jp/shisetsu/1001528/1004520.html' }] },
   { title: '横手公園展望台', duration: '見学の目安 60分', points: ['城を模した展望台から横手盆地を眺めます。原則4月1日〜11月30日、9〜16時30分に開館。一般100円の4館共通券は発行日当日限り有効です。'], transitDetail: { method: 'タクシーまたは徒歩・JR奥羽本線', route: '横手公園展望台 → 横手駅 → 大曲駅', specs: ['大曲行きの時刻を事前確認し、指定新幹線に余裕を持って戻ります。'] }, links: [{ label: '横手市：展望台の開館情報', href: 'https://www.city.yokote.lg.jp/kanko/1004048/1004531.html' }] },
   { title: '大曲駅から指定列車で東京へ', points: ['横手駅前の宿に荷物を預けた場合は受け取る時間も確保します。'] }
 ]}]} />

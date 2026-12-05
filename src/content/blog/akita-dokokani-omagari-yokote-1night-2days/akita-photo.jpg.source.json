@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_554",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "554",
+    "titleJa": "横手市ふれあいセンター かまくら館の外観",
+    "titleEn": "Exterior of Kamakura-kan in Yokote City",
+    "prefecture": "秋田県",
+    "city": "横手市",
+    "cityEn": "横手 City",
+    "season": "winter",
+    "genre": "観光施設",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "sceneType": "facility",
+    "primaryEntities": [
+      "横手市ふれあいセンター かまくら館",
+      "レンガ造りの建物",
+      "雪壁"
+    ],
+    "tags": [
+      "秋田",
+      "横手市",
+      "かまくら館",
+      "観光案内所",
+      "冬",
+      "雪景色",
+      "観光スポット",
+      "施設外観",
+      "秋田県",
+      "東北観光",
+      "観光施設",
+      "モダン建築",
+      "冬の旅"
+    ],
+    "rawTitleJa": "01横手市ふれあいセンター かまくら館",
+    "seasonalHighlight": "snow_scape",
+    "environment": "outdoor",
+    "tagsEn": [
+      "Akita",
+      "Yokote",
+      "Kamakura Hall",
+      "Winter",
+      "Snow",
+      "Tourist Facility"
+    ]
+  },
+  "specs": {
+    "width": 689,
+    "height": 459,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 398086,
+    "sha256": "1faeafbbbcd7aecaeda56a37a00403bd78f4032363576dcf813e829cc9c04b09",
+    "filename": "01横手市ふれあいセンター かまくら館.jpg",
+    "originalFilename": "01横手市ふれあいセンター かまくら館.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "横手市ふれあいセンター かまくら館の外観（秋田県）- 赤レンガとガラスの近代的な外観が印象的な横手市ふれあいセンターかまくら館。一年中本物のかまくらを体感できる横手観光の拠点施設です。",
+      "caption": "赤レンガとガラスの近代的な外観が印象的な横手市ふれあいセンターかまくら館。一年中本物のかまくらを体感できる横手観光の拠点施設です。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Exterior of Kamakura-kan in Yokote City - The distinctive modern brick exterior of the Kamakura-kan facility in Yokote, where visitors can experience real snow igloos all year round.",
+      "caption": "The distinctive modern brick exterior of the Kamakura-kan facility in Yokote, where visitors can experience real snow igloos all year round. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:32:54+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/01横手市ふれあいセンター かまくら館.webp",
+    "format": "webp",
+    "width": 689,
+    "height": 459,
+    "fileSizeBytes": 58326,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "赤レンガとガラスの近代的な外観が印象的な横手市ふれあいセンターかまくら館。一年中本物のかまくらを体感できる横手観光の拠点施設です。",
+    "descriptionEn": "The distinctive modern brick exterior of the Kamakura-kan facility in Yokote, where visitors can experience real snow igloos all year round.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": true,
+    "peopleStyle": "silhouette_or_back",
+    "dominantColor": "warm",
+    "mood": [
+      "nostalgic",
+      "serene"
+    ],
+    "appealScore": 3,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "family",
+      "couple",
+      "inbound",
+      "senior"
+    ],
+    "bestFor": [
+      "横手観光の拠点ガイド",
+      "かまくら館のアクセス・施設紹介",
+      "横手モデルコースの立ち寄りスポット"
+    ]
+  }
+}
