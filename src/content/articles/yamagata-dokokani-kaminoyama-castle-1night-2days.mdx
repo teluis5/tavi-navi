@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "かみのやま温泉駅", "上山城", "武家屋敷"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → かみのやま温泉駅 → 葉山舘', steps: [
   { title: '指定新幹線でかみのやま温泉駅に到着', points: ['旅館へは事前予約した送迎、またはタクシーを利用。夕食時刻に間に合うか宿に確認します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: 'かみのやま温泉駅 → 葉山舘', specs: ['送迎は事前に電話予約。タクシーは別料金。'] }, links: [{ label: '葉山舘公式：送迎', href: 'https://www.hayamakan.com/access/' }] },
-  { title: '葉山舘に宿泊', points: ['温泉と食事を楽しみます。料金・食事条件は予約時に確認。'], links: [{ label: '葉山舘公式', href: 'https://www.hayamakan.com/' }] }
+  { title: '葉山舘に宿泊', image: rakutenHotels.hayamakan.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hayamakan, points: ['温泉と食事を楽しみます。料金・食事条件は予約時に確認。'], links: [{ label: '葉山舘公式', href: 'https://www.hayamakan.com/' }] }
 ]}]} />
 
 ## 2日目：城と武家屋敷

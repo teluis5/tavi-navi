@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "天童駅", "天童温泉", "将棋駒", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 天童駅 → 天童ホテル', steps: [
   { title: '指定された新幹線で天童駅へ', points: ['駅東口から予約した迎え、またはタクシーで宿へ。到着時刻と夕食の条件を確認します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '天童駅 → 天童ホテル', specs: ['送迎は前日までに予約。タクシーは別料金。'] }, links: [{ label: '天童ホテル公式：送迎', href: 'https://www.tendohotel.co.jp/access/' }] },
-  { title: '天童ホテルに宿泊', points: ['温泉と食事を楽しみます。料金・チェックインは予約時に確認。'], links: [{ label: '天童ホテル公式', href: 'https://www.tendohotel.co.jp/' }] }
+  { title: '天童ホテルに宿泊', image: rakutenHotels.tendoHotel.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.tendoHotel, points: ['温泉と食事を楽しみます。料金・チェックインは予約時に確認。'], links: [{ label: '天童ホテル公式', href: 'https://www.tendohotel.co.jp/' }] }
 ]}]} />
 
 ## 2日目：将棋のまちを歩く

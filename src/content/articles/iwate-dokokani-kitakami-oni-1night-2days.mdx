@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "北上駅", "鬼の館", "鬼剣舞"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 北上駅 → 駅前泊', steps: [
   { title: '指定新幹線で北上駅に到着', points: ['翌日の交通と展示、帰りの新幹線を確認します。'], transitDetail: { method: '徒歩', route: '北上駅西口 → 南部ホテル', specs: ['徒歩約1分。'] }, links: [{ label: '南部ホテル公式', href: 'https://www.nanbuhotel.com/access/' }] },
-  { title: '南部ホテルに宿泊', points: ['駅前に泊まり、翌日の見学に備えます。食事・料金は予約時に確認。'] }
+  { title: '南部ホテルに宿泊', image: rakutenHotels.hotel1668.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel1668, points: ['駅前に泊まり、翌日の見学に備えます。食事・料金は予約時に確認。'] }
 ]}]} />
 
 ## 2日目：鬼をめぐる文化を学ぶ

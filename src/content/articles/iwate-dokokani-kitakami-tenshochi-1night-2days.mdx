@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "北上駅", "展勝地", "みちのく民俗村"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 北上駅 → 駅前泊', steps: [
   { title: '指定列車で北上駅に到着', points: ['翌日の施設の開館と帰りの新幹線を確認。'], transitDetail: { method: '徒歩', route: '北上駅西口 → 南部ホテル', specs: ['徒歩約1分。'] }, links: [{ label: '南部ホテル公式：アクセス', href: 'https://www.nanbuhotel.com/access/' }] },
-  { title: '南部ホテルに宿泊', points: ['駅周辺で食事を楽しみます。宿泊料金・食事条件は予約時に確認。'] }
+  { title: '南部ホテルに宿泊', image: rakutenHotels.hotel1668.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel1668, points: ['駅周辺で食事を楽しみます。宿泊料金・食事条件は予約時に確認。'] }
 ]}]} />
 
 ## 2日目：水辺と古民家を巡る

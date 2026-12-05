@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "古川駅", "鳴子温泉", "陸羽東線"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ JR東日本、大崎市、鳴子温泉郷観光協会、宿の公式案内をも
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 古川駅 → 鳴子温泉駅 → 鳴子観光ホテル', steps: [
   { title: '古川駅で陸羽東線へ', points: ['新幹線の到着と在来線の接続を確認し、鳴子温泉へ向かいます。'], transitDetail: { method: 'JR陸羽東線', route: '古川駅 → 鳴子温泉駅', specs: ['新幹線とは別運賃。'] }, links: [{ label: 'JR東日本：古川駅の時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1388/1388040.html' }, { label: 'JR東日本：東北エリア運行情報', href: 'https://traininfo.jreast.co.jp/train_info/tohoku.aspx' }] },
-  { title: '鳴子観光ホテルに宿泊', points: ['鳴子温泉駅から徒歩約2分。食事開始時刻と宿泊料金は予約時に確認。'], links: [{ label: '鳴子観光ホテル公式：交通', href: 'https://www.narukokankouhotel.co.jp/access/' }] }
+  { title: '鳴子観光ホテルに宿泊', image: rakutenHotels.hotel9300.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel9300, points: ['鳴子温泉駅から徒歩約2分。食事開始時刻と宿泊料金は予約時に確認。'], links: [{ label: '鳴子観光ホテル公式：交通', href: 'https://www.narukokankouhotel.co.jp/access/' }] }
 ]}]} />
 
 ## 2日目：温泉街と共同浴場

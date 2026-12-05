@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "二戸駅", "福田繁雄デザイン館", "田中舘愛橘"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 二戸駅 → 二戸パークホテル', steps: [
   { title: '指定列車で二戸駅に到着', points: ['翌日の開館と帰りの新幹線を確認。'], transitDetail: { method: '徒歩またはタクシー', route: '二戸駅 → 二戸パークホテル', specs: ['徒歩約12分。'] }, links: [{ label: '二戸パークホテル公式', href: 'https://www.ninohe-parkhotel.jp/' }] },
-  { title: '二戸パークホテルに宿泊', points: ['宿泊料金・食事条件を予約時に確認します。'] }
+  { title: '二戸パークホテルに宿泊', image: rakutenHotels.ninohePark.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.ninohePark, points: ['宿泊料金・食事条件を予約時に確認します。'] }
 ]}]} />
 
 ## 2日目：2つの展示を楽しむ

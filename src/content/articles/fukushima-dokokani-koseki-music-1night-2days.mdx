@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "福島駅", "古関裕而", "車なし", "モデルコース"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -27,7 +28,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '東京駅から指定された新幹線で福島駅へ', points: ['福島駅に着いたら、翌日の帰りの列車とバスの時刻を確認します。宿泊予定のホテルに大きな荷物を預け、駅東口から街へ。'], transitDetail: { method: '徒歩約1分', route: '福島駅東口 → 福島市街なか交流館', specs: ['交流館はエスタビル地下1階です。'] }, links: [{ label: '福島市観光ノート：街なか交流館', href: 'https://www.f-kankou.jp/spot/6499' }] },
   { title: '福島市街なか交流館', duration: '見学・休憩の目安 45分', points: ['古関裕而に関する資料と、連続テレビ小説「エール」関連の展示を見学。入館は無料です。', '案内上の営業時間は10〜19時。年末年始の休業やイベントによる利用制限を確認します。'], transitDetail: { method: '徒歩で駅東口周辺へ', route: '街なか交流館 → 福島駅東口周辺' }, links: [{ label: '施設案内・営業時間', href: 'https://www.f-kankou.jp/spot/6499' }] },
   { title: '駅周辺で夕食', duration: '目安 60〜90分', points: ['福島駅周辺で夕食を選びます。円盤餃子などを食べたい場合は、店の営業日・提供時間と待ち時間を確認しましょう。'], transitDetail: { method: '徒歩で宿へ', route: '駅東口周辺 → JR東日本ホテルメッツ 福島' } },
-  { title: 'JR東日本ホテルメッツ 福島に宿泊', points: ['福島駅東口から徒歩1分。翌朝のバスや新幹線に向かいやすい立地です。チェックイン15時、チェックアウト11時。', '荷物はチェックイン前・チェックアウト後にフロントへ預けられます。宿泊費と朝食の有無は予約時に確認します。'], links: [{ label: 'ホテル公式：アクセスと宿泊', href: 'https://www.hotelmets.jp/fukushima/' }, { label: '荷物預かりの案内', href: 'https://www.hotelmets.jp/fukushima/stay.html' }] }
+  { title: 'JR東日本ホテルメッツ 福島に宿泊', image: rakutenHotels.hotel42001.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel42001, points: ['福島駅東口から徒歩1分。翌朝のバスや新幹線に向かいやすい立地です。チェックイン15時、チェックアウト11時。', '荷物はチェックイン前・チェックアウト後にフロントへ預けられます。宿泊費と朝食の有無は予約時に確認します。'], links: [{ label: 'ホテル公式：アクセスと宿泊', href: 'https://www.hotelmets.jp/fukushima/' }, { label: '荷物預かりの案内', href: 'https://www.hotelmets.jp/fukushima/stay.html' }] }
 ]}]} />
 
 ## 2日目：古関裕而記念館を訪ねて福島駅へ戻る

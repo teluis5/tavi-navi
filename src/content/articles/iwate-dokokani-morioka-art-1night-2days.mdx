@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "盛岡駅", "岩手県立美術館", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 盛岡駅 → 駅周辺 → 駅直結ホテル', steps: [
   { title: '東京駅から指定列車で盛岡駅へ', points: ['翌日の帰りの列車と美術館の開館を確認し、駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約1分', route: '盛岡駅 → ホテルメトロポリタン盛岡 本館' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://morioka.metropolitan.jp/access/' }] },
-  { title: 'ホテルメトロポリタン盛岡 本館に宿泊', points: ['駅に近い宿を拠点に、翌日は美術館へ。宿泊費や朝食の有無は予約時に確認します。'], links: [{ label: 'ホテル公式', href: 'https://morioka.metropolitan.jp/' }] }
+  { title: 'ホテルメトロポリタン盛岡 本館に宿泊', image: rakutenHotels.hotel395.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel395, points: ['駅に近い宿を拠点に、翌日は美術館へ。宿泊費や朝食の有無は予約時に確認します。'], links: [{ label: 'ホテル公式', href: 'https://morioka.metropolitan.jp/' }] }
 ]}]} />
 
 ## 2日目：岩手県立美術館で作品に触れる

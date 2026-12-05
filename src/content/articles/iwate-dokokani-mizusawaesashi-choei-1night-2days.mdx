@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "水沢江刺駅", "高野長英記念館", "水沢公園"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 水沢江刺駅 → 水沢', steps: [
   { title: '水沢江刺駅から水沢駅方面へ', points: ['バスとタクシーの乗り場・便を確認します。'], transitDetail: { method: '路線バスまたはタクシー', route: '水沢江刺駅 → 水沢駅周辺', specs: ['新幹線とは別料金。'] }, links: [{ label: '岩手県交通：奥州地区時刻表', href: 'https://www.iwatekenkotsu.co.jp/oshuu.html' }] },
-  { title: 'ホテルルートイン奥州に宿泊', points: ['翌日の記念館見学に備えます。宿泊料金・食事条件は予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/' }] }
+  { title: 'ホテルルートイン奥州に宿泊', image: rakutenHotels.routeInnOshu.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.routeInnOshu, points: ['翌日の記念館見学に備えます。宿泊料金・食事条件は予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/' }] }
 ]}]} />
 
 ## 2日目：長英と水沢の歴史

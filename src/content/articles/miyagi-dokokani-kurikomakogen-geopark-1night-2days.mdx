@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "くりこま高原駅", "栗駒山麓ジオパーク", "自然"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → くりこま高原駅 → 駅前泊', steps: [
   { title: '指定列車でくりこま高原駅へ', points: ['翌日の開館と帰りの新幹線を確認します。'], transitDetail: { method: '徒歩', route: 'くりこま高原駅 → ホテルエポカ', specs: ['駅から徒歩約1分。'] }, links: [{ label: 'ホテルエポカ公式', href: 'https://epoca21.co.jp/' }] },
-  { title: 'ホテルエポカに宿泊', points: ['駅前の宿に泊まり、翌日のタクシーを予約。食事条件は宿へ確認。'] }
+  { title: 'ホテルエポカに宿泊', image: rakutenHotels.hotelEpoca.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotelEpoca, points: ['駅前の宿に泊まり、翌日のタクシーを予約。食事条件は宿へ確認。'] }
 ]}]} />
 
 ## 2日目：大地と暮らしを学ぶ

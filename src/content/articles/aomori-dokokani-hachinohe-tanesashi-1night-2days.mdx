@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "八戸駅", "種差海岸", "八戸線", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 八戸駅 → 駅周辺 → 駅前泊', steps: [
   { title: '東京駅から指定列車で八戸駅へ', points: ['翌日の八戸線と復路新幹線を確認し、駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約1分', route: '八戸駅東口 → JR東日本ホテルメッツ 八戸' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.hotelmets.jp/hachinohe/' }] },
-  { title: 'JR東日本ホテルメッツ 八戸に宿泊', points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線に乗れます。宿泊費、朝食、荷物の扱いは予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] }
+  { title: 'JR東日本ホテルメッツ 八戸に宿泊', image: rakutenHotels.hotel16115.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel16115, points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線に乗れます。宿泊費、朝食、荷物の扱いは予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] }
 ]}]} />
 
 ## 2日目：八戸線で種差海岸へ

@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "新白河駅", "白河小峰城", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新白河駅 → 駅前泊', steps: [
   { title: '指定された新幹線で新白河駅へ', points: ['翌日の東北本線と復路新幹線の時刻を確認します。'], transitDetail: { method: '徒歩', route: '新白河駅東口 → カーサホテル新白河', specs: ['駅から徒歩約2分。'] } },
-  { title: 'カーサホテル新白河に宿泊', points: ['駅前で夕食を選び、翌日の白河散策に備えます。料金と食事条件は予約時に確認。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.casahotel.jp/access.php' }] }
+  { title: 'カーサホテル新白河に宿泊', image: rakutenHotels.casaShinshirakawa.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.casaShinshirakawa, points: ['駅前で夕食を選び、翌日の白河散策に備えます。料金と食事条件は予約時に確認。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.casahotel.jp/access.php' }] }
 ]}]} />
 
 ## 2日目：小峰城と歴史館

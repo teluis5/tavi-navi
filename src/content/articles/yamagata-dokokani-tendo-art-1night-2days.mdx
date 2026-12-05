@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "天童駅", "広重美術館", "出羽桜美術館"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 天童駅 → 天童ホテル', steps: [
   { title: '天童駅に到着', points: ['指定列車の到着時刻を宿へ伝え、駅の迎えを前日までに予約します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '天童駅 → 天童ホテル', specs: ['タクシーは別料金。'] }, links: [{ label: '天童ホテル公式：送迎', href: 'https://www.tendohotel.co.jp/access/' }] },
-  { title: '天童ホテルに宿泊', points: ['温泉と食事を楽しみ、翌日の展示を確認。'], links: [{ label: '天童ホテル公式', href: 'https://www.tendohotel.co.jp/' }] }
+  { title: '天童ホテルに宿泊', image: rakutenHotels.tendoHotel.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.tendoHotel, points: ['温泉と食事を楽しみ、翌日の展示を確認。'], links: [{ label: '天童ホテル公式', href: 'https://www.tendohotel.co.jp/' }] }
 ]}]} />
 
 ## 2日目：2つの美術館へ

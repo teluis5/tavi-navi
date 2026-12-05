@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "郡山駅", "磐梯熱海温泉", "磐越西線", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -26,7 +27,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 郡山駅 → 磐梯熱海駅 → ホテル華の湯', steps: [
   { title: '東京駅から指定列車で郡山駅へ', points: ['郡山駅で磐越西線に乗り換え。宿へ到着する時刻と送迎の利用方法を確認します。'], transitDetail: { method: 'JR磐越西線', route: '郡山駅 → 磐梯熱海駅', specs: ['新幹線とは別運賃。運行時刻は旅行日に確認。'] } },
   { title: '磐梯熱海駅前の足湯', duration: '休憩の目安 20分', points: ['駅前で足湯を楽しみます。利用できない場合は立ち寄りを省き、直接宿へ向かいます。'], links: [{ label: '郡山市観光協会：駅前足湯', href: 'https://www.kanko-koriyama.gr.jp/tourism/detail7-1-407.html' }], transitDetail: { method: '宿の送迎など', route: '磐梯熱海駅 → ホテル華の湯', specs: ['送迎の予約・運行条件と集合場所を宿に確認。'] } },
-  { title: 'ホテル華の湯に宿泊', points: ['温泉で休み、翌日は磐梯熱海駅から郡山駅へ戻ります。食事の時刻と宿泊費は予約時に確認します。'], links: [{ label: 'ホテル公式：宿泊と送迎', href: 'https://www.hotelhananoyu.jp/' }] }
+  { title: 'ホテル華の湯に宿泊', image: rakutenHotels.hotel15988.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel15988, points: ['温泉で休み、翌日は磐梯熱海駅から郡山駅へ戻ります。食事の時刻と宿泊費は予約時に確認します。'], links: [{ label: 'ホテル公式：宿泊と送迎', href: 'https://www.hotelhananoyu.jp/' }] }
 ]}]} />
 
 ## 2日目：温泉宿から郡山駅へ

@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "盛岡駅", "盛岡手づくり村", "つなぎ温泉", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -26,7 +27,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 盛岡駅 → 盛岡手づくり村 → つなぎ温泉', steps: [
   { title: '東京駅から指定列車で盛岡駅へ', points: ['宿の夕食時刻と手づくり村から先の便を確認し、盛岡駅東口からつなぎ方面へ。'], transitDetail: { method: '岩手県交通バス', route: '盛岡駅 → 盛岡手づくり村前', specs: ['繋・鶯宿方面の対象便を利用。運行日・時刻・運賃を確認します。'] }, links: [{ label: '岩手県交通：つなぎ方面時刻表', href: 'https://iwatekenkotsu.co.jp/pdf/timetable/11_shizukuishi/11010_tsunagi-shizukuishi_20261001.pdf' }] },
   { title: '盛岡手づくり村', duration: '見学の目安 90分', points: ['工房や地場産業の売り場を訪ねます。営業時間は8時40分〜17時、年末年始休館。体験する場合は工房の予約と所要時間を確認。'], links: [{ label: '盛岡市：施設と交通', href: 'https://www.city.morioka.iwate.jp/shisetsu/bunka/kinenkan/1006815.html' }, { label: '手づくり村公式：よくある質問', href: 'https://tezukurimura.com/qanda/' }], transitDetail: { method: '岩手県交通バス', route: '盛岡手づくり村前 → ホテル紫苑に近い停留所', specs: ['利用便の経由地、降車停留所と宿までの道を事前に確認。'] } },
-  { title: '盛岡つなぎ温泉 ホテル紫苑に宿泊', points: ['御所湖畔の宿を拠点に、温泉で休みます。部屋・食事・宿泊料金は予約時に確認。盛岡駅発着の送迎を使う場合は、事前に運行と予約条件を確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.hotel-shion.com/access/' }] }
+  { title: '盛岡つなぎ温泉 ホテル紫苑に宿泊', image: rakutenHotels.hotel10629.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel10629, points: ['御所湖畔の宿を拠点に、温泉で休みます。部屋・食事・宿泊料金は予約時に確認。盛岡駅発着の送迎を使う場合は、事前に運行と予約条件を確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.hotel-shion.com/access/' }] }
 ]}]} />
 
 ## 2日目：つなぎ温泉から盛岡駅へ

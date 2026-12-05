@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "仙台駅", "松島", "瑞巌寺", "仙石線", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 仙台駅 → 駅周辺散策 → 仙台駅前泊', steps: [
   { title: '東京駅から指定された新幹線で仙台駅へ', points: ['翌日の復路列車と仙石線を確認。駅周辺で夕食と買い物を楽しみます。'], transitDetail: { method: '徒歩約1分', route: '仙台駅西口 → ホテルメトロポリタン仙台' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://sendai.metropolitan.jp/access/' }] },
-  { title: 'ホテルメトロポリタン仙台に宿泊', points: ['仙台駅西口から徒歩1分。翌朝、駅から仙石線に乗りやすい宿です。チェックインは15時から。料金と朝食は予約時に確認します。'], links: [{ label: 'ホテル公式：宿泊案内', href: 'https://sendai.metropolitan.jp/stay/guide/' }] }
+  { title: 'ホテルメトロポリタン仙台に宿泊', image: rakutenHotels.metropolitanSendai.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.metropolitanSendai, points: ['仙台駅西口から徒歩1分。翌朝、駅から仙石線に乗りやすい宿です。チェックインは15時から。料金と朝食は予約時に確認します。'], links: [{ label: 'ホテル公式：宿泊案内', href: 'https://sendai.metropolitan.jp/stay/guide/' }] }
 ]}]} />
 
 ## 2日目：仙石線で松島海岸へ

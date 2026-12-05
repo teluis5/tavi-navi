@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "米沢駅", "上杉家廟所", "東光の酒蔵", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 米沢駅 → 駅周辺 → 駅前泊', steps: [
   { title: '東京駅から指定されたつばさで米沢駅へ', points: ['翌日の帰りの列車とバスを確認し、駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約3分', route: '米沢駅西口 → 東横INN米沢駅前' }, links: [{ label: 'ホテル公式', href: 'https://www.toyoko-inn.com/search/detail/00052/' }] },
-  { title: '東横INN米沢駅前に宿泊', points: ['米沢駅西口から徒歩約3分。翌朝は東口から市街地循環バスに向かいます。宿泊費と朝食は予約時に確認。'] }
+  { title: '東横INN米沢駅前に宿泊', image: rakutenHotels.hotel31472.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel31472, points: ['米沢駅西口から徒歩約3分。翌朝は東口から市街地循環バスに向かいます。宿泊費と朝食は予約時に確認。'] }
 ]}]} />
 
 ## 2日目：上杉家廟所と東光の酒蔵へ

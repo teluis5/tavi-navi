@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "いわて沼宮内駅", "奥中山高原", "温泉", "IGR"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → いわて沼宮内駅 → 奥中山高原駅 → ホテル', steps: [
   { title: 'いわて沼宮内駅でIGRに乗り換え', points: ['新幹線到着後、別運賃のIGRで奥中山高原駅へ向かいます。'], transitDetail: { method: 'IGRいわて銀河鉄道・送迎またはバス', route: 'いわて沼宮内駅 → 奥中山高原駅 → ホテル奥中山高原', specs: ['駅からホテルまでは車約10分。送迎は条件を確認し要予約。'] }, links: [{ label: '奥中山高原公式：アクセス', href: 'https://www.okunakayamakogen.jp/access/' }, { label: '宿のアクセス・送迎', href: 'https://travel.yahoo.co.jp/00924158/access/' }] },
-  { title: 'ホテル奥中山高原に宿泊', points: ['温泉と食事を楽しみます。到着・夕食時刻、宿泊料金を予約時に確認。'], links: [{ label: '奥中山高原公式：宿泊', href: 'https://www.okunakayamakogen.jp/stay/' }] }
+  { title: 'ホテル奥中山高原に宿泊', image: rakutenHotels.hotel164673.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel164673, points: ['温泉と食事を楽しみます。到着・夕食時刻、宿泊料金を予約時に確認。'], links: [{ label: '奥中山高原公式：宿泊', href: 'https://www.okunakayamakogen.jp/stay/' }] }
 ]}]} />
 
 ## 2日目：高原から駅へ

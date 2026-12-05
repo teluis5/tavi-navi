@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "大曲駅", "横手", "かまくら館", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 大曲駅 → 横手駅 → 駅前泊', steps: [
   { title: '指定列車で大曲駅に到着', points: ['駅で奥羽本線の横手方面と翌日の復路を確認。横手止まりやその先まで行く列車があります。'], transitDetail: { method: 'JR奥羽本線', route: '大曲駅 → 横手駅', specs: ['在来線は別運賃。接続と行き先を確認。'] }, links: [{ label: 'JR東日本：大曲駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0346.html' }] },
-  { title: '横手プラザホテルに宿泊', points: ['横手駅前の宿に荷物を置き、周辺で夕食。宿泊料金や食事は予約時に確認します。'], links: [{ label: '横手プラザホテル公式', href: 'https://yokote.co.jp/plaza-h/' }] }
+  { title: '横手プラザホテルに宿泊', image: rakutenHotels.hotel8538.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel8538, points: ['横手駅前の宿に荷物を置き、周辺で夕食。宿泊料金や食事は予約時に確認します。'], links: [{ label: '横手プラザホテル公式', href: 'https://yokote.co.jp/plaza-h/' }] }
 ]}]} />
 
 ## 2日目：かまくらと城跡の展望を楽しむ

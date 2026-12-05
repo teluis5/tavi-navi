@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "新花巻駅", "花巻温泉", "温泉宿", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新花巻駅 → 花巻温泉 ホテル花巻', steps: [
   { title: '東京駅から指定された新幹線で新花巻駅へ', points: ['事前予約した送迎に間に合うことを確認し、西口バス乗り場へ。'], transitDetail: { method: '花巻温泉の予約制送迎', route: '新花巻駅 → 花巻温泉', specs: ['予約のない場合は運行しません。便・乗り場・休館日を宿へ確認。'] }, links: [{ label: '花巻温泉公式：送迎と予約', href: 'https://www.hanamakionsen.co.jp/access/' }] },
-  { title: '花巻温泉 ホテル花巻に宿泊', points: ['温泉で休みます。宿泊費、夕食、チェックイン、利用可能な浴場はプランと旅行日について確認。', '施設の定期点検などで休館・送迎運休となる期間があります。'], links: [{ label: '花巻温泉公式', href: 'https://www.hanamakionsen.co.jp/' }, { label: '花巻観光協会：送迎・運休案内', href: 'https://www.kanko-hanamaki.ne.jp/news/article.php?p=632' }] }
+  { title: '花巻温泉 ホテル花巻に宿泊', image: rakutenHotels.hotel13485.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel13485, points: ['温泉で休みます。宿泊費、夕食、チェックイン、利用可能な浴場はプランと旅行日について確認。', '施設の定期点検などで休館・送迎運休となる期間があります。'], links: [{ label: '花巻温泉公式', href: 'https://www.hanamakionsen.co.jp/' }, { label: '花巻観光協会：送迎・運休案内', href: 'https://www.kanko-hanamaki.ne.jp/news/article.php?p=632' }] }
 ]}]} />
 
 ## 2日目：宿から新花巻駅へ戻る

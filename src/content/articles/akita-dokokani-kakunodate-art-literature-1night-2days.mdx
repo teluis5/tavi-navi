@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "角館駅", "平福記念美術館", "新潮社記念文学館", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -28,7 +29,7 @@ import photoStreet from '../blog/dokokani-kakunodate-bukeyashiki-daytrip/hero.we
   { title: '東京駅から指定されたこまちで角館駅へ', points: ['列車の到着時刻を確認。文学館までの徒歩と見学時間を考慮し、最終入館より十分前に出発します。'], transitDetail: { method: '徒歩約10分', route: '角館駅 → 新潮社記念文学館', specs: ['積雪や歩行速度に合わせて余裕を取ります。'] }, links: [{ label: '文学館へのアクセス', href: 'https://www.city.semboku.akita.jp/sightseeing/bungakukan/index.html' }] },
   { title: '新潮社記念文学館', duration: '見学の目安 60分', points: ['新潮社と角館に関わる展示を見学します。企画展の内容や休館日は訪問日に合わせて確認。'], transitDetail: { method: '徒歩', route: '文学館 → 外町の商人町', specs: ['途中の町並みを眺めながら歩きます。'] }, links: [{ label: '仙北市：新潮社記念文学館', href: 'https://www.city.semboku.akita.jp/sightseeing/bungakukan/index.html' }] },
   { title: '外町を歩き、夕食へ', duration: '散策の目安 60分', points: ['商家や蔵の残る通りを歩き、安藤醸造本店付近の街並みへ。立ち寄る店の営業と夕食は事前に確認します。'], transitDetail: { method: '徒歩', route: '外町 → 角館駅前の宿', specs: ['暗くなる前に宿への道を確認します。'] }, links: [{ label: '観光協会：角館の散策コース', href: 'https://tazawako-kakunodate.com/course/1/' }] },
-  { title: 'ホテル B4T 角館に宿泊', points: ['JR角館駅に隣接。翌日は駅前から美術館に向かえます。チェックイン15時、チェックアウト10時。宿泊はキャッシュレス決済限定で、ホテルの朝食提供はありません。', '宿泊者専用ロッカーはチェックイン日からチェックアウト日まで利用できます。'], links: [{ label: 'ホテル公式：設備と予約', href: 'https://www.hotel-b4t.jp/kakunodate/' }] }
+  { title: 'ホテル B4T 角館に宿泊', image: rakutenHotels.hotel1720.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel1720, points: ['JR角館駅に隣接。翌日は駅前から美術館に向かえます。チェックイン15時、チェックアウト10時。宿泊はキャッシュレス決済限定で、ホテルの朝食提供はありません。', '宿泊者専用ロッカーはチェックイン日からチェックアウト日まで利用できます。'], links: [{ label: 'ホテル公式：設備と予約', href: 'https://www.hotel-b4t.jp/kakunodate/' }] }
 ]}]} />
 
 ## 2日目：平福記念美術館から武家町を歩く

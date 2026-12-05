@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "高畠駅", "まほろばの緑道", "サイクリング"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 高畠駅 → 駅隣接のホテル', steps: [
   { title: '新幹線で高畠駅へ', points: ['翌日の天気、レンタサイクルの在庫と返却方法を駅の観光案内所に確認。'], transitDetail: { method: '徒歩', route: '高畠駅 → ホテルフォルクローロ高畠', specs: ['駅に隣接。'] } },
-  { title: 'ホテルフォルクローロ高畠に宿泊', points: ['翌日の行程に備え、駅隣接の宿へ。料金・食事は予約時に確認。'], links: [{ label: 'ホテル公式サイト', href: 'https://familio-folkloro.com/takahata/' }] }
+  { title: 'ホテルフォルクローロ高畠に宿泊', image: rakutenHotels.folkloroTakahata.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.folkloroTakahata, points: ['翌日の行程に備え、駅隣接の宿へ。料金・食事は予約時に確認。'], links: [{ label: 'ホテル公式サイト', href: 'https://familio-folkloro.com/takahata/' }] }
 ]}]} />
 
 ## 2日目：旧鉄道跡をたどる

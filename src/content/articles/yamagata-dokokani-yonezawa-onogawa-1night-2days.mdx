@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "米沢駅", "小野川温泉", "温泉宿", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 米沢駅 → 小野川温泉 → うめや旅館', steps: [
   { title: '東京駅から指定されたつばさで米沢駅へ', points: ['宿の夕食とチェックインの時刻に間に合うバスを確認します。'], transitDetail: { method: '山交バス', route: '米沢駅前 → 小野川温泉', specs: ['旅館の案内では約25分。利用便と運賃を旅行日に確認。'] }, links: [{ label: '山交バス：小野川温泉方面', href: 'https://www.yamagatakotsu.jp/busroute5/yzs1/' }] },
-  { title: 'うめや旅館に宿泊', points: ['旅館公式案内では小野川温泉のバス停のそば。到着後は温泉で休みます。', '宿泊料金、夕食、チェックイン条件を予約時に確認。送迎の現状も旅館に確認してください。'], links: [{ label: 'うめや旅館：交通案内', href: 'https://onsentamago.com/access.html' }] }
+  { title: 'うめや旅館に宿泊', image: rakutenHotels.hotel109154.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel109154, points: ['旅館公式案内では小野川温泉のバス停のそば。到着後は温泉で休みます。', '宿泊料金、夕食、チェックイン条件を予約時に確認。送迎の現状も旅館に確認してください。'], links: [{ label: 'うめや旅館：交通案内', href: 'https://onsentamago.com/access.html' }] }
 ]}]} />
 
 ## 2日目：温泉街を歩き米沢駅へ

@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "高畠駅", "高畠ワイナリー", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 高畠駅 → 駅隣接のホテル', steps: [
   { title: '指定列車で高畠駅に到着', points: ['ホテルのチェックイン時刻と、翌日のワイナリーの営業を確認します。'], transitDetail: { method: '徒歩', route: '高畠駅 → ホテルフォルクローロ高畠', specs: ['駅に隣接しています。'] } },
-  { title: 'ホテルフォルクローロ高畠に宿泊', points: ['駅に隣接する温泉施設「太陽館」を利用し、旅の疲れを癒やします。宿泊条件や入浴の利用時間を予約時に確認。'], links: [{ label: 'ホテル公式サイト', href: 'https://familio-folkloro.com/takahata/' }] }
+  { title: 'ホテルフォルクローロ高畠に宿泊', image: rakutenHotels.folkloroTakahata.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.folkloroTakahata, points: ['駅に隣接する温泉施設「太陽館」を利用し、旅の疲れを癒やします。宿泊条件や入浴の利用時間を予約時に確認。'], links: [{ label: 'ホテル公式サイト', href: 'https://familio-folkloro.com/takahata/' }] }
 ]}]} />
 
 ## 2日目：高畠ワイナリーへ

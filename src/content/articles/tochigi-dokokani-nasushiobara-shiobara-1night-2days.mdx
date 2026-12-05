@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "那須塩原駅", "塩原温泉", "紅の吊橋"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 那須塩原駅 → タキガワテラス', steps: [
   { title: '指定新幹線で那須塩原駅に到着', points: ['予約済みの送迎、または運行時刻を確認した路線バスなどで宿へ。'], transitDetail: { method: '要予約の送迎または路線バス・タクシー', route: '那須塩原駅 → 那須塩原温泉 タキガワテラス', specs: ['無料送迎は宿泊日前日8時までに予約。運行時刻・乗り場を確認。'] }, links: [{ label: 'タキガワテラス公式：交通', href: 'https://takigawa-terrace.com/access' }] },
-  { title: '那須塩原温泉 タキガワテラスに宿泊', points: ['宿で温泉と食事を楽しみます。指定列車の到着から食事に間に合うか予約時に確認。'], links: [{ label: 'タキガワテラス公式', href: 'https://takigawa-terrace.com/' }] }
+  { title: '那須塩原温泉 タキガワテラスに宿泊', image: rakutenHotels.hotel182177.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel182177, points: ['宿で温泉と食事を楽しみます。指定列車の到着から食事に間に合うか予約時に確認。'], links: [{ label: 'タキガワテラス公式', href: 'https://takigawa-terrace.com/' }] }
 ]}]} />
 
 ## 2日目：塩原の歴史と川の風景

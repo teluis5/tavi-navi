@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "七戸十和田駅", "鷹山宇一記念美術館", "道の駅しちのへ"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 七戸十和田駅 → 駅近くの宿', steps: [
   { title: '指定新幹線で七戸十和田駅へ', points: ['翌日の美術館の開館を確認します。'], transitDetail: { method: '徒歩', route: '七戸十和田駅 → ピースワン七戸十和田', specs: ['駅から徒歩約5分。'] }, links: [{ label: '宿のアクセス', href: 'https://www.jalan.net/yad372416/access/' }] },
-  { title: 'ピースワン七戸十和田に宿泊', points: ['一棟貸しの宿。人数・料金・食事の用意を予約時に確認します。'], links: [{ label: '宿泊プランの案内', href: 'https://hotel.travel.rakuten.co.jp/hotelinfo/plan/196217' }] }
+  { title: 'ピースワン七戸十和田に宿泊', image: rakutenHotels.hotel196217.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel196217, points: ['一棟貸しの宿。人数・料金・食事の用意を予約時に確認します。'], links: [{ label: '宿泊プランの案内', href: 'https://hotel.travel.rakuten.co.jp/hotelinfo/plan/196217' }] }
 ]}]} />
 
 ## 2日目：七戸の美術と特産品

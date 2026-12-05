@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "白石蔵王駅", "白石城", "武家屋敷"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 白石蔵王駅 → 駅前泊', steps: [
   { title: '指定新幹線で白石蔵王駅へ', points: ['翌日の施設の開館と帰りの列車を確認します。'], transitDetail: { method: '徒歩', route: '白石蔵王駅 → ベネシアンホテル白石蔵王', specs: ['駅前のホテルへ。'] }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.venezian.jp/access/' }] },
-  { title: 'ベネシアンホテル白石蔵王に宿泊', points: ['駅近くで食事をとり、翌日の散策に備えます。宿泊料金は予約時に確認。'] }
+  { title: 'ベネシアンホテル白石蔵王に宿泊', image: rakutenHotels.hotel20502.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel20502, points: ['駅近くで食事をとり、翌日の散策に備えます。宿泊料金は予約時に確認。'] }
 ]}]} />
 
 ## 2日目：城下町の歴史をたどる

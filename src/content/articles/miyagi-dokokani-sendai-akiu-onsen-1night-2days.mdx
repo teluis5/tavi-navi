@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "仙台駅", "秋保温泉", "磊々峡", "温泉宿", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 仙台駅 → 秋保温泉湯元 → ホテルニュー水戸屋', steps: [
   { title: '東京駅から指定された新幹線で仙台駅へ', points: ['宿の食事やチェックイン時刻を確認し、駅西口バスプール8番のりばへ。'], transitDetail: { method: '宮城交通バス', route: '仙台駅前 → 秋保温泉湯元', specs: ['秋保温泉方面の便を利用。運行日・時刻・運賃を確認します。'] }, links: [{ label: '秋保・里センター：交通案内', href: 'https://akiusato.jp/kannai/access01.html' }] },
-  { title: 'ホテルニュー水戸屋に宿泊', points: ['秋保温泉湯元停留所の目の前にある温泉宿。翌日はのぞき橋周辺の景色を楽しめます。', '宿泊日・人数による料金、夕食とチェックインの条件を予約時に確認。宿の仙台駅発着送迎を使う場合は、予約方法と空きを別途確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.mitoya-group.co.jp/access.html' }, { label: 'ホテル公式：よくある質問', href: 'https://www.mitoya-group.co.jp/faq.html' }] }
+  { title: 'ホテルニュー水戸屋に宿泊', image: rakutenHotels.hotel29475.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel29475, points: ['秋保温泉湯元停留所の目の前にある温泉宿。翌日はのぞき橋周辺の景色を楽しめます。', '宿泊日・人数による料金、夕食とチェックインの条件を予約時に確認。宿の仙台駅発着送迎を使う場合は、予約方法と空きを別途確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.mitoya-group.co.jp/access.html' }, { label: 'ホテル公式：よくある質問', href: 'https://www.mitoya-group.co.jp/faq.html' }] }
 ]}]} />
 
 ## 2日目：磊々峡を訪ねて仙台駅へ

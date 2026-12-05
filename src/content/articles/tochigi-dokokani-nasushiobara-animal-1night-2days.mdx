@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "那須塩原駅", "那須どうぶつ王国", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -25,7 +26,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 那須塩原駅 → 駅前泊', steps: [
   { title: '指定新幹線で那須塩原駅に到着', points: ['施設の営業日と、翌日の往復シャトルを予約済みか確認します。'], transitDetail: { method: '徒歩', route: '那須塩原駅西口 → 東横INN那須塩原駅西口', specs: ['徒歩約1分。'] }, links: [{ label: '東横イン公式：ホテル案内', href: 'https://www.toyoko-inn.com/lp/new_open/00372/' }] },
-  { title: '東横INN那須塩原駅西口に宿泊', points: ['翌朝の出発に備えます。料金や食事は予約時に確認。'] }
+  { title: '東横INN那須塩原駅西口に宿泊', image: rakutenHotels.hotel198329.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel198329, points: ['翌朝の出発に備えます。料金や食事は予約時に確認。'] }
 ]}]} />
 
 ## 2日目：那須どうぶつ王国へ

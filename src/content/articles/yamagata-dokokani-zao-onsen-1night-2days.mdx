@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "山形駅", "蔵王温泉", "温泉宿", "車なし"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -26,7 +27,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 山形駅 → 蔵王温泉バスターミナル → おおみや旅館', steps: [
   { title: '東京駅から指定されたつばさで山形駅へ', points: ['宿の夕食とチェックインの時刻に間に合うバスを確認。山形駅前から蔵王温泉行きに乗車します。'], transitDetail: { method: '山交バス', route: '山形駅前 → 蔵王温泉バスターミナル', specs: ['宿の案内では約40分。時刻・運賃は旅行日の案内で確認します。'] }, links: [{ label: '山交バス：蔵王温泉行き', href: 'https://www.yamagatakotsu.jp/busroute1/z90/' }] },
   { title: 'おおみや旅館へ', points: ['蔵王温泉バスターミナルから徒歩約5分。温泉街の旅館にチェックインします。'], transitDetail: { method: '徒歩約5分', route: '蔵王温泉バスターミナル → おおみや旅館' }, links: [{ label: '旅館公式：アクセス', href: 'https://www.oomiyaryokan.jp/access/' }] },
-  { title: 'おおみや旅館に宿泊', points: ['温泉街に滞在し、翌朝は共同浴場や街歩きへ。料金、夕食、チェックイン条件は予約時に確認します。', '山形駅発着の無料送迎を使う場合は、3日前までに申し込み、旅行日の運行・時刻・空きを確認します。'], links: [{ label: '旅館公式：宿泊と送迎', href: 'https://www.oomiyaryokan.jp/' }] }
+  { title: 'おおみや旅館に宿泊', image: rakutenHotels.hotel5722.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel5722, points: ['温泉街に滞在し、翌朝は共同浴場や街歩きへ。料金、夕食、チェックイン条件は予約時に確認します。', '山形駅発着の無料送迎を使う場合は、3日前までに申し込み、旅行日の運行・時刻・空きを確認します。'], links: [{ label: '旅館公式：宿泊と送迎', href: 'https://www.oomiyaryokan.jp/' }] }
 ]}]} />
 
 ## 2日目：温泉街を歩き山形駅へ
