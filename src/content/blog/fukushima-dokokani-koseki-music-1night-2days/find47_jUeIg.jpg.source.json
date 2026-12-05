@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_jUeIg",
+  "provider": {
+    "nameJa": "T-KIMURA",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/jUeIg.html"
+  },
+  "subject": {
+    "titleJa": "福島 福島市渡利 花見山公園の桜と吾妻連峰",
+    "sourceFields": {
+      "photoNo": "NO.00003287",
+      "h1Raw": "福島県 福島　福島市渡利　花見山公園の桜と吾妻連峰",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "吾妻連峰を背景に桜など春一色です。",
+      "photographerUrl": "https://app.find47.jp/ja/u/ugvpk",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS 40D",
+        "レンズ": "EF-S17-85mm f/4-5.6 IS USM",
+        "撮影日時": "2008-04-12 09:46:23 +0900",
+        "ISO感度": "250",
+        "露出時間": "1/320",
+        "露光補正値": "0",
+        "絞り": "13.0",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 85,
+      "downloads": 4246,
+      "latitude": 37.738016,
+      "longitude": 140.4938425,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=37.738016,140.4938425&ll=37.738016,140.4938425&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/287/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/287/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2339 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/287/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "3888 x 2592 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/287/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "福島県"
+  },
+  "specs": {
+    "filename": "find47_jUeIg.jpg",
+    "width": 3888,
+    "height": 2592,
+    "fileSizeBytes": 6353088,
+    "sha256": "415093c3a772aeedcf4acd9c4c3644b06cf76805ae3576e5bfbbc802fef43aa3"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "福島 福島市渡利 花見山公園の桜と吾妻連峰、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "福島 福島市渡利 花見山公園の桜と吾妻連峰（©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/jUeIg.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=12.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/003/287/xl.jpg",
+    "retrievedAt": "2026-11-30T06:57:42.292826+00:00"
+  }
+}

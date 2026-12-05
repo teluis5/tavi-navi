@@ -11,11 +11,19 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "福島駅", "飯坂温泉", "飯坂線", "温泉宿", "車なし"]
 draft: false
 ---
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/fukushima-dokokani-iizaka-onsen-1night-2days/find47_FobKQ.jpg';
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 福島盆地の北にある飯坂温泉へ。福島駅から飯坂線に乗り、温泉街の宿に泊まって、翌日は旧堀切邸の足湯や町歩きを楽しむ旅です。
+
+<TourismPhoto src={regionalPhoto} alt="福島市の花見山公園の春の桜" caption="福島市の花見山公園の春。写真の場所はこの行程に含まれません。" credit="福島県 福島市渡利 花見山公園の桜／T-KIMURA（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/FobKQ.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
 
 <TrainCondition text="福島駅から先の飯坂線は別運賃です。宿のチェックイン・夕食の締切に間に合う到着列車と、翌日の飯坂線から復路新幹線への接続を確認してください。鯖湖湯を利用する場合は休業日と熱い湯に注意します。" />
 
@@ -28,6 +36,10 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '飯坂温泉駅から温泉街の宿へ', points: ['駅周辺の地図を確認し、夕食付きプランなら宿の指定時刻までに到着します。'], transitDetail: { method: '徒歩約7分', route: '飯坂温泉駅 → なかむらや旅館', specs: ['旅館のアクセス案内に基づく目安です。'] }, links: [{ label: 'なかむらや旅館：アクセス', href: 'https://iizaka-nakamuraya.com/access' }] },
   { title: 'なかむらや旅館に宿泊', points: ['温泉街に滞在し、翌日は旧堀切邸周辺へ。宿泊料金、食事、チェックイン時刻や入浴条件は予約時に確認します。'], links: [{ label: '旅館公式', href: 'https://iizaka-nakamuraya.com/' }] }
 ]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel5431, note: '飯坂温泉の宿。駅からの移動や夕食の時間を予約時に確認しましょう。' }
+]} />
 
 ## 2日目：旧堀切邸周辺を散歩し福島駅へ
 
