@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "かみのやま温泉駅", "上山城", "武家屋敷"]
 draft: false
 ---
+import yamagataPhoto1559 from '../blog/yamagata-dokokani-kaminoyama-castle-1night-2days/yamagata_1559.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -33,7 +34,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 2, title: '葉山舘 → 駅 → 上山城 → 武家屋敷 → 駅', steps: [
   { title: '宿から駅へ', points: ['事前予約の送り、またはタクシーで駅に戻ります。荷物を預ける場合は受け取り時間も確保。'], transitDetail: { method: '送迎またはタクシー・徒歩', route: '葉山舘 → かみのやま温泉駅 → 上山城', specs: ['駅から上山城まで徒歩約12分。'] }, links: [{ label: '山形県観光情報：上山城', href: 'https://yamagatakanko.com/attractions/detail_2533.html' }] },
-  { title: '上山城郷土資料館', duration: '見学の目安 60分', points: ['城下町の歴史や資料を見学。開館日と展示を確認します。'], transitDetail: { method: '徒歩', route: '上山城 → 武家屋敷三輪家', specs: ['城周辺の道を散策。'] }, links: [{ label: '上山城公式：利用案内', href: 'https://kaminoyama-castle.info/openclose.html' }] },
+  { title: '上山城郷土資料館', image: yamagataPhoto1559, imageCredit: '山形県（春の様子）', duration: '見学の目安 60分', points: ['城下町の歴史や資料を見学。開館日と展示を確認します。'], transitDetail: { method: '徒歩', route: '上山城 → 武家屋敷三輪家', specs: ['城周辺の道を散策。'] }, links: [{ label: '上山城公式：利用案内', href: 'https://kaminoyama-castle.info/openclose.html' }] },
   { title: '武家屋敷三輪家', duration: '見学の目安 40分', points: ['城下町に残る屋敷を見学。9〜16時45分、大人220円。水曜と12月28日〜1月3日は休館。'], transitDetail: { method: '徒歩またはタクシー', route: '武家屋敷 → かみのやま温泉駅', specs: ['坂道と復路新幹線までの時間を確認。'] }, links: [{ label: '上山市：武家屋敷の公開情報', href: 'https://www.city.kaminoyama.yamagata.jp/soshiki/25/bunka-shisetsu.html' }] },
   { title: '駅から指定列車で帰る', points: ['新幹線に乗る前に荷物を確認します。'] }
 ]}]} />

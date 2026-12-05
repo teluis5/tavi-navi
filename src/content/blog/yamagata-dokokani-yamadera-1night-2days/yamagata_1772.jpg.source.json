@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1772",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_1772.html"
+  },
+  "subject": {
+    "titleJa": "山寺　開山堂",
+    "titleEn": "Yamadera: Rissyakuji Temple,  Kaizando and Nokyodo",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "1772",
+      "カテゴリ": [
+        "文化・歴史 / History and Culture"
+      ],
+      "エリア": [
+        "山形市 / Yamagata"
+      ],
+      "向き": [
+        "横 / Horizontal"
+      ],
+      "季節": [
+        "夏 / Summer"
+      ],
+      "写真サイズ": "5184px×3456px (14MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_1772.jpg",
+    "width": 5184,
+    "height": 3456,
+    "fileSizeBytes": 13664569,
+    "sha256": "60fc4107993c1eff5520a3a5e9241652d64f7be6a49897dd8e9c06fdfa29d2b3"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1772.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": null
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_1772.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=1772&type=5",
+    "retrievedAt": "2026-11-25T02:27:56.766937+00:00"
+  }
+}

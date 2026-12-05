@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "山形駅", "山寺", "立石寺", "仙山線", "車なし"]
 draft: false
 ---
+import yamagataPhoto1772 from '../blog/yamagata-dokokani-yamadera-1night-2days/yamagata_1772.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -34,7 +35,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 <TravelTimeline days={[{ dayNumber: 2, title: '山形駅 → 山寺駅 → 立石寺 → 山形駅 → 東京駅', steps: [
   { title: '朝食後、仙山線で山寺駅へ', points: ['山形駅で帰りの仙山線と新幹線を確認します。'], transitDetail: { method: 'JR仙山線', route: '山形駅 → 山寺駅', specs: ['所要約20分。新幹線とは別運賃です。'] }, links: [{ label: '観光案内：山寺へのアクセス', href: 'https://www.visityamagata.jp/spot-yamagata-yamadera/' }] },
   { title: '山寺駅から立石寺の参道へ', points: ['駅から参拝道の階段入口までは徒歩約10分。飲み物や歩きやすい靴を準備します。'], transitDetail: { method: '徒歩約10分', route: '山寺駅 → 立石寺の参道入口' }, links: [{ label: '立石寺公式：アクセス', href: 'https://rissyakuji.jp/access/' }] },
-  { title: '立石寺を参拝', duration: '石段往復の目安 約90分', points: ['石段を登りながら、開山堂や五大堂などを見学。寺の案内では全行程が石段で、往復約1時間30分です。', '入山料、受付・閉門時間と天候を確認。雪や足元の状態によっては無理に登らず、山麓で過ごします。'], links: [{ label: '立石寺公式', href: 'https://rissyakuji.jp/' }, { label: '山寺観光協会', href: 'https://www.yamaderakankou.com/' }], transitDetail: { method: '徒歩・JR仙山線', route: '立石寺 → 山寺駅 → 山形駅', specs: ['駅まで歩き、列車の待ち時間も確保。'] } },
+  { title: '立石寺を参拝', image: yamagataPhoto1772, imageCredit: '山形県（夏の様子）', duration: '石段往復の目安 約90分', points: ['石段を登りながら、開山堂や五大堂などを見学。寺の案内では全行程が石段で、往復約1時間30分です。', '入山料、受付・閉門時間と天候を確認。雪や足元の状態によっては無理に登らず、山麓で過ごします。'], links: [{ label: '立石寺公式', href: 'https://rissyakuji.jp/' }, { label: '山寺観光協会', href: 'https://www.yamaderakankou.com/' }], transitDetail: { method: '徒歩・JR仙山線', route: '立石寺 → 山寺駅 → 山形駅', specs: ['駅まで歩き、列車の待ち時間も確保。'] } },
   { title: '山形駅で昼食・買い物をして帰路へ', points: ['荷物を受け取り、指定されたつばさの発車前に改札へ。帰りが早いときは食事を調整します。'] }
 ]}]} />
 

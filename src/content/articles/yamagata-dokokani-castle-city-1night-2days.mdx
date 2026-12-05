@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "山形駅", "霞城公園", "文翔館", "車なし"]
 draft: false
 ---
+import yamagataPhoto1778 from '../blog/yamagata-dokokani-castle-city-1night-2days/yamagata_1778.jpg';
+import yamagataPhoto1776 from '../blog/yamagata-dokokani-castle-city-1night-2days/yamagata_1776.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -32,9 +34,9 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 ## 2日目：山形城跡から文翔館へ
 
 <TravelTimeline days={[{ dayNumber: 2, title: '山形駅 → 霞城公園 → 最上義光歴史館 → 文翔館 → 山形駅', steps: [
-  { title: '朝食後、霞城公園へ', points: ['山形城跡の堀や復原された東大手門周辺を歩きます。公園の開門時間は季節によって異なります。'], transitDetail: { method: '徒歩', route: '山形駅 → 霞城公園', specs: ['歩く距離は入口によって変わります。'] }, links: [{ label: '山形市：山形城跡案内', href: 'https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/003/675/2024yamagatajyo.pdf' }] },
+  { title: '朝食後、霞城公園へ', image: yamagataPhoto1776, imageCredit: '山形県（夏の様子）', points: ['山形城跡の堀や復原された東大手門周辺を歩きます。公園の開門時間は季節によって異なります。'], transitDetail: { method: '徒歩', route: '山形駅 → 霞城公園', specs: ['歩く距離は入口によって変わります。'] }, links: [{ label: '山形市：山形城跡案内', href: 'https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/003/675/2024yamagatajyo.pdf' }] },
   { title: '最上義光歴史館', duration: '見学の目安 60分', points: ['山形城ゆかりの資料や最上義光についての展示を見学。開館日・入館締切を確認します。'], links: [{ label: '山形市：最上義光歴史館', href: 'https://www.city.yamagata-yamagata.lg.jp/bunkasports/geijyutsu/1006706/1008028.html' }], transitDetail: { method: '徒歩または路線バス', route: '歴史館 → 文翔館', specs: ['移動方法とバスの便を確認します。'] } },
-  { title: '山形県郷土館「文翔館」', duration: '見学の目安 60分', points: ['旧県庁舎と県会議事堂の建築を見学。工事や催事などで見学できない場所があるため、開館状況を確認します。'], links: [{ label: '山形県観光情報：文翔館', href: 'https://yamagatakanko.com/attractions/detail_2515.html' }], transitDetail: { method: '市役所前から路線バスまたは徒歩', route: '文翔館 → 山形駅', specs: ['市役所前停留所は文翔館から徒歩1分。便と所要時間は当日確認。'] } },
+  { title: '山形県郷土館「文翔館」', image: yamagataPhoto1778, imageCredit: '山形県（夏の様子）', duration: '見学の目安 60分', points: ['旧県庁舎と県会議事堂の建築を見学。工事や催事などで見学できない場所があるため、開館状況を確認します。'], links: [{ label: '山形県観光情報：文翔館', href: 'https://yamagatakanko.com/attractions/detail_2515.html' }], transitDetail: { method: '市役所前から路線バスまたは徒歩', route: '文翔館 → 山形駅', specs: ['市役所前停留所は文翔館から徒歩1分。便と所要時間は当日確認。'] } },
   { title: '山形駅で昼食・買い物をして帰路へ', points: ['宿からの荷物受け取りと、新幹線への乗り換えに余裕を取ります。列車が早い場合は立ち寄りを調整します。'] }
 ]}]} />
 

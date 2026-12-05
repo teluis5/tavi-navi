@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "天童駅", "天童温泉", "山寺", "期間限定"]
 draft: false
 ---
+import yamagataPhoto1772 from '../blog/yamagata-dokokani-tendo-yamadera-1night-2days/yamagata_1772.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -33,7 +34,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 2, title: '天童ホテル前 → 山寺駅 → 立石寺 → 山寺駅 → 天童駅', steps: [
   { title: '天童ホテル前から山寺ライナーへ', points: ['予約不要の実証バス。乗り場と往復便を前もって確認し、天童駅へ戻る便を選びます。'], transitDetail: { method: '山寺ライナー', route: '天童ホテル前 → 山寺駅', specs: ['運行期間限定。片道1,000円、現金払い。'] }, links: [{ label: '山形県観光情報：運行期間と条件', href: 'https://yamagatakanko.com/topics/detail_719.html' }] },
-  { title: '山寺・立石寺を参拝', duration: '参拝の目安 90分以上', points: ['根本中堂から石段を上り、山寺の景色を楽しみます。中学生以上500円、現金のみ。冬季は早く閉門する場合があります。'], transitDetail: { method: '徒歩・山寺ライナー', route: '立石寺 → 山寺駅 → 天童駅', specs: ['雪や凍結時は無理をせず、バスの運行と帰りの新幹線に余裕を。'] }, links: [{ label: '立石寺公式：参拝案内', href: 'https://rissyakuji.jp/' }] },
+  { title: '山寺・立石寺を参拝', image: yamagataPhoto1772, imageCredit: '山形県（夏の様子）', duration: '参拝の目安 90分以上', points: ['根本中堂から石段を上り、山寺の景色を楽しみます。中学生以上500円、現金のみ。冬季は早く閉門する場合があります。'], transitDetail: { method: '徒歩・山寺ライナー', route: '立石寺 → 山寺駅 → 天童駅', specs: ['雪や凍結時は無理をせず、バスの運行と帰りの新幹線に余裕を。'] }, links: [{ label: '立石寺公式：参拝案内', href: 'https://rissyakuji.jp/' }] },
   { title: '天童駅から指定列車で帰路へ', points: ['荷物を宿に預ける場合、天童ホテル前で下車して受け取り、駅へ戻る別の交通を確保します。'] }
 ]}]} />
 
