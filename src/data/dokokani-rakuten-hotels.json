@@ -607,5 +607,12 @@
     "sourceHotelNo": "67980",
     "yahooUrl": "https://travel.yahoo.co.jp/00080363/",
     "jalanUrl": "https://www.jalan.net/yad305062/"
+  },
+  "hotel8656": {
+    "name": "天然温泉　黎明の湯　二戸シティホテル",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8656/8656.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8656",
+    "sourceHotelNo": "8656",
+    "jalanUrl": "https://www.jalan.net/yad313400/"
   }
 }
