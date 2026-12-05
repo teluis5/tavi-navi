@@ -88,7 +88,8 @@
     "name": "ピースワン七戸十和田",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196217/196217.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D196217",
-    "sourceHotelNo": "196217"
+    "sourceHotelNo": "196217",
+    "jalanUrl": "https://www.jalan.net/yad372416/"
   },
   "hotel53174": {
     "name": "ホテルグローバルビュー郡山",
@@ -116,25 +117,32 @@
     "name": "ホテルグランシェール花巻",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8533/8533.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8533",
-    "sourceHotelNo": "8533"
+    "sourceHotelNo": "8533",
+    "yahooUrl": "https://travel.yahoo.co.jp/00922656/",
+    "jalanUrl": "https://www.jalan.net/yad308944/"
   },
   "hotel7163": {
     "name": "スマイルホテル古川（旧プラザホテル古川）",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7163/7163.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D7163",
-    "sourceHotelNo": "7163"
+    "sourceHotelNo": "7163",
+    "jalanUrl": "https://www.jalan.net/yad365570/"
   },
   "hotel20502": {
     "name": "ベネシアンホテル白石蔵王",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20502/20502.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D20502",
-    "sourceHotelNo": "20502"
+    "sourceHotelNo": "20502",
+    "yahooUrl": "https://travel.yahoo.co.jp/00081605/",
+    "jalanUrl": "https://www.jalan.net/yad328186/"
   },
   "hotel198329": {
     "name": "東横ＩＮＮ那須塩原駅西口",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/198329/198329.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D198329",
-    "sourceHotelNo": "198329"
+    "sourceHotelNo": "198329",
+    "yahooUrl": "https://travel.yahoo.co.jp/00082735/",
+    "jalanUrl": "https://www.jalan.net/yad316131/"
   },
   "hotel1701": {
     "name": "ホテルメトロポリタン山形",
@@ -148,7 +156,9 @@
     "name": "東横ＩＮＮ米沢駅前",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31472/31472.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31472",
-    "sourceHotelNo": "31472"
+    "sourceHotelNo": "31472",
+    "yahooUrl": "https://travel.yahoo.co.jp/00909995/",
+    "jalanUrl": "https://www.jalan.net/yad386247/"
   },
   "hotel15988": {
     "name": "磐梯熱海温泉　ホテル華の湯",
@@ -228,7 +238,8 @@
     "name": "ＲｅＬａｂｏ　ＭｅｄｉｃａｌＳｐａ＆Ｓｔａｙ",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/192183/192183.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D192183",
-    "sourceHotelNo": "192183"
+    "sourceHotelNo": "192183",
+    "yahooUrl": "https://travel.yahoo.co.jp/00003263/"
   },
   "hotel11339": {
     "name": "さくらんぼ東根温泉　のゝか本郷館(ののか)",
@@ -332,5 +343,21 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5323",
     "yahooUrl": "https://travel.yahoo.co.jp/00901019/",
     "jalanUrl": "https://www.jalan.net/yad347512/"
+  },
+  "hotel1482": {
+    "sourceHotelNo": "1482",
+    "name": "ホテルＪＡＬシティ青森",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1482/1482.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1482",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080138/",
+    "jalanUrl": "https://www.jalan.net/yad335975/"
+  },
+  "hotel167605": {
+    "sourceHotelNo": "167605",
+    "name": "ダイワロイネットホテル青森",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/167605/167605.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D167605",
+    "yahooUrl": "https://travel.yahoo.co.jp/00081609/",
+    "jalanUrl": "https://www.jalan.net/yad304122/"
   }
 }

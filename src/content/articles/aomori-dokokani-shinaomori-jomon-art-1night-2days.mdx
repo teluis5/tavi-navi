@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "新青森駅", "三内丸山遺跡", "青森県立美術館", "車なし"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import aomoriPhoto50 from '../blog/aomori-dokokani-shinaomori-jomon-art-1night-2days/aomori_50.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -29,6 +30,12 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '東京駅から指定された新幹線で新青森駅へ', points: ['奥羽本線に乗り換え、青森駅へ向かいます。翌日のバスと復路列車を確認。'], transitDetail: { method: 'JR奥羽本線', route: '新青森駅 → 青森駅', specs: ['1駅。新幹線とは別運賃です。'] }, links: [{ label: '宿公式：新青森からのアクセス', href: 'https://relabo.com/access/' }] },
   { title: '青森駅周辺で夕食、ReLaboに宿泊', image: rakutenHotels.hotel192183.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel192183, points: ['青森駅直結の宿を拠点に、翌日は遺跡と美術館へ。食事の店、宿泊費や朝食は予約時に確認します。'], links: [{ label: 'ReLabo公式：アクセス', href: 'https://relabo.com/access/' }] }
 ]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel1482, note: '青森駅から徒歩約6分。青森港周辺の観光にも便利です。' },
+  { ...rakutenHotels.hotel167605, note: '青森駅から徒歩約5分。駅と市街地の間で宿を選びたいときの候補です。' }
+]} />
 
 ## 2日目：縄文遺跡と美術館へ
 

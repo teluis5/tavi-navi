@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_chVOG",
+  "provider": {
+    "nameJa": "T-KIMURA",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/chVOG.html"
+  },
+  "subject": {
+    "titleJa": "岩手 一関市の猊鼻渓",
+    "sourceFields": {
+      "photoNo": "NO.00000982",
+      "h1Raw": "岩手県 岩手　一関市の猊鼻渓",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "岩手県南部の一関市にある大峡谷。入り口には名勝猊鼻渓と書かれている。",
+      "photographerUrl": "https://app.find47.jp/ja/u/ugvpk",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS 7D",
+        "レンズ": "EF-S10-22mm f/3.5-4.5 USM",
+        "撮影日時": "2015-10-21 13:22:27 +0900",
+        "ISO感度": "800",
+        "露出時間": "1/320",
+        "露光補正値": "0",
+        "絞り": "14.0",
+        "焦点距離": "２２．０ｍｍ",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 318,
+      "downloads": 7488,
+      "latitude": 38.9893107,
+      "longitude": 141.2553752,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.9893107,141.2553752&ll=38.9893107,141.2553752&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/982/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/982/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2339 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/982/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "5184 x 3456 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/982/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_chVOG.jpg",
+    "width": 5184,
+    "height": 3456,
+    "fileSizeBytes": 9680666,
+    "sha256": "f5c219f62201d1843d92b613324b88657fc348836d99ef7c585bbe8600d6317e"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "岩手 一関市の猊鼻渓、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "岩手 一関市の猊鼻渓（©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/chVOG.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=4.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/000/982/xl.jpg",
+    "retrievedAt": "2026-11-30T06:51:45.803754+00:00"
+  }
+}
