@@ -417,5 +417,21 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D75264",
     "yahooUrl": "https://travel.yahoo.co.jp/00030642/",
     "jalanUrl": "https://www.jalan.net/yad310434/"
+  },
+  "hotel396": {
+    "sourceHotelNo": "396",
+    "name": "ホテルメトロポリタン盛岡ニューウイング",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/396/396.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D396",
+    "yahooUrl": "https://travel.yahoo.co.jp/00000871/",
+    "jalanUrl": "https://www.jalan.net/yad309556/"
+  },
+  "hotel183248": {
+    "sourceHotelNo": "183248",
+    "name": "ダイワロイネットホテル盛岡駅前",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/183248/183248.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D183248",
+    "yahooUrl": "https://travel.yahoo.co.jp/00082343/",
+    "jalanUrl": "https://www.jalan.net/yad351773/"
   }
 }
