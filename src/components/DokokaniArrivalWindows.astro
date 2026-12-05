@@ -34,31 +34,66 @@ const tables = (['平日', '土休日'] as const).map((day) => {
     });
   }) };
 });
+const departureGroups = windows.map((window) => {
+  const groups = tables.map((table) => ({
+    day: table.day,
+    rows: table.rows.filter((row) => row.start === window.start),
+  }));
+  const rowSignature = (rows: typeof groups[number]['rows']) => JSON.stringify(
+    rows.map(({ category, first, last, includesDeparture }) => ({ category, first, last, includesDeparture })).sort((a, b) => a.category.localeCompare(b.category)),
+  );
+  return {
+    ...window,
+    groups: rowSignature(groups[0].rows) === rowSignature(groups[1].rows)
+      ? [{ day: '平日・土休日', rows: groups[0].rows }]
+      : groups,
+  };
+});
 ---
 
 <section class="arrival-windows" aria-labelledby="arrival-windows-heading">
   <h2 id="arrival-windows-heading">東京の出発時間帯と{stationName}駅の到着目安</h2>
-  <p>東京を出る時間帯と列車の種類ごとに、乗り換えなしでこの駅に停車する新幹線の到着目安をまとめました。同じ駅でも列車ごとに停車駅や到着時刻が異なります。併結して走る「はやぶさ」と「こまち」なども列車の種類ごとに表示しています。</p>
-  {tables.map((table) => <div class="day-table">
-    <h3>{table.day}</h3>
-    <table>
-      <thead><tr><th scope="col">東京発</th><th scope="col">列車</th><th scope="col">{stationName}駅の到着目安</th></tr></thead>
-      <tbody>{table.rows.map((row) => <tr><th scope="row">{row.label}</th><td>{row.category || '—'}</td><td>{row.first ? `${row.first}${row.first === row.last ? '' : `〜${row.last}`}${row.includesDeparture ? ' ※' : ''}` : '対象データなし'}</td></tr>)}</tbody>
-    </table>
-  </div>)}
+  <p class="intro">東京を出る時間帯ごとに、直通列車の種類と到着の目安を確認できます。</p>
+  <div class="departure-list">
+    {departureGroups.map((window) => <section class="departure-group" aria-label={`東京発 ${window.label}`}>
+      <div class="departure-header">
+        <h3><span>東京発</span> {window.label}</h3>
+        <span class="arrival-label">{stationName}駅 着の目安</span>
+      </div>
+      {window.groups.map((group) => <div class="day-group">
+        <p class="day-label">{group.day}</p>
+        {group.rows[0]?.category ? <dl class="train-list">
+          {group.rows.map((row) => <div class="train-row">
+            <dt>{row.category}</dt>
+            <dd>{row.first}{row.first !== row.last && <> <span class="range-mark">〜</span> {row.last}</>}{row.includesDeparture && <span class="proxy-mark"> ※</span>}</dd>
+          </div>)}
+        </dl> : <p class="no-data">対象データなし</p>}
+      </div>)}
+    </section>)}
+  </div>
   <p class="note">※ 着時刻の記載がない途中駅では、発車時刻を到着の目安として使っています。実際の到着はその時刻より前です。</p>
+  <p class="note">併結して走る「はやぶさ」と「こまち」なども、列車の種類ごとに表示しています。</p>
   <p class="note">2026年12月2日基準の時刻データから、東京発で当駅に停車する定期列車を通常時刻で集計。臨時列車や特定日の時刻変更は反映していません。データなしは運行がないことを意味しません。列車や停車駅、時刻は旅行日によって変わります。「どこかにビューーン！」の候補列車や空席を示すものではありません。<a href="https://timetables.jreast.co.jp/2612/timetable-v/003d1.html">JR東日本の2026年12月時刻表</a>も参照し、確定した列車と最新時刻は<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>でご確認ください。</p>
 </section>
 
 <style>
   .arrival-windows { margin-top: 40px; }
   h2 { font-size: 20px; line-height: 1.4; }
-  h3 { font-size: 16px; margin: 24px 0 8px; }
-  p { font-size: 15px; line-height: 1.8; }
-  table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
-  th, td { padding: 12px 4px; border-bottom: 1px solid #dce5e9; }
-  th { text-align: left; }
-  td:last-child, thead th:last-child { text-align: right; }
-  .note { color: #526676; font-size: 13px; }
+  .intro { margin: 8px 0 24px; font-size: 15px; line-height: 1.7; }
+  .departure-list { border-top: 1px solid #cddcdd; }
+  .departure-group { padding: 20px 0; border-bottom: 1px solid #cddcdd; }
+  .departure-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+  .departure-header h3 { margin: 0; color: #123d50; font-size: 19px; line-height: 1.4; font-variant-numeric: tabular-nums; }
+  .departure-header h3 span { color: #41646b; font-size: 13px; }
+  .arrival-label { color: #41646b; font-size: 13px; }
+  .day-group { margin-top: 12px; }
+  .day-label { margin: 0 0 4px; color: #526676; font-size: 13px; font-weight: 700; }
+  .train-list { margin: 0; }
+  .train-row { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 6px 0; font-variant-numeric: tabular-nums; }
+  .train-row dt { color: #174c54; font-size: 15px; font-weight: 700; }
+  .train-row dd { margin: 0; color: #182e38; font-size: 18px; font-weight: 700; white-space: nowrap; }
+  .range-mark, .proxy-mark { color: #526676; font-size: 14px; font-weight: 400; }
+  .no-data { margin: 4px 0 0; color: #526676; font-size: 15px; }
+  .note { margin: 12px 0 0; color: #526676; font-size: 13px; line-height: 1.7; }
   a { color: #075a68; }
 </style>
