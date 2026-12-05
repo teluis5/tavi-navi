@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "那須塩原駅", "塩原温泉", "紅の吊橋"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TourismPhoto from '../../components/TourismPhoto.astro';
 import regionalPhoto from '../blog/tochigi-dokokani-nasushiobara-shiobara-1night-2days/find47_G9zmJ.jpg';
@@ -34,6 +35,10 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
   { title: '指定新幹線で那須塩原駅に到着', points: ['予約済みの送迎、または運行時刻を確認した路線バスなどで宿へ。'], transitDetail: { method: '要予約の送迎または路線バス・タクシー', route: '那須塩原駅 → 那須塩原温泉 タキガワテラス', specs: ['無料送迎は宿泊日前日8時までに予約。運行時刻・乗り場を確認。'] }, links: [{ label: 'タキガワテラス公式：交通', href: 'https://takigawa-terrace.com/access' }] },
   { title: '那須塩原温泉 タキガワテラスに宿泊', image: rakutenHotels.hotel182177.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel182177, points: ['宿で温泉と食事を楽しみます。指定列車の到着から食事に間に合うか予約時に確認。'], links: [{ label: 'タキガワテラス公式', href: 'https://takigawa-terrace.com/' }] }
 ]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel5884, note: '塩原温泉街の宿。バス停からの移動と、宿ごとの送迎条件を確認してください。' }
+]} />
 
 ## 2日目：塩原の歴史と川の風景
 
