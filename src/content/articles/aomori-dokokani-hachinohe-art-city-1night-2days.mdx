@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！八戸駅から美術館とはっちを巡る1泊2日"
+description: "八戸駅前に泊まり、八戸線で本八戸へ。八戸市美術館とポータルミュージアムを訪ねる街歩きです。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "aomori"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "八戸駅", "本八戸駅", "八戸市美術館", "はっち", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+新幹線の八戸駅から在来線で中心街の本八戸駅へ。八戸市美術館と「はっち」を訪ね、街のアートと文化に触れる1泊2日です。
+
+<TrainCondition text="八戸線は新幹線とは別運賃です。美術館とはっちの休館・展示日を確認し、本八戸から八戸への列車と復路新幹線の接続に余裕を取ってください。" />
+
+八戸市美術館、はっちと宿の公式案内を基にした計画です（2026年12月5日確認）。開館と交通は旅行日に再確認します。
+
+## 1日目：八戸駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 八戸駅 → 駅周辺 → 駅前泊', steps: [
+  { title: '東京駅から指定列車で八戸駅へ', points: ['翌日の八戸線と復路新幹線を確認し、駅周辺で夕食を選びます。'], transitDetail: { method: '徒歩約1分', route: '八戸駅東口 → JR東日本ホテルメッツ 八戸' }, links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] },
+  { title: 'JR東日本ホテルメッツ 八戸に宿泊', points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線に乗ります。宿泊費、朝食、荷物の扱いは予約時に確認。'] }
+]}]} />
+
+## 2日目：本八戸の美術館と中心街へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '八戸駅 → 本八戸駅 → 八戸市美術館 → はっち → 八戸駅', steps: [
+  { title: '朝食後、八戸線で本八戸へ', points: ['本八戸駅から中心街を歩きます。帰りの八戸線時刻を確認。'], transitDetail: { method: 'JR八戸線・徒歩', route: '八戸駅 → 本八戸駅 → 八戸市美術館', specs: ['八戸線は別運賃。本八戸駅から美術館へ徒歩約10分。'] }, links: [{ label: '八戸市美術館：来館案内', href: 'https://hachinohe-art-museum.jp/visitor/' }] },
+  { title: '八戸市美術館', duration: '鑑賞の目安 90分', points: ['企画や展示を鑑賞します。火曜を基本とする休館日には例外があるため、旅行日の年間スケジュール・展示・料金を確認。'], links: [{ label: '美術館：2026年度の開館予定', href: 'https://hachinohe-art-museum.jp/news/1614/' }], transitDetail: { method: '徒歩', route: '八戸市美術館 → 八戸ポータルミュージアム はっち' } },
+  { title: '八戸ポータルミュージアム はっち', duration: '見学の目安 45〜60分', points: ['中心街の文化・交流施設に立ち寄り、その日の展示や企画を確認します。施設の休館と利用時間にも注意。'], links: [{ label: 'はっち公式：アクセスと開館', href: 'https://hacchi.jp/access/' }], transitDetail: { method: '徒歩約10分・JR八戸線', route: 'はっち → 本八戸駅 → 八戸駅', specs: ['列車の待ち時間と新幹線への乗り換えを確保。'] } },
+  { title: '八戸駅で食事・買い物をして帰路へ', points: ['荷物を預けた場合は受け取り、指定列車の発車前に改札へ。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、八戸線の往復運賃、展示の観覧料、宿泊・食事代が必要です。2施設の見学に2時間以上、駅までの徒歩・列車待ち・食事を加え、復路新幹線に間に合うことを確認してください。
+
+<TransitBookingHub destination="八戸" station="八戸駅" pref="aomori" ticketType="dokokani" />
+
+[八戸駅ガイドへ戻る](/special/dokokanibyun/station/hachinohe/)

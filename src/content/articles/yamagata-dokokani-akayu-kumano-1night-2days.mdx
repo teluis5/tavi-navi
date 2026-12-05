@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！赤湯駅から熊野大社と温泉を巡る1泊2日"
+description: "赤湯温泉に泊まり、フラワー長井線で宮内の熊野大社を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "赤湯駅", "熊野大社", "フラワー長井線"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+赤湯温泉で一夜を過ごし、翌日は山形鉄道フラワー長井線で宮内へ。熊野大社と門前の町を歩く旅です。
+
+<TrainCondition text="東京〜赤湯は指定された直通新幹線。赤湯〜宮内の山形鉄道は別運賃です。赤湯駅に戻って新幹線に乗る必要があるため、往復の列車と宿・駅間の交通を確認します。" />
+
+熊野大社、山形鉄道、旅館の公式情報をもとにしています（2026年12月5日確認）。
+
+## 1日目：赤湯温泉に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 赤湯駅 → 赤湯温泉', steps: [
+  { title: '赤湯駅から温泉街へ', points: ['指定列車の到着後、旅館に向かいます。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '赤湯駅 → 櫻湯 山茱萸', specs: ['送迎は前日までに要予約。迎えは13時20分〜17時。'] }, links: [{ label: '旅館公式：送迎', href: 'https://sansyuyu.jp/sp/access/' }] },
+  { title: '櫻湯 山茱萸に宿泊', points: ['宿の夕食と温泉を楽しみます。指定列車の到着時刻に合わせ、食事とチェックインの条件を確認。'], links: [{ label: '旅館公式', href: 'https://sansyuyu.jp/sp/access/' }] }
+]}]} />
+
+## 2日目：宮内の熊野大社へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '赤湯温泉 → 赤湯駅 → 宮内駅 → 熊野大社 → 赤湯駅', steps: [
+  { title: '赤湯駅に戻り、山形鉄道へ', points: ['宿から駅へはタクシーなどを利用。宮内行きと帰りの時刻を確かめます。'], transitDetail: { method: 'タクシー・山形鉄道フラワー長井線', route: '赤湯温泉 → 赤湯駅 → 宮内駅', specs: ['在来の山形鉄道は別運賃。'] }, links: [{ label: '山形鉄道：赤湯駅時刻表', href: 'https://flower-liner.jp/result_eki/?josyaeki=17' }] },
+  { title: '宮内駅から熊野大社へ', points: ['駅で町歩きマップを確認し、神社を目指します。'], transitDetail: { method: '徒歩', route: '宮内駅 → 熊野大社', specs: ['歩行時間は約10分。'] }, links: [{ label: '南陽市観光協会：宮内まち歩き', href: 'https://nanyoshi-kanko.jp/topics/%E3%80%8C%E5%AE%AE%E5%86%85%E3%81%BE%E3%81%A1%E6%AD%A9%E3%81%8D%E3%83%9E%E3%83%83%E3%83%97%E3%80%8D/' }] },
+  { title: '熊野大社を参拝', duration: '見学の目安 60分', points: ['社殿や境内を歩き、参拝します。授与所の時間や行事は事前に確認。'], transitDetail: { method: '徒歩・山形鉄道フラワー長井線', route: '熊野大社 → 宮内駅 → 赤湯駅', specs: ['新幹線への乗り継ぎに余裕を取ります。'] }, links: [{ label: '熊野大社公式：交通', href: 'https://kumano-taisha.or.jp/kotsu/' }] },
+  { title: '赤湯駅から指定新幹線で帰路へ', points: ['荷物を宿に預けた場合は、駅へ向かう前に受け取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事、温泉街への交通、山形鉄道の往復運賃が必要です。鉄道の運休や時刻変更は出発前に確認してください。
+
+<TransitBookingHub destination="南陽" station="赤湯駅" pref="yamagata" ticketType="dokokani" />
+
+[赤湯駅ガイドへ戻る](/special/dokokanibyun/station/akayu/)

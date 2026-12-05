@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！北上駅から鬼の館で民俗芸能を知る1泊2日"
+description: "北上駅前に泊まり、鬼の館で鬼をめぐる文化と北上の民俗芸能に触れます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "北上駅", "鬼の館", "鬼剣舞"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+地域に伝わる鬼の文化を知るため、北上市立鬼の館へ。展示を見て、鬼剣舞などの民俗芸能の背景に触れる旅です。
+
+<TrainCondition text="東京〜北上は指定された直通新幹線です。鬼の館へ直接向かうおに丸号は木曜のみ、祝日・年末年始は運休です。ほかの日はタクシーを手配。館は原則月曜と年末年始などに休館し、演舞は常時開催ではありません。" />
+
+北上市と宿の公式案内をもとにしています（2026年12月5日確認）。最新の時刻・開館日を旅行前に確認してください。
+
+## 1日目：北上駅前へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 北上駅 → 駅前泊', steps: [
+  { title: '指定新幹線で北上駅に到着', points: ['翌日の交通と展示、帰りの新幹線を確認します。'], transitDetail: { method: '徒歩', route: '北上駅西口 → 南部ホテル', specs: ['徒歩約1分。'] }, links: [{ label: '南部ホテル公式', href: 'https://www.nanbuhotel.com/access/' }] },
+  { title: '南部ホテルに宿泊', points: ['駅前に泊まり、翌日の見学に備えます。食事・料金は予約時に確認。'] }
+]}]} />
+
+## 2日目：鬼をめぐる文化を学ぶ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '北上駅 → 鬼の館 → 北上駅', steps: [
+  { title: '鬼の館へ', points: ['木曜のバスを利用する場合は往復の便を先に確認。運行しない日はタクシーの帰りの迎えも予約します。'], transitDetail: { method: 'おに丸号またはタクシー', route: '北上駅前 → 鬼の館', specs: ['バスは木曜のみ、祝日等運休。タクシーは約20分。'] }, links: [{ label: '北上市：鬼の館への交通', href: 'https://www.city.kitakami.iwate.jp/life/kurashi_tetsuduki/bunka_sports/bunkashisetsu/1/8776.html' }, { label: '北上市：2026年おに丸号マップ', href: 'https://www.city.kitakami.iwate.jp/material/files/group/56/260324map.pdf' }] },
+  { title: '北上市立鬼の館', duration: '見学の目安 90分', points: ['国内外の鬼に関する展示や鬼剣舞の資料を見学。9〜17時、最終入館16時30分。一般500円。'], transitDetail: { method: 'おに丸号またはタクシー', route: '鬼の館 → 北上駅', specs: ['便数が限られるため、乗車時刻までに見学を終えます。'] }, links: [{ label: '北上市：鬼の館利用案内', href: 'https://www.city.kitakami.iwate.jp/life/search/facility/kyouikubunkashisetu/11646.html' }] },
+  { title: '北上駅から指定列車で帰路へ', points: ['宿に預けた荷物を受け取り、余裕を持って乗車します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINT、宿泊・食事、入館料に加え、バスまたはタクシー代が必要です。演舞や企画展を希望する場合は開催日と料金を事前に確認してください。
+
+<TransitBookingHub destination="北上" station="北上駅" pref="iwate" ticketType="dokokani" />
+
+[北上駅ガイドへ戻る](/special/dokokanibyun/station/kitakami/)

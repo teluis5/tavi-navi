@@ -1,0 +1,49 @@
+---
+title: "どこかにビューーン！福島駅から古関裕而ゆかりの地を巡る1泊2日"
+description: "福島駅前の街なか交流館と古関裕而記念館を訪ねる、徒歩とバスの1泊2日。展示と列車の時刻を確認して音楽ゆかりの街を歩きます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "福島駅", "古関裕而", "車なし", "モデルコース"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+福島盆地にある福島駅を降り、福島市出身の作曲家・古関裕而の足跡へ。駅前の展示と記念館を訪ね、音楽を通して街の文化を知る1泊2日です。
+
+<TrainCondition text="2日目の記念館への往復バスと見学時間、帰りの新幹線への乗り換えを確認してください。記念館は年末年始休館、臨時休館もあります。1日目は到着が遅ければ街なか交流館を翌日に回します。" />
+
+福島市観光案内と施設・宿の公式情報を基にした行程です。実際の訪問体験ではありません。営業日とバスの時刻は旅行日について再確認してください（2026年12月5日確認）。
+
+## 1日目：福島駅前で街と音楽に触れる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 福島駅 → 街なか交流館 → 福島駅前泊', steps: [
+  { title: '東京駅から指定された新幹線で福島駅へ', points: ['福島駅に着いたら、翌日の帰りの列車とバスの時刻を確認します。宿泊予定のホテルに大きな荷物を預け、駅東口から街へ。'], transitDetail: { method: '徒歩約1分', route: '福島駅東口 → 福島市街なか交流館', specs: ['交流館はエスタビル地下1階です。'] }, links: [{ label: '福島市観光ノート：街なか交流館', href: 'https://www.f-kankou.jp/spot/6499' }] },
+  { title: '福島市街なか交流館', duration: '見学・休憩の目安 45分', points: ['古関裕而に関する資料と、連続テレビ小説「エール」関連の展示を見学。入館は無料です。', '案内上の営業時間は10〜19時。年末年始の休業やイベントによる利用制限を確認します。'], transitDetail: { method: '徒歩で駅東口周辺へ', route: '街なか交流館 → 福島駅東口周辺' }, links: [{ label: '施設案内・営業時間', href: 'https://www.f-kankou.jp/spot/6499' }] },
+  { title: '駅周辺で夕食', duration: '目安 60〜90分', points: ['福島駅周辺で夕食を選びます。円盤餃子などを食べたい場合は、店の営業日・提供時間と待ち時間を確認しましょう。'], transitDetail: { method: '徒歩で宿へ', route: '駅東口周辺 → JR東日本ホテルメッツ 福島' } },
+  { title: 'JR東日本ホテルメッツ 福島に宿泊', points: ['福島駅東口から徒歩1分。翌朝のバスや新幹線に向かいやすい立地です。チェックイン15時、チェックアウト11時。', '荷物はチェックイン前・チェックアウト後にフロントへ預けられます。宿泊費と朝食の有無は予約時に確認します。'], links: [{ label: 'ホテル公式：アクセスと宿泊', href: 'https://www.hotelmets.jp/fukushima/' }, { label: '荷物預かりの案内', href: 'https://www.hotelmets.jp/fukushima/stay.html' }] }
+]}]} />
+
+## 2日目：古関裕而記念館を訪ねて福島駅へ戻る
+
+<TravelTimeline days={[{ dayNumber: 2, title: '駅前の宿 → 古関裕而記念館 → 福島駅 → 東京駅', steps: [
+  { title: '朝食後、福島駅東口のバス乗り場へ', points: ['帰りの新幹線から逆算し、記念館の滞在とバス待ちの時間を確保します。'], transitDetail: { method: '福島交通バス', route: '福島駅東口 → 日赤前 → 古関裕而記念館', specs: ['保原・桑折・伊達方面のバスを利用し、日赤前から徒歩約3分。運行日と往復の便を確認します。'] }, links: [{ label: '福島市観光ノート：記念館へのアクセス', href: 'https://www.f-kankou.jp/spot/1803' }] },
+  { title: '古関裕而記念館', duration: '見学の目安 60〜90分', points: ['楽譜やゆかりの資料を見ながら、数々の楽曲を残した作曲家の歩みをたどります。', '9〜17時、最終入館16時30分。一般300円、小中学生100円。年末年始のほか臨時休館があります。'], links: [{ label: '記念館の営業時間と料金', href: 'https://www.f-kankou.jp/spot/1803' }], transitDetail: { method: '徒歩・福島交通バス', route: '古関裕而記念館 → 日赤前 → 福島駅', specs: ['帰りの停留所と利用便を現地で確認。'] } },
+  { title: '福島駅周辺で昼食と買い物', duration: '目安 60〜90分', points: ['荷物を受け取り、指定列車の発車前に駅へ。時間が短ければ駅周辺で買い物や食事を調整します。'], transitDetail: { method: '東北新幹線', route: '福島駅 → 東京駅', specs: ['指定された復路列車を利用します。'] } }
+]}]} />
+
+## 予算と行程の条件
+
+記念館は一般300円。ほかに福島駅と記念館のバス代、宿泊費、食事・買い物代が必要です。往復新幹線のJRE POINTは現金費用と分けて確認してください。宿泊料金とバス運賃は旅行日・条件によって確認します。
+
+2日目は記念館だけで1時間以上を見込み、往復のバスと待ち時間、昼食、荷物の受け取りを加えます。早い列車が指定されたときは滞在や昼食を調整し、それでも間に合わない場合はこの行程を選べません。
+
+<TransitBookingHub destination="福島" station="福島駅" pref="fukushima" ticketType="dokokani" />
+
+[福島駅の出発時間帯と駅ガイドへ戻る](/special/dokokanibyun/station/fukushima/)

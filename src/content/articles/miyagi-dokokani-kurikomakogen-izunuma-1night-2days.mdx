@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！くりこま高原駅から伊豆沼の自然に出会う1泊2日"
+description: "くりこま高原駅前に泊まり、伊豆沼・内沼の自然を紹介する鳥館を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "くりこま高原駅", "伊豆沼", "野鳥"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+ラムサール条約登録湿地の伊豆沼・内沼へ。駅前に泊まり、翌日は展示や観察を通して水辺の生き物を知る旅です。
+
+<TrainCondition text="東京〜くりこま高原は指定された直通新幹線。現地へのタクシーは別料金です。サンクチュアリセンターは月曜・祝日の翌日と年末の休館に注意し、帰りの配車と新幹線への接続を事前に確認してください。" />
+
+宮城県とホテルの公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → くりこま高原駅 → 駅前泊', steps: [
+  { title: '指定新幹線でくりこま高原駅へ', points: ['翌日の開館とタクシーの手配を確認します。'], transitDetail: { method: '徒歩', route: 'くりこま高原駅 → ホテルエポカ', specs: ['駅から徒歩約1分。'] }, links: [{ label: 'ホテルエポカ公式', href: 'https://epoca21.co.jp/' }] },
+  { title: 'ホテルエポカに宿泊', points: ['駅前の宿を拠点に、食事や宿泊の条件を予約時に確認。'] }
+]}]} />
+
+## 2日目：伊豆沼の自然を知る
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'くりこま高原駅 → サンクチュアリセンター → くりこま高原駅', steps: [
+  { title: '駅から伊豆沼へ', points: ['帰りの配車時刻も決めてタクシーで向かいます。'], transitDetail: { method: 'タクシー', route: 'くりこま高原駅 → 宮城県伊豆沼・内沼サンクチュアリセンター', specs: ['車で約10分。往復の料金を事前確認。'] }, links: [{ label: '宮城県：施設への交通', href: 'https://www.pref.miyagi.jp/soshiki/sizenhogo/sanc.html' }] },
+  { title: 'サンクチュアリセンター鳥館', duration: '見学の目安 90分', points: ['沼の生き物や人との関わりを展示で学び、設置されたスコープで観察します。9〜16時30分、入館無料。'], transitDetail: { method: 'タクシー', route: 'サンクチュアリセンター → くりこま高原駅', specs: ['帰りの車を事前手配し、新幹線に余裕を持って駅へ。'] }, links: [{ label: '宮城県：開館・休館情報', href: 'https://www.pref.miyagi.jp/soshiki/sizenhogo/sanc.html' }] },
+  { title: 'くりこま高原駅から指定列車で帰る', points: ['宿に預けた荷物は観光前に受け取るか、駅に戻ってから受け取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事・タクシー代が必要です。鳥の見られ方は季節や天候で変わります。水辺では施設の案内に従って静かに観察します。
+
+<TransitBookingHub destination="栗原" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
+
+[くりこま高原駅ガイドへ戻る](/special/dokokanibyun/station/kurikomakogen/)

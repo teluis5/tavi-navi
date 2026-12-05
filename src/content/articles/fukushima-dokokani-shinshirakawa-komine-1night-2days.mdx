@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！新白河駅から小峰城の歴史を歩く1泊2日"
+description: "新白河駅前に泊まり、白河駅から小峰城と歴史館を訪ねる車なしの旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "新白河駅", "白河小峰城", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+東北の玄関口に築かれた小峰城へ。駅前に泊まってから、白河の城跡と歴史館を訪ねます。
+
+<TrainCondition text="東京〜新白河は指定された新幹線に乗車します。新白河〜白河の東北本線は別運賃。歴史館は原則月曜・祝日の翌日と年末年始に休館し、展示替えなどでも変更があります。城の清水門は復元工事中のため仮設階段を利用します。" />
+
+白河市とホテルの公式案内をもとにしています（2026年12月5日確認）。列車・営業状況は旅行日に確認してください。
+
+## 1日目：新白河駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新白河駅 → 駅前泊', steps: [
+  { title: '指定された新幹線で新白河駅へ', points: ['翌日の東北本線と復路新幹線の時刻を確認します。'], transitDetail: { method: '徒歩', route: '新白河駅東口 → カーサホテル新白河', specs: ['駅から徒歩約2分。'] } },
+  { title: 'カーサホテル新白河に宿泊', points: ['駅前で夕食を選び、翌日の白河散策に備えます。料金と食事条件は予約時に確認。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.casahotel.jp/access.php' }] }
+]}]} />
+
+## 2日目：小峰城と歴史館
+
+<TravelTimeline days={[{ dayNumber: 2, title: '新白河駅 → 白河駅 → 小峰城 → 歴史館 → 新白河駅', steps: [
+  { title: '東北本線で白河駅へ', points: ['新幹線とは別運賃の在来線に乗り換えます。'], transitDetail: { method: 'JR東北本線・徒歩', route: '新白河駅 → 白河駅 → 小峰城跡', specs: ['白河駅から城跡まで徒歩約5分。'] }, links: [{ label: '白河市：小峰城へのアクセス', href: 'https://www.city.shirakawa.fukushima.jp/page/page005826.html' }] },
+  { title: '小峰城跡・三重櫓', duration: '見学の目安 60分', points: ['復元された木造の櫓と、修復された石垣を眺めます。三重櫓は4〜9月9〜17時、10〜3月9〜16時、年末年始は休み。'], transitDetail: { method: '徒歩', route: '三重櫓 → 小峰城歴史館', specs: ['城山公園内を移動します。'] }, links: [{ label: '白河市：小峰城の開放時間', href: 'https://www.city.shirakawa.fukushima.jp/page/page005826.html' }] },
+  { title: '小峰城歴史館', duration: '見学の目安 60〜90分', points: ['模型や映像を通して城の歴史を知ります。9〜16時30分、入館は16時まで。一般300円。'], transitDetail: { method: '徒歩・JR東北本線', route: '歴史館 → 白河駅 → 新白河駅', specs: ['駅周辺で食事を取る場合は帰りの列車に余裕を持ちます。'] }, links: [{ label: '白河市：歴史館の利用案内', href: 'https://www.city.shirakawa.fukushima.jp/page/page000397.html' }, { label: '白河市：開館日カレンダー', href: 'https://www.city.shirakawa.fukushima.jp/page/page004240.html' }] },
+  { title: '新白河駅から指定新幹線で帰る', points: ['宿に荷物を預けた場合は受け取り時間を確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、在来線往復、宿泊、食事、歴史館の入館料が必要です。足元が悪い日や工事中は現地案内に従い、無理のない経路を選びます。
+
+<TransitBookingHub destination="白河" station="新白河駅" pref="fukushima" ticketType="dokokani" />
+
+[新白河駅ガイドへ戻る](/special/dokokanibyun/station/shinshirakawa/)

@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！米沢駅から小野川温泉に泊まる1泊2日"
+description: "米沢駅から路線バスで小野川温泉へ。温泉旅館に泊まり、温泉街を歩く車なしの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "米沢駅", "小野川温泉", "温泉宿", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+米沢駅から小野川温泉へ。温泉旅館でくつろぎ、翌朝は温泉街を歩いてから米沢駅に戻る1泊2日です。
+
+<TrainCondition text="小野川温泉行きの路線バスは新幹線とは別運賃です。便数を確認し、宿の食事・チェックインに間に合う往路と、翌日のバスから復路新幹線への接続を確保してください。" />
+
+山交バスと旅館の公式案内を基に作成しました（2026年12月5日確認）。宿の送迎は案内上休止中のため、路線バスを前提にしています。運行・営業は旅行日に確認します。
+
+## 1日目：米沢駅から小野川温泉へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 米沢駅 → 小野川温泉 → うめや旅館', steps: [
+  { title: '東京駅から指定されたつばさで米沢駅へ', points: ['宿の夕食とチェックインの時刻に間に合うバスを確認します。'], transitDetail: { method: '山交バス', route: '米沢駅前 → 小野川温泉', specs: ['旅館の案内では約25分。利用便と運賃を旅行日に確認。'] }, links: [{ label: '山交バス：小野川温泉方面', href: 'https://www.yamagatakotsu.jp/busroute5/yzs1/' }] },
+  { title: 'うめや旅館に宿泊', points: ['旅館公式案内では小野川温泉のバス停のそば。到着後は温泉で休みます。', '宿泊料金、夕食、チェックイン条件を予約時に確認。送迎の現状も旅館に確認してください。'], links: [{ label: 'うめや旅館：交通案内', href: 'https://onsentamago.com/access.html' }] }
+]}]} />
+
+## 2日目：温泉街を歩き米沢駅へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'うめや旅館 → 小野川温泉バス停 → 米沢駅 → 東京駅', steps: [
+  { title: '宿で朝食後、温泉街を散策', duration: '散策の目安 45分', points: ['帰りのバス時刻を確認し、雪や雨の日は足元に注意して歩きます。旅館組合駐車場には足湯と飲泉所があります。'], links: [{ label: 'うめや旅館：周辺案内', href: 'https://onsentamago.com/access.html' }], transitDetail: { method: '徒歩', route: '温泉街 → 小野川温泉バス停' } },
+  { title: '小野川温泉から米沢駅へ', points: ['路線バスで駅に戻り、食事や買い物、新幹線への乗り換えに余裕を取ります。早い復路なら散策を省きます。'], transitDetail: { method: '山交バス', route: '小野川温泉 → 米沢駅前', specs: ['帰りの便と降車場所を旅行日の時刻表で確認。'] }, links: [{ label: '山交バス：時刻表', href: 'https://www.yamagatakotsu.jp/busroute5/yzs1/' }] },
+  { title: '米沢駅から指定されたつばさで帰路へ', points: ['荷物と乗り換え時間を確認して改札へ。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTとは別に、小野川温泉へのバス往復、宿泊・食事代が必要です。宿から停留所までの移動、バス待ち、米沢駅での新幹線乗り換え、雪道の遅れを見込んで行程を組みます。
+
+<TransitBookingHub destination="米沢" station="米沢駅" pref="yamagata" ticketType="dokokani" />
+
+[米沢駅ガイドへ戻る](/special/dokokanibyun/station/yonezawa/)

@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！天童駅から将棋のまちと温泉を楽しむ1泊2日"
+description: "天童温泉に泊まり、天童市将棋資料館と将棋のモニュメントを歩きます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "天童駅", "天童温泉", "将棋駒", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+将棋駒の産地、天童へ。温泉に泊まった翌日は、駅の資料館で駒の歴史を知り、まちに点在する将棋の意匠を探します。
+
+<TrainCondition text="東京〜天童は指定された直通新幹線を利用します。ホテルの駅迎えは前日までの予約制。将棋資料館は第3月曜（祝日の場合は翌日）と年末年始が休館です。送迎と開館を旅行日に確認してください。" />
+
+天童市観光物産協会と宿の公式情報をもとにしています（2026年12月5日確認）。
+
+## 1日目：天童温泉に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 天童駅 → 天童ホテル', steps: [
+  { title: '指定された新幹線で天童駅へ', points: ['駅東口から予約した迎え、またはタクシーで宿へ。到着時刻と夕食の条件を確認します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '天童駅 → 天童ホテル', specs: ['送迎は前日までに予約。タクシーは別料金。'] }, links: [{ label: '天童ホテル公式：送迎', href: 'https://www.tendohotel.co.jp/access/' }] },
+  { title: '天童ホテルに宿泊', points: ['温泉と食事を楽しみます。料金・チェックインは予約時に確認。'], links: [{ label: '天童ホテル公式', href: 'https://www.tendohotel.co.jp/' }] }
+]}]} />
+
+## 2日目：将棋のまちを歩く
+
+<TravelTimeline days={[{ dayNumber: 2, title: '天童ホテル → 天童駅 → 将棋資料館 → 温泉街 → 天童駅', steps: [
+  { title: '宿から天童駅へ', points: ['宿の送りをフロントに相談するか、タクシーを利用します。'], transitDetail: { method: '送迎またはタクシー', route: '天童ホテル → 天童駅', specs: ['ホテル出発便の時刻を確認。'] }, links: [{ label: '天童ホテル公式：送りの時刻', href: 'https://www.tendohotel.co.jp/access/' }] },
+  { title: '天童市将棋資料館', duration: '見学の目安 60分', points: ['駅にある資料館で将棋の歴史や駒づくりの技を見学。9〜18時、入館17時30分まで。大人320円。'], transitDetail: { method: '徒歩', route: '天童駅 → 温泉通り・将棋橋', specs: ['歩道の詰将棋や橋の駒を探します。'] }, links: [{ label: '天童市観光物産協会：将棋資料館', href: 'https://bussan-tendo.gr.jp/museum/' }] },
+  { title: '将棋のまちを散策', duration: '散策の目安 60〜90分', points: ['温泉通りや倉津川の橋にある将棋の意匠を楽しみます。天候に応じて距離を調整。'], transitDetail: { method: '徒歩またはタクシー', route: '温泉街 → 天童駅', specs: ['指定列車に余裕を持って戻る。'] }, links: [{ label: '観光協会：将棋のまちのモデルコース', href: 'https://bussan-tendo.gr.jp/online-guidemap_modelcourse/' }] },
+  { title: '天童駅から指定列車で帰路へ', points: ['宿に荷物を預けた場合は、出発前に受け取る時間を確保。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事・資料館入館料と必要に応じたタクシー代がかかります。施設の臨時休館や送迎の空きは事前に確認してください。
+
+<TransitBookingHub destination="天童" station="天童駅" pref="yamagata" ticketType="dokokani" />
+
+[天童駅ガイドへ戻る](/special/dokokanibyun/station/tendo/)

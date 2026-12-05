@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！高畠駅から旧鉄道の緑道を巡る1泊2日"
+description: "高畠駅隣接のホテルに泊まり、レンタサイクルで旧鉄道跡と安久津八幡神社へ。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "春・夏・秋"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "高畠駅", "まほろばの緑道", "サイクリング"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+かつての高畠鉄道の線路跡を生かした「まほろばの緑道」。駅で自転車を借り、石造りの旧駅舎や安久津八幡神社を目指します。
+
+<TrainCondition text="東京〜高畠は指定の直通新幹線です。レンタサイクルは降雪時休止、貸出状況・天候によっては利用できません。9〜17時の貸出で、17時までに返却が必要。復路の列車に間に合うよう距離を調整します。" />
+
+高畠町観光協会とホテルの公式案内をもとにしています（2026年12月5日確認）。道中の施設の開館と道路状況も旅行前に確認してください。
+
+## 1日目：高畠駅に到着
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 高畠駅 → 駅隣接のホテル', steps: [
+  { title: '新幹線で高畠駅へ', points: ['翌日の天気、レンタサイクルの在庫と返却方法を駅の観光案内所に確認。'], transitDetail: { method: '徒歩', route: '高畠駅 → ホテルフォルクローロ高畠', specs: ['駅に隣接。'] } },
+  { title: 'ホテルフォルクローロ高畠に宿泊', points: ['翌日の行程に備え、駅隣接の宿へ。料金・食事は予約時に確認。'], links: [{ label: 'ホテル公式サイト', href: 'https://familio-folkloro.com/takahata/' }] }
+]}]} />
+
+## 2日目：旧鉄道跡をたどる
+
+<TravelTimeline days={[{ dayNumber: 2, title: '高畠駅 → 旧高畠駅 → 安久津八幡神社 → 高畠駅', steps: [
+  { title: '高畠駅で自転車を借りる', points: ['太陽館の観光案内所で地図と道順を確認。普通自転車は1日500円、電動は1日1,000円が目安です。'], transitDetail: { method: 'レンタサイクル', route: '高畠駅 → まほろばの緑道 → 旧高畠駅', specs: ['交通ルールを守り、歩行者に注意。'] }, links: [{ label: '高畠町観光協会：緑道と貸出案内', href: 'https://takahata.info/detail/?no=4435' }] },
+  { title: '旧高畠駅舎を見る', duration: '見学の目安 30分', points: ['地元の高畠石を使った駅舎と、旧鉄道の面影をたどります。内部公開の有無は現地で確認。'], transitDetail: { method: 'レンタサイクル', route: '旧高畠駅 → まほろばの緑道 → 安久津八幡神社', specs: ['交差点や一般道では特に周囲に注意。'] }, links: [{ label: '高畠町観光協会：観光スポット', href: 'https://takahata.info/spot/' }] },
+  { title: '安久津八幡神社を訪ねる', duration: '散策の目安 45分', points: ['三重塔のある境内を歩きます。近くの道の駅で休憩し、帰路の体力と時間を確認。'], transitDetail: { method: 'レンタサイクル', route: '安久津八幡神社 → 高畠駅', specs: ['同じ駅の貸出窓口へ17時までに返却。指定列車にはさらに余裕を。'] }, links: [{ label: '高畠町：安久津八幡神社', href: 'https://www.town.takahata.yamagata.jp/soshiki/14/1002.html' }] },
+  { title: '高畠駅から指定された新幹線で帰る', points: ['宿に預けた荷物を受け取り、余裕を持って乗車します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事・自転車代が必要です。距離や体力に不安があれば旧高畠駅で折り返すなど調整し、悪天候時は駅で別の移動手段を相談します。飲酒後は自転車を運転しません。
+
+<TransitBookingHub destination="高畠" station="高畠駅" pref="yamagata" ticketType="dokokani" />
+
+[高畠駅ガイドへ戻る](/special/dokokanibyun/station/takahata/)

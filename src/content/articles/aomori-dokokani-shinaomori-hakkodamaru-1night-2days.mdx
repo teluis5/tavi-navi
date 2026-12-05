@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！新青森駅から八甲田丸と青森港を巡る1泊2日"
+description: "青森駅前に泊まり、青函連絡船メモリアルシップ八甲田丸と港周辺を歩く鉄道と船の歴史旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "aomori"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "新青森駅", "青森駅", "八甲田丸", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+本州と北海道を結んだ青函連絡船の面影が残る青森港へ。青森駅前に泊まり、船内に鉄道車両も展示する八甲田丸を訪ねます。
+
+<TrainCondition text="新青森〜青森の在来線は新幹線とは別運賃です。八甲田丸の開館日・最終入館と、青森から新青森への列車、新幹線への乗り換え時間を確認してください。" />
+
+青森市、港の施設案内と宿の公式情報を基にした計画です（2026年12月5日確認）。施設と交通は旅行日に再確認します。
+
+## 1日目：青森駅周辺に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新青森駅 → 青森駅 → 駅直結ホテル', steps: [
+  { title: '東京駅から指定された新幹線で新青森駅へ', points: ['奥羽本線に乗り換え、青森駅へ。翌日の帰りの列車を確認します。'], transitDetail: { method: 'JR奥羽本線', route: '新青森駅 → 青森駅', specs: ['1駅。新幹線とは別運賃です。'] }, links: [{ label: '宿公式：新青森からのアクセス', href: 'https://relabo.com/access/' }] },
+  { title: '青森駅周辺で夕食、ReLaboに宿泊', points: ['青森駅直結の宿。翌日は港へ徒歩で向かいやすい立地です。宿泊費、食事と荷物の扱いは予約時に確認します。'], links: [{ label: 'ReLabo公式：アクセス', href: 'https://relabo.com/access/' }] }
+]}]} />
+
+## 2日目：八甲田丸から青森港を歩く
+
+<TravelTimeline days={[{ dayNumber: 2, title: '青森駅 → 八甲田丸 → 青森港周辺 → 新青森駅', steps: [
+  { title: '朝食後、青森駅から八甲田丸へ', points: ['出発前に開館・最終入館と青森駅からの帰りの列車を確認します。'], transitDetail: { method: '徒歩約5分', route: '青森駅 → 青函連絡船メモリアルシップ八甲田丸' }, links: [{ label: '港の施設案内：アクセス', href: 'https://www.waterfront.or.jp/portmuseum/museum/view/26' }] },
+  { title: '青函連絡船メモリアルシップ八甲田丸', duration: '見学の目安 90分', points: ['船内の展示や車両甲板を見学し、青函連絡船が担った交通の歴史をたどります。入館料、季節ごとの開館時間と休館日を確認。'], links: [{ label: '青森市：八甲田丸', href: 'https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/1005009/1005018.html' }, { label: '国土交通省：青森港の案内', href: 'https://www.pa.thr.mlit.go.jp/minato-oasis/010/010/20200101040000.html' }], transitDetail: { method: '徒歩', route: '八甲田丸 → 青森港・青森駅周辺' } },
+  { title: '港周辺を散歩し、青森駅で昼食・買い物', duration: '目安 90分', points: ['天候に合わせて港を歩き、駅周辺で食事を取ります。荷物を預けた場合は受け取り時間を確保。'], transitDetail: { method: 'JR奥羽本線', route: '青森駅 → 新青森駅', specs: ['列車の待ち時間と新幹線への乗り換えに余裕を取ります。'] } },
+  { title: '新青森駅から指定された新幹線で帰路へ', points: ['列車が早い場合は港の散策や食事時間を調整します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTとは別に、奥羽本線の往復運賃、八甲田丸の観覧料、宿泊・食事代が必要です。見学に約90分を見込み、青森駅との徒歩、食事、列車の待ち時間と乗り換えを加えて計画します。
+
+<TransitBookingHub destination="青森" station="新青森駅" pref="aomori" ticketType="dokokani" />
+
+[新青森駅ガイドへ戻る](/special/dokokanibyun/station/shinaomori/)

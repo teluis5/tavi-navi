@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！大曲駅から横手のかまくら文化へ1泊2日"
+description: "大曲駅から奥羽本線で横手へ。駅前に泊まり、かまくら館と横手公園展望台を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "akita"
+category: "モデルコース"
+season: "春・夏・秋"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "大曲駅", "横手", "かまくら館", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+大曲駅から奥羽本線に乗り継いで横手へ。駅前に泊まり、雪国の伝統と横手盆地の風景に出会う1泊2日です。
+
+<TrainCondition text="どこかにビューーン！の往復は指定された東京〜大曲の新幹線です。大曲〜横手の奥羽本線は別運賃。横手公園展望台は原則12〜3月休館で、2月の雪まつり期間は臨時開館予定です。施設と列車の時刻を旅行日に確認してください。" />
+
+横手市、JR東日本、宿の公式案内をもとにした計画です（2026年12月5日確認）。
+
+## 1日目：大曲から横手の駅前へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 大曲駅 → 横手駅 → 駅前泊', steps: [
+  { title: '指定列車で大曲駅に到着', points: ['駅で奥羽本線の横手方面と翌日の復路を確認。横手止まりやその先まで行く列車があります。'], transitDetail: { method: 'JR奥羽本線', route: '大曲駅 → 横手駅', specs: ['在来線は別運賃。接続と行き先を確認。'] }, links: [{ label: 'JR東日本：大曲駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0346.html' }] },
+  { title: '横手プラザホテルに宿泊', points: ['横手駅前の宿に荷物を置き、周辺で夕食。宿泊料金や食事は予約時に確認します。'], links: [{ label: '横手プラザホテル公式', href: 'https://yokote.co.jp/plaza-h/' }] }
+]}]} />
+
+## 2日目：かまくらと城跡の展望を楽しむ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '横手駅 → かまくら館 → 横手公園展望台 → 横手駅 → 大曲駅', steps: [
+  { title: '横手駅からかまくら館へ', points: ['駅から徒歩約10分。季節を問わず雪国の文化に触れられます。'], transitDetail: { method: '徒歩', route: '横手駅 → 横手市ふれあいセンター かまくら館', specs: ['歩行時間は約10分。'] } },
+  { title: 'かまくら館', duration: '見学の目安 45分', points: ['展示室で職人が作ったかまくらを見学。9〜17時、12月29日〜1月3日休館。展示室は一般100円、中学生以下無料です。'], transitDetail: { method: 'タクシーまたは徒歩', route: 'かまくら館 → 横手公園展望台', specs: ['展望台へは坂道があります。所要時間と帰りの配車を確認。'] }, links: [{ label: '横手市：かまくら館', href: 'https://www.city.yokote.lg.jp/shisetsu/1001528/1004520.html' }] },
+  { title: '横手公園展望台', duration: '見学の目安 60分', points: ['城を模した展望台から横手盆地を眺めます。原則4月1日〜11月30日、9〜16時30分に開館。一般100円の4館共通券は発行日当日限り有効です。'], transitDetail: { method: 'タクシーまたは徒歩・JR奥羽本線', route: '横手公園展望台 → 横手駅 → 大曲駅', specs: ['大曲行きの時刻を事前確認し、指定新幹線に余裕を持って戻ります。'] }, links: [{ label: '横手市：展望台の開館情報', href: 'https://www.city.yokote.lg.jp/kanko/1004048/1004531.html' }] },
+  { title: '大曲駅から指定列車で東京へ', points: ['横手駅前の宿に荷物を預けた場合は受け取る時間も確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、奥羽本線往復、宿泊、食事、施設入場料、必要に応じてタクシー代がかかります。2施設を同日に訪ねる場合は4館共通券を使えます。降雪や展望台の休館期間は日程を組み替えてください。
+
+<TransitBookingHub destination="横手" station="大曲駅" pref="akita" ticketType="dokokani" />
+
+[大曲駅ガイドへ戻る](/special/dokokanibyun/station/omagari/)

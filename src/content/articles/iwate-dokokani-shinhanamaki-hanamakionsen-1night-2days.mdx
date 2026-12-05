@@ -1,0 +1,44 @@
+---
+title: "どこかにビューーン！新花巻駅から花巻温泉に泊まる1泊2日"
+description: "新花巻駅から予約制送迎で花巻温泉へ。温泉宿に泊まり、翌日は駅から帰る旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "新花巻駅", "花巻温泉", "温泉宿", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+新花巻駅から花巻温泉へ。駅と宿を結ぶ予約制の送迎を利用し、温泉でゆっくり過ごす1泊2日です。
+
+<TrainCondition text="送迎は完全予約制で、予約がない便は運行しません。行きの送迎に間に合う新花巻着と、翌日の送迎から復路新幹線への接続を確認してください。宿の休館日や送迎運休日にも注意が必要です。" />
+
+花巻温泉と花巻観光協会の公式情報に基づく計画です（2026年12月5日確認）。送迎・宿泊の条件は旅行日に再確認します。
+
+## 1日目：新花巻駅から花巻温泉へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新花巻駅 → 花巻温泉 ホテル花巻', steps: [
+  { title: '東京駅から指定された新幹線で新花巻駅へ', points: ['事前予約した送迎に間に合うことを確認し、西口バス乗り場へ。'], transitDetail: { method: '花巻温泉の予約制送迎', route: '新花巻駅 → 花巻温泉', specs: ['予約のない場合は運行しません。便・乗り場・休館日を宿へ確認。'] }, links: [{ label: '花巻温泉公式：送迎と予約', href: 'https://www.hanamakionsen.co.jp/access/' }] },
+  { title: '花巻温泉 ホテル花巻に宿泊', points: ['温泉で休みます。宿泊費、夕食、チェックイン、利用可能な浴場はプランと旅行日について確認。', '施設の定期点検などで休館・送迎運休となる期間があります。'], links: [{ label: '花巻温泉公式', href: 'https://www.hanamakionsen.co.jp/' }, { label: '花巻観光協会：送迎・運休案内', href: 'https://www.kanko-hanamaki.ne.jp/news/article.php?p=632' }] }
+]}]} />
+
+## 2日目：宿から新花巻駅へ戻る
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'ホテル花巻 → 新花巻駅 → 東京駅', steps: [
+  { title: '宿で朝食後、予約した送迎へ', points: ['送迎の発車時刻と集合場所を確認。駅着後に食事や買い物をする場合は、その時間も確保します。'], transitDetail: { method: '花巻温泉の予約制送迎', route: 'ホテル花巻 → 新花巻駅', specs: ['道路事情による遅れも考慮し、新幹線まで余裕を取ります。'] }, links: [{ label: '花巻温泉公式：送迎時刻', href: 'https://www.hanamakionsen.co.jp/access/' }] },
+  { title: '新花巻駅から指定列車で帰路へ', points: ['送迎と復路新幹線が接続しない場合は宿へ別の交通手段を相談します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事代が必要です。公式案内の無料送迎を利用する場合も往復それぞれ予約と接続確認が必要。宿泊日により料金や利用条件は変わります。
+
+<TransitBookingHub destination="花巻" station="新花巻駅" pref="iwate" ticketType="dokokani" />
+
+[新花巻駅ガイドへ戻る](/special/dokokanibyun/station/shinhanamaki/)

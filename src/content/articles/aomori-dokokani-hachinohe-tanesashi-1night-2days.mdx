@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！八戸駅から種差海岸へ向かう1泊2日"
+description: "八戸駅前に泊まり、八戸線で種差海岸へ。天然芝生地の風景を楽しみ、駅へ戻る車なしの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "aomori"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "八戸駅", "種差海岸", "八戸線", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+港町・八戸から八戸線で海岸へ。種差海岸の天然芝生地を歩き、海と草原が接する風景を楽しむ1泊2日です。
+
+<TrainCondition text="八戸線は新幹線とは別運賃です。2日目は往復列車、海岸の滞在、八戸駅での乗り換えを確認してください。荒天や積雪時は海沿いの散策を控え、列車の運行情報も確認します。" />
+
+種差海岸インフォメーションセンター、八戸市と宿の公式案内を基にした計画です（2026年12月5日確認）。交通と開館は旅行日に再確認してください。
+
+## 1日目：八戸駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 八戸駅 → 駅周辺 → 駅前泊', steps: [
+  { title: '東京駅から指定列車で八戸駅へ', points: ['翌日の八戸線と復路新幹線を確認し、駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約1分', route: '八戸駅東口 → JR東日本ホテルメッツ 八戸' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.hotelmets.jp/hachinohe/' }] },
+  { title: 'JR東日本ホテルメッツ 八戸に宿泊', points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線に乗れます。宿泊費、朝食、荷物の扱いは予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] }
+]}]} />
+
+## 2日目：八戸線で種差海岸へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '八戸駅 → 種差海岸駅 → 天然芝生地 → 八戸駅', steps: [
+  { title: '朝食後、八戸線に乗車', points: ['帰りの八戸線と指定された新幹線を先に確認します。'], transitDetail: { method: 'JR八戸線・徒歩', route: '八戸駅 → 種差海岸駅 → インフォメーションセンター', specs: ['八戸駅から約30分、種差海岸駅から徒歩約3分。'] }, links: [{ label: '種差海岸インフォメーションセンター：アクセス', href: 'https://www.tanesashi.info/access.html' }] },
+  { title: '種差海岸天然芝生地', duration: '散策の目安 60〜90分', points: ['波打ち際まで広がる天然芝生地を歩きます。海からの風や冷えに備え、立入規制や天候に従います。', 'センターの展示を見たい場合は開館日と時間を確認。'], links: [{ label: 'センター公式：施設案内', href: 'https://www.tanesashi.info/facility.html' }], transitDetail: { method: '徒歩・JR八戸線', route: '天然芝生地 → 種差海岸駅 → 八戸駅', specs: ['列車の待ち時間、新幹線への乗り換えを確保します。'] } },
+  { title: '八戸駅で昼食・買い物をして帰路へ', points: ['預けた荷物を受け取り、指定列車で東京へ。復路が早い場合は散策や食事時間を調整します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、八戸線の往復運賃、宿泊・食事代が必要です。八戸線の往復乗車だけで約1時間。列車待ち、駅からの徒歩、海岸の滞在と新幹線への乗り換えを加えます。種差海岸遊覧バス「うみねこ号」を使う場合は、季節による運行と接続を[八戸市の案内](https://www.city.hachinohe.aomori.jp/section/bus/onecoin_uminekogou.html)で確認してください。
+
+<TransitBookingHub destination="八戸" station="八戸駅" pref="aomori" ticketType="dokokani" />
+
+[八戸駅ガイドへ戻る](/special/dokokanibyun/station/hachinohe/)

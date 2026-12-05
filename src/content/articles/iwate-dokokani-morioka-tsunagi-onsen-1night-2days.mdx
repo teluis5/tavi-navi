@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！盛岡駅から手づくり村とつなぎ温泉へ1泊2日"
+description: "盛岡駅からバスで盛岡手づくり村を訪ね、つなぎ温泉に宿泊。帰りのバスと新幹線を確認して巡ります。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "盛岡駅", "盛岡手づくり村", "つなぎ温泉", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+盛岡駅から御所湖方面へ。手づくり村で岩手のものづくりに触れ、つなぎ温泉の宿に泊まる1泊2日です。
+
+<TrainCondition text="手づくり村を見学後、宿へ向かうバスと夕食の締切に間に合う到着が必要です。復路も宿から盛岡駅へのバスと新幹線を確認。体験を希望する場合は実施日・予約・料金を各工房に確認します。" />
+
+盛岡市、手づくり村、バス事業者と宿の公式情報を基に作成しました（2026年12月5日確認）。交通と営業は旅行日に再確認します。
+
+## 1日目：手づくり村からつなぎ温泉の宿へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 盛岡駅 → 盛岡手づくり村 → つなぎ温泉', steps: [
+  { title: '東京駅から指定列車で盛岡駅へ', points: ['宿の夕食時刻と手づくり村から先の便を確認し、盛岡駅東口からつなぎ方面へ。'], transitDetail: { method: '岩手県交通バス', route: '盛岡駅 → 盛岡手づくり村前', specs: ['繋・鶯宿方面の対象便を利用。運行日・時刻・運賃を確認します。'] }, links: [{ label: '岩手県交通：つなぎ方面時刻表', href: 'https://iwatekenkotsu.co.jp/pdf/timetable/11_shizukuishi/11010_tsunagi-shizukuishi_20261001.pdf' }] },
+  { title: '盛岡手づくり村', duration: '見学の目安 90分', points: ['工房や地場産業の売り場を訪ねます。営業時間は8時40分〜17時、年末年始休館。体験する場合は工房の予約と所要時間を確認。'], links: [{ label: '盛岡市：施設と交通', href: 'https://www.city.morioka.iwate.jp/shisetsu/bunka/kinenkan/1006815.html' }, { label: '手づくり村公式：よくある質問', href: 'https://tezukurimura.com/qanda/' }], transitDetail: { method: '岩手県交通バス', route: '盛岡手づくり村前 → ホテル紫苑に近い停留所', specs: ['利用便の経由地、降車停留所と宿までの道を事前に確認。'] } },
+  { title: '盛岡つなぎ温泉 ホテル紫苑に宿泊', points: ['御所湖畔の宿を拠点に、温泉で休みます。部屋・食事・宿泊料金は予約時に確認。盛岡駅発着の送迎を使う場合は、事前に運行と予約条件を確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.hotel-shion.com/access/' }] }
+]}]} />
+
+## 2日目：つなぎ温泉から盛岡駅へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'つなぎ温泉の宿 → 盛岡駅 → 東京駅', steps: [
+  { title: '宿で朝食を済ませる', points: ['宿のチェックアウトと、予約した送迎または路線バスの時刻を確認。駅まで戻る時間を十分に取ります。'], transitDetail: { method: '路線バスまたは予約した宿の送迎', route: 'ホテル紫苑周辺 → 盛岡駅', specs: ['停留所・発車時刻は宿とバス会社に確認。道路事情による遅れも考慮。'] }, links: [{ label: 'ホテル公式：交通案内', href: 'https://www.hotel-shion.com/access/' }] },
+  { title: '盛岡駅で買い物や昼食、指定列車で帰路へ', points: ['駅での食事と新幹線改札への移動時間を確保します。復路が早い場合は食事を調整します。'] }
+]}]} />
+
+## 費用と条件
+
+往復新幹線のJRE POINTとは別に、路線バス運賃、宿泊・食事代、希望する体験の料金が必要です。盛岡手づくり村の入村は無料ですが、一部の展示や体験は別料金。駅への帰着が遅れる場合も考慮し、余裕のある便を選びます。
+
+<TransitBookingHub destination="盛岡" station="盛岡駅" pref="iwate" ticketType="dokokani" />
+
+[盛岡駅ガイドへ戻る](/special/dokokanibyun/station/morioka/)

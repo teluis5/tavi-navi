@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！赤湯温泉でワインを探す1泊2日"
+description: "赤湯温泉に宿泊し、温泉街のワイナリーショップを訪ねる車なしの旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "赤湯駅", "赤湯温泉", "ワイン", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+ぶどう栽培が盛んな南陽市の赤湯温泉へ。温泉街に泊まり、地元のワイナリーショップで旅のお土産を選びます。
+
+<TrainCondition text="東京〜赤湯は指定された直通新幹線です。酒井ワイナリーは水曜・祝日休みの案内があり、工場見学は受け入れ不可。臨時休業や販売・試飲の条件を訪問前に確認してください。" />
+
+赤湯温泉旅館協同組合と旅館の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：赤湯温泉へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 赤湯駅 → 赤湯温泉', steps: [
+  { title: '赤湯駅から温泉街に移動', points: ['送迎の時間が合う場合は旅館へ事前予約します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '赤湯駅 → 櫻湯 山茱萸', specs: ['迎えは前日までの予約制、13時20分〜17時。'] }, links: [{ label: '旅館公式：交通', href: 'https://sansyuyu.jp/sp/access/' }] },
+  { title: '櫻湯 山茱萸に宿泊', points: ['温泉と食事を楽しみます。宿泊料金と夕食開始時刻を予約時に確認。'], links: [{ label: '旅館公式', href: 'https://sansyuyu.jp/sp/access/' }] }
+]}]} />
+
+## 2日目：温泉街のワインを選ぶ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '赤湯温泉 → 酒井ワイナリー → 赤湯駅', steps: [
+  { title: '温泉街を歩き、酒井ワイナリーへ', points: ['赤湯のワインについて調べながらショップへ。荷物を宿に預ける場合は戻る時間を確保します。'], transitDetail: { method: '徒歩', route: '赤湯温泉街 → 酒井ワイナリー', specs: ['店の営業と道順を事前に確認。'] }, links: [{ label: '赤湯温泉旅館協同組合：赤湯ワイン', href: 'https://www.akayu-onsen.com/wine/wine/' }] },
+  { title: '酒井ワイナリーで買い物', duration: '立ち寄りの目安 30分', points: ['地元のぶどうで造るワインを選びます。組合の案内では平日13〜16時、土日10〜16時で12〜13時は休み。'], transitDetail: { method: '徒歩またはタクシー', route: '酒井ワイナリー → 赤湯駅', specs: ['タクシーの場合は事前手配も検討。列車に余裕を持って戻る。'] }, links: [{ label: '赤湯温泉旅館協同組合：営業案内', href: 'https://www.akayu-onsen.com/wine/wine/' }] },
+  { title: '赤湯駅から指定列車で帰路へ', points: ['購入品や宿に預けた荷物を確認して乗車します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事、購入品、必要に応じたタクシー代が必要です。ショップの営業開始前に復路列車が出る場合は行程を入れ替えるか別日を選びます。飲酒する場合は運転しません。
+
+<TransitBookingHub destination="赤湯温泉" station="赤湯駅" pref="yamagata" ticketType="dokokani" />
+
+[赤湯駅ガイドへ戻る](/special/dokokanibyun/station/akayu/)

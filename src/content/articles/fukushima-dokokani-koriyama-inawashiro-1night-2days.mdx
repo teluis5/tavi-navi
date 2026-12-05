@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！郡山駅から猪苗代の野口英世記念館へ1泊2日"
+description: "郡山駅前に泊まり、磐越西線で猪苗代へ。野口英世記念館を訪ねる鉄道とバスの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "郡山駅", "猪苗代", "野口英世記念館", "磐越西線", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+郡山駅を起点に、磐梯山の麓にある猪苗代へ。野口英世記念館で医学者の生涯と研究に触れる1泊2日です。
+
+<TrainCondition text="磐越西線と現地のバスは新幹線とは別運賃です。猪苗代駅と記念館の往復バス、列車の接続と復路新幹線を確認してください。バスが合わない場合はタクシーの利用も検討します。" />
+
+猪苗代町、野口英世記念会と宿の公式案内を基に作成しました（2026年12月5日確認）。交通・開館は旅行日に確認します。
+
+## 1日目：郡山駅周辺に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 郡山駅 → 駅周辺 → 駅前泊', steps: [
+  { title: '東京駅から指定列車で郡山駅へ', points: ['翌日の磐越西線と復路新幹線を確認し、駅周辺で夕食を選びます。'], transitDetail: { method: '徒歩約4分', route: '郡山駅 → ホテルグローバルビュー郡山' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.rio-hotels.co.jp/koriyama/details.html' }] },
+  { title: 'ホテルグローバルビュー郡山に宿泊', points: ['郡山駅から徒歩約4分。翌日は駅から磐越西線に乗ります。宿泊費、朝食と荷物の扱いは予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.rio-hotels.co.jp/koriyama/' }] }
+]}]} />
+
+## 2日目：猪苗代の記念館へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '郡山駅 → 猪苗代駅 → 野口英世記念館 → 郡山駅', steps: [
+  { title: '朝食後、郡山駅から磐越西線に乗車', points: ['帰りの猪苗代駅発と郡山発新幹線を先に確認します。'], transitDetail: { method: 'JR磐越西線', route: '郡山駅 → 猪苗代駅', specs: ['猪苗代町の交通案内では約40分。別運賃です。'] }, links: [{ label: '猪苗代町：アクセス', href: 'https://www.town.inawashiro.fukushima.jp/soshiki/1/1001.html' }] },
+  { title: '猪苗代駅から記念館へ', points: ['バスは運行日と帰りの便を確認。接続しない場合はタクシーの空きと料金を確認します。'], transitDetail: { method: '会津バスまたはタクシー', route: '猪苗代駅 → 野口英世記念館', specs: ['記念館の案内ではバス約10分、タクシー約6分。'] }, links: [{ label: '野口英世記念会：交通', href: 'https://www.noguchihideyo.or.jp/sp/about/access.html' }] },
+  { title: '野口英世記念館', duration: '見学の目安 90分', points: ['野口英世の歩みと研究に触れます。季節による開館時間、入館締切、料金を確認。'], links: [{ label: '記念館公式：お知らせ', href: 'https://www.noguchihideyo.or.jp/news/more.php?seq=353' }], transitDetail: { method: 'バスまたはタクシー・JR磐越西線', route: '記念館 → 猪苗代駅 → 郡山駅', specs: ['現地交通と列車の待ち時間を含めて計画します。'] } },
+  { title: '郡山駅で食事・買い物をして帰路へ', points: ['宿から荷物を受け取り、新幹線の発車前に改札へ。帰りが早い場合は食事を調整します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、磐越西線往復、現地バスまたはタクシー、記念館入館料、宿泊・食事代が必要です。見学約90分に往復の移動・待ち時間を加え、郡山駅で新幹線に乗り換えられることを確認してください。
+
+<TransitBookingHub destination="猪苗代" station="郡山駅" pref="fukushima" ticketType="dokokani" />
+
+[郡山駅ガイドへ戻る](/special/dokokanibyun/station/koriyama/)

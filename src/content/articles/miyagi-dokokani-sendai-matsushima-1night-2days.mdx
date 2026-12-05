@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！仙台駅から松島へ電車で行く1泊2日"
+description: "仙台駅前に泊まり、仙石線で松島海岸へ。瑞巌寺と五大堂を徒歩で巡り、仙台駅から帰る旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "仙台駅", "松島", "瑞巌寺", "仙石線", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+杜の都・仙台に泊まり、翌日は海に浮かぶ島々と伊達家ゆかりの寺を訪ねる旅。仙台駅から仙石線に乗り、松島海岸駅から徒歩で巡ります。
+
+<TrainCondition text="仙石線は新幹線とは別運賃です。2日目は松島海岸への往復と散策を終え、仙台駅で復路新幹線に乗り換える時間が必要です。瑞巌寺の拝観・最終受付時間は季節によって異なるため事前に確認してください。" />
+
+松島観光協会と宿の公式案内を基に作成しました（2026年12月5日確認）。交通と営業条件は旅行日について確認してください。
+
+## 1日目：仙台駅周辺に滞在
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 仙台駅 → 駅周辺散策 → 仙台駅前泊', steps: [
+  { title: '東京駅から指定された新幹線で仙台駅へ', points: ['翌日の復路列車と仙石線を確認。駅周辺で夕食と買い物を楽しみます。'], transitDetail: { method: '徒歩約1分', route: '仙台駅西口 → ホテルメトロポリタン仙台' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://sendai.metropolitan.jp/access/' }] },
+  { title: 'ホテルメトロポリタン仙台に宿泊', points: ['仙台駅西口から徒歩1分。翌朝、駅から仙石線に乗りやすい宿です。チェックインは15時から。料金と朝食は予約時に確認します。'], links: [{ label: 'ホテル公式：宿泊案内', href: 'https://sendai.metropolitan.jp/stay/guide/' }] }
+]}]} />
+
+## 2日目：仙石線で松島海岸へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '仙台駅 → 松島海岸駅 → 瑞巌寺・五大堂 → 仙台駅 → 東京駅', steps: [
+  { title: '朝食後、仙台駅から仙石線へ', points: ['松島駅と松島海岸駅は別の駅。海岸沿いの散策には仙石線の松島海岸駅を利用します。'], transitDetail: { method: 'JR仙石線', route: '仙台駅 → 松島海岸駅', specs: ['観光協会の案内では約40分。別運賃です。'] }, links: [{ label: '松島観光協会：交通案内', href: 'https://www.matsushima-kanko.com/access/' }] },
+  { title: '瑞巌寺', duration: '見学の目安 60分', points: ['伊達家ゆかりの寺を拝観。季節によって閉門と最終受付が変わるため、旅行前に確認します。'], links: [{ label: '松島観光協会：瑞巌寺', href: 'https://www.matsushima-kanko.com/miru/detail.php?id=140' }], transitDetail: { method: '徒歩', route: '瑞巌寺 → 五大堂', specs: ['海岸沿いの町を歩きます。'] } },
+  { title: '五大堂と松島湾を眺める', duration: '散策の目安 45分', points: ['松島湾の景色と五大堂を見て、時間に合わせて昼食を取ります。食事の店は営業日を確認。'], links: [{ label: '松島観光協会：五大堂', href: 'https://www.matsushima-kanko.com/miru/detail.php?id=141' }], transitDetail: { method: '徒歩約7分・JR仙石線', route: '五大堂 → 松島海岸駅 → 仙台駅', specs: ['観光協会による松島海岸駅から五大堂までの徒歩目安。'] } },
+  { title: '仙台駅で荷物を受け取り、指定列車で帰路へ', points: ['仙石線と新幹線の乗り換え、土産や荷物の受け取りに余裕を持ちます。'] }
+]}]} />
+
+## 費用と成立条件
+
+往復新幹線のJRE POINTのほか、仙石線運賃、瑞巌寺の拝観料、宿泊費、食事代が必要です。2日目は松島海岸までの往復乗車だけで約80分。駅間の待ち時間、寺の見学、食事、仙台駅での乗り換えを加え、帰りの新幹線に間に合わない場合は別の旅程を選びます。
+
+<TransitBookingHub destination="仙台" station="仙台駅" pref="miyagi" ticketType="dokokani" />
+
+[仙台駅ガイドへ戻る](/special/dokokanibyun/station/sendai/)

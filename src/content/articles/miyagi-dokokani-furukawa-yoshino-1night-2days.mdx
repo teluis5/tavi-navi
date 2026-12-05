@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！古川駅から吉野作造記念館とまち歩きへ1泊2日"
+description: "古川駅前に泊まり、大正デモクラシーの旗手・吉野作造の記念館を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "古川駅", "吉野作造記念館", "大崎市"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+大崎市古川で生まれた政治学者、吉野作造の足跡をたどる旅。駅前に泊まり、翌日は記念館と中心市街地を歩きます。
+
+<TrainCondition text="東京〜古川の往復は指定された直通新幹線です。記念館は原則月曜休館（祝日は翌日）で、年末年始・臨時休館にも注意。施設の最新情報と復路の列車を確認してください。" />
+
+記念館、大崎市、ホテルの公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：古川駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 古川駅 → 駅前泊', steps: [
+  { title: '指定列車で古川駅に到着', points: ['翌日の開館と帰りの新幹線を確認。'], transitDetail: { method: '徒歩', route: '古川駅 → スマイルホテル古川', specs: ['駅正面口から徒歩約5分。'] }, links: [{ label: 'スマイルホテル古川公式', href: 'https://smile-hotels.com/hotels/furukawa/' }] },
+  { title: 'スマイルホテル古川に宿泊', points: ['駅周辺で食事を選びます。料金・食事条件は予約時に確認。'] }
+]}]} />
+
+## 2日目：吉野作造の思想に触れる
+
+<TravelTimeline days={[{ dayNumber: 2, title: '古川駅 → 吉野作造記念館 → 市街地 → 古川駅', steps: [
+  { title: '古川駅から記念館へ', points: ['徒歩またはタクシーで向かいます。'], transitDetail: { method: '徒歩またはタクシー', route: '古川駅 → 吉野作造記念館', specs: ['徒歩約20分。天候に応じて移動方法を選択。'] }, links: [{ label: '宮城県観光連盟：交通', href: 'https://miyagi-kankou.or.jp/theme/detail.php?id=16401' }] },
+  { title: '吉野作造記念館', duration: '見学の目安 90分', points: ['吉野作造の生涯や活動を資料から知ります。9〜17時、最終入館16時30分。展示料金は館に確認。'], transitDetail: { method: '徒歩またはタクシー', route: '吉野作造記念館 → 古川中心市街地', specs: ['食事や買い物の時間を含めて駅へ戻ります。'] }, links: [{ label: '記念館公式：見学案内', href: 'https://www.yoshinosakuzou.info/blank-4' }] },
+  { title: '古川のまちを散策', duration: '散策の目安 60分', points: ['駅に戻る途中、中心市街地で地域の店や食事を楽しみます。店舗の営業は個別に確認。'], transitDetail: { method: '徒歩またはタクシー', route: '古川中心市街地 → 古川駅', specs: ['新幹線まで余裕を持って駅へ。'] }, links: [{ label: '大崎市：吉野作造記念館', href: 'https://www.city.osaki.miyagi.jp/kanko/asobu/4/4337.html' }] },
+  { title: '古川駅から指定新幹線で帰る', points: ['宿に預けた荷物がある場合は受け取る時間を確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事、記念館観覧料、必要に応じたタクシー代がかかります。企画展の料金や営業日は訪問前に確認してください。
+
+<TransitBookingHub destination="大崎" station="古川駅" pref="miyagi" ticketType="dokokani" />
+
+[古川駅ガイドへ戻る](/special/dokokanibyun/station/furukawa/)

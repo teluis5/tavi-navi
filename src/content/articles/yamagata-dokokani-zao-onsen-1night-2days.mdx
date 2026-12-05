@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！山形駅から蔵王温泉に泊まる1泊2日"
+description: "山形駅からバスで蔵王温泉へ。温泉街の旅館に泊まり、共同浴場も楽しむ車なしの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "山形駅", "蔵王温泉", "温泉宿", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+山形駅からバスで蔵王温泉へ。温泉街のおおみや旅館に泊まり、翌朝は近くの共同浴場や温泉街を歩く1泊2日です。
+
+<TrainCondition text="蔵王温泉までの路線バスは別運賃です。宿の食事・チェックインに間に合う往路と、翌日のバスから山形駅の復路新幹線への接続を確認してください。冬は積雪や天候による移動の遅れも考慮します。" />
+
+山交バスと宿・温泉地の公式情報を基にした計画です（2026年12月5日確認）。交通や営業、宿泊条件は旅行日に確認します。
+
+## 1日目：山形駅から蔵王温泉の旅館へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 山形駅 → 蔵王温泉バスターミナル → おおみや旅館', steps: [
+  { title: '東京駅から指定されたつばさで山形駅へ', points: ['宿の夕食とチェックインの時刻に間に合うバスを確認。山形駅前から蔵王温泉行きに乗車します。'], transitDetail: { method: '山交バス', route: '山形駅前 → 蔵王温泉バスターミナル', specs: ['宿の案内では約40分。時刻・運賃は旅行日の案内で確認します。'] }, links: [{ label: '山交バス：蔵王温泉行き', href: 'https://www.yamagatakotsu.jp/busroute1/z90/' }] },
+  { title: 'おおみや旅館へ', points: ['蔵王温泉バスターミナルから徒歩約5分。温泉街の旅館にチェックインします。'], transitDetail: { method: '徒歩約5分', route: '蔵王温泉バスターミナル → おおみや旅館' }, links: [{ label: '旅館公式：アクセス', href: 'https://www.oomiyaryokan.jp/access/' }] },
+  { title: 'おおみや旅館に宿泊', points: ['温泉街に滞在し、翌朝は共同浴場や街歩きへ。料金、夕食、チェックイン条件は予約時に確認します。', '山形駅発着の無料送迎を使う場合は、3日前までに申し込み、旅行日の運行・時刻・空きを確認します。'], links: [{ label: '旅館公式：宿泊と送迎', href: 'https://www.oomiyaryokan.jp/' }] }
+]}]} />
+
+## 2日目：温泉街を歩き山形駅へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'おおみや旅館 → 共同浴場・温泉街 → 山形駅 → 東京駅', steps: [
+  { title: '宿で朝食後、温泉街を散策', points: ['宿を出る前に、荷物の扱いと帰りのバスを確認。雪や路面の状態に合わせて散策します。'], transitDetail: { method: '徒歩', route: 'おおみや旅館 → 上湯共同浴場', specs: ['宿の案内では上湯は旅館の目の前。'] }, links: [{ label: '旅館公式：共同浴場', href: 'https://www.oomiyaryokan.jp/sightseeing/7/' }] },
+  { title: '時間があれば共同浴場へ', duration: '入浴の目安 45分', points: ['上湯などを一つ選んで入浴。共同浴場の利用料・営業時間を確認し、必要なタオルや石けんを用意します。', '蔵王温泉大露天風呂は冬季休業があるため、訪問する場合は営業期間と交通を別途確認してください。'], links: [{ label: '蔵王温泉公式：共同浴場', href: 'https://zaomountainresort.com/about/' }, { label: '山形県観光情報：大露天風呂', href: 'https://yamagatakanko.com/attractions/detail_2764.html' }], transitDetail: { method: '徒歩', route: '温泉街 → 蔵王温泉バスターミナル', specs: ['荷物を宿に預けた場合は受け取り時間も確保。'] } },
+  { title: 'バスで山形駅へ戻り、指定列車で帰路へ', points: ['天候・道路状況による遅れも考慮し、新幹線への乗り換えに余裕を取ります。帰りの列車が早い場合は入浴を省きます。'], transitDetail: { method: '山交バス', route: '蔵王温泉バスターミナル → 山形駅前', specs: ['帰りの便の運行日と時刻を確認します。'] }, links: [{ label: '山交バス：山形駅方面', href: 'https://www.yamagatakotsu.jp/busroute1/c2z/' }] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、路線バス運賃、宿泊・食事代、利用する場合の共同浴場代が必要です。送迎を利用する場合は予約した便の到着時刻から復路新幹線までの余裕を確かめます。露天風呂やロープウェイなどを追加する場合は、営業時間と移動時間を別途確認してください。
+
+<TransitBookingHub destination="山形" station="山形駅" pref="yamagata" ticketType="dokokani" />
+
+[山形駅ガイドへ戻る](/special/dokokanibyun/station/yamagata/)

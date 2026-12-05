@@ -1,0 +1,48 @@
+---
+title: "どこかにビューーン！福島駅から飯坂温泉に泊まる1泊2日"
+description: "福島駅から飯坂線で飯坂温泉へ。温泉宿に泊まり、旧堀切邸の足湯と温泉街を歩く車なしの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "福島駅", "飯坂温泉", "飯坂線", "温泉宿", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+福島盆地の北にある飯坂温泉へ。福島駅から飯坂線に乗り、温泉街の宿に泊まって、翌日は旧堀切邸の足湯や町歩きを楽しむ旅です。
+
+<TrainCondition text="福島駅から先の飯坂線は別運賃です。宿のチェックイン・夕食の締切に間に合う到着列車と、翌日の飯坂線から復路新幹線への接続を確認してください。鯖湖湯を利用する場合は休業日と熱い湯に注意します。" />
+
+飯坂温泉観光協会と宿の公式案内を基に作成しました（2026年12月5日確認）。旅館の空きや食事の時間、交通は旅行日について確認します。
+
+## 1日目：飯坂線で温泉街へ、湯宿に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 福島駅 → 飯坂温泉駅 → なかむらや旅館', steps: [
+  { title: '東京駅から指定された新幹線で福島駅へ', points: ['新幹線改札を出て、福島交通飯坂線に乗り換えます。駅で往路と翌朝の時刻を確認。'], transitDetail: { method: '福島交通飯坂線', route: '福島駅 → 飯坂温泉駅', specs: ['所要約25分。新幹線のきっぷとは別運賃です。'] }, links: [{ label: '飯坂温泉観光協会：アクセス', href: 'https://iizaka.com/access/' }] },
+  { title: '飯坂温泉駅から温泉街の宿へ', points: ['駅周辺の地図を確認し、夕食付きプランなら宿の指定時刻までに到着します。'], transitDetail: { method: '徒歩約7分', route: '飯坂温泉駅 → なかむらや旅館', specs: ['旅館のアクセス案内に基づく目安です。'] }, links: [{ label: 'なかむらや旅館：アクセス', href: 'https://iizaka-nakamuraya.com/access' }] },
+  { title: 'なかむらや旅館に宿泊', points: ['温泉街に滞在し、翌日は旧堀切邸周辺へ。宿泊料金、食事、チェックイン時刻や入浴条件は予約時に確認します。'], links: [{ label: '旅館公式', href: 'https://iizaka-nakamuraya.com/' }] }
+]}]} />
+
+## 2日目：旧堀切邸周辺を散歩し福島駅へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '飯坂温泉の宿 → 旧堀切邸 → 飯坂温泉駅 → 福島駅', steps: [
+  { title: '宿で朝食後、温泉街を歩く', points: ['宿を出て旧堀切邸へ向かいます。荷物の預け先と、雨や雪の日の歩行時間を確認しましょう。'], transitDetail: { method: '徒歩', route: 'なかむらや旅館 → 旧堀切邸', specs: ['歩く道と所要時間は宿で確認します。'] } },
+  { title: '旧堀切邸の手湯・足湯', duration: '散策・休憩の目安 45分', points: ['旧家の敷地にある足湯でひと休み。観光協会の案内では利用無料、9〜21時。タオルを用意します。'], links: [{ label: '飯坂温泉観光協会：足湯', href: 'https://iizaka.com/daytrip/ashiyu/' }], transitDetail: { method: '徒歩', route: '旧堀切邸 → 鯖湖湯（入浴する場合）', specs: ['入浴を省く場合は飯坂温泉駅へ徒歩約5分。'] } },
+  { title: '時間があれば鯖湖湯へ', points: ['共同浴場は別料金。観光協会の案内では大人400円、6〜21時で最終入館20時40分。休業日は事前に確認します。', '熱い湯に注意し、石けん・シャンプーは持参。入浴する場合は駅へ戻る移動時間も追加します。'], links: [{ label: '飯坂温泉観光協会：共同浴場', href: 'https://iizaka.com/spa/' }], transitDetail: { method: '徒歩', route: '鯖湖湯 → 飯坂温泉駅', specs: ['駅までの道と所要時間は現地で確認します。'] } },
+  { title: '飯坂温泉駅から福島駅へ', points: ['列車の待ち時間と、福島駅での昼食・買い物、新幹線への乗り換えに余裕を取ります。'], transitDetail: { method: '福島交通飯坂線', route: '飯坂温泉駅 → 福島駅', specs: ['復路も別運賃。旅行日の時刻表を確認します。'] } },
+  { title: '福島駅から指定列車で帰路へ', points: ['復路新幹線の発車前に改札へ。早い列車の場合は足湯や共同浴場を省いて移動します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTとは別に、飯坂線の往復運賃、宿泊・食事代、利用する場合の共同浴場代が必要です。宿泊費は人数、食事の有無、宿泊日によって変わるため予約時に確認してください。飯坂温泉駅から福島駅へは約25分の乗車に加え、待ち時間と新幹線の乗り換え時間を見込みます。
+
+<TransitBookingHub destination="福島" station="福島駅" pref="fukushima" ticketType="dokokani" />
+
+[福島駅ガイドへ戻る](/special/dokokanibyun/station/fukushima/)

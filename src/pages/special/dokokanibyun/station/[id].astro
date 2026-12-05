@@ -1,6 +1,7 @@
 ---
 import Layout from '../../../../layouts/Layout.astro';
 import { DOKOKANI_LINES, stationUrl } from '../../../../data/dokokanibyun-lines';
+import DokokaniArrivalWindows from '../../../../components/DokokaniArrivalWindows.astro';
 
 export function getStaticPaths() {
   return DOKOKANI_LINES.flatMap((line) => line.items.map((station, index) => ({
@@ -12,6 +13,163 @@ export function getStaticPaths() {
 const { station, line, previous, next } = Astro.props;
 const title = `${station.name}駅の旅ガイド｜どこかにビューン！`;
 const description = `${station.name}駅からの旅を計画。${station.highlight}。見どころや車なし旅行のヒントを紹介します。`;
+const existingCourses: Record<string, { href: string; title: string; detail: string }[]> = {
+  shinjo: [
+    { href: '/yamagata/dokokani-shinjo-matsuri-1night-2days/', title: '新庄まつりの山車と城跡を巡る', detail: '1泊2日・徒歩中心' },
+    { href: '/yamagata/dokokani-shinjo-snow-1night-2days/', title: '雪国の暮らしと鉄道を知る', detail: '1泊2日・月曜休館に注意' },
+    { href: '/yamagata/dokokani-shinjo-hijiori-1night-2days/', title: '肘折温泉の湯治場に泊まる', detail: '1泊2日・村営バス' },
+  ],
+  oishida: [
+    { href: '/yamagata/dokokani-oishida-ginzan-1night-2days/', title: '銀山温泉の旅館に泊まる', detail: '1泊2日・冬季は交通規制に注意' },
+    { href: '/yamagata/dokokani-oishida-history-1night-2days/', title: '聴禽書屋と最上川の町を歩く', detail: '1泊2日・資料館の休館日に注意' },
+    { href: '/yamagata/dokokani-oishida-soba-1night-2days/', title: '大石田そば街道を味わう', detail: '1泊2日・タクシー' },
+  ],
+  murayama: [
+    { href: '/yamagata/dokokani-murayama-rose-1night-2days/', title: '東沢バラ公園と碁点温泉', detail: '1泊2日・公園は冬季休業' },
+    { href: '/yamagata/dokokani-murayama-art-1night-2days/', title: '最上川美術館と板そば', detail: '1泊2日・水曜の休みに注意' },
+    { href: '/yamagata/dokokani-murayama-boat-1night-2days/', title: '最上川三難所舟下りへ', detail: '1泊2日・運航と集合場所を確認' },
+  ],
+  'sakuranbo-higashine': [
+    { href: '/yamagata/dokokani-higashine-fruit-1night-2days/', title: '果樹園で旬の果物を楽しむ', detail: '1泊2日・果物狩りは季節限定' },
+    { href: '/yamagata/dokokani-higashine-history-1night-2days/', title: '東の杜と大ケヤキを訪ねる', detail: '1泊2日・タクシー' },
+    { href: '/yamagata/dokokani-higashine-family-1night-2days/', title: 'あそびあランドで親子旅', detail: '1泊2日・休園日に注意' },
+  ],
+  shizukuishi: [
+    { href: '/iwate/dokokani-shizukuishi-koiwai-1night-2days/', title: '小岩井農場の風景と食を楽しむ', detail: '1泊2日・タクシー' },
+    { href: '/iwate/dokokani-shizukuishi-oshuku-1night-2days/', title: '鶯宿温泉の湯宿に泊まる', detail: '1泊2日・送迎要予約' },
+    { href: '/iwate/dokokani-shizukuishi-amihari-1night-2days/', title: '岩手山麓の網張温泉へ', detail: '1泊2日・タクシーを手配' },
+  ],
+  iwatenumakunai: [
+    { href: '/iwate/dokokani-iwatenumakunai-art-1night-2days/', title: '石神の丘でアートと自然を楽しむ', detail: '1泊2日・徒歩中心' },
+    { href: '/iwate/dokokani-iwatenumakunai-yuhazu-1night-2days/', title: '北上川源泉・弓弭の泉へ', detail: '1泊2日・IGRと徒歩' },
+    { href: '/iwate/dokokani-iwatenumakunai-okunakayama-1night-2days/', title: '奥中山高原のホテルに泊まる', detail: '1泊2日・IGRと要予約送迎' },
+  ],
+  ninohe: [
+    { href: '/iwate/dokokani-ninohe-kunohe-1night-2days/', title: '九戸城跡を訪ねる', detail: '1泊2日・城跡の工事情報に注意' },
+    { href: '/iwate/dokokani-ninohe-tendaiji-1night-2days/', title: '天台寺と浄法寺漆へ', detail: '1泊2日・路線バスと徒歩' },
+    { href: '/iwate/dokokani-ninohe-design-science-1night-2days/', title: 'デザインと科学に触れる', detail: '1泊2日・徒歩またはタクシー' },
+  ],
+  kitakami: [
+    { href: '/iwate/dokokani-kitakami-tenshochi-1night-2days/', title: '展勝地とみちのく民俗村へ', detail: '1泊2日・バスまたはタクシー' },
+    { href: '/iwate/dokokani-kitakami-oni-1night-2days/', title: '鬼の館で民俗芸能を知る', detail: '1泊2日・バスは木曜のみ' },
+    { href: '/iwate/dokokani-kitakami-geto-1night-2days/', title: '元湯夏油に泊まる', detail: '1泊2日・冬季休業・送迎要予約' },
+  ],
+  mizusawaesashi: [
+    { href: '/iwate/dokokani-mizusawaesashi-fujiwara-1night-2days/', title: 'えさし藤原の郷へ', detail: '1泊2日・タクシー' },
+    { href: '/iwate/dokokani-mizusawaesashi-choei-1night-2days/', title: '高野長英と水沢を歩く', detail: '1泊2日・バスまたはタクシー' },
+    { href: '/iwate/dokokani-mizusawaesashi-space-1night-2days/', title: '奥州宇宙遊学館を訪ねる', detail: '1泊2日・バスまたはタクシー' },
+  ],
+  kurikomakogen: [
+    { href: '/miyagi/dokokani-kurikomakogen-izunuma-1night-2days/', title: '伊豆沼の自然を観察する', detail: '1泊2日・タクシー' },
+    { href: '/miyagi/dokokani-kurikomakogen-kuriden-1night-2days/', title: 'くりでんの歴史を巡る', detail: '1泊2日・タクシー' },
+    { href: '/miyagi/dokokani-kurikomakogen-geopark-1night-2days/', title: '栗駒山麓の大地を学ぶ', detail: '1泊2日・タクシー片道約40分' },
+  ],
+  furukawa: [
+    { href: '/miyagi/dokokani-furukawa-yoshino-1night-2days/', title: '吉野作造記念館とまち歩き', detail: '1泊2日・徒歩またはタクシー' },
+    { href: '/miyagi/dokokani-furukawa-yubikan-1night-2days/', title: '旧有備館と庭園を訪ねる', detail: '1泊2日・陸羽東線' },
+    { href: '/miyagi/dokokani-furukawa-naruko-1night-2days/', title: '鳴子温泉の宿に泊まる', detail: '1泊2日・陸羽東線' },
+  ],
+  shiroishizao: [
+    { href: '/miyagi/dokokani-shiroishizao-castle-1night-2days/', title: '白石城と武家屋敷を巡る', detail: '1泊2日・タクシーまたは貸自転車' },
+    { href: '/miyagi/dokokani-shiroishizao-kokeshi-1night-2days/', title: '鎌先温泉と弥治郎こけし村', detail: '1泊2日・送迎予約とバスの運行日に注意' },
+    { href: '/miyagi/dokokani-shiroishizao-fox-1night-2days/', title: '宮城蔵王キツネ村を訪ねる', detail: '1泊2日・バスまたはタクシー' },
+  ],
+  nasushiobara: [
+    { href: '/tochigi/dokokani-nasushiobara-kuroiso-1night-2days/', title: '黒磯の駅前と公園を歩く', detail: '1泊2日・東北本線と徒歩' },
+    { href: '/tochigi/dokokani-nasushiobara-shiobara-1night-2days/', title: '塩原温泉と紅の吊橋へ', detail: '1泊2日・送迎は要予約' },
+    { href: '/tochigi/dokokani-nasushiobara-animal-1night-2days/', title: '那須どうぶつ王国を楽しむ', detail: '1泊2日・往復送迎は要予約' },
+  ],
+  tendo: [
+    { href: '/yamagata/dokokani-tendo-shogi-1night-2days/', title: '将棋のまちと温泉を歩く', detail: '1泊2日・徒歩中心' },
+    { href: '/yamagata/dokokani-tendo-art-1night-2days/', title: '広重と陶磁の美術館を巡る', detail: '1泊2日・休館日に注意' },
+    { href: '/yamagata/dokokani-tendo-yamadera-1night-2days/', title: '天童温泉から山寺へ', detail: '1泊2日・バスは2027年1月末まで' },
+  ],
+  'kaminoyama-onsen': [
+    { href: '/yamagata/dokokani-kaminoyama-castle-1night-2days/', title: '上山城と武家屋敷を巡る', detail: '1泊2日・温泉宿に宿泊' },
+    { href: '/yamagata/dokokani-kaminoyama-mokichi-1night-2days/', title: '斎藤茂吉記念館を訪ねる', detail: '1泊2日・在来線と徒歩' },
+    { href: '/yamagata/dokokani-kaminoyama-narage-1night-2days/', title: '楢下宿とこんにゃく料理へ', detail: '1泊2日・タクシーを手配' },
+  ],
+  akayu: [
+    { href: '/yamagata/dokokani-akayu-onsen-1night-2days/', title: '赤湯温泉と烏帽子山を歩く', detail: '1泊2日・温泉旅館に宿泊' },
+    { href: '/yamagata/dokokani-akayu-kumano-1night-2days/', title: '熊野大社と温泉を巡る', detail: '1泊2日・フラワー長井線' },
+    { href: '/yamagata/dokokani-akayu-wine-1night-2days/', title: '温泉街のワインを探す', detail: '1泊2日・店の営業日に注意' },
+  ],
+  takahata: [
+    { href: '/yamagata/dokokani-takahata-winery-1night-2days/', title: 'ワイナリーと温泉を楽しむ', detail: '1泊2日・駅から徒歩' },
+    { href: '/yamagata/dokokani-takahata-hirosuke-1night-2days/', title: '浜田広介記念館を訪ねる', detail: '1泊2日・徒歩またはタクシー' },
+    { href: '/yamagata/dokokani-takahata-greenway-1night-2days/', title: '旧鉄道跡の緑道を巡る', detail: '1泊2日・降雪時は自転車休止' },
+  ],
+  shinshirakawa: [
+    { href: '/fukushima/dokokani-shinshirakawa-komine-1night-2days/', title: '小峰城と歴史館を巡る', detail: '1泊2日・東北本線と徒歩' },
+    { href: '/fukushima/dokokani-shinshirakawa-nanko-1night-2days/', title: '南湖公園と翠楽苑を歩く', detail: '1泊2日・路線バスと徒歩' },
+    { href: '/fukushima/dokokani-shinshirakawa-seki-1night-2days/', title: '白河関跡と関の森公園へ', detail: '1泊2日・バスは本数に注意' },
+  ],
+  shinhanamaki: [
+    { href: '/iwate/dokokani-shinhanamaki-kenji-1night-2days/', title: '宮沢賢治記念館を訪ねる', detail: '1泊2日・釜石線とバス' },
+    { href: '/iwate/dokokani-shinhanamaki-dowamura-1night-2days/', title: '宮沢賢治童話村へ', detail: '1泊2日・釜石線とバス' },
+    { href: '/iwate/dokokani-shinhanamaki-hanamakionsen-1night-2days/', title: '花巻温泉の宿に泊まる', detail: '1泊2日・要予約送迎' },
+  ],
+  yonezawa: [
+    { href: '/yamagata/dokokani-yonezawa-uesugi-1night-2days/', title: '上杉神社と博物館を巡る', detail: '1泊2日・市街地循環バス' },
+    { href: '/yamagata/dokokani-yonezawa-sake-1night-2days/', title: '上杉家廟所と酒蔵を訪ねる', detail: '1泊2日・バスと徒歩' },
+    { href: '/yamagata/dokokani-yonezawa-onogawa-1night-2days/', title: '小野川温泉の旅館に泊まる', detail: '1泊2日・路線バス' },
+  ],
+  koriyama: [
+    { href: '/fukushima/dokokani-koriyama-space-1night-2days/', title: '科学館と駅前を楽しむ', detail: '1泊2日・徒歩中心' },
+    { href: '/fukushima/dokokani-koriyama-bandaiatami-1night-2days/', title: '磐梯熱海温泉の宿に泊まる', detail: '1泊2日・磐越西線' },
+    { href: '/fukushima/dokokani-koriyama-inawashiro-1night-2days/', title: '猪苗代の野口英世記念館へ', detail: '1泊2日・磐越西線とバス' },
+  ],
+  ichinoseki: [
+    { href: '/iwate/dokokani-ichinoseki-hiraizumi-1night-2days/', title: '平泉の中尊寺と毛越寺へ', detail: '1泊2日・東北本線とバス' },
+    { href: '/iwate/dokokani-ichinoseki-genbikei-1night-2days/', title: '厳美渓を散策する', detail: '1泊2日・路線バス' },
+    { href: '/iwate/dokokani-ichinoseki-geibikei-1night-2days/', title: '猊鼻渓の舟下りへ', detail: '1泊2日・大船渡線' },
+  ],
+  morioka: [
+    { href: '/iwate/dokokani-morioka-castle-1night-2days/', title: '城下町の歴史を歩く', detail: '1泊2日・徒歩中心' },
+    { href: '/iwate/dokokani-morioka-art-1night-2days/', title: '岩手県立美術館を訪ねる', detail: '1泊2日・徒歩またはバス' },
+    { href: '/iwate/dokokani-morioka-tsunagi-onsen-1night-2days/', title: '手づくり村とつなぎ温泉へ', detail: '1泊2日・路線バス' },
+  ],
+  yamagata: [
+    { href: '/yamagata/dokokani-yamadera-1night-2days/', title: '仙山線で山寺へ', detail: '1泊2日・仙山線と徒歩' },
+    { href: '/yamagata/dokokani-castle-city-1night-2days/', title: '山形城跡と文翔館を巡る', detail: '1泊2日・徒歩と路線バス' },
+    { href: '/yamagata/dokokani-zao-onsen-1night-2days/', title: '蔵王温泉の旅館に泊まる', detail: '1泊2日・路線バス' },
+  ],
+  sendai: [
+    { href: '/miyagi/dokokani-sendai-date-history-1night-2days/', title: '瑞鳳殿と仙台城跡を巡る', detail: '1泊2日・観光バス' },
+    { href: '/miyagi/dokokani-sendai-matsushima-1night-2days/', title: '松島と瑞巌寺へ行く', detail: '1泊2日・仙石線と徒歩' },
+    { href: '/miyagi/dokokani-sendai-akiu-onsen-1night-2days/', title: '秋保温泉の宿に泊まる', detail: '1泊2日・路線バス' },
+  ],
+  fukushima: [
+    { href: '/fukushima/dokokani-koseki-music-1night-2days/', title: '古関裕而ゆかりの施設を巡る', detail: '1泊2日・徒歩とバス' },
+    { href: '/fukushima/dokokani-art-photo-1night-2days/', title: '写真と美術に出会う', detail: '1泊2日・徒歩と飯坂線' },
+    { href: '/fukushima/dokokani-iizaka-onsen-1night-2days/', title: '飯坂温泉の湯宿に泊まる', detail: '1泊2日・飯坂線と徒歩' },
+  ],
+  kakunodate: [
+    { href: '/akita/dokokani-kakunodate-bukeyashiki-daytrip/', title: '武家屋敷と樺細工を巡る', detail: '1泊2日・徒歩中心' },
+    { href: '/akita/dokokani-kakunodate-art-literature-1night-2days/', title: '美術と文学に触れる', detail: '1泊2日・徒歩中心・美術館の休館日に注意' },
+    { href: '/akita/dokokani-kakunodate-kabazaiku-1night-2days/', title: '樺細工づくりを体験する', detail: '1泊2日・体験は10日前までに要予約' },
+  ],
+  omagari: [
+    { href: '/akita/dokokani-omagari-hanabi-1night-2days/', title: '花火文化と大曲の味を巡る', detail: '1泊2日・徒歩とタクシー' },
+    { href: '/akita/dokokani-omagari-yokote-1night-2days/', title: '横手のかまくら文化と城跡', detail: '1泊2日・在来線と徒歩' },
+    { href: '/akita/dokokani-omagari-masuda-manga-1night-2days/', title: '増田の内蔵とまんが美術館', detail: '1泊2日・在来線とバス' },
+  ],
+  hachinohe: [
+    { href: '/aomori/dokokani-hachinohe-hasshoku-daytrip/', title: '八食センターを楽しむ', detail: '日帰り・バス' },
+    { href: '/aomori/dokokani-hachinohe-tanesashi-1night-2days/', title: '種差海岸を歩く', detail: '1泊2日・八戸線と徒歩' },
+    { href: '/aomori/dokokani-hachinohe-art-city-1night-2days/', title: '本八戸の美術館とはっちへ', detail: '1泊2日・八戸線と徒歩' },
+  ],
+  'shichinohe-towada': [
+    { href: '/aomori/dokokani-shichinohe-towada-art-daytrip/', title: '十和田市現代美術館を訪ねる', detail: '日帰り・2027年4月から館内休館予定' },
+    { href: '/aomori/dokokani-shichinohe-towada-takayamamuseum-1night-2days/', title: '鷹山宇一記念美術館と道の駅', detail: '1泊2日・徒歩中心' },
+    { href: '/aomori/dokokani-shichinohe-towada-futatsumori-1night-2days/', title: '二ツ森貝塚と縄文文化', detail: '1泊2日・タクシー・冬季閉鎖あり' },
+  ],
+  shinaomori: [
+    { href: '/aomori/dokokani-shinaomori-warasse-daytrip/', title: 'ねぶたと青森駅前を巡る', detail: '日帰り・在来線利用' },
+    { href: '/aomori/dokokani-shinaomori-jomon-art-1night-2days/', title: '三内丸山遺跡と美術館へ', detail: '1泊2日・在来線とバス' },
+    { href: '/aomori/dokokani-shinaomori-hakkodamaru-1night-2days/', title: '八甲田丸と青森港を巡る', detail: '1泊2日・在来線と徒歩' },
+  ],
+};
 ---
 
 <Layout title={title} description={description} noindex={station.id !== 'akita' && station.id !== 'tazawako'}>
@@ -23,6 +181,13 @@ const description = `${station.name}駅からの旅を計画。${station.highlig
       <h1>{station.name}<small>駅</small></h1>
       <p>{station.highlight}</p>
     </header>
+
+    {['tohoku', 'akita', 'yamagata'].includes(line.id) && <DokokaniArrivalWindows stationName={station.name} />}
+
+    {existingCourses[station.id] && <section class="section related">
+      <h2>{station.name}駅からのモデルコース</h2>
+      {existingCourses[station.id].map((course) => <a href={course.href}><span><strong>{course.title}</strong><small>{course.detail}</small></span><span aria-hidden="true">›</span></a>)}
+    </section>}
 
     {station.id === 'akita' ? <section class="section courses">
       <h2>秋田駅からの車なしコース</h2>
@@ -92,7 +257,7 @@ const description = `${station.name}駅からの旅を計画。${station.highlig
     {(station.courseUrl || station.targetClusterId) && <section class="section related">
       <p class="eyebrow">PLAN YOUR TRIP</p>
       <h2>旅の計画に役立つ記事</h2>
-      {station.courseUrl && <a href={station.courseUrl}><span><strong>車なしで巡るモデルコース</strong><small>{station.id === 'akita' ? '秋田グルメ食い倒れ 1泊2日' : '田沢湖と乳頭温泉郷の1泊2日'}</small></span><span aria-hidden="true">›</span></a>}
+      {station.courseUrl && <a href={station.courseUrl}><span><strong>{station.id === 'kakunodate' ? '角館武家屋敷の見どころ' : '車なしで巡るモデルコース'}</strong><small>{station.id === 'akita' ? '秋田グルメ食い倒れ 1泊2日' : station.id === 'tazawako' ? '田沢湖と乳頭温泉郷の1泊2日' : station.name + '駅からの観光情報'}</small></span><span aria-hidden="true">›</span></a>}
       {station.targetClusterId && <a href={`/cluster/${station.targetClusterId}/`}><span><strong>乳頭温泉郷の宿を探す</strong><small>温泉宿の情報を見る</small></span><span aria-hidden="true">›</span></a>}
     </section>}
 

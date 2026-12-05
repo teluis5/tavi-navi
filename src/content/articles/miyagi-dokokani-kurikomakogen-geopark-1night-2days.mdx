@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！くりこま高原駅から栗駒山麓の大地を学ぶ1泊2日"
+description: "駅前のホテルに泊まり、栗駒山麓ジオパークビジターセンターを訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "くりこま高原駅", "栗駒山麓ジオパーク", "自然"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+栗駒山から伊豆沼に至る大地の成り立ちを知る旅。駅前に泊まり、翌日は旧校舎を活用したジオパークの拠点へ向かいます。
+
+<TrainCondition text="東京〜くりこま高原は指定された直通新幹線。駅からビジターセンターへのタクシーは別料金で、片道約40分です。火曜（祝日は翌平日）・年末年始は休館。往復の配車と料金を事前に確認してください。" />
+
+栗駒山麓ジオパークとホテルの公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → くりこま高原駅 → 駅前泊', steps: [
+  { title: '指定列車でくりこま高原駅へ', points: ['翌日の開館と帰りの新幹線を確認します。'], transitDetail: { method: '徒歩', route: 'くりこま高原駅 → ホテルエポカ', specs: ['駅から徒歩約1分。'] }, links: [{ label: 'ホテルエポカ公式', href: 'https://epoca21.co.jp/' }] },
+  { title: 'ホテルエポカに宿泊', points: ['駅前の宿に泊まり、翌日のタクシーを予約。食事条件は宿へ確認。'] }
+]}]} />
+
+## 2日目：大地と暮らしを学ぶ
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'くりこま高原駅 → ジオパークビジターセンター → くりこま高原駅', steps: [
+  { title: '駅からビジターセンターへ', points: ['往復の配車・待機・料金を相談してから出発します。'], transitDetail: { method: 'タクシー', route: 'くりこま高原駅 → 栗駒山麓ジオパークビジターセンター', specs: ['車で約40分。天候や道路状況で変動。'] }, links: [{ label: '栗駒山麓ジオパーク：施設案内', href: 'https://www.kuriharacity.jp/geopark/060/index.html' }] },
+  { title: 'ビジターセンターを見学', duration: '見学の目安 90分', points: ['航空写真や大画面の映像から、火山・地すべりと地域の暮らしを学びます。入館無料、営業時間は季節により異なります。'], transitDetail: { method: 'タクシー', route: 'ビジターセンター → くりこま高原駅', specs: ['迎えを手配し、指定列車に十分な余裕を確保。'] }, links: [{ label: '栗駒山麓ジオパーク：開館・休館', href: 'https://www.kuriharacity.jp/geopark/060/index.html' }] },
+  { title: 'くりこま高原駅から指定新幹線で帰る', points: ['駅に戻って宿の荷物を受け取る場合は、その時間も確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事と往復タクシー代が必要です。片道距離が長いため、乗車前に運賃の目安を確認。積雪や道路事情によっては訪問を取りやめます。
+
+<TransitBookingHub destination="栗原" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
+
+[くりこま高原駅ガイドへ戻る](/special/dokokanibyun/station/kurikomakogen/)

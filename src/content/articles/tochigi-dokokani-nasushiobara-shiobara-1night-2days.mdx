@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！那須塩原駅から塩原温泉へ1泊2日"
+description: "那須塩原駅から塩原温泉の宿へ。もの語り館と紅の吊橋を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "tochigi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "那須塩原駅", "塩原温泉", "紅の吊橋"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+那須塩原駅から渓谷沿いの塩原温泉へ。宿の湯で一夜を過ごし、温泉街の歴史と箒川の景色を楽しみます。
+
+<TrainCondition text="東京〜那須塩原は指定された直通新幹線。宿の無料送迎は宿泊日前日8時までの予約が必要です。送迎時刻と指定列車が合わない場合は、路線バスやタクシーを別料金で利用します。" />
+
+宿と那須塩原市観光局の公式情報をもとにしています（2026年12月5日確認）。
+
+## 1日目：塩原温泉に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 那須塩原駅 → タキガワテラス', steps: [
+  { title: '指定新幹線で那須塩原駅に到着', points: ['予約済みの送迎、または運行時刻を確認した路線バスなどで宿へ。'], transitDetail: { method: '要予約の送迎または路線バス・タクシー', route: '那須塩原駅 → 那須塩原温泉 タキガワテラス', specs: ['無料送迎は宿泊日前日8時までに予約。運行時刻・乗り場を確認。'] }, links: [{ label: 'タキガワテラス公式：交通', href: 'https://takigawa-terrace.com/access' }] },
+  { title: '那須塩原温泉 タキガワテラスに宿泊', points: ['宿で温泉と食事を楽しみます。指定列車の到着から食事に間に合うか予約時に確認。'], links: [{ label: 'タキガワテラス公式', href: 'https://takigawa-terrace.com/' }] }
+]}]} />
+
+## 2日目：塩原の歴史と川の風景
+
+<TravelTimeline days={[{ dayNumber: 2, title: '宿 → 塩原もの語り館 → 紅の吊橋 → 那須塩原駅', steps: [
+  { title: '塩原もの語り館へ', points: ['宿からの道順や帰路の交通を確認し、徒歩またはタクシーで温泉街へ。'], transitDetail: { method: '徒歩またはタクシー', route: 'タキガワテラス → 塩原もの語り館', specs: ['天候と荷物に応じて移動方法を選びます。'] }, links: [{ label: '宿公式：周辺観光', href: 'https://takigawa-terrace.com/area' }] },
+  { title: '塩原もの語り館', duration: '見学の目安 60分', points: ['塩原の歴史や文学を展示で知り、売店や足湯に立ち寄ります。資料展示室は8時30分〜18時、大人300円。'], transitDetail: { method: '徒歩', route: '塩原もの語り館 → 紅の吊橋', specs: ['館の裏手にある吊橋へ。'] }, links: [{ label: '那須塩原市観光局：もの語り館', href: 'https://nasushiobara-kanko.jp/spots/11702/' }] },
+  { title: '紅の吊橋を散策', duration: '散策の目安 30分', points: ['箒川に架かる吊橋から川沿いの景色を眺めます。凍結や増水時は現地の案内に従います。'], transitDetail: { method: '路線バスまたはタクシー', route: '塩原温泉街 → 西那須野駅 → 那須塩原駅', specs: ['バス・在来線は別運賃。那須塩原駅直通便がない場合は西那須野駅で乗り換え。指定新幹線に余裕を。'] }, links: [{ label: '観光局：紅の吊橋', href: 'https://nasushiobara-kanko.jp/spots/11711/' }, { label: 'JRバス関東：路線案内', href: 'https://www.jrbuskanto.co.jp/local/' }] },
+  { title: '那須塩原駅から指定列車で帰る', points: ['宿に荷物を預ける場合は、宿へ戻る時間と交通を別途確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINT、宿泊・食事、もの語り館入館料に加え、送迎を利用しない区間の路線バス・在来線またはタクシー代が必要です。帰りの交通を先に決めてから散策時間を調整します。
+
+<TransitBookingHub destination="塩原温泉" station="那須塩原駅" pref="tochigi" ticketType="dokokani" />
+
+[那須塩原駅ガイドへ戻る](/special/dokokanibyun/station/nasushiobara/)

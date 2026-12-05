@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！いわて沼宮内駅から石神の丘美術館へ1泊2日"
+description: "駅近くの旅館に泊まり、石神の丘美術館と道の駅を歩きます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "いわて沼宮内駅", "石神の丘美術館", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+岩手町の石神の丘へ。駅近くで一泊し、自然の中の彫刻と美術館の企画展示を楽しみます。
+
+<TrainCondition text="東京〜いわて沼宮内は指定された直通新幹線です。美術館は原則月曜（祝日は翌日）と年末年始が休館。野外展示の利用条件や展示替え、降雪時の足元を確認してください。" />
+
+石神の丘美術館と岩手町の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：駅近くに泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → いわて沼宮内駅 → 旅館笹相', steps: [
+  { title: '指定列車でいわて沼宮内駅に到着', points: ['翌日の美術館の開館を確認します。'], transitDetail: { method: '徒歩', route: 'いわて沼宮内駅 → 旅館笹相', specs: ['駅から徒歩約3分。'] }, links: [{ label: '岩手町：旅館笹相', href: 'https://town.iwate.iwate.jp/town/accessmap/sasaso-2/' }] },
+  { title: '旅館笹相に宿泊', points: ['空室・料金・食事条件を予約時に確認。'] }
+]}]} />
+
+## 2日目：花とアートの丘へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '駅 → 石神の丘美術館 → 道の駅 → 駅', steps: [
+  { title: '駅から石神の丘美術館へ', points: ['西口から道の駅方面へ歩きます。'], transitDetail: { method: '徒歩', route: 'いわて沼宮内駅 → 石神の丘美術館', specs: ['徒歩約10分。階段や積雪に注意。'] }, links: [{ label: '美術館公式：交通', href: 'https://ishigami-iwate.jp/aboutus/access' }] },
+  { title: '石神の丘美術館', duration: '見学の目安 90分', points: ['企画展示と野外の「花とアートの森」を楽しみます。9〜17時、最終入館16時30分。季節や企画で料金が異なります。'], transitDetail: { method: '徒歩', route: '美術館 → 道の駅石神の丘', specs: ['隣接施設へ。'] }, links: [{ label: '美術館公式：利用案内', href: 'https://ishigami-iwate.jp/aboutus/access' }] },
+  { title: '道の駅石神の丘', duration: '買い物・食事の目安 60分', points: ['岩手町の野菜や加工品を探します。レストランの営業日を確認。'], transitDetail: { method: '徒歩', route: '道の駅 → いわて沼宮内駅', specs: ['駅からの指定列車に余裕を取る。'] }, links: [{ label: '岩手町：道の駅', href: 'https://town.iwate.iwate.jp/town/accessmap/michinoeki/' }] },
+  { title: 'いわて沼宮内駅から指定新幹線で帰る', points: ['宿に荷物を預けた場合は受け取り時間を確保。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事・美術館の観覧料が必要です。休館や荒天時は屋外の散策を変更します。
+
+<TransitBookingHub destination="岩手町" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" />
+
+[いわて沼宮内駅ガイドへ戻る](/special/dokokanibyun/station/iwatenumakunai/)

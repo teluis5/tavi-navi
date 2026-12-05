@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！二戸駅から九戸城跡を訪ねる1泊2日"
+description: "二戸に泊まり、九戸城跡と駅に隣接する観光物産センターを巡ります。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "二戸駅", "九戸城跡", "城下町"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+二戸駅から、九戸政実ゆかりの城跡へ。二戸市内で一泊し、翌日は史跡を歩いて地域の歴史を知ります。
+
+<TrainCondition text="東京〜二戸は指定された直通新幹線です。駅から市街地へのタクシーは別料金。九戸城跡では整備工事に伴う通行止めや天候の影響があるため、訪問前に二戸市の最新情報を確認してください。" />
+
+二戸市、地域観光案内、宿の公式情報をもとにしています（2026年12月5日確認）。
+
+## 1日目：二戸に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 二戸駅 → 二戸パークホテル', steps: [
+  { title: '指定新幹線で二戸駅へ', points: ['翌日の城跡の公開状況と帰りの列車を確認。'], transitDetail: { method: '徒歩またはタクシー', route: '二戸駅 → 二戸パークホテル', specs: ['徒歩約12分、車約3分。'] }, links: [{ label: '二戸パークホテル公式', href: 'https://www.ninohe-parkhotel.jp/' }] },
+  { title: '二戸パークホテルに宿泊', points: ['料金・食事条件を予約時に確認。翌日の交通も相談します。'] }
+]}]} />
+
+## 2日目：九戸城跡と駅前の物産
+
+<TravelTimeline days={[{ dayNumber: 2, title: '宿 → 九戸城跡 → 二戸駅・なにゃーと → 東京駅', steps: [
+  { title: '九戸城跡へ', points: ['宿からタクシーなどで城跡へ向かいます。帰りの迎えと料金を事前に相談。'], transitDetail: { method: 'タクシー', route: '二戸パークホテル → 九戸城跡', specs: ['通行止め区間と入口を確認。'] }, links: [{ label: '二戸市：九戸城跡の案内', href: 'https://www.city.ninohe.lg.jp/info/335' }] },
+  { title: '九戸城跡を散策', duration: '散策の目安 90分', points: ['城跡の地形や案内板を見ながら、九戸氏と戦国末期の歴史をたどります。足元に注意し、立入禁止区域には入らないようにします。'], transitDetail: { method: 'タクシー', route: '九戸城跡 → 二戸駅', specs: ['帰りの車を手配し、新幹線に余裕を取る。'] }, links: [{ label: '二戸市：史跡の工事情報', href: 'https://www.city.ninohe.lg.jp/info/335' }] },
+  { title: '駅隣接のカシオペアメッセ・なにゃーと', duration: '買い物の目安 30分', points: ['北東北の特産品を探します。店舗の営業日・時間を確認。'], links: [{ label: '東北観光推進機構：なにゃーと', href: 'https://www.tohokukanko.jp/attractions/detail_1001753.html' }] },
+  { title: '二戸駅から指定列車で帰る', points: ['荷物を宿に預ける場合は駅へ戻る前に受け取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事・買い物と必要に応じたタクシー代が必要です。雪や雨の際は現地の安全案内に従い、散策を短縮します。
+
+<TransitBookingHub destination="二戸" station="二戸駅" pref="iwate" ticketType="dokokani" />
+
+[二戸駅ガイドへ戻る](/special/dokokanibyun/station/ninohe/)

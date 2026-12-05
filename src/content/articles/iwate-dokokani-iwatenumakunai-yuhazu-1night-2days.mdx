@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！いわて沼宮内駅から北上川源泉を訪ねる1泊2日"
+description: "駅近くに泊まり、御堂観音の弓弭の泉を訪ねる水辺の旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "いわて沼宮内駅", "北上川", "弓弭の泉"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+東北を流れる北上川の源泉とされる弓弭の泉へ。御堂観音の境内で水の流れと地域に伝わる物語に触れます。
+
+<TrainCondition text="東京〜いわて沼宮内は指定された直通新幹線。御堂駅まではIGRいわて銀河鉄道の別運賃が必要です。御堂駅から泉までは徒歩約30分。往復の列車時刻と天候を確認し、積雪時はタクシーも検討します。" />
+
+岩手町、IGR、宿の案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：いわて沼宮内に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → いわて沼宮内駅 → 旅館笹相', steps: [
+  { title: '指定新幹線でいわて沼宮内駅へ', points: ['翌日のIGR往復と新幹線の接続を確認。'], transitDetail: { method: '徒歩', route: 'いわて沼宮内駅 → 旅館笹相', specs: ['徒歩約3分。'] }, links: [{ label: '岩手町：旅館笹相', href: 'https://town.iwate.iwate.jp/town/accessmap/sasaso-2/' }] },
+  { title: '旅館笹相に宿泊', points: ['空き・食事条件を予約時に確認。'] }
+]}]} />
+
+## 2日目：北上川の源泉へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'いわて沼宮内駅 → 御堂駅 → 弓弭の泉 → いわて沼宮内駅', steps: [
+  { title: 'IGRで御堂駅へ', points: ['指定新幹線とは別の鉄道を利用し、帰りの列車を先に確認します。'], transitDetail: { method: 'IGRいわて銀河鉄道・徒歩', route: 'いわて沼宮内駅 → 御堂駅 → 弓弭の泉', specs: ['御堂駅から徒歩約30分。IGRは別運賃。'] }, links: [{ label: '岩手町：弓弭の泉の交通', href: 'https://town.iwate.iwate.jp/town/accessmap/yuhazunoizumi/' }, { label: 'IGR：御堂駅', href: 'https://igr.jp/station/mido/' }] },
+  { title: '御堂観音と弓弭の泉', duration: '散策の目安 45分', points: ['観音堂の境内にある泉を訪ね、源義家にまつわる伝承を知ります。参拝や見学の案内に従います。'], transitDetail: { method: '徒歩・IGRいわて銀河鉄道', route: '弓弭の泉 → 御堂駅 → いわて沼宮内駅', specs: ['歩行と列車待ちを見込み、指定新幹線に余裕を取る。'] }, links: [{ label: '岩手町：北上川源泉の紹介', href: 'https://town.iwate.iwate.jp/town/towninfo/about-iwatemachi/' }] },
+  { title: 'いわて沼宮内駅から指定列車で帰る', points: ['宿に荷物を預けた場合は受け取り時間を確保。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、IGR往復、宿泊・食事代が必要です。悪天候や列車が合わない場合はタクシーの往復と料金を事前に相談します。
+
+<TransitBookingHub destination="岩手町" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" />
+
+[いわて沼宮内駅ガイドへ戻る](/special/dokokanibyun/station/iwatenumakunai/)

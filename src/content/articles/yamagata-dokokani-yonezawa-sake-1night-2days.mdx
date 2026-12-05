@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！米沢駅から上杉家廟所と酒蔵を訪ねる1泊2日"
+description: "上杉家廟所で歴代藩主の歴史に触れ、東光の酒蔵で米沢の酒造りを知る車なしの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "米沢駅", "上杉家廟所", "東光の酒蔵", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+上杉家の城下町に残る廟所と酒造文化へ。米沢駅前に泊まり、翌日に上杉家廟所と酒造資料館「東光の酒蔵」を訪ねます。
+
+<TrainCondition text="市街地循環バスは季節でダイヤが変わります。廟所と酒蔵の公開日・入場締切、区間ごとのバスや徒歩と復路列車の接続を確認してください。酒蔵で試飲する場合は飲酒可能な方のみ利用します。" />
+
+米沢市、観光案内、酒蔵と宿の公式情報を基に作成しました（2026年12月5日確認）。営業と交通は旅行日に再確認します。
+
+## 1日目：米沢駅周辺に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 米沢駅 → 駅周辺 → 駅前泊', steps: [
+  { title: '東京駅から指定されたつばさで米沢駅へ', points: ['翌日の帰りの列車とバスを確認し、駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約3分', route: '米沢駅西口 → 東横INN米沢駅前' }, links: [{ label: 'ホテル公式', href: 'https://www.toyoko-inn.com/search/detail/00052/' }] },
+  { title: '東横INN米沢駅前に宿泊', points: ['米沢駅西口から徒歩約3分。翌朝は東口から市街地循環バスに向かいます。宿泊費と朝食は予約時に確認。'] }
+]}]} />
+
+## 2日目：上杉家廟所と東光の酒蔵へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '米沢駅 → 上杉家廟所 → 東光の酒蔵 → 米沢駅', steps: [
+  { title: '米沢駅東口から循環バスへ', points: ['冬ダイヤの一例は右回りで米沢駅前（東口）9時36分発、御廟所西口10時03分着。2026年12月1日〜2027年3月31日の時刻です。'], transitDetail: { method: '米沢市市街地循環バス・右回り', route: '米沢駅前（東口） → 御廟所西口', specs: ['旅行日・季節に合う時刻表と停留所から廟所への道を確認。'] }, links: [{ label: '米沢市：右回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10206.html' }] },
+  { title: '上杉家廟所', duration: '見学の目安 60分', points: ['上杉家歴代の廟屋を訪ねます。拝観時間、料金と休館日を確認。'], transitDetail: { method: '循環バス・徒歩など', route: '上杉家廟所 → 東光の酒蔵', specs: ['便の間隔があるため、停留所と乗車時刻を事前に確認。'] }, links: [{ label: '米沢伝承館：上杉家廟所', href: 'https://www.yonezawadenshoukan.jp/jokamachi/uesugikebyosho.html' }, { label: '米沢市：循環バス', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/4/1211.html' }] },
+  { title: '酒造資料館 東光の酒蔵', duration: '見学の目安 60分', points: ['米沢の酒造りを資料で知り、希望者は蔵元直営店も訪ねます。展示の開館・入館締切と料金を確認。'], links: [{ label: '東光：蔵元直営店', href: 'https://www.sake-toko.co.jp/shop/' }, { label: '山形県観光：東光の酒蔵', href: 'https://yamagatakanko.com/attractions/detail_10302.html' }], transitDetail: { method: '市街地循環バスまたはタクシー', route: '東光の酒蔵 → 米沢駅', specs: ['乗り場・便・駅への到着を確認します。'] } },
+  { title: '米沢駅で食事と荷物受取、指定列車で帰路へ', points: ['バスが合わない場合の交通費と、新幹線への乗り換え時間を確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、バスやタクシー、廟所と資料館の見学料、宿泊・食事代が必要です。2施設の見学に約2時間、移動・待ち時間・昼食・荷物受取を加えて、復路新幹線に間に合うか確認します。
+
+<TransitBookingHub destination="米沢" station="米沢駅" pref="yamagata" ticketType="dokokani" />
+
+[米沢駅ガイドへ戻る](/special/dokokanibyun/station/yonezawa/)

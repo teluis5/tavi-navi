@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！水沢江刺駅からえさし藤原の郷へ1泊2日"
+description: "水沢に泊まり、えさし藤原の郷と隣接する郷土文化館を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "水沢江刺駅", "えさし藤原の郷", "奥州"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+水沢江刺駅から奥州藤原氏ゆかりの地へ。水沢の宿を拠点に、平安の建物を再現した歴史公園と江刺の文化に触れます。
+
+<TrainCondition text="東京〜水沢江刺は指定された直通新幹線です。水沢江刺駅と水沢駅は別の駅で、間のバス・タクシーは別料金。藤原の郷へのバスは本数が限られるため、タクシーの往復手配と施設の営業を確認します。" />
+
+施設、奥州市、宿の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：水沢に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 水沢江刺駅 → 水沢のホテル', steps: [
+  { title: '指定列車で水沢江刺駅へ', points: ['水沢駅方面へのバスは本数を確認。便が合わなければタクシーを利用します。'], transitDetail: { method: '路線バスまたはタクシー', route: '水沢江刺駅 → 水沢駅周辺', specs: ['運賃は新幹線と別。'] }, links: [{ label: '奥州市：バス乗り場案内', href: 'https://www.city.oshu.iwate.jp/kurashi_tetsuzuki/bus/7059.html' }] },
+  { title: 'ホテルルートイン奥州に宿泊', points: ['翌日の藤原の郷への配車・迎えを相談します。宿泊料金・食事条件は予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/' }] }
+]}]} />
+
+## 2日目：江刺の歴史に触れる
+
+<TravelTimeline days={[{ dayNumber: 2, title: '水沢 → えさし藤原の郷 → えさし郷土文化館 → 水沢江刺駅', steps: [
+  { title: 'タクシーでえさし藤原の郷へ', points: ['帰りの迎えと水沢江刺駅までの料金を先に相談します。'], transitDetail: { method: 'タクシー', route: '水沢のホテル → えさし藤原の郷', specs: ['駅から施設までは車で約15分。'] }, links: [{ label: '藤原の郷公式：アクセス', href: 'https://www.fujiwaranosato.com/access/' }] },
+  { title: '歴史公園えさし藤原の郷', duration: '見学の目安 2時間', points: ['再現された平安期の建物を巡ります。大人1,000円、冬季は9時30分〜16時。最終入園は閉園1時間前。'], transitDetail: { method: '徒歩', route: 'えさし藤原の郷 → えさし郷土文化館', specs: ['隣接地の文化館へ。'] }, links: [{ label: '藤原の郷公式：料金と営業', href: 'https://www.fujiwaranosato.com/information/' }] },
+  { title: 'えさし郷土文化館', duration: '見学の目安 60分', points: ['江刺の歴史や文化を展示で知ります。2施設のセット券や開館日を確認。'], transitDetail: { method: 'タクシー', route: 'えさし郷土文化館 → 水沢江刺駅', specs: ['帰りの配車を予約し、新幹線に余裕を持って戻る。'] }, links: [{ label: '文化館公式：利用案内', href: 'https://www.esashi-iwate.gr.jp/bunka/information/' }] },
+  { title: '水沢江刺駅から指定列車で帰る', points: ['宿に荷物を預ける場合は出発前に受け取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事、施設入場料、タクシー代が必要です。施設や列車の時間が合わない場合は訪問順や見学時間を調整します。
+
+<TransitBookingHub destination="奥州" station="水沢江刺駅" pref="iwate" ticketType="dokokani" />
+
+[水沢江刺駅ガイドへ戻る](/special/dokokanibyun/station/mizusawaesashi/)

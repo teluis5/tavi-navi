@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！高畠駅からワイナリーと温泉を楽しむ1泊2日"
+description: "高畠駅に隣接するホテルに泊まり、歩いて高畠ワイナリーを訪ねる旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "高畠駅", "高畠ワイナリー", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+高畠駅に着いたら、駅に隣接する宿を拠点にひと休み。翌日は徒歩でワイナリーへ向かい、山形のぶどうから生まれた味を探します。
+
+<TrainCondition text="東京〜高畠は指定された直通の新幹線を利用します。ワイナリーは年末年始や冬季に休業日があります。試飲の提供は営業時間と異なるため、旅行日の営業情報をご確認ください。" />
+
+高畠ワイナリー、観光協会、ホテルの案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：高畠駅に隣接する宿へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 高畠駅 → 駅隣接のホテル', steps: [
+  { title: '指定列車で高畠駅に到着', points: ['ホテルのチェックイン時刻と、翌日のワイナリーの営業を確認します。'], transitDetail: { method: '徒歩', route: '高畠駅 → ホテルフォルクローロ高畠', specs: ['駅に隣接しています。'] } },
+  { title: 'ホテルフォルクローロ高畠に宿泊', points: ['駅に隣接する温泉施設「太陽館」を利用し、旅の疲れを癒やします。宿泊条件や入浴の利用時間を予約時に確認。'], links: [{ label: 'ホテル公式サイト', href: 'https://familio-folkloro.com/takahata/' }] }
+]}]} />
+
+## 2日目：高畠ワイナリーへ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '高畠駅 → 高畠ワイナリー → 高畠駅', steps: [
+  { title: '駅から高畠ワイナリーへ', points: ['荷物を宿に預ける場合は受け取り時間も確保します。'], transitDetail: { method: '徒歩', route: '高畠駅 → 高畠ワイナリー', specs: ['徒歩約10分。積雪時は足元に注意。'] }, links: [{ label: '高畠ワイナリー：アクセス', href: 'https://www.takahata-winery.jp/facility/' }] },
+  { title: 'ワイナリーを見学し買い物', duration: '見学の目安 60〜90分', points: ['見学やショップでワインを選びます。説明付き見学は予約が必要。ノンアルコール飲料や地元の特産品もあります。'], transitDetail: { method: '徒歩', route: '高畠ワイナリー → 高畠駅', specs: ['帰りの指定列車に余裕を持って駅へ。'] }, links: [{ label: '高畠町観光協会：営業と見学', href: 'https://takahata.info/detail/?no=4094' }, { label: 'ワイナリー：2026年12月の営業情報', href: 'https://www.takahata-winery.jp/%E6%9C%AA%E5%88%86%E9%A1%9E/12%E6%9C%88%E3%81%AE%E3%83%AF%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E6%83%85%E5%A0%B1-2.html/' }] },
+  { title: '高畠駅から指定された新幹線で帰る', points: ['駅で荷物を受け取り、お土産の持ち帰りも考えて時間に余裕を。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事・買い物代が必要です。試飲や見学の方法は当日の案内を確認。飲酒する場合は自転車や車を運転しない行程にします。
+
+<TransitBookingHub destination="高畠" station="高畠駅" pref="yamagata" ticketType="dokokani" />
+
+[高畠駅ガイドへ戻る](/special/dokokanibyun/station/takahata/)

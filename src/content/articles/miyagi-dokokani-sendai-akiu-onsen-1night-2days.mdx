@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！仙台駅から秋保温泉に泊まる1泊2日"
+description: "仙台駅からバスで秋保温泉へ。温泉宿に泊まり、磊々峡の風景を楽しむ車なしの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "仙台駅", "秋保温泉", "磊々峡", "温泉宿", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+仙台駅から名取川沿いの秋保温泉へ。温泉宿に泊まり、翌朝は磊々峡の流れを眺めて仙台駅に戻る1泊2日です。
+
+<TrainCondition text="仙台駅から秋保温泉へのバスは新幹線とは別運賃です。宿の夕食・チェックインに間に合う往路と、翌日のバスから復路新幹線への接続を確認してください。渓谷の遊歩道は天候・積雪や通行規制により歩けない場合があります。" />
+
+秋保・里センターと宿の公式案内に基づく計画です（2026年12月5日確認）。宿の空き、バスの運行、散策路の状況は旅行日に確認してください。
+
+## 1日目：仙台駅から秋保温泉の宿へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 仙台駅 → 秋保温泉湯元 → ホテルニュー水戸屋', steps: [
+  { title: '東京駅から指定された新幹線で仙台駅へ', points: ['宿の食事やチェックイン時刻を確認し、駅西口バスプール8番のりばへ。'], transitDetail: { method: '宮城交通バス', route: '仙台駅前 → 秋保温泉湯元', specs: ['秋保温泉方面の便を利用。運行日・時刻・運賃を確認します。'] }, links: [{ label: '秋保・里センター：交通案内', href: 'https://akiusato.jp/kannai/access01.html' }] },
+  { title: 'ホテルニュー水戸屋に宿泊', points: ['秋保温泉湯元停留所の目の前にある温泉宿。翌日はのぞき橋周辺の景色を楽しめます。', '宿泊日・人数による料金、夕食とチェックインの条件を予約時に確認。宿の仙台駅発着送迎を使う場合は、予約方法と空きを別途確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.mitoya-group.co.jp/access.html' }, { label: 'ホテル公式：よくある質問', href: 'https://www.mitoya-group.co.jp/faq.html' }] }
+]}]} />
+
+## 2日目：磊々峡を訪ねて仙台駅へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '秋保温泉の宿 → のぞき橋・磊々峡 → 仙台駅 → 東京駅', steps: [
+  { title: '宿で朝食後、のぞき橋へ', points: ['荷物の預け先と、磊々峡の遊歩道の通行状況を確認。天候が悪い場合は無理に歩かず、バスの時刻に合わせて宿周辺で過ごします。'], transitDetail: { method: '徒歩または路線バス', route: 'ホテルニュー水戸屋 → のぞき橋', specs: ['宿からの道、停留所と所要時間を現地で確認します。'] } },
+  { title: 'のぞき橋・磊々峡', duration: '散策の目安 45〜60分', points: ['のぞき橋から渓谷を眺め、通行可能なら遊歩道へ。滑りにくい靴で歩き、増水や積雪時には立ち入らないようにします。'], links: [{ label: '秋保・里センター：磊々峡とアクセス', href: 'https://akiusato.jp/seeing/meishou.html' }], transitDetail: { method: '宮城交通バス', route: 'のぞき橋 → 仙台駅前', specs: ['仙台駅までの便と所要時間は旅行日の時刻表で確認。'] } },
+  { title: '仙台駅で食事・買い物をして帰路へ', points: ['バスの遅れも考慮し、指定列車への乗り換えに余裕を取ります。復路が早い場合は渓谷散策を省き、宿から直接仙台駅へ戻ります。'] }
+]}]} />
+
+## 費用と条件
+
+往復新幹線のJRE POINTのほか、路線バス運賃、宿泊・食事代が必要です。宿泊費は日程・人数・食事の有無によって変わるため予約時に確認します。往復送迎を利用する場合は、予約した送迎便の到着時刻から新幹線への乗り換え時間を確保してください。
+
+<TransitBookingHub destination="仙台" station="仙台駅" pref="miyagi" ticketType="dokokani" />
+
+[仙台駅ガイドへ戻る](/special/dokokanibyun/station/sendai/)

@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！白石蔵王駅から鎌先温泉と弥治郎こけし村へ1泊2日"
+description: "鎌先温泉の湯主一條に泊まり、弥治郎こけし村で伝統工芸に触れます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "白石蔵王駅", "鎌先温泉", "弥治郎こけし村"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+鎌先温泉で一夜を過ごし、翌日は弥治郎系こけしの産地へ。展示と絵付け体験を楽しみます。
+
+<TrainCondition text="東京〜白石蔵王は指定された直通新幹線です。湯主一條の駅迎えは前日までに予約、白石蔵王駅14時15分発。こけし村は原則水曜と年末年始に休村。山麓循環線も水曜運休で運行曜日が変動するため、往復を確認し合わなければタクシーを手配します。" />
+
+宿、弥治郎こけし村、タケヤ交通の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：鎌先温泉へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 白石蔵王駅 → 鎌先温泉', steps: [
+  { title: '白石蔵王駅から宿へ', points: ['指定列車が迎えに合うか確認し、前日までに予約。合わない場合はタクシーを検討します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '白石蔵王駅 → 湯主一條', specs: ['駅14時15分発の迎えは前日までに要予約。'] }, links: [{ label: '湯主一條公式：送迎', href: 'https://www.ichijoh.co.jp/access/' }] },
+  { title: '湯主一條に宿泊', points: ['鎌先温泉の湯と食事を楽しみます。料金・夕食時刻は予約時に確認。'], links: [{ label: '湯主一條公式', href: 'https://www.ichijoh.co.jp/' }] }
+]}]} />
+
+## 2日目：弥治郎のこけしを知る
+
+<TravelTimeline days={[{ dayNumber: 2, title: '鎌先温泉 → 弥治郎こけし村 → 白石蔵王駅', steps: [
+  { title: '宿から弥治郎こけし村へ', points: ['山麓循環線の運行時刻が合う場合は鎌先温泉から乗車。合わない場合はタクシーを手配。'], transitDetail: { method: '路線バスまたはタクシー', route: '鎌先温泉 → 弥治郎こけし村', specs: ['バスは水曜運休、運行曜日は月により変動。帰路も確認。'] }, links: [{ label: 'タケヤ交通：白石蔵王山麓循環線', href: 'https://takeyakotsu.jp/zao-access/' }] },
+  { title: '弥治郎こけし村を見学', duration: '見学・体験の目安 90分', points: ['こけしの展示や工房を見学。絵付けは有料で、体験可能な時間を事前に問い合わせます。'], transitDetail: { method: '路線バスまたはタクシー', route: '弥治郎こけし村 → 白石蔵王駅', specs: ['バスの本数と指定新幹線への接続を確認。タクシーは帰りも事前手配。'] }, links: [{ label: '弥治郎こけし村：開村日・アクセス', href: 'https://yajirou.thebase.in/about' }, { label: '宮城県：こけし絵付け体験', href: 'https://www.pref.miyagi.jp/soshiki/oksgsin-e/sennan-at-indoor.html' }] },
+  { title: '白石蔵王駅から指定列車で帰る', points: ['荷物を宿に預ける場合は、出発前に受け取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事、路線バスまたはタクシー、絵付け体験料が必要です。天候・道路事情や休村に応じて計画を変更します。
+
+<TransitBookingHub destination="鎌先温泉" station="白石蔵王駅" pref="miyagi" ticketType="dokokani" />
+
+[白石蔵王駅ガイドへ戻る](/special/dokokanibyun/station/shiroishizao/)

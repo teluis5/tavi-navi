@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！赤湯温泉と烏帽子山を歩く1泊2日"
+description: "赤湯駅から温泉旅館に泊まり、烏帽子山公園と温泉街を散策します。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "赤湯駅", "赤湯温泉", "烏帽子山公園"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+赤湯駅から温泉街へ。宿でゆっくり湯に浸かり、翌日は烏帽子山公園と温泉街を歩きます。
+
+<TrainCondition text="東京〜赤湯の往復は指定された直通新幹線です。温泉街へのタクシーは別料金。宿の迎えは前日までの予約制で、赤湯駅13時20分〜17時の対応です。指定列車と夕食の時間が合うか予約時に確認してください。" />
+
+旅館と赤湯温泉旅館協同組合の案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：温泉宿に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 赤湯駅 → 赤湯温泉', steps: [
+  { title: '指定列車で赤湯駅に到着', points: ['予約した迎え、またはタクシーで温泉街へ。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '赤湯駅 → 櫻湯 山茱萸', specs: ['温泉街まではタクシー約5分。送迎は前日までに要予約。'] }, links: [{ label: '旅館公式：送迎の条件', href: 'https://sansyuyu.jp/sp/access/' }] },
+  { title: '櫻湯 山茱萸に宿泊', points: ['到着後は温泉と夕食を楽しみます。宿泊料金・食事開始時刻は予約時に確認。'], links: [{ label: '櫻湯 山茱萸公式', href: 'https://sansyuyu.jp/sp/access/' }] }
+]}]} />
+
+## 2日目：公園と温泉街を散策
+
+<TravelTimeline days={[{ dayNumber: 2, title: '赤湯温泉 → 烏帽子山公園 → からころ館 → 赤湯駅', steps: [
+  { title: '烏帽子山公園へ', points: ['温泉街から歩いて高台へ。桜の季節以外も景色を楽しめます。坂道や積雪に注意。'], transitDetail: { method: '徒歩', route: '赤湯温泉街 → 烏帽子山公園', specs: ['天候と足元に応じて散策距離を調整。'] }, links: [{ label: '山形県観光情報：赤湯温泉', href: 'https://yamagatakanko.com/attractions/detail_2875.html' }] },
+  { title: '温泉街のゆーなびからころ館へ', duration: '散策の目安 60分', points: ['観光案内や土産を見て、隣接する足湯の利用状況を確認します。'], transitDetail: { method: 'タクシーまたは徒歩', route: '温泉街 → 赤湯駅', specs: ['徒歩約25分、タクシー約5分が目安。指定列車に余裕を持って出発。'] }, links: [{ label: '赤湯温泉旅館協同組合：周辺観光', href: 'https://www.akayu-onsen.com/wine/sightseeing/' }, { label: '赤湯温泉旅館協同組合：駅からの交通', href: 'https://www.akayu-onsen.com/akayu/qanda/' }] },
+  { title: '赤湯駅から指定列車で帰る', points: ['宿に荷物を預ける場合は受け取り時間を確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事・買い物代と必要に応じてタクシー代が必要です。散策や宿への移動は到着時刻と天候に合わせて調整します。
+
+<TransitBookingHub destination="赤湯温泉" station="赤湯駅" pref="yamagata" ticketType="dokokani" />
+
+[赤湯駅ガイドへ戻る](/special/dokokanibyun/station/akayu/)

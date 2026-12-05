@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！白石蔵王駅から白石城と武家屋敷へ1泊2日"
+description: "白石蔵王駅前に泊まり、城と武家屋敷に残る城下町の歴史を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "白石蔵王駅", "白石城", "武家屋敷"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+白石蔵王駅から、片倉氏の居城として知られる白石城へ。駅前に泊まり、木造で復元された城と武家屋敷を巡ります。
+
+<TrainCondition text="東京〜白石蔵王は指定された直通新幹線です。城へのタクシー・貸自転車は別料金。白石城関連施設は12月28〜31日休館で、開館時間は季節により異なります。" />
+
+白石市文化体育振興財団と宿の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：白石蔵王駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 白石蔵王駅 → 駅前泊', steps: [
+  { title: '指定新幹線で白石蔵王駅へ', points: ['翌日の施設の開館と帰りの列車を確認します。'], transitDetail: { method: '徒歩', route: '白石蔵王駅 → ベネシアンホテル白石蔵王', specs: ['駅前のホテルへ。'] }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.venezian.jp/access/' }] },
+  { title: 'ベネシアンホテル白石蔵王に宿泊', points: ['駅近くで食事をとり、翌日の散策に備えます。宿泊料金は予約時に確認。'] }
+]}]} />
+
+## 2日目：城下町の歴史をたどる
+
+<TravelTimeline days={[{ dayNumber: 2, title: '白石蔵王駅 → 白石城 → 武家屋敷 → 白石蔵王駅', steps: [
+  { title: '白石城へ', points: ['駅からタクシー、または駅観光案内所で貸自転車を借りて向かいます。'], transitDetail: { method: 'タクシーまたは貸自転車', route: '白石蔵王駅 → 白石城', specs: ['駅から車で約5分。貸出の可否・返却時刻を確認。'] }, links: [{ label: '白石城公式：アクセスと貸自転車', href: 'https://www.shiro-f.jp/shiroishijo/info/access' }] },
+  { title: '白石城・歴史探訪ミュージアム', duration: '見学の目安 90分', points: ['復元された城郭と展示を見学。4〜10月は9〜17時、11〜3月は9〜16時、入館は閉館30分前まで。'], transitDetail: { method: '徒歩', route: '白石城 → 武家屋敷', specs: ['城周辺を散策。'] }, links: [{ label: '白石城公式：入館案内', href: 'https://www.shiro-f.jp/shiroishijo/info' }] },
+  { title: '武家屋敷を見学', duration: '見学の目安 40分', points: ['水路沿いに残る屋敷で城下の暮らしに触れます。城との共通券の条件を確認。'], transitDetail: { method: 'タクシーまたは貸自転車', route: '武家屋敷 → 白石蔵王駅', specs: ['帰りの配車と貸自転車の返却を確認。'] }, links: [{ label: '白石城公式：施設案内', href: 'https://www.shiro-f.jp/shiroishijo/info' }] },
+  { title: '白石蔵王駅から指定列車で帰る', points: ['宿に荷物を預けた場合は受け取る時間も確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事、施設入館料、タクシーまたは貸自転車代が必要です。山麓循環線は駅〜市街地だけの利用に制限があるため、この行程では使いません。
+
+<TransitBookingHub destination="白石" station="白石蔵王駅" pref="miyagi" ticketType="dokokani" />
+
+[白石蔵王駅ガイドへ戻る](/special/dokokanibyun/station/shiroishizao/)

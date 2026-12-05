@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！一ノ関駅から猊鼻渓の舟下りへ1泊2日"
+description: "一ノ関駅から大船渡線で猊鼻渓へ。季節ごとの運航と列車の接続を確認し、舟から渓谷を楽しむ旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "一ノ関駅", "猊鼻渓", "大船渡線", "舟下り", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+一ノ関駅から大船渡線で猊鼻渓へ。砂鉄川の両岸に岩壁が迫る渓谷を、船頭が棹で操る舟に乗って往復します。
+
+<TrainCondition text="大船渡線は新幹線とは別運賃です。舟下りは往復約90分。季節ごとの出航時刻・運航状況と、大船渡線の往復、新幹線への乗り換えを確認してください。荒天などによる運休にも注意します。" />
+
+一関市観光協会、舟下り事業者、JR東日本と宿の案内を基に作成しました（2026年12月5日確認）。交通と運航は旅行日に再確認します。
+
+## 1日目：一ノ関駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 一ノ関駅 → 駅周辺 → 駅前泊', steps: [
+  { title: '東京駅から指定された新幹線で一ノ関駅へ', points: ['翌日の大船渡線と舟の出航を照合し、駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約1分', route: '一ノ関駅 → ホテル松の薫一関' }, links: [{ label: 'ホテル公式', href: 'https://matsunoka.jp/' }] },
+  { title: 'ホテル松の薫一関に宿泊', points: ['JR一ノ関駅から徒歩1分。翌日は駅から大船渡線で出発します。宿泊費や朝食、荷物は予約時に確認。'], links: [{ label: 'ホテル公式：案内', href: 'https://matsunoka.jp/faq/' }] }
+]}]} />
+
+## 2日目：大船渡線で猊鼻渓の舟へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '一ノ関駅 → 猊鼻渓駅 → 舟下り → 一ノ関駅 → 東京駅', steps: [
+  { title: '一ノ関駅から大船渡線に乗車', points: ['乗船したい便に間に合う列車を確認。帰りの列車も先に調べます。'], transitDetail: { method: 'JR大船渡線・徒歩', route: '一ノ関駅 → 猊鼻渓駅 → 舟乗り場', specs: ['一ノ関駅から猊鼻渓駅まで約30分、駅から舟乗り場へ徒歩約5分。'] }, links: [{ label: '一関市観光協会：猊鼻渓', href: 'https://www.ichitabi.jp/spot/data.php?p=1' }] },
+  { title: '猊鼻渓舟下り', duration: '往復約90分', points: ['舟から岩壁と水辺の風景を眺めます。出航時刻は季節で変わるため、運航状況と料金を事業者に確認。', '天候や水位により運航できない場合は、無理に乗船せず旅程を調整します。'], links: [{ label: '猊鼻渓舟下り：コース・料金', href: 'https://www.geibikei.co.jp/route' }], transitDetail: { method: '徒歩・JR大船渡線', route: '舟乗り場 → 猊鼻渓駅 → 一ノ関駅', specs: ['列車までの徒歩と待ち時間を確保。'] } },
+  { title: '一ノ関駅で食事・買い物をして帰路へ', points: ['宿に預けた荷物を受け取り、指定された新幹線の発車前に改札へ。列車が早ければ食事を調整します。'], links: [{ label: 'JR東日本：猊鼻渓駅の時刻', href: 'https://timetables.jreast.co.jp/2612/timetable/tt0650/0650020.html' }] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加えて、大船渡線往復、舟下り、宿泊、食事の費用が必要です。舟の約90分に駅と乗り場の往復徒歩、列車の待ち時間と乗り換えを加えます。復路新幹線が早く、接続に余裕を取れない場合は別の行程を選んでください。
+
+<TransitBookingHub destination="一関" station="一ノ関駅" pref="iwate" ticketType="dokokani" />
+
+[一ノ関駅ガイドへ戻る](/special/dokokanibyun/station/ichinoseki/)

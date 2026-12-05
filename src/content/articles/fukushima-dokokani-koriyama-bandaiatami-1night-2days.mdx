@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！郡山駅から磐梯熱海温泉に泊まる1泊2日"
+description: "郡山駅から磐越西線で磐梯熱海温泉へ。駅前の足湯と温泉宿を楽しむ車なしの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "郡山駅", "磐梯熱海温泉", "磐越西線", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+郡山駅から磐越西線に乗り、磐梯熱海温泉へ。駅前の足湯に立ち寄り、温泉宿に泊まる1泊2日です。
+
+<TrainCondition text="磐越西線は新幹線とは別運賃です。宿のチェックイン・夕食に間に合う列車と駅から宿への送迎、翌日の復路新幹線への接続を確認します。足湯の利用条件は季節や整備状況により変わるため事前に確認してください。" />
+
+郡山市観光協会と宿の公式情報を基に作成しました（2026年12月5日確認）。列車と宿の条件は旅行日に確認します。
+
+## 1日目：磐越西線で温泉宿へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 郡山駅 → 磐梯熱海駅 → ホテル華の湯', steps: [
+  { title: '東京駅から指定列車で郡山駅へ', points: ['郡山駅で磐越西線に乗り換え。宿へ到着する時刻と送迎の利用方法を確認します。'], transitDetail: { method: 'JR磐越西線', route: '郡山駅 → 磐梯熱海駅', specs: ['新幹線とは別運賃。運行時刻は旅行日に確認。'] } },
+  { title: '磐梯熱海駅前の足湯', duration: '休憩の目安 20分', points: ['駅前で足湯を楽しみます。利用できない場合は立ち寄りを省き、直接宿へ向かいます。'], links: [{ label: '郡山市観光協会：駅前足湯', href: 'https://www.kanko-koriyama.gr.jp/tourism/detail7-1-407.html' }], transitDetail: { method: '宿の送迎など', route: '磐梯熱海駅 → ホテル華の湯', specs: ['送迎の予約・運行条件と集合場所を宿に確認。'] } },
+  { title: 'ホテル華の湯に宿泊', points: ['温泉で休み、翌日は磐梯熱海駅から郡山駅へ戻ります。食事の時刻と宿泊費は予約時に確認します。'], links: [{ label: 'ホテル公式：宿泊と送迎', href: 'https://www.hotelhananoyu.jp/' }] }
+]}]} />
+
+## 2日目：温泉宿から郡山駅へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'ホテル華の湯 → 磐梯熱海駅 → 郡山駅 → 東京駅', steps: [
+  { title: '宿で朝食後、磐梯熱海駅へ', points: ['宿の送迎を利用する場合は復路も事前に確認。列車の発車時刻に余裕を持って宿を出ます。'], transitDetail: { method: '宿の送迎など・JR磐越西線', route: 'ホテル華の湯 → 磐梯熱海駅 → 郡山駅', specs: ['駅までの移動と磐越西線の待ち時間を確保します。'] } },
+  { title: '郡山駅で昼食・買い物をして帰路へ', points: ['新幹線への乗り換えと食事の時間を取り、指定列車で東京へ戻ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTとは別に、磐越西線往復の運賃、宿泊・食事代、利用する移動手段の費用が必要です。宿の送迎時刻と列車、新幹線の接続が成立しない場合は、別の列車や移動手段を確認します。
+
+<TransitBookingHub destination="郡山" station="郡山駅" pref="fukushima" ticketType="dokokani" />
+
+[郡山駅ガイドへ戻る](/special/dokokanibyun/station/koriyama/)

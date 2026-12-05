@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！七戸十和田駅から鷹山宇一記念美術館へ1泊2日"
+description: "七戸十和田駅近くに泊まり、鷹山宇一記念美術館と道の駅を歩く旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "aomori"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "七戸十和田駅", "鷹山宇一記念美術館", "道の駅しちのへ"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+七戸十和田駅の近くで一泊し、翌日は七戸出身の画家・鷹山宇一の美術館へ。道の駅で地域の食やお土産も楽しみます。
+
+<TrainCondition text="東京〜七戸十和田は指定された直通新幹線です。美術館は月曜（祝日の場合は翌日）、展示替え・年末年始に休館。作品展示や料金、宿の空きは旅行日に確認してください。" />
+
+美術館と道の駅、宿泊予約サイトの案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：七戸十和田駅の近くに泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 七戸十和田駅 → 駅近くの宿', steps: [
+  { title: '指定新幹線で七戸十和田駅へ', points: ['翌日の美術館の開館を確認します。'], transitDetail: { method: '徒歩', route: '七戸十和田駅 → ピースワン七戸十和田', specs: ['駅から徒歩約5分。'] }, links: [{ label: '宿のアクセス', href: 'https://www.jalan.net/yad372416/access/' }] },
+  { title: 'ピースワン七戸十和田に宿泊', points: ['一棟貸しの宿。人数・料金・食事の用意を予約時に確認します。'], links: [{ label: '宿泊プランの案内', href: 'https://hotel.travel.rakuten.co.jp/hotelinfo/plan/196217' }] }
+]}]} />
+
+## 2日目：七戸の美術と特産品
+
+<TravelTimeline days={[{ dayNumber: 2, title: '七戸十和田駅 → 鷹山宇一記念美術館 → 道の駅しちのへ → 駅', steps: [
+  { title: '駅から美術館へ', points: ['駅から徒歩約5分。展示替えの期間は入館できないため事前に確認。'], transitDetail: { method: '徒歩', route: '七戸十和田駅 → 鷹山宇一記念美術館', specs: ['道の駅しちのへ・七戸町文化村内。'] }, links: [{ label: '美術館公式：アクセス', href: 'https://www.takayamamuseum.jp/access/' }] },
+  { title: '鷹山宇一記念美術館', duration: '見学の目安 90分', points: ['七戸ゆかりの美術や収集品に触れます。10〜18時、最終入館17時30分。展示と料金は開催中の案内を確認。'], transitDetail: { method: '徒歩', route: '美術館 → 道の駅しちのへ', specs: ['隣接する施設へ。'] }, links: [{ label: '美術館公式：開館と休館', href: 'https://www.takayamamuseum.jp/guide/' }] },
+  { title: '道の駅しちのへ', duration: '買い物の目安 45分', points: ['地元の野菜や加工品を探し、施設のレストランなどで食事を検討します。'], transitDetail: { method: '徒歩', route: '道の駅しちのへ → 七戸十和田駅', specs: ['指定新幹線に余裕を持って戻る。'] }, links: [{ label: '全国道の駅連絡会：しちのへ', href: 'https://www.michi-no-eki.jp/stations/views/18900' }] },
+  { title: '七戸十和田駅から指定列車で帰る', points: ['宿に荷物を預けた場合は受け取り時間を確保。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事・美術館観覧料が必要です。特別展や展示替えにより公開内容・料金が変わります。
+
+<TransitBookingHub destination="七戸" station="七戸十和田駅" pref="aomori" ticketType="dokokani" />
+
+[七戸十和田駅ガイドへ戻る](/special/dokokanibyun/station/shichinohe-towada/)

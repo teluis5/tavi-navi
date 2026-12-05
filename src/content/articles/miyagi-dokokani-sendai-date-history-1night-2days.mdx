@@ -1,0 +1,47 @@
+---
+title: "どこかにビューーン！仙台駅から伊達政宗ゆかりの地を巡る1泊2日"
+description: "仙台駅前に泊まり、るーぷる仙台で瑞鳳殿と仙台城跡へ。帰りの新幹線とバスの時間を確認して巡ります。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "仙台駅", "瑞鳳殿", "仙台城跡", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+仙台駅のある仙台は、伊達政宗が築いた城下町。仙台駅前に泊まり、翌日は政宗の霊屋・瑞鳳殿と仙台城跡を訪ねます。
+
+<TrainCondition text="2日目は、るーぷる仙台の運行時間に合わせて瑞鳳殿と仙台城跡を巡り、仙台駅へ戻れる復路列車が必要です。瑞鳳殿は季節によって最終入館が変わり、参道に坂と階段があります。運行・休館情報を旅行前に確認してください。" />
+
+仙台市、るーぷる仙台、瑞鳳殿と宿の公式案内を基にした行程です（2026年12月5日確認）。利用便や展示・営業は旅行日に再確認してください。
+
+## 1日目：仙台駅周辺で食事を楽しむ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 仙台駅 → 仙台駅周辺 → 駅前泊', steps: [
+  { title: '東京駅から指定された新幹線で仙台駅へ', points: ['到着後は帰りの列車時刻を確認。翌日のバス乗り場は西口バスターミナル16番です。'], links: [{ label: 'るーぷる仙台：乗り場と時刻', href: 'https://loople-sendai.jp/about/' }], transitDetail: { method: '徒歩約1分', route: '仙台駅西口 → ホテルメトロポリタン仙台', specs: ['宿の公式アクセス案内に基づく目安。'] } },
+  { title: '駅周辺を散歩し、夕食へ', duration: '目安 90分', points: ['仙台駅周辺で夕食や土産を選びます。牛たんを食べたい場合は店舗の営業時間と待ち時間を確認しましょう。'], transitDetail: { method: '徒歩', route: '駅周辺 → ホテルメトロポリタン仙台' } },
+  { title: 'ホテルメトロポリタン仙台に宿泊', points: ['仙台駅西口徒歩1分。翌日は駅前から観光バスに乗れます。チェックインは15時から。宿泊費、朝食、荷物の扱いは予約時に確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://sendai.metropolitan.jp/access/' }, { label: 'ホテル公式：宿泊案内', href: 'https://sendai.metropolitan.jp/stay/guide/' }] }
+]}]} />
+
+## 2日目：るーぷる仙台で瑞鳳殿と仙台城跡へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '仙台駅 → 瑞鳳殿 → 仙台城跡 → 仙台駅 → 東京駅', steps: [
+  { title: '朝食を済ませ仙台駅西口からバスに乗る', points: ['帰りの指定列車から逆算し、途中の待ち時間も含めて確認。'], transitDetail: { method: 'るーぷる仙台・徒歩', route: '仙台駅前 → 瑞鳳殿前 → 瑞鳳殿', specs: ['バスは一方向に周遊します。参道の坂・階段を考慮。'] }, links: [{ label: 'るーぷる仙台：運行案内', href: 'https://loople-sendai.jp/about/' }] },
+  { title: '瑞鳳殿', duration: '見学の目安 60〜90分', points: ['伊達政宗の霊屋と資料館を見学。一般・大学生の個人観覧料は570円。', '最終入館は2〜11月16時30分、12〜1月16時。12月31日は休館、1月1日は一部のみ開館。'], links: [{ label: '瑞鳳殿公式：開館と料金', href: 'https://www.zuihoden.com/info/' }], transitDetail: { method: '徒歩・るーぷる仙台', route: '瑞鳳殿 → 瑞鳳殿前 → 仙台城跡', specs: ['停留所へ戻り、城跡方面の次便に乗車します。'] } },
+  { title: '仙台城跡', duration: '散策の目安 60分', points: ['本丸跡から市街を眺め、伊達政宗騎馬像の周辺を歩きます。展示施設の利用は営業日と料金を確認。'], links: [{ label: '仙台市：仙台城跡への交通', href: 'https://www.city.sendai.jp/shisekichosa/sendaijoaccess.html' }], transitDetail: { method: 'るーぷる仙台', route: '仙台城跡 → 仙台駅前', specs: ['周遊路線のため帰りは途中停留所を経由。旅行日の時刻表と最終便を確認します。'] } },
+  { title: '仙台駅で昼食・買い物をして帰路へ', duration: '目安 60分', points: ['ホテルなどから荷物を受け取り、指定列車の発車前に改札へ。帰りが早いときは立ち寄りを調整します。'] }
+]}]} />
+
+## 費用と成立条件
+
+新幹線のJRE POINTとは別に、バス運賃、瑞鳳殿の観覧料、宿泊費、食事代が必要です。2日目は見学だけで2時間以上を見込み、バス乗車・待ち時間、食事、荷物受取を加えて帰りの列車に間に合うことを確認します。遅い到着の場合は1日目を駅前中心に過ごせます。
+
+<TransitBookingHub destination="仙台" station="仙台駅" pref="miyagi" ticketType="dokokani" />
+
+[仙台駅ガイドへ戻る](/special/dokokanibyun/station/sendai/)

@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！新青森駅から三内丸山遺跡と美術館へ1泊2日"
+description: "青森駅前に泊まり、三内丸山遺跡と青森県立美術館へ。縄文の暮らしとアートに触れる車なしの旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "aomori"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "新青森駅", "三内丸山遺跡", "青森県立美術館", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+新青森駅から青森駅前へ。翌日は縄文時代の集落跡・三内丸山遺跡と、その近くにある青森県立美術館を訪ねます。
+
+<TrainCondition text="新青森〜青森の在来線と現地バスは別運賃です。2日目は2施設の休館・展示替え、バスと新幹線の接続を確認してください。遺跡から美術館への敷地内の通り抜けはできません。" />
+
+三内丸山遺跡、青森県立美術館、青森市と宿の公式情報を基にした計画です（2026年12月5日確認）。開館と交通は旅行日について再確認します。
+
+## 1日目：青森駅直結の宿に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新青森駅 → 青森駅 → 駅直結ホテル', steps: [
+  { title: '東京駅から指定された新幹線で新青森駅へ', points: ['奥羽本線に乗り換え、青森駅へ向かいます。翌日のバスと復路列車を確認。'], transitDetail: { method: 'JR奥羽本線', route: '新青森駅 → 青森駅', specs: ['1駅。新幹線とは別運賃です。'] }, links: [{ label: '宿公式：新青森からのアクセス', href: 'https://relabo.com/access/' }] },
+  { title: '青森駅周辺で夕食、ReLaboに宿泊', points: ['青森駅直結の宿を拠点に、翌日は遺跡と美術館へ。食事の店、宿泊費や朝食は予約時に確認します。'], links: [{ label: 'ReLabo公式：アクセス', href: 'https://relabo.com/access/' }] }
+]}]} />
+
+## 2日目：縄文遺跡と美術館へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '青森駅 → 三内丸山遺跡 → 青森県立美術館 → 新青森駅', steps: [
+  { title: '青森駅から三内丸山遺跡へ', points: ['旅行日の往復バスを確認。復路は新青森駅への新幹線乗り換えまで余裕を取ります。'], transitDetail: { method: '青森市営バスなど', route: '青森駅 → 三内丸山遺跡前', specs: ['利用する便・のりば・運行日を施設案内で確認。'] }, links: [{ label: '三内丸山遺跡：交通アクセス', href: 'https://sannaimaruyama.pref.aomori.jp/information/access/' }] },
+  { title: '三内丸山遺跡・縄文時遊館', duration: '見学の目安 90〜120分', points: ['縄文集落の跡と出土品を見学。通常9〜17時、ゴールデンウィークと6〜9月は18時までで、入場は閉館30分前まで。', '一般観覧料500円。第4月曜（祝日の場合は翌日）、年末年始などの休館を確認。'], transitDetail: { method: '徒歩約10分', route: '三内丸山遺跡の外周 → 青森県立美術館', specs: ['敷地内は通り抜けできないため外の道路を歩きます。'] }, links: [{ label: '遺跡公式：利用案内', href: 'https://sannaimaruyama.pref.aomori.jp/information/facility/' }, { label: '遺跡公式：美術館への徒歩', href: 'https://sannaimaruyama.pref.aomori.jp/faq/' }] },
+  { title: '青森県立美術館', duration: '鑑賞の目安 90分', points: ['展示と建築を楽しみます。休館日、展示替え、料金と最終入館を訪問日に確認。'], transitDetail: { method: 'バスなど', route: '県立美術館 → 新青森駅', specs: ['ねぶたん号などの運行日・停留所・便を確認。施設休館日などの運休に注意。'] }, links: [{ label: '青森県立美術館：利用案内', href: 'https://www.aomori-museum.jp/visit/' }, { label: '青森市：ねぶたん号', href: 'https://www.city.aomori.aomori.jp/kurashi_kankyo/koutsuu/1002259/1002390/1002393.html' }] },
+  { title: '新青森駅から指定列車で帰路へ', points: ['昼食、荷物の受け取りと乗り換えの時間を確保。2施設を回る時間が取れない場合は片方に絞ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTとは別に、在来線・バス運賃、施設の観覧料、宿泊・食事代が必要です。2施設の見学に3時間以上を見込み、徒歩、待ち時間、食事と新幹線への乗り換えを加えます。荷物を青森駅や宿に預ける場合は受け取りに戻る時間も必要です。
+
+<TransitBookingHub destination="青森" station="新青森駅" pref="aomori" ticketType="dokokani" />
+
+[新青森駅ガイドへ戻る](/special/dokokanibyun/station/shinaomori/)

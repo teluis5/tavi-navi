@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！二戸駅から天台寺と浄法寺漆へ1泊2日"
+description: "二戸に泊まり、路線バスで天台寺と浄法寺漆の工房・滴生舎を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "二戸駅", "天台寺", "浄法寺漆"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+二戸駅から浄法寺へ。天台寺の境内を参拝し、滴生舎で土地の漆の文化に触れます。
+
+<TrainCondition text="東京〜二戸は指定された直通新幹線。浄法寺方面の路線バスは別運賃で、往復の時刻を要確認。天台寺バス停から寺までは徒歩約25分です。積雪や坂道が心配な場合はタクシーの往復を手配してください。滴生舎は火曜・年末年始休業です。" />
+
+天台寺、滴生舎、JRバス東北、宿の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：二戸に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 二戸駅 → 二戸パークホテル', steps: [
+  { title: '指定された新幹線で二戸駅へ', points: ['翌日のバスと施設の営業、帰りの新幹線を確認します。'], transitDetail: { method: '徒歩またはタクシー', route: '二戸駅 → 二戸パークホテル', specs: ['徒歩約12分。'] }, links: [{ label: '宿公式：アクセス', href: 'https://www.ninohe-parkhotel.jp/' }] },
+  { title: '二戸パークホテルに宿泊', points: ['料金や食事は予約時に確認。'] }
+]}]} />
+
+## 2日目：天台寺と漆の文化
+
+<TravelTimeline days={[{ dayNumber: 2, title: '二戸駅 → 天台寺バス停 → 天台寺 → 滴生舎 → 二戸駅', steps: [
+  { title: '二戸駅から浄法寺方面へ', points: ['JRバス東北の天台寺停留所で下車。往復便と歩行時間を確認します。'], transitDetail: { method: '路線バス・徒歩', route: '二戸駅 → 天台寺バス停 → 天台寺', specs: ['バス停から徒歩約25分。'] }, links: [{ label: 'JRバス東北：二戸〜浄法寺', href: 'https://www.jrbustohoku.co.jp/route/14/172/' }, { label: '天台寺公式：交通', href: 'https://tendaiji.or.jp/access.html' }] },
+  { title: '天台寺を参拝', duration: '参拝の目安 60分', points: ['境内を歩き、寺の歴史や建物に触れます。拝観時間は季節で異なるため公式案内を確認。'], transitDetail: { method: '徒歩', route: '天台寺 → 滴生舎', specs: ['参道を戻り、道順を確認。'] }, links: [{ label: '天台寺公式：境内案内', href: 'https://tendaiji.or.jp/info/' }] },
+  { title: '滴生舎で浄法寺漆を見る', duration: '見学の目安 45分', points: ['漆器の展示・販売を見学。体験を希望する場合は事前に実施・予約条件を確認します。'], transitDetail: { method: '徒歩・路線バス', route: '滴生舎 → 天台寺バス停 → 二戸駅', specs: ['復路バスは本数に注意。帰りの列車へ余裕を持つ。'] }, links: [{ label: '滴生舎：営業時間・交通', href: 'https://urushi-joboji.com/life/access/access_tekiseisha' }] },
+  { title: '二戸駅から指定新幹線で帰る', points: ['荷物を宿に預けた場合は受け取りの時間を確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事・バス往復・必要に応じた拝観や体験料金が必要です。バスが合わない場合はタクシー代を見積もり、往復を予約します。
+
+<TransitBookingHub destination="二戸" station="二戸駅" pref="iwate" ticketType="dokokani" />
+
+[二戸駅ガイドへ戻る](/special/dokokanibyun/station/ninohe/)

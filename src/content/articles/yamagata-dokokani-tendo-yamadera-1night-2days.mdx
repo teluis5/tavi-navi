@@ -1,0 +1,45 @@
+---
+title: "どこかにビューーン！天童温泉から山寺へ1泊2日【期間限定バス】"
+description: "天童温泉に泊まり、期間限定の山寺ライナーで立石寺を訪ねる旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "冬"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "天童駅", "天童温泉", "山寺", "期間限定"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+天童温泉で一夜を過ごし、翌日は山寺へ。天童と山寺を結ぶ期間限定の実証バスを使い、立石寺を参拝します。
+
+<TrainCondition text="東京〜天童は指定された直通新幹線。山寺ライナーは別運賃で、2026年11月1日〜2027年1月31日の実証運行です。1日5往復、片道1,000円。運行変更・運休や満席の可能性、冬の参道状況と復路新幹線を事前確認してください。" />
+
+山形県観光情報、立石寺、宿の公式案内をもとにしています（2026年12月5日確認）。期間終了後は運行継続を確認し、必要なら別の交通手段を検討します。
+
+## 1日目：天童温泉に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 天童駅 → 天童ホテル', steps: [
+  { title: '天童駅に到着', points: ['宿への迎えを前日までに予約。夕食に間に合うかも確認します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '天童駅 → 天童ホテル', specs: ['タクシーは別料金。'] }, links: [{ label: '天童ホテル公式：送迎', href: 'https://www.tendohotel.co.jp/access/' }] },
+  { title: '天童ホテルに宿泊', points: ['温泉で休み、翌日の山寺ライナーの運行状況を確認します。'], links: [{ label: '天童ホテル公式', href: 'https://www.tendohotel.co.jp/' }] }
+]}]} />
+
+## 2日目：山寺の石段を歩く
+
+<TravelTimeline days={[{ dayNumber: 2, title: '天童ホテル前 → 山寺駅 → 立石寺 → 山寺駅 → 天童駅', steps: [
+  { title: '天童ホテル前から山寺ライナーへ', points: ['予約不要の実証バス。乗り場と往復便を前もって確認し、天童駅へ戻る便を選びます。'], transitDetail: { method: '山寺ライナー', route: '天童ホテル前 → 山寺駅', specs: ['運行期間限定。片道1,000円、現金払い。'] }, links: [{ label: '山形県観光情報：運行期間と条件', href: 'https://yamagatakanko.com/topics/detail_719.html' }] },
+  { title: '山寺・立石寺を参拝', duration: '参拝の目安 90分以上', points: ['根本中堂から石段を上り、山寺の景色を楽しみます。中学生以上500円、現金のみ。冬季は早く閉門する場合があります。'], transitDetail: { method: '徒歩・山寺ライナー', route: '立石寺 → 山寺駅 → 天童駅', specs: ['雪や凍結時は無理をせず、バスの運行と帰りの新幹線に余裕を。'] }, links: [{ label: '立石寺公式：参拝案内', href: 'https://rissyakuji.jp/' }] },
+  { title: '天童駅から指定列車で帰路へ', points: ['荷物を宿に預ける場合、天童ホテル前で下車して受け取り、駅へ戻る別の交通を確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事、山寺ライナー往復2,000円、入山料が必要です。荒天時は参拝を中止し、天童市内で過ごすなど柔軟に変更します。
+
+<TransitBookingHub destination="天童" station="天童駅" pref="yamagata" ticketType="dokokani" />
+
+[天童駅ガイドへ戻る](/special/dokokanibyun/station/tendo/)

@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！くりこま高原駅からくりでんの歴史を巡る1泊2日"
+description: "駅前に泊まり、くりでんミュージアムと旧若柳駅周辺を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "くりこま高原駅", "くりでん", "鉄道"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+かつて栗原を走った「くりはら田園鉄道」の記憶を訪ねます。駅前のホテルに泊まり、旧若柳駅周辺で車両や資料を見学します。
+
+<TrainCondition text="東京〜くりこま高原は指定された直通新幹線です。ミュージアムは火曜・12月29日〜1月3日休館。駅からのタクシーは別料金で、帰りの配車を事前に手配してください。車両乗車イベントは開催日限定です。" />
+
+栗原市・観光協会とホテルの公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：くりこま高原駅前へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → くりこま高原駅 → 駅前泊', steps: [
+  { title: '指定新幹線でくりこま高原駅に到着', points: ['翌日の開館とタクシーを確認。'], transitDetail: { method: '徒歩', route: 'くりこま高原駅 → ホテルエポカ', specs: ['徒歩約1分。'] }, links: [{ label: 'ホテルエポカ公式', href: 'https://epoca21.co.jp/' }] },
+  { title: 'ホテルエポカに宿泊', points: ['宿泊料金・食事条件は予約時に確認します。'] }
+]}]} />
+
+## 2日目：旧鉄道の車両と駅へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'くりこま高原駅 → くりでんミュージアム → 旧若柳駅 → くりこま高原駅', steps: [
+  { title: '駅からミュージアムへ', points: ['帰りの迎えもタクシー会社へ相談します。'], transitDetail: { method: 'タクシー', route: 'くりこま高原駅 → くりでんミュージアム', specs: ['旧若柳駅周辺まで車で約10分。'] }, links: [{ label: '栗原市観光サイト：周辺への交通', href: 'https://visit-kurihara.travel/spots/12' }] },
+  { title: 'くりでんミュージアム', duration: '見学の目安 90分', points: ['鉄道資料やジオラマ、車両を見学。10〜17時、入館は16時まで。料金と体験の実施状況を確認。'], transitDetail: { method: '徒歩', route: 'ミュージアム → 旧若柳駅・芝生公園', specs: ['同じ鉄道公園の敷地内を移動。'] }, links: [{ label: '栗原市：くりでんミュージアム', href: 'https://www.kuriharacity.jp/w023/010/040/010/51026.html' }] },
+  { title: '旧若柳駅と周辺を散策', duration: '散策の目安 45分', points: ['旧駅舎や隣接する芝生広場を歩き、保存された鉄道の面影を楽しみます。公開状況は現地で確認。'], transitDetail: { method: 'タクシー', route: '旧若柳駅周辺 → くりこま高原駅', specs: ['迎えを事前に手配し、指定列車に余裕を取る。'] }, links: [{ label: '栗原市観光サイト：くりでん特集', href: 'https://visit-kurihara.travel/features/7' }] },
+  { title: 'くりこま高原駅から指定列車で帰る', points: ['宿に荷物を預けた場合は受け取り時間も確保。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINT、宿泊・食事のほか、ミュージアム入館料と往復のタクシー代が必要です。乗車イベントや運転体験を希望する場合は日程・予約条件を施設に確認してください。
+
+<TransitBookingHub destination="栗原" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
+
+[くりこま高原駅ガイドへ戻る](/special/dokokanibyun/station/kurikomakogen/)

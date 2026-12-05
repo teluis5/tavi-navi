@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！天童温泉と広重・陶磁の美術館を巡る1泊2日"
+description: "天童温泉に泊まり、広重美術館と出羽桜美術館で作品を鑑賞します。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "天童駅", "広重美術館", "出羽桜美術館"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+天童温泉を拠点に、浮世絵と陶磁器に触れる旅。展示内容は時期により変わるため、気になる企画展に合わせて訪ねます。
+
+<TrainCondition text="東京〜天童は指定された直通新幹線。広重美術館は原則火曜、出羽桜美術館は原則月曜が休館で、祝日や展示替えにより変更があります。2館とも旅行日の開館を確認してください。" />
+
+天童市と宿の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：天童温泉へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 天童駅 → 天童ホテル', steps: [
+  { title: '天童駅に到着', points: ['指定列車の到着時刻を宿へ伝え、駅の迎えを前日までに予約します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: '天童駅 → 天童ホテル', specs: ['タクシーは別料金。'] }, links: [{ label: '天童ホテル公式：送迎', href: 'https://www.tendohotel.co.jp/access/' }] },
+  { title: '天童ホテルに宿泊', points: ['温泉と食事を楽しみ、翌日の展示を確認。'], links: [{ label: '天童ホテル公式', href: 'https://www.tendohotel.co.jp/' }] }
+]}]} />
+
+## 2日目：2つの美術館へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '天童温泉 → 広重美術館 → 出羽桜美術館 → 天童駅', steps: [
+  { title: '温泉街から広重美術館へ', points: ['徒歩で移動し、浮世絵の鑑賞を始めます。'], transitDetail: { method: '徒歩', route: '天童ホテル → 広重美術館', specs: ['開館時刻と展示替えを確認。'] }, links: [{ label: '天童市：美術館案内', href: 'https://www.city.tendo.yamagata.jp/tourism/sightseeing/bijitukan.html' }] },
+  { title: '広重美術館', duration: '見学の目安 60〜90分', points: ['天童と縁のある歌川広重の世界に触れます。10〜17時、入館16時30分まで。一般800円、特別展は別料金の場合あり。'], transitDetail: { method: '徒歩またはタクシー', route: '広重美術館 → 出羽桜美術館', specs: ['歩く距離と天候に応じてタクシーも検討。'] }, links: [{ label: '天童市：広重美術館の利用案内', href: 'https://www.city.tendo.yamagata.jp/tourism/sightseeing/bijitukan.html' }] },
+  { title: '出羽桜美術館', duration: '見学の目安 60分', points: ['韓国の陶磁や工芸を中心とした展示を鑑賞。9時30分〜17時、入館16時30分まで。一般600円。'], transitDetail: { method: '徒歩またはタクシー', route: '出羽桜美術館 → 天童駅', specs: ['復路新幹線と荷物の受け取り時間を確認。'] }, links: [{ label: '天童市：出羽桜美術館の利用案内', href: 'https://www.city.tendo.yamagata.jp/tourism/sightseeing/bijitukan.html' }] },
+  { title: '天童駅から指定列車で帰る', points: ['荷物を宿に預ける場合は美術館へ出る前に受け取るか、駅のロッカーを検討します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINT、宿泊・食事代に加え、2館の入館料と必要に応じたタクシー代がかかります。2館が同時に開館しない日は、いずれか1館と温泉街散策に変更します。
+
+<TransitBookingHub destination="天童" station="天童駅" pref="yamagata" ticketType="dokokani" />
+
+[天童駅ガイドへ戻る](/special/dokokanibyun/station/tendo/)
