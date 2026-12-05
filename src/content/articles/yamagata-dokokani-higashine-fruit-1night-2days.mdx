@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "さくらんぼ東根駅", "果物狩り"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import yamagataPhoto1733 from '../blog/yamagata-dokokani-higashine-fruit-1night-2days/yamagata_1733.jpg';
 import TourismPhoto from '../../components/TourismPhoto.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
@@ -33,6 +34,12 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 3. あらかじめ配車を手配し、さくらんぼ東根温泉の「のゝか本郷館」へ。こはく色の温泉に入り、予約した宿の食事を楽しみます。
 
 <SpotUnit title="のゝか本郷館" image={rakutenHotels.hotel11339.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel11339} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel53094, note: 'さくらんぼ東根駅から徒歩約2分。駅を拠点にしたいときの候補です。' },
+  { ...rakutenHotels.hotel167461, note: 'さくらんぼ東根駅から徒歩約3分。果樹園や駅からの移動は宿に応じて調整します。' }
+]} />
 
 ## 2日目：駅周辺で買い物
 

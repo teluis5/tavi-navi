@@ -247,13 +247,17 @@
     "name": "さくらんぼ東根温泉　のゝか本郷館(ののか)",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11339/11339.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D11339",
-    "sourceHotelNo": "11339"
+    "sourceHotelNo": "11339",
+    "yahooUrl": "https://travel.yahoo.co.jp/00001973/",
+    "jalanUrl": "https://www.jalan.net/yad352235/"
   },
   "hotel167461": {
     "name": "スーパーホテル山形・さくらんぼ東根駅前　天然温泉　桜桃の湯",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/167461/167461.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D167461",
-    "sourceHotelNo": "167461"
+    "sourceHotelNo": "167461",
+    "yahooUrl": "https://travel.yahoo.co.jp/00906092/",
+    "jalanUrl": "https://www.jalan.net/yad343331/"
   },
   "hotel165978": {
     "name": "村山西口ホテル",
@@ -449,5 +453,13 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D29675",
     "yahooUrl": "https://travel.yahoo.co.jp/00902247/",
     "jalanUrl": "https://www.jalan.net/yad312166/"
+  },
+  "hotel53094": {
+    "sourceHotelNo": "53094",
+    "name": "スマイルホテルさくらんぼ東根",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53094/53094.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D53094",
+    "yahooUrl": "https://travel.yahoo.co.jp/00901953/",
+    "jalanUrl": "https://www.jalan.net/yad366170/"
   }
 }
