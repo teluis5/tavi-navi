@@ -13,11 +13,15 @@ draft: false
 ---
 import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import castleView from '../blog/miyagi-dokokani-sendai-date-history-1night-2days/sendai-castle-view.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 仙台駅のある仙台は、伊達政宗が築いた城下町。仙台駅前に泊まり、翌日は政宗の霊屋・瑞鳳殿と仙台城跡を訪ねます。
+
+<TourismPhoto src={castleView} alt="仙台城跡から見た仙台市内" caption="仙台城跡からの眺め（2012年11月撮影）。現在の街並みとは異なる場合があります。" credit="写真：Photock" creditUrl="https://photock.jp/photo/view-of-sendai-city-from-the-ruins-of-sendai-castle" />
 
 <TrainCondition text="2日目は、るーぷる仙台の運行時間に合わせて瑞鳳殿と仙台城跡を巡り、仙台駅へ戻れる復路列車が必要です。瑞鳳殿は季節によって最終入館が変わり、参道に坂と階段があります。運行・休館情報を旅行前に確認してください。" />
 
