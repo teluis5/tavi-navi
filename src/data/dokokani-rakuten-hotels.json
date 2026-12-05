@@ -509,5 +509,13 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D142671",
     "yahooUrl": "https://travel.yahoo.co.jp/00924604/",
     "jalanUrl": "https://www.jalan.net/yad326586/"
+  },
+  "hotel17757": {
+    "name": "ニューグランドホテル＜山形県新庄市＞",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/17757/17757.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D17757",
+    "sourceHotelNo": "17757",
+    "yahooUrl": "https://travel.yahoo.co.jp/00908711/",
+    "jalanUrl": "https://www.jalan.net/yad320576/"
   }
 }

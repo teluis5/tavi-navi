@@ -11,6 +11,9 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "新庄駅", "雪の里情報館"]
 draft: false
 ---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import shinjoParkPhoto from '../blog/yamagata-dokokani-shinjo-snow-1night-2days/yamagata_6.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -26,9 +29,16 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 1. 東京駅から指定列車で新庄駅へ。荷物を宿へ預け、雪の里情報館まで徒歩約15分。積雪時は足元に注意し、必要に応じてタクシーを利用します。
 2. 雪の結晶や生活の資料を見学。登録有形文化財の旧調査所庁舎で、雪国の暮らしを考えます。
-3. 新庄駅東口から徒歩約1分のホテルルートイン新庄駅前に宿泊し、市内で食事を楽しみます。駅に近く、翌日の買い物後に荷物を受け取りやすい立地です。午後遅い到着の場合は見学を翌日に回してください。
+3. 時間と天候に余裕があれば、近くの最上公園（新庄城跡）にも立ち寄ります。冬は積雪や足元の状況に注意し、無理をせず宿へ向かいます。
+4. 新庄駅東口から徒歩約1分のホテルルートイン新庄駅前に宿泊し、市内で食事を楽しみます。駅に近く、翌日の買い物後に荷物を受け取りやすい立地です。午後遅い到着の場合は見学を翌日に回してください。
+
+<TourismPhoto src={shinjoParkPhoto} alt="春の最上公園と新庄城跡" caption="雪の里情報館の近くにある最上公園。写真は春の様子です。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_6.html" />
 
 <SpotUnit title="ホテルルートイン新庄駅前" image={rakutenHotels.hotel44176.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel44176} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel17757, note: '新庄駅西口から徒歩圏内。駅周辺で宿を選ぶ際のもう一つの候補です。' }
+]} />
 
 ## 2日目：駅で鉄道と地域の品を探す
 
