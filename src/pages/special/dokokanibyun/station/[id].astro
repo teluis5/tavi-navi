@@ -182,7 +182,7 @@ const existingCourses: Record<string, { href: string; title: string; detail: str
       <p>{station.highlight}</p>
     </header>
 
-    {['tohoku', 'akita', 'yamagata'].includes(line.id) && <DokokaniArrivalWindows stationName={station.name} />}
+    {['tohoku', 'akita', 'yamagata'].includes(line.id) && <DokokaniArrivalWindows stationName={station.name} lineId={line.id} />}
 
     {existingCourses[station.id] && <section class="section related">
       <h2>{station.name}駅からのモデルコース</h2>

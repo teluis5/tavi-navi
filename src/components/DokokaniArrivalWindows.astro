@@ -1,8 +1,8 @@
 ---
 import timetable from '../data/shinkansen-timetables.json';
 
-interface Props { stationName: string }
-const { stationName } = Astro.props;
+interface Props { stationName: string; lineId: string }
+const { stationName, lineId } = Astro.props;
 const windows = [
   { label: '6:00〜9:59', start: '06:00', end: '10:00' },
   { label: '10:00〜12:59', start: '10:00', end: '13:00' },
@@ -21,6 +21,8 @@ const tables = (['平日', '土休日'] as const).map((day) => {
     const stop = train.stops[destination];
     const category = train.train_name.match(/^(はやぶさ|はやて|やまびこ|なすの|こまち|つばさ)/)?.[0];
     if (!category) return [];
+    if (category === 'こまち' && lineId !== 'akita') return [];
+    if (category === 'つばさ' && lineId !== 'yamagata') return [];
     return [{ category, departure: train.stops[from].time, time: stop.time, isArrival: stop.type === '着' }];
   });
   return { day, rows: windows.flatMap((window) => {
@@ -72,7 +74,7 @@ const departureGroups = windows.map((window) => {
     </section>)}
   </div>
   <p class="note">※ 着時刻の記載がない途中駅では、発車時刻を到着の目安として使っています。実際の到着はその時刻より前です。</p>
-  <p class="note">併結して走る「はやぶさ」と「こまち」なども、列車の種類ごとに表示しています。</p>
+  <p class="note">こまちは秋田新幹線の駅、つばさは山形新幹線の駅に表示しています。</p>
   <p class="note">2026年12月2日基準の時刻データから、東京発で当駅に停車する定期列車を通常時刻で集計。臨時列車や特定日の時刻変更は反映していません。データなしは運行がないことを意味しません。列車や停車駅、時刻は旅行日によって変わります。「どこかにビューーン！」の候補列車や空席を示すものではありません。<a href="https://timetables.jreast.co.jp/2612/timetable-v/003d1.html">JR東日本の2026年12月時刻表</a>も参照し、確定した列車と最新時刻は<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>でご確認ください。</p>
 </section>
 
