@@ -11,6 +11,7 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "山形駅", "蔵王温泉", "温泉宿", "車なし"]
 draft: false
 ---
+import yamagataPhoto37 from '../blog/yamagata-dokokani-zao-onsen-1night-2days/yamagata_37.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -34,7 +35,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 <TravelTimeline days={[{ dayNumber: 2, title: 'おおみや旅館 → 共同浴場・温泉街 → 山形駅 → 東京駅', steps: [
   { title: '宿で朝食後、温泉街を散策', points: ['宿を出る前に、荷物の扱いと帰りのバスを確認。雪や路面の状態に合わせて散策します。'], transitDetail: { method: '徒歩', route: 'おおみや旅館 → 上湯共同浴場', specs: ['宿の案内では上湯は旅館の目の前。'] }, links: [{ label: '旅館公式：共同浴場', href: 'https://www.oomiyaryokan.jp/sightseeing/7/' }] },
-  { title: '時間があれば共同浴場へ', duration: '入浴の目安 45分', points: ['上湯などを一つ選んで入浴。共同浴場の利用料・営業時間を確認し、必要なタオルや石けんを用意します。', '蔵王温泉大露天風呂は冬季休業があるため、訪問する場合は営業期間と交通を別途確認してください。'], links: [{ label: '蔵王温泉公式：共同浴場', href: 'https://zaomountainresort.com/about/' }, { label: '山形県観光情報：大露天風呂', href: 'https://yamagatakanko.com/attractions/detail_2764.html' }], transitDetail: { method: '徒歩', route: '温泉街 → 蔵王温泉バスターミナル', specs: ['荷物を宿に預けた場合は受け取り時間も確保。'] } },
+  { title: '時間があれば共同浴場へ', image: yamagataPhoto37, imageCredit: '山形県（夏の蔵王温泉・上湯共同浴場）', duration: '入浴の目安 45分', points: ['上湯などを一つ選んで入浴。共同浴場の利用料・営業時間を確認し、必要なタオルや石けんを用意します。', '蔵王温泉大露天風呂は冬季休業があるため、訪問する場合は営業期間と交通を別途確認してください。'], links: [{ label: '蔵王温泉公式：共同浴場', href: 'https://zaomountainresort.com/about/' }, { label: '山形県観光情報：大露天風呂', href: 'https://yamagatakanko.com/attractions/detail_2764.html' }], transitDetail: { method: '徒歩', route: '温泉街 → 蔵王温泉バスターミナル', specs: ['荷物を宿に預けた場合は受け取り時間も確保。'] } },
   { title: 'バスで山形駅へ戻り、指定列車で帰路へ', points: ['天候・道路状況による遅れも考慮し、新幹線への乗り換えに余裕を取ります。帰りの列車が早い場合は入浴を省きます。'], transitDetail: { method: '山交バス', route: '蔵王温泉バスターミナル → 山形駅前', specs: ['帰りの便の運行日と時刻を確認します。'] }, links: [{ label: '山交バス：山形駅方面', href: 'https://www.yamagatakotsu.jp/busroute1/c2z/' }] }
 ]}]} />
 

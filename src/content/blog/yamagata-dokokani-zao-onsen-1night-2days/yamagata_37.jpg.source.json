@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_37",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_37.html"
+  },
+  "subject": {
+    "titleJa": "蔵王3（蔵王温泉・上湯共同浴場）",
+    "titleEn": "Kamiyu public bath in Zao Onsen 1",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "37",
+      "カテゴリ": [
+        "温泉 / Hot Springs",
+        "街並み / Streets",
+        "観光施設 / Tourist Attractions"
+      ],
+      "エリア": [
+        "山形市 / Yamagata"
+      ],
+      "向き": [
+        "横 / Horizontal"
+      ],
+      "季節": [
+        "夏 / Summer"
+      ],
+      "写真サイズ": "6086px×4058px (24MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_37.jpg",
+    "width": 6086,
+    "height": 4058,
+    "fileSizeBytes": 24127294,
+    "sha256": "74df4d978154eeaf658fa0f2186e4408abb5530643711f783ab3940a4c0189d8"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_37.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": null
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_37.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=37&type=5",
+    "retrievedAt": "2026-11-25T02:46:03.342051+00:00"
+  }
+}

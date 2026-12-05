@@ -3,49 +3,64 @@
     "name": "カーサホテル新白河",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/141267/141267.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D141267",
-    "sourceHotelNo": "141267"
+    "sourceHotelNo": "141267",
+    "jalanUrl": "https://www.jalan.net/yad352226/"
   },
   "matsunokaIchinoseki": {
     "name": "ホテル松の薫一関",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72754/72754.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72754",
-    "sourceHotelNo": "72754"
+    "sourceHotelNo": "72754",
+    "yahooUrl": "https://travel.yahoo.co.jp/00910387/",
+    "jalanUrl": "https://www.jalan.net/yad313761/"
   },
   "routeInnOshu": {
     "name": "ホテルルートイン奥州",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147636/147636.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D147636",
-    "sourceHotelNo": "147636"
+    "sourceHotelNo": "147636",
+    "yahooUrl": "https://travel.yahoo.co.jp/00081067/",
+    "jalanUrl": "https://www.jalan.net/yad387725/"
   },
   "ninohePark": {
     "name": "二戸パークホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32073/32073.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D32073",
-    "sourceHotelNo": "32073"
+    "sourceHotelNo": "32073",
+    "yahooUrl": "https://travel.yahoo.co.jp/00918204/",
+    "jalanUrl": "https://www.jalan.net/yad345642/"
   },
   "hotelEpoca": {
     "name": "ホテル エポカ",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16180/16180.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16180",
-    "sourceHotelNo": "16180"
+    "sourceHotelNo": "16180",
+    "yahooUrl": "https://travel.yahoo.co.jp/00916577/",
+    "jalanUrl": "https://www.jalan.net/yad314663/"
   },
   "hayamakan": {
     "name": "かみのやま温泉 葉山舘",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31208/31208.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D31208",
-    "sourceHotelNo": "31208"
+    "sourceHotelNo": "31208",
+    "yahooUrl": "https://travel.yahoo.co.jp/00002341/",
+    "jalanUrl": "https://www.jalan.net/yad375761/"
   },
   "folkloroTakahata": {
     "name": "ホテルフォルクローロ高畠",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1721/1721.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1721",
-    "sourceHotelNo": "1721"
+    "sourceHotelNo": "1721",
+    "yahooUrl": "https://travel.yahoo.co.jp/00910600/",
+    "jalanUrl": "https://www.jalan.net/yad318885/"
   },
   "tendoHotel": {
     "name": "天童ホテル",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5954/5954.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D5954",
-    "sourceHotelNo": "5954"
+    "sourceHotelNo": "5954",
+    "yahooUrl": "https://travel.yahoo.co.jp/00900916/",
+    "jalanUrl": "https://www.jalan.net/yad352092/"
   },
   "metropolitanSendai": {
     "name": "ホテルメトロポリタン仙台",
@@ -65,7 +80,9 @@
     "name": "ＪＲ東日本ホテルメッツ八戸",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16115/16115.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D16115",
-    "sourceHotelNo": "16115"
+    "sourceHotelNo": "16115",
+    "yahooUrl": "https://travel.yahoo.co.jp/00081045/",
+    "jalanUrl": "https://www.jalan.net/yad309606/"
   },
   "hotel196217": {
     "name": "ピースワン七戸十和田",
@@ -77,7 +94,9 @@
     "name": "ホテルグローバルビュー郡山",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53174/53174.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D53174",
-    "sourceHotelNo": "53174"
+    "sourceHotelNo": "53174",
+    "yahooUrl": "https://travel.yahoo.co.jp/00922650/",
+    "jalanUrl": "https://www.jalan.net/yad392141/"
   },
   "hotel1668": {
     "name": "南部ホテル",
@@ -89,7 +108,9 @@
     "name": "ホテルメトロポリタン盛岡　本館",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/395/395.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D395",
-    "sourceHotelNo": "395"
+    "sourceHotelNo": "395",
+    "yahooUrl": "https://travel.yahoo.co.jp/00002108/",
+    "jalanUrl": "https://www.jalan.net/yad316265/"
   },
   "hotel8533": {
     "name": "ホテルグランシェール花巻",
@@ -119,7 +140,9 @@
     "name": "ホテルメトロポリタン山形",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1701/1701.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1701",
-    "sourceHotelNo": "1701"
+    "sourceHotelNo": "1701",
+    "yahooUrl": "https://travel.yahoo.co.jp/00000789/",
+    "jalanUrl": "https://www.jalan.net/yad313105/"
   },
   "hotel31472": {
     "name": "東横ＩＮＮ米沢駅前",
@@ -197,7 +220,9 @@
     "name": "ホテルＢ４Ｔ角館",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1720/1720.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1720",
-    "sourceHotelNo": "1720"
+    "sourceHotelNo": "1720",
+    "yahooUrl": "https://travel.yahoo.co.jp/00909428/",
+    "jalanUrl": "https://www.jalan.net/yad318568/"
   },
   "hotel192183": {
     "name": "ＲｅＬａｂｏ　ＭｅｄｉｃａｌＳｐａ＆Ｓｔａｙ",
@@ -276,5 +301,20 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D160731",
     "yahooUrl": "https://travel.yahoo.co.jp/00002418/",
     "jalanUrl": "https://www.jalan.net/yad385642/"
+  },
+  "hotel70882": {
+    "sourceHotelNo": "70882",
+    "name": "東横ＩＮＮ一ノ関駅前",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70882/70882.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70882",
+    "yahooUrl": "https://travel.yahoo.co.jp/00910093/",
+    "jalanUrl": "https://www.jalan.net/yad365675/"
+  },
+  "hotel54959": {
+    "sourceHotelNo": "54959",
+    "name": "一関グリーンホテル",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54959/54959.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D54959",
+    "jalanUrl": "https://www.jalan.net/yad367176/"
   }
 }
