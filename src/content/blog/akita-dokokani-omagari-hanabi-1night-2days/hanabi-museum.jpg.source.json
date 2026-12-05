@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_947",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "947",
+    "titleJa": "花火伝統文化継承資料館「はなび・アム」の外観",
+    "titleEn": "Hanabi-Am Fireworks Heritage Museum in Daisen",
+    "prefecture": "秋田県",
+    "city": "大仙市",
+    "cityEn": "大仙 City",
+    "season": "all_year",
+    "genre": "観光施設",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "sceneType": "facility",
+    "primaryEntities": [
+      "はなび・アムの看板",
+      "花火伝統文化継承資料館",
+      "施設外観"
+    ],
+    "tags": [
+      "秋田県",
+      "大仙市",
+      "大曲の花火",
+      "はなび・アム",
+      "花火伝統文化継承資料館",
+      "観光施設",
+      "文化施設",
+      "資料館",
+      "はなびアム",
+      "大曲"
+    ],
+    "rawTitleJa": "01花火伝統文化継承資料館「はなび・アム」",
+    "seasonalHighlight": "none",
+    "environment": "outdoor",
+    "tagsEn": [
+      "Akita",
+      "Daisen",
+      "Omagari Fireworks",
+      "Hanabi-Am",
+      "Museum",
+      "Culture"
+    ]
+  },
+  "specs": {
+    "width": 3557,
+    "height": 2372,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 1605994,
+    "sha256": "ea394a94789f6b05f459fbcaf77be4de5fc823c7361866b6bbed14ca45328810",
+    "filename": "01花火伝統文化継承資料館「はなび・アム」.jpg",
+    "originalFilename": "01花火伝統文化継承資料館「はなび・アム」.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "花火伝統文化継承資料館「はなび・アム」の外観（秋田県）- 花火の街・大仙市にある「はなび・アム（花火伝統文化継承資料館）」のモダンな建物とエントランスサイン。",
+      "caption": "花火の街・大仙市にある「はなび・アム（花火伝統文化継承資料館）」のモダンな建物とエントランスサイン。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Hanabi-Am Fireworks Heritage Museum in Daisen - Exterior view and entrance sign of Hanabi-Am, a modern fireworks tradition and heritage museum located in Daisen, Akita.",
+      "caption": "Exterior view and entrance sign of Hanabi-Am, a modern fireworks tradition and heritage museum located in Daisen, Akita. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:38:27+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/01花火伝統文化継承資料館「はなび・アム」.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 38294,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "花火の街・大仙市にある「はなび・アム（花火伝統文化継承資料館）」のモダンな建物とエントランスサイン。",
+    "descriptionEn": "Exterior view and entrance sign of Hanabi-Am, a modern fireworks tradition and heritage museum located in Daisen, Akita.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "medium",
+    "focalPosition": "left",
+    "textSafeArea": [
+      "top",
+      "right"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "serene"
+    ],
+    "appealScore": 3,
+    "bestRole": "timeline_step",
+    "isHeroReady": false,
+    "suitableFor": [
+      "family",
+      "solo",
+      "senior",
+      "inbound",
+      "couple"
+    ],
+    "bestFor": [
+      "大仙市観光モデルコースの立ち寄りスポット紹介",
+      "大曲の花火文化に触れる体験・展示施設案内",
+      "天候を問わず楽しめる秋田の屋内ミュージアム特集"
+    ]
+  }
+}

@@ -174,7 +174,9 @@
     "name": "ＪＲ東日本ホテルメッツ福島",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/42001/42001.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D42001",
-    "sourceHotelNo": "42001"
+    "sourceHotelNo": "42001",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080920/",
+    "jalanUrl": "https://www.jalan.net/yad316472/"
   },
   "hotel164673": {
     "name": "ホテル奥中山高原",
@@ -527,5 +529,13 @@
     "sourceHotelNo": "76399",
     "yahooUrl": "https://travel.yahoo.co.jp/00080183/",
     "jalanUrl": "https://www.jalan.net/yad366585/"
+  },
+  "hotel67908": {
+    "name": "リッチモンドホテル福島駅前",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67908/67908.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67908",
+    "sourceHotelNo": "67908",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080037/",
+    "jalanUrl": "https://www.jalan.net/yad373670/"
   }
 }

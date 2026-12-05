@@ -12,6 +12,8 @@ heroImage: "/thumbnails/omagari-course-hero.webp"
 tags: ["どこかにビューーン！", "大曲駅", "はなび・アム", "大曲納豆汁", "車なし", "モデルコース"]
 draft: false
 ---
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import photoMuseum from '../blog/akita-dokokani-omagari-hanabi-1night-2days/hanabi-museum.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -29,6 +31,8 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
 写真は季節や開催日によって景色が異なります。行程は公式情報に基づく案で、実際に訪問した体験談ではありません（2026年11月24日確認）。施設・交通の案内は[はなび・アム公式](https://hanabimuseum.jp/)、[大仙市観光情報](https://www.city.daisen.lg.jp/)を参照しています。
 
 ## 1日目：花火文化に触れ、大曲駅周辺に泊まる
+
+<TourismPhoto src={photoMuseum} alt="花火伝統文化継承資料館はなび・アムの外観" caption="大曲の花火文化に触れられる、はなび・アム。" credit="写真提供：一般社団法人 秋田県観光連盟「あきたファン」" creditUrl="https://akita-fun.jp/photo_gallery" />
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 大曲駅 → はなび・アム → 大曲駅前泊', steps: [
   { title: '東京駅から秋田新幹線「こまち」で大曲駅へ', image: photoKomachi, imageCredit: 'JR東日本E6系イメージ', points: ['東京駅から大曲駅までは秋田新幹線「こまち」で約3時間15分〜3時間25分。指定列車の到着時刻と帰りの時刻を確認し、大きな荷物は駅構内のコインロッカーや宿泊先に預ける。', '駅構内の大仙市観光情報センター「グランポール」で周辺マップを入手しておくと安心。'], transitDetail: { method: '徒歩の目安 10〜15分', route: '大曲駅（西口） → はなび・アム', specs: ['天候や信号待ちの余裕を含めた徒歩時間です。'] } },
