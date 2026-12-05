@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "雫石駅", "小岩井農場"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -25,6 +27,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 1. 東京駅から指定の秋田新幹線で雫石駅へ。駅で昼食や飲み物を調達します。
 2. タクシーで小岩井農場まきば園へ。牧場の景色を眺めながら園内を歩き、乳製品や食事を楽しみます。体験や飲食店の営業は季節により異なります。
 3. 帰りのタクシーを手配し、雫石プリンスホテルへ。農場からホテルへ直接移動します。温泉と、予約したプランの食事を楽しみましょう。訪問前に料金と配車可能時間を確認します。
+
+<SpotUnit title="雫石プリンスホテル" image={rakutenHotels.hotel30801.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel30801} />
 
 ## 2日目：雫石のまちを歩いて帰る
 

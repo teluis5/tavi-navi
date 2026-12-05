@@ -238,5 +238,23 @@
     "name": "ホテルルートイン新庄駅前",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44176/44176.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D44176"
+  },
+  "hotel70310": {
+    "hotelNo": "70310",
+    "name": "休暇村　岩手網張温泉",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70310/70310.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70310"
+  },
+  "hotel30801": {
+    "hotelNo": "30801",
+    "name": "雫石プリンスホテル",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30801/30801.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D30801"
+  },
+  "hotel67443": {
+    "hotelNo": "67443",
+    "name": "鶯宿温泉　竹あかりの宿　加賀助",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67443/67443.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67443"
   }
 }

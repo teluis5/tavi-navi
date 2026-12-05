@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "雫石駅", "網張温泉"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -25,6 +27,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 1. 東京駅から指定列車で雫石駅へ。駅周辺で昼食をとり、予約したタクシーで休暇村へ向かいます。
 2. 荷物を預け、天候と施設の案内を確認して周辺の自然を楽しみます。山の散策は季節により装備や足元への注意が必要です。
 3. チェックイン後は網張温泉に入り、宿の食事を味わいます。
+
+<SpotUnit title="休暇村 岩手網張温泉" image={rakutenHotels.hotel70310.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel70310} />
 
 ## 2日目：温泉と山麓の朝
 

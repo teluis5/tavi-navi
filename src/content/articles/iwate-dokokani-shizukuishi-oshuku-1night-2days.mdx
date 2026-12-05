@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "雫石駅", "鶯宿温泉"]
 draft: false
 ---
+import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import SpotUnit from '../../components/SpotUnit.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
@@ -25,6 +27,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 1. 東京駅から指定列車で雫石駅へ。到着後、駅周辺で昼食をとります。
 2. 事前に予約した宿の送迎で鶯宿温泉へ。加賀助の送迎は3日前までの予約制です。指定列車の到着時間に合うか、宿泊予約時に相談してください。合わない場合はタクシーを手配します。
 3. チェックイン後は竹あかりの館内や温泉を楽しみ、予約したプランの夕食を味わいます。
+
+<SpotUnit title="鶯宿温泉 加賀助" image={rakutenHotels.hotel67443.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel67443} />
 
 ## 2日目：朝風呂のあと駅へ
 
