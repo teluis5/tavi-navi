@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "天童駅", "天童温泉", "将棋駒", "車なし"]
 draft: false
 ---
+import yamagataPhoto1512 from '../blog/yamagata-dokokani-tendo-shogi-1night-2days/yamagata_1512.jpg';
+import TourismPhoto from '../../components/TourismPhoto.astro';
 import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -18,6 +20,8 @@ import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 将棋駒の産地、天童へ。温泉に泊まった翌日は、駅の資料館で駒の歴史を知り、まちに点在する将棋の意匠を探します。
+
+<TourismPhoto src={yamagataPhoto1512} alt="夏の天童温泉" caption="夏の天童温泉。季節によって景色は異なります。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_1512.html" />
 
 <TrainCondition text="東京〜天童は指定された直通新幹線を利用します。ホテルの駅迎えは前日までの予約制。将棋資料館は第3月曜（祝日の場合は翌日）と年末年始が休館です。送迎と開館を旅行日に確認してください。" />
 

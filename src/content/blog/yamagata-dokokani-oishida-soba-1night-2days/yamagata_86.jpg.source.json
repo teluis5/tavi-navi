@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_86",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_86.html"
+  },
+  "subject": {
+    "titleJa": "大石田の展望（小坂）",
+    "titleEn": "",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "86",
+      "カテゴリ": [
+        "自然 / Nature",
+        "街並み / Streets"
+      ],
+      "エリア": [
+        "大石田町 / Oishida"
+      ],
+      "向き": [
+        "横 / Horizontal"
+      ],
+      "季節": [
+        "秋 / Autumn"
+      ],
+      "写真サイズ": "6582px×4388px (20MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_86.jpg",
+    "width": 6582,
+    "height": 4388,
+    "fileSizeBytes": 19871987,
+    "sha256": "61da56886bc5f0eb479ab77ef6b00a2403136a45f631bc18877a62eb50bcff84"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_86.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": null
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_86.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=86&type=5",
+    "retrievedAt": "2026-11-25T02:57:27.657870+00:00"
+  }
+}

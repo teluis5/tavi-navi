@@ -11,6 +11,8 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "天童駅", "広重美術館", "出羽桜美術館"]
 draft: false
 ---
+import yamagataPhoto1513 from '../blog/yamagata-dokokani-tendo-art-1night-2days/yamagata_1513.jpg';
+import TourismPhoto from '../../components/TourismPhoto.astro';
 import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -18,6 +20,8 @@ import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 天童温泉を拠点に、浮世絵と陶磁器に触れる旅。展示内容は時期により変わるため、気になる企画展に合わせて訪ねます。
+
+<TourismPhoto src={yamagataPhoto1513} alt="夏の天童温泉" caption="夏の天童温泉。季節によって景色は異なります。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_1513.html" />
 
 <TrainCondition text="東京〜天童は指定された直通新幹線。広重美術館は原則火曜、出羽桜美術館は原則月曜が休館で、祝日や展示替えにより変更があります。2館とも旅行日の開館を確認してください。" />
 

@@ -433,5 +433,21 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D183248",
     "yahooUrl": "https://travel.yahoo.co.jp/00082343/",
     "jalanUrl": "https://www.jalan.net/yad351773/"
+  },
+  "hotel84591": {
+    "sourceHotelNo": "84591",
+    "name": "ホテルモントビュー米沢",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/84591/84591.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D84591",
+    "yahooUrl": "https://travel.yahoo.co.jp/00905529/",
+    "jalanUrl": "https://www.jalan.net/yad308308/"
+  },
+  "hotel29675": {
+    "sourceHotelNo": "29675",
+    "name": "ホテルベネックス米沢",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29675/29675.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D29675",
+    "yahooUrl": "https://travel.yahoo.co.jp/00902247/",
+    "jalanUrl": "https://www.jalan.net/yad312166/"
   }
 }
