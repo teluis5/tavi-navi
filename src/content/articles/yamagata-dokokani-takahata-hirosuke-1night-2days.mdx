@@ -12,11 +12,15 @@ tags: ["どこかにビューーン！", "高畠駅", "浜田広介記念館", "
 draft: false
 ---
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/yamagata-dokokani-takahata-hirosuke-1night-2days/yamagata_1802.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
 「泣いた赤おに」などの童話で親しまれる、高畠町出身の浜田広介。その作品と生涯に触れる、駅前泊の旅です。
+
+<TourismPhoto src={regionalPhoto} alt="高畠町の安久津八幡神社" caption="高畠町の安久津八幡神社。写真の場所はこの行程に含まれません。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_1802.html" />
 
 <TrainCondition text="東京〜高畠は指定された直通新幹線です。記念館は原則月曜・祝日の翌日と12月28日〜1月4日が休館。冬は積雪で駅からの徒歩が難しい場合があるため、館に確認しタクシーを検討してください。" />
 

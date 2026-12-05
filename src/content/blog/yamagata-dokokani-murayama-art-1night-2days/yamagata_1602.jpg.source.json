@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1602",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_1602.html"
+  },
+  "subject": {
+    "titleJa": "東沢バラ公園",
+    "titleEn": "Higasizawa rose park",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "1602",
+      "カテゴリ": [
+        "自然 / Nature",
+        "観光施設 / Tourist Attractions"
+      ],
+      "エリア": [
+        "村山市 / Murayama"
+      ],
+      "向き": [
+        "横 / Horizontal"
+      ],
+      "季節": [
+        "夏 / Summer"
+      ],
+      "写真サイズ": "5184px×3456px (18MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_1602.jpg",
+    "width": 5184,
+    "height": 3456,
+    "fileSizeBytes": 18277952,
+    "sha256": "c135ed3d5c597984d7861a3dd81c99d47d4bb9dddeb7963eaa655a4d2a902415"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1602.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": null
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_1602.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=1602&type=5",
+    "retrievedAt": "2026-11-25T02:35:39.622823+00:00"
+  }
+}
