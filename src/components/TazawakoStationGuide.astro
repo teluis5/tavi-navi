@@ -18,14 +18,14 @@ const publishedArticles = await getCollection('articles', ({ data }) => data.lan
 const articleUrls = new Set(publishedArticles.map((article) => `/${article.data.pref}/${getArticleSlug(article.id, article.data.pref)}/`));
 const twoNightCourses = guide.courses.filter((course) => Number(course.nights) === 2 && articleUrls.has(course.url));
 ---
-<section class="guide-section"><h2>田沢湖駅からの1泊2日コース</h2>
+<section class="guide-section" id="course-1night"><h2>田沢湖駅からの1泊2日コース</h2>
   <p>確定した列車とバスの接続を確認して、行き先を選びましょう。</p>
   {guide.courses.filter((c) => c.nights === 1).map((c) => <TaviArticleCard {...c} />)}
 </section>
-<section class="guide-section"><h2>田沢湖駅からの2泊3日コース</h2>
+<section class="guide-section" id="course-2nights"><h2>田沢湖駅からの2泊3日コース</h2>
   {twoNightCourses.length ? twoNightCourses.map((course) => <TaviArticleCard {...course} />) : <p>準備中です。</p>}
 </section>
-<section class="guide-section useful"><h2>お役立ち情報</h2>
+<section class="guide-section useful" id="travel-information"><h2>お役立ち情報</h2>
   <section><h3>東京からの到着目安</h3><p>臨時列車・時刻変更を含む目安です。運転日や実際に指定される列車は旅行前に確認してください。</p>
     <details><summary>東京発の時間帯から田沢湖着の目安を見る</summary><DokokaniArrivalWindows stationName="田沢湖" lineId="akita" headingLevel={4} /></details>
     <details><summary>東京着の時間帯から田沢湖発の目安を見る</summary><DokokaniArrivalWindows stationName="田沢湖" lineId="akita" direction="return" headingLevel={4} /></details>
