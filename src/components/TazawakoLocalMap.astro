@@ -78,6 +78,7 @@ const icons = {
           sources: {
             gsi: { type: 'vector', tiles: ['https://cyberjapandata.gsi.go.jp/xyz/optimal_bvmap-v1/{z}/{x}/{y}.pbf'], minzoom: 4, maxzoom: 16, attribution: '<a href="https://maps.gsi.go.jp/development/vt_expt.html" target="_blank" rel="noopener noreferrer">地理院地図Vector（加工）</a>' },
             ...(sightseeing ? { overviewRoads: { type: 'geojson', data: '/data/tazawako-overview-roads.geojson' } } : {}),
+            ...(sightseeing ? { overviewRail: { type: 'geojson', data: '/data/tazawako-overview-rail.geojson' } } : {}),
           },
           layers: [
             { id: 'land-background', type: 'background', paint: { 'background-color': ['step', ['zoom'], '#dceff3', 8, '#f5f5f3'] } },
@@ -87,14 +88,28 @@ const icons = {
             { id: 'roads-outline', type: 'line', source: 'gsi', 'source-layer': 'RdCL', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#a29788', 'line-width': roadWidth } },
             ...(sightseeing ? [{ id: 'roads-overview-detail', type: 'line', source: 'overviewRoads', maxzoom: 11, layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#a29788', 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 0.55, 11, 1.1] } }] : []),
             { id: 'roads-fill', type: 'line', source: 'gsi', 'source-layer': 'RdCL', minzoom: 12, layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#fffdf8', 'line-width': roadFillWidth } },
-            { id: 'rail-base', type: 'line', source: 'gsi', 'source-layer': 'RailCL', filter: ['!=', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#202b30', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1, 11, 1.8, 16, 5] } },
-            { id: 'rail-dash', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['!=', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 0.9, 16, 2.8], 'line-dasharray': [4.5, 4.5] } },
+            { id: 'rail-base', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: sightseeing ? 11 : 0, filter: ['!=', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#202b30', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 3.5, 11, 3.5, 16, 5] } },
+            { id: 'rail-dash', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: sightseeing ? 11 : 0, filter: ['!=', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.8, 11, 1.8, 16, 2.8], 'line-dasharray': [4.5, 4.5] } },
+            ...(sightseeing ? [
+              { id: 'overview-rail-base', type: 'line', source: 'overviewRail', maxzoom: 11, filter: ['==', ['get', 'kind'], 'rail'], paint: { 'line-color': '#202b30', 'line-width': 3.5 } },
+              { id: 'overview-rail-dash', type: 'line', source: 'overviewRail', maxzoom: 11, filter: ['==', ['get', 'kind'], 'rail'], paint: { 'line-color': '#fff', 'line-width': 1.8, 'line-dasharray': [4.5, 4.5] } },
+              { id: 'overview-stations', type: 'symbol', source: 'overviewRail', maxzoom: 12, filter: ['==', ['get', 'kind'], 'station'], layout: { 'icon-image': 'overview-station-box', 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
+            ] : []),
             { id: 'ropeway', type: 'line', source: 'gsi', 'source-layer': 'RailCL', filter: ['==', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#44515a', 'line-width': 1.2 } },
             { id: 'station-outline', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['all', ['==', ['get', 'vt_sngldbl'], '駅部分'], ['!=', ['get', 'vt_rtcode'], '索道']], layout: { 'line-cap': 'square' }, paint: { 'line-color': '#202b30', 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 4, 16, 10] } },
             { id: 'station-fill', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['all', ['==', ['get', 'vt_sngldbl'], '駅部分'], ['!=', ['get', 'vt_rtcode'], '索道']], layout: { 'line-cap': 'butt' }, paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 2, 16, 7] } },
             { id: 'station-names', type: 'symbol', source: 'gsi', 'source-layer': 'Anno', minzoom: 12, filter: ['in', ['get', 'vt_code'], ['literal', [421, 422, 423]]], layout: { 'text-field': ['get', 'vt_text'], 'text-font': ['NotoSansJP-Regular'], 'text-size': 12, 'text-offset': [0, -1.2], 'text-anchor': 'bottom' }, paint: { 'text-color': '#202b30', 'text-halo-color': '#fff', 'text-halo-width': 1.5 } },
           ],
         },
+      });
+      if (sightseeing) map.on('styleimagemissing', (event) => {
+        if (event.id !== 'overview-station-box' || map.hasImage(event.id)) return;
+        const canvas = document.createElement('canvas'); canvas.width = 28; canvas.height = 16;
+        const context = canvas.getContext('2d');
+        if (!context) return;
+        context.fillStyle = '#fff'; context.strokeStyle = '#202b30'; context.lineWidth = 2;
+        context.fillRect(1, 1, 26, 14); context.strokeRect(1, 1, 26, 14);
+        map.addImage(event.id, context.getImageData(0, 0, 28, 16), { pixelRatio: 2 });
       });
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
       map.scrollZoom.disable();
