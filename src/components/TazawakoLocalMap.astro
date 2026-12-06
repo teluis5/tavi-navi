@@ -77,6 +77,7 @@ const icons = {
           glyphs: 'https://gsi-cyberjapan.github.io/optimal_bvmap/glyphs/{fontstack}/{range}.pbf',
           sources: {
             gsi: { type: 'vector', tiles: ['https://cyberjapandata.gsi.go.jp/xyz/optimal_bvmap-v1/{z}/{x}/{y}.pbf'], minzoom: 4, maxzoom: 16, attribution: '<a href="https://maps.gsi.go.jp/development/vt_expt.html" target="_blank" rel="noopener noreferrer">地理院地図Vector（加工）</a>' },
+            ...(sightseeing ? { overviewRoads: { type: 'geojson', data: '/data/tazawako-overview-roads.geojson' } } : {}),
           },
           layers: [
             { id: 'land-background', type: 'background', paint: { 'background-color': ['step', ['zoom'], '#dceff3', 8, '#f5f5f3'] } },
@@ -84,6 +85,7 @@ const icons = {
             { id: 'water', type: 'fill', source: 'gsi', 'source-layer': 'WA', paint: { 'fill-color': '#dceff3', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10, ['case', ['in', ['get', 'vt_code'], ['literal', [5201, 5202, 5203, 5211, 5212, 5290]]], 0, 1], 11, 1] } },
             { id: 'rivers', type: 'line', source: 'gsi', 'source-layer': 'RvrCL', paint: { 'line-color': '#c8e6ec', 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 1, 16, 3, 19, 5] } },
             { id: 'roads-outline', type: 'line', source: 'gsi', 'source-layer': 'RdCL', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#a29788', 'line-width': roadWidth } },
+            ...(sightseeing ? [{ id: 'roads-overview-detail', type: 'line', source: 'overviewRoads', maxzoom: 11, layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#a29788', 'line-width': ['interpolate', ['linear'], ['zoom'], 8, 0.55, 11, 1.1] } }] : []),
             { id: 'roads-fill', type: 'line', source: 'gsi', 'source-layer': 'RdCL', minzoom: 12, layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#fffdf8', 'line-width': roadFillWidth } },
             { id: 'rail-base', type: 'line', source: 'gsi', 'source-layer': 'RailCL', filter: ['!=', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#202b30', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1, 11, 1.8, 16, 5] } },
             { id: 'rail-dash', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['!=', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 0.9, 16, 2.8], 'line-dasharray': [4.5, 4.5] } },
@@ -161,7 +163,7 @@ const icons = {
   .place-icon.onsen { background: #f3eae5; color: #904331; }
   .place-icon :global(svg), :global(.local-map-marker svg) { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
   :global(.local-map-marker) { --pin-color: #a44332; width: 38px; height: 41px; position: relative; display: flex; justify-content: center; align-items: flex-start; border: 0; border-radius: 0; background: transparent; color: #fff; box-shadow: none; cursor: pointer; padding: 7px 0 0; box-sizing: border-box; }
-  :global(.local-map-marker::before) { content: ''; position: absolute; top: 2px; left: 3px; width: 32px; height: 32px; border: 2px solid #fff; box-sizing: border-box; border-radius: 50% 50% 50% 0; background: var(--pin-color); transform: rotate(-45deg); box-shadow: -1px 2px 5px #263b3f55; }
+  :global(.local-map-marker::before) { content: ''; position: absolute; top: 2px; left: 3px; width: 32px; height: 32px; box-sizing: border-box; border-radius: 50% 50% 50% 0; background: var(--pin-color); transform: rotate(-45deg); box-shadow: -1px 2px 5px #263b3f55; }
   :global(.local-map-marker svg) { position: relative; z-index: 1; }
   :global(.local-map-marker.shop) { --pin-color: #876437; }
   :global(.local-map-marker.bus), :global(.local-map-marker.info), :global(.local-map-marker.train) { --pin-color: #226675; }
