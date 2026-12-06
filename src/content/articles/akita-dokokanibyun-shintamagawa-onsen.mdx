@@ -93,7 +93,13 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
                 "玉川温泉の源泉を引く宿。強酸性の湯や宿泊者限定の屋内岩盤浴を楽しむ",
                 "2026年11月30日〜12月11日はメンテナンス休業。12月12日営業再開と公式発表。予約前に最新情報を確認",
                 "夏の営業期間は姉妹館の玉川温泉にも入浴可能。フロントで入浴券と無料送迎便を確認"
-              ]
+              ],
+              transitDetail: {
+                method: "湯めぐり号または路線バス",
+                route: "新玉川温泉 → 玉川温泉園地",
+                specs: ["宿泊者向け湯めぐり号は冬季運休。運行期間と時刻を確認", "園地への立ち寄りは季節や現地の通行状況による"],
+                links: [{ label: "湯めぐり号のダイヤはこちら", href: "https://www.shintamagawa.jp/access/" }]
+              }
             },
             {
               alternativeLabel: "玉川温泉（夏）",
@@ -110,15 +116,14 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
                 "自然研究路・大噴や天然岩盤浴に近い、昔ながらの湯治宿",
                 "夏の営業期間は宿泊可能。冬期は休館のため営業日と空室を事前確認",
                 "宿泊先を玉川温泉にする場合、玉川温泉行きのバスと帰りの便を確認"
-              ]
+              ],
+              transitDetail: {
+                method: "徒歩",
+                route: "玉川温泉 → 自然研究路",
+                specs: ["宿舎から自然研究路へ歩いて散策できます", "冬季の休館・通行状況を確認"]
+              }
             }
-          ],
-          transitDetail: {
-            method: "湯めぐり便・路線バス（運行期間を確認）",
-            route: "宿泊先 → 玉川温泉園地",
-            specs: ["新玉川温泉からは宿泊者向け湯めぐり号（冬季運休）の運行を確認。玉川温泉からは園地へ徒歩", "園地への立ち寄りは季節や現地の通行状況による"],
-            links: [{ label: "湯めぐり号のダイヤはこちら", href: "https://www.shintamagawa.jp/access/" }]
-          }
+          ]
         },
         {
           leadHeading: "湯けむりの向こうに、源泉を訪ねる〈冬季閉鎖〉",
