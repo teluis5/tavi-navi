@@ -1,13 +1,14 @@
 ---
 import SpotUnit from './SpotUnit.astro';
 import TransitStepBlock from './TransitStepBlock.astro';
+import type { TimelineStep } from './TravelTimeline.astro';
 
 export interface Props {
-  options: any[];
+  options: TimelineStep[];
   leadHeading?: string;
   trackId?: string;
-  incomingStep?: any;
-  outgoingStep?: any;
+  incomingStep?: TimelineStep;
+  outgoingStep?: TimelineStep;
 }
 
 const {
@@ -18,6 +19,29 @@ const {
   trackId = `carousel-track-${Math.random().toString(36).slice(2, 9)}`,
 } = Astro.props;
 
+const incomingTransit = (option: TimelineStep) => incomingStep && ({
+  transitDetail: option.incomingTransitDetail ?? incomingStep.transitDetail,
+  transit: incomingStep.transit,
+  transitBadge: incomingStep.transitBadge,
+  transitRoute: incomingStep.transitRoute,
+  transitSpecs: incomingStep.transitSpecs,
+  timetable: incomingStep.timetable,
+  connectionGuide: incomingStep.connectionGuide,
+});
+const outgoingTransit = (option: TimelineStep) => outgoingStep && ({
+  transitDetail: option.transitDetail ?? outgoingStep.transitDetail,
+  transit: option.transit ?? outgoingStep.transit,
+  transitBadge: option.transitBadge ?? outgoingStep.transitBadge,
+  transitRoute: option.transitRoute ?? outgoingStep.transitRoute,
+  transitSpecs: option.transitSpecs ?? outgoingStep.transitSpecs,
+  timetable: option.timetable ?? outgoingStep.timetable,
+  connectionGuide: option.connectionGuide ?? outgoingStep.connectionGuide,
+});
+const differsByOption = (resolve: (option: TimelineStep) => unknown) =>
+  new Set(options.map((option) => JSON.stringify(resolve(option)))).size > 1;
+const incomingVaries = !!incomingStep && differsByOption(incomingTransit);
+const outgoingVaries = !!outgoingStep && differsByOption(outgoingTransit);
+
 function cleanText(text?: string): string {
   if (!text) return '';
   return text.replace(/^【|】$/g, '').trim();
@@ -25,6 +49,7 @@ function cleanText(text?: string): string {
 ---
 
 <div class="spot-carousel-container" data-track-id={trackId}>
+  {incomingStep && !incomingVaries && options[0] && <TransitStepBlock {...incomingTransit(options[0])} />}
   {leadHeading && (
     <div class="spot-lead-heading carousel-lead-heading">
       <h3 class="lead-text">{leadHeading}</h3>
@@ -55,17 +80,7 @@ function cleanText(text?: string): string {
     >
       {options.map((opt, optIdx) => (
         <div class={`carousel-slide-item ${optIdx === 0 ? 'is-active-slide' : ''}`}>
-          {incomingStep && (
-            <TransitStepBlock
-              transitDetail={opt.incomingTransitDetail || incomingStep.transitDetail}
-              transit={incomingStep.transit}
-              transitBadge={incomingStep.transitBadge}
-              transitRoute={incomingStep.transitRoute}
-              transitSpecs={incomingStep.transitSpecs}
-              timetable={incomingStep.timetable}
-              connectionGuide={incomingStep.connectionGuide}
-            />
-          )}
+          {incomingVaries && <TransitStepBlock {...incomingTransit(opt)} />}
           <SpotUnit
             title={opt.title}
             categoryLabel={opt.categoryLabel}
@@ -84,17 +99,7 @@ function cleanText(text?: string): string {
             spotData={opt.spotData}
             amenities={opt.amenities}
           />
-          {outgoingStep && (
-            <TransitStepBlock
-              transitDetail={opt.transitDetail || outgoingStep.transitDetail}
-              transit={opt.transit || outgoingStep.transit}
-              transitBadge={opt.transitBadge || outgoingStep.transitBadge}
-              transitRoute={opt.transitRoute || outgoingStep.transitRoute}
-              transitSpecs={opt.transitSpecs || outgoingStep.transitSpecs}
-              timetable={opt.timetable || outgoingStep.timetable}
-              connectionGuide={opt.connectionGuide || outgoingStep.connectionGuide}
-            />
-          )}
+          {outgoingVaries && <TransitStepBlock {...outgoingTransit(opt)} />}
         </div>
       ))}
     </div>
@@ -110,6 +115,7 @@ function cleanText(text?: string): string {
       </div>
     )}
   </div>
+  {outgoingStep && !outgoingVaries && options[0] && <TransitStepBlock {...outgoingTransit(options[0])} />}
 </div>
 
 <script>
@@ -317,3 +323,4 @@ function cleanText(text?: string): string {
     background: #111827;
   }
 </style>
+

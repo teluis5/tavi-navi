@@ -138,6 +138,7 @@ timelineDays.forEach(day => {
           const allOptions = hasAlternatives
             ? (step.alternativeLabel ? [step, ...step.alternatives!] : step.alternatives!)
             : [step];
+          const hasIncomingOptions = allOptions.some((option) => !!option.incomingTransitDetail);
           return (
             <div class={`flow-step-item ${isLast ? 'is-last-step' : ''}`}>
               <div class="step-place-surface">
@@ -146,7 +147,7 @@ timelineDays.forEach(day => {
                     options={allOptions}
                     leadHeading={step.leadHeading}
                     trackId={`wide-track-${index}`}
-                    incomingStep={!previousHasAlternatives && !previousStep?.connectionGuide ? previousStep : undefined}
+                    incomingStep={!previousHasAlternatives && !previousStep?.connectionGuide ? previousStep : hasIncomingOptions && previousStep ? { title: previousStep.title } : undefined}
                     outgoingStep={!isLast ? step : undefined}
                   />
                 ) : (
