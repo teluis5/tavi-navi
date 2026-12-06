@@ -1,0 +1,98 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { DOKOKANI_LINES } from '../../../data/dokokanibyun-lines';
+import { getDokokaniWindows, windows } from '../../../data/dokokani-windows';
+
+const supportedLines = DOKOKANI_LINES.filter((line) => ['tohoku', 'akita', 'yamagata'].includes(line.id));
+const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.items.map((station) => [station.id, {
+  name: station.name,
+  outbound: getDokokaniWindows(station.name, line.id, 'outbound'),
+  return: getDokokaniWindows(station.name, line.id, 'return'),
+}])));
+---
+<Layout title="候補4駅の発着時間を比較｜どこかにビューーン！" description="東京発のどこかにビューーン！候補駅について、申込時の時間帯から現地の到着・出発時刻の目安を比較できます。">
+  <article class="page">
+    <nav class="crumbs" aria-label="パンくずリスト"><a href="/special/dokokanibyun/">どこかにビューーン！駅別ガイド</a> / 時間帯を比較</nav>
+    <header><p class="eyebrow">東京発着の旅</p><h1>候補駅の発着時間を比較</h1><p>申し込み時に選んだ時間帯と候補駅を入力すると、各駅に着く時間・出発する時間の目安をまとめて確認できます。</p></header>
+    <form id="compare-form">
+      <noscript><p>比較機能を使うには、ブラウザーの JavaScript を有効にしてください。</p></noscript>
+      <section class="panel"><h2>1. 東京の時間帯を選ぶ</h2>
+        <div class="time-inputs">
+          <label>行き：東京の出発時間帯<select name="outbound"><option value="all">時間帯指定なし</option>{windows.map((w, i) => <option value={i}>{w.label}</option>)}</select></label>
+          <label>帰り：東京の到着時間帯<select name="return"><option value="all">時間帯指定なし</option>{windows.map((w, i) => <option value={i}>{w.label}</option>)}</select></label>
+        </div>
+      </section>
+      <section class="panel"><h2>2. 候補駅を選ぶ</h2><p>1駅から4駅まで選べます。東北・山形・秋田新幹線の掲載駅に対応しています。</p>
+        <div class="station-inputs">{[1, 2, 3, 4].map((n) => <label>候補 {n}<select name="station"><option value="">駅を選択</option>{supportedLines.map((line) => <optgroup label={`${line.name}新幹線`}>{line.items.map((station) => <option value={station.id}>{station.name}駅</option>)}</optgroup>)}</select></label>)}</div>
+        <button type="submit">発着時間の目安を見る</button>
+      </section>
+    </form>
+    <section class="results" aria-labelledby="result-heading" aria-live="polite"><h2 id="result-heading">比較結果</h2><div id="result-list"><p>時間帯と候補駅を選んでください。</p></div></section>
+    <aside class="note"><h2>ご利用の前に</h2><p>2026年12月2日基準の時刻データを使用しています。臨時列車や時刻変更を含む幅で、運転日・空席・実際に指定される列車を示すものではありません。到着時刻がない場合は発車時刻を目安として使用します。対象データがない場合も、運行がないとは限りません。</p><p>出発・帰着駅は東京駅のみ対応。上越・北陸新幹線や上野・大宮発着には対応していません。行き先と列車が確定したら、<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>で必ず実際の列車をご確認ください。</p></aside>
+  </article>
+</Layout>
+<script define:vars={{ stationData }}>
+  const form = document.querySelector('#compare-form');
+  const results = document.querySelector('#result-list');
+  const make = (tag, text, className) => { const el = document.createElement(tag); if (text) el.textContent = text; if (className) el.className = className; return el; };
+  const renderDirection = (station, direction, selected) => {
+    const box = make('div', '', 'journey');
+    box.append(make('h4', direction === 'outbound' ? '行き：駅に到着' : '帰り：駅を出発'));
+    const selectedGroups = selected === 'all' ? station[direction] : [station[direction][Number(selected)]];
+    for (const day of ['平日', '土休日']) {
+      const byCategory = new Map();
+      for (const window of selectedGroups) for (const group of window.groups) {
+        if (!group.day.includes(day)) continue;
+        for (const row of group.rows) {
+          if (!row.category) continue;
+          const current = byCategory.get(row.category) || { first: row.first, last: row.last, proxy: false };
+          if (row.first < current.first) current.first = row.first;
+          if (row.last > current.last) current.last = row.last;
+          current.proxy ||= row.includesDeparture;
+          byCategory.set(row.category, current);
+        }
+      }
+      const dayBox = make('div', '', 'day'); dayBox.append(make('strong', day));
+      if (!byCategory.size) dayBox.append(make('span', '対象データなし'));
+      for (const [name, row] of byCategory) dayBox.append(make('span', `${name} ${row.first}${row.first === row.last ? '' : `〜${row.last}`}${row.proxy ? ' ※' : ''}`));
+      box.append(dayBox);
+    }
+    return box;
+  };
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const values = new FormData(form);
+    const chosen = [...new Set(values.getAll('station').filter(Boolean))];
+    results.replaceChildren();
+    if (!chosen.length) { results.append(make('p', '候補駅を1駅以上選んでください。')); return; }
+    const outboundLabel = form.querySelector('select[name="outbound"]').selectedOptions[0].textContent;
+    const returnLabel = form.querySelector('select[name="return"]').selectedOptions[0].textContent;
+    results.append(make('p', `行き 東京発：${outboundLabel} ／ 帰り 東京着：${returnLabel}`));
+    for (const id of chosen) {
+      const station = stationData[id]; if (!station) continue;
+      const card = make('article', '', 'result-card');
+      card.append(make('h3', `${station.name}駅`));
+      card.append(renderDirection(station, 'outbound', values.get('outbound')));
+      card.append(renderDirection(station, 'return', values.get('return')));
+      const link = make('a', '駅の見どころ・モデルコースを見る →'); link.href = `/special/dokokanibyun/station/${id}/`; card.append(link);
+      results.append(card);
+    }
+    results.append(make('p', '※ 到着時刻の代わりに発車時刻を使用しています。', 'proxy-note'));
+  });
+</script>
+<style>
+  .page { max-width: 800px; margin: auto; padding: 16px 20px 64px; color: #172b3a; }
+  .crumbs { font-size: 13px; margin-bottom: 24px; }.crumbs a, .note a { color: #075a68; }
+  header { padding: 24px; background: #eaf4f7; border-radius: 12px; } .eyebrow { color: #12627c; font-weight: 700; margin: 0 0 8px; }
+  h1 { font-size: clamp(25px, 6vw, 34px); line-height: 1.35; margin: 0 0 12px; } header p:last-child { margin: 0; line-height: 1.7; }
+  .panel, .results, .note { margin-top: 24px; } .panel { padding: 20px; border: 1px solid #cddcdd; border-radius: 12px; }
+  h2 { font-size: 20px; margin: 0 0 12px; }.panel p, .note p { font-size: 14px; line-height: 1.7; }
+  .time-inputs, .station-inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  label { display: grid; gap: 6px; font-weight: 700; font-size: 14px; } select { width: 100%; min-height: 48px; border: 1px solid #78939a; border-radius: 6px; background: white; color: #172b3a; padding: 8px; font-size: 16px; }
+  button { margin-top: 20px; min-height: 48px; padding: 10px 24px; background: #075a68; color: white; border: 0; border-radius: 6px; font-weight: 700; font-size: 16px; cursor: pointer; }
+  .results :global(.result-card) { border: 1px solid #cddcdd; border-radius: 10px; padding: 16px; margin: 12px 0; }
+  .results :global(h3) { margin: 0 0 12px; font-size: 20px; }.results :global(h4) { margin: 0 0 6px; font-size: 15px; }.results :global(.journey) { padding: 10px 0; border-top: 1px solid #dce5e9; }
+  .results :global(.day) { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 14px; line-height: 1.7; }.results :global(.day strong) { min-width: 3.5em; }.results :global(a) { color: #075a68; font-weight: 700; font-size: 14px; }.results :global(.proxy-note) { font-size: 13px; }
+  .note { background: #f2f6f7; padding: 20px; border-radius: 10px; }.note p:last-child { margin-bottom: 0; }
+  @media (max-width: 480px) { .time-inputs { grid-template-columns: 1fr; } .panel { padding: 16px; } }
+</style>
