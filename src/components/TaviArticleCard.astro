@@ -3,13 +3,14 @@
 interface Props { title: string; url: string; description?: string; image?: string }
 const { title, url, description, image } = Astro.props;
 ---
-<a class="article-card" href={url}>
+<a class:list={['article-card', { 'has-image': image }]} href={url}>
   {image && <img src={image} alt="" loading="lazy" />}
-  <span><strong>{title}</strong>{description && <small>{description}</small>}</span>
+  <strong>{title}</strong>
+  {description && <span>{description}</span>}
 </a>
 <style>
-  .article-card { display: flex; align-items: flex-start; gap: 16px; margin: 16px 0; color: var(--line-color, #075a68); text-decoration: none; }
-  img { width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; flex: none; }
-  .article-card > span { min-width: 0; } strong, small { display: block; } strong { line-height: 1.5; } small { color: #526676; font-size: 13px; line-height: 1.6; }
-  @media (max-width: 360px) { img { width: 100px; } }
+  .article-card { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 16px; margin: 16px 0; color: var(--line-color, #075a68); text-decoration: none; }
+  .article-card.has-image { grid-template-columns: 120px minmax(0, 1fr); }
+  img { grid-row: span 2; width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+  span { color: #526676; font-size: 13px; line-height: 1.6; }
 </style>

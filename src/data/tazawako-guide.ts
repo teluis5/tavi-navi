@@ -10,9 +10,9 @@ export const tazawakoGuide = {
     { title: '玉川温泉', description: '噴気が上がる温泉地へ。季節により交通・営業が変わります。', image: tamagawa, alt: '玉川温泉の噴気地帯と自然研究路', href: '/akita/dokokanibyun-shintamagawa-onsen/', caption: '玉川温泉の自然研究路（夏の風景）' },
   ],
   courses: [
-    { id: 'lake-1n', nights: 1, title: '田沢湖を散策する1泊2日', description: '湖畔やたつこ像を巡る、車なしの旅。', url: '/akita/dokokanibyun-tazawako-no-car/', image: '/thumbnails/akita-course-lake-v1.png' },
-    { id: 'nyuto-1n', nights: 1, title: '乳頭温泉郷で湯めぐり', description: '宿泊と日帰り入浴を組み合わせる1泊2日。', url: '/akita/dokokanibyun-nyuto-onsen-yumeguri/', image: '/thumbnails/akita-course-onsen-v1.png' },
-    { id: 'shintamagawa-1n', nights: 1, title: '新玉川温泉で過ごす1泊2日', description: '東京を早く出発する枠で、列車とバスの接続を確認。', url: '/akita/dokokanibyun-shintamagawa-onsen/', image: '/thumbnails/akita-course-shintamagawa-v1.png' },
+    { id: 'shintamagawa-1n', nights: 1, title: '朝一番の出発枠なら 新玉川温泉', description: '東京発6:00〜9:59枠が候補。列車とバスの接続を確認。夏は玉川温泉泊も選べます。', url: '/akita/dokokanibyun-shintamagawa-onsen/', image: '/thumbnails/akita-course-shintamagawa-v1.png' },
+    { id: 'lake-1n', nights: 1, title: '田沢湖を散策する', description: '湖畔やたつこ像を巡る。到着後に乗れるバスと滞在時間を確認。', url: '/akita/dokokanibyun-tazawako-no-car/', image: '/thumbnails/akita-course-lake-v1.png' },
+    { id: 'nyuto-1n', nights: 1, title: '乳頭温泉郷で湯めぐり', description: '日帰り入浴の受付時間に合わせて1日1軒を選ぶ。鶴の湯は列車の条件も確認。', url: '/akita/dokokanibyun-nyuto-onsen-yumeguri/', image: '/thumbnails/akita-course-onsen-v1.png' },
   ],
   extendedCourse: { id: 'tazawako-nyuto-2n', nights: 2, title: '田沢湖と乳頭温泉郷をゆっくり巡る', days: [
     '1日目：田沢湖駅からバスで湖畔へ。観光後、田沢湖周辺または乳頭温泉郷に宿泊。',
