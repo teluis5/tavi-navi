@@ -187,16 +187,16 @@ const accessExamples = stationAccess[station.id] ?? [];
   <article class="page" style={`--line-color: ${line.color}; --line-tint: ${line.tint};`}>
     {station.id === 'tazawako' && <TazawakoHighlightsHero />}
     <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">トップ</a><span aria-hidden="true"> / </span><a href="/special/dokokanibyun/">駅一覧</a><span aria-hidden="true"> / </span><span>{station.name}駅</span></nav>
-    <a class="return-link" href={`/special/dokokanibyun/#line-${line.id}`}>← {line.name}新幹線の駅一覧</a>
-    <header class="hero">
-      <p class="eyebrow">{station.prefName} · {line.name}新幹線</p>
+    {station.id !== 'tazawako' && <a class="return-link" href={`/special/dokokanibyun/#line-${line.id}`}>← {line.name}新幹線の駅一覧</a>}
+    <header class:list={['hero', { 'hero-compact': station.id === 'tazawako' }]}>
+      {station.id !== 'tazawako' && <p class="eyebrow">{station.prefName} · {line.name}新幹線</p>}
       <h1>{station.name}<small>駅</small></h1>
       <p>{station.highlight}</p>
-      <ul class="station-summary" aria-label="旅のポイント">
+      {station.id !== 'tazawako' && <ul class="station-summary" aria-label="旅のポイント">
         <li><strong>車なしの目安</strong><span>{station.noCarRating.replace(/^[◎◯△]\s*/, '')}</span></li>
         <li><strong>見どころ</strong><span>{station.bestSpot}</span></li>
         <li><strong>旅の組み方</strong><span>{existingCourses[station.id]?.[0]?.detail ?? '目的地ごとに移動方法を確認'}</span></li>
-      </ul>
+      </ul>}
     </header>
 
     {station.id === 'tazawako' ? <TazawakoStationGuide /> : <>
@@ -307,6 +307,7 @@ const accessExamples = stationAccess[station.id] ?? [];
   .breadcrumbs a, .return-link { color: var(--line-color); }
   .return-link { display: inline-block; margin: 0 0 16px; font-size: 13px; font-weight: 700; }
   .hero { padding: 32px 24px; background: var(--line-tint); border-radius: 12px; }
+  .hero.hero-compact { padding: 4px 0 0; background: transparent; border-radius: 0; }
   .eyebrow { margin: 0 0 8px; color: var(--line-color); font-size: 12px; font-weight: 700; letter-spacing: .08em; }
   .hero h1 { margin: 0 0 12px; color: #123d50; font-size: 36px; line-height: 1.3; }
   .hero h1 small { font-size: 18px; }
