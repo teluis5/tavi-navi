@@ -1,0 +1,32 @@
+[
+  {
+    "id": "akita-tazawako-shintamagawa-1n",
+    "nights": 1,
+    "title": "朝一番の出発枠なら 新玉川温泉",
+    "description": "東京発6:00〜9:59枠が候補。列車とバスの接続を確認。夏は玉川温泉泊も選べます。",
+    "url": "/akita/dokokanibyun-shintamagawa-onsen/",
+    "image": "/thumbnails/akita-course-shintamagawa-v1.png",
+    "stationId": "tazawako",
+    "order": 1
+  },
+  {
+    "id": "akita-tazawako-lake-1n",
+    "nights": 1,
+    "title": "田沢湖を散策する",
+    "description": "湖畔やたつこ像を巡る。到着後に乗れるバスと滞在時間を確認。",
+    "url": "/akita/dokokanibyun-tazawako-no-car/",
+    "image": "/thumbnails/akita-course-lake-v1.png",
+    "stationId": "tazawako",
+    "order": 2
+  },
+  {
+    "id": "akita-tazawako-nyuto-1n",
+    "nights": 1,
+    "title": "乳頭温泉郷で湯めぐり",
+    "description": "日帰り入浴の受付時間に合わせて1日1軒を選ぶ。鶴の湯は列車の条件も確認。",
+    "url": "/akita/dokokanibyun-nyuto-onsen-yumeguri/",
+    "image": "/thumbnails/akita-course-onsen-v1.png",
+    "stationId": "tazawako",
+    "order": 3
+  }
+]

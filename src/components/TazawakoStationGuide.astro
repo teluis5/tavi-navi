@@ -1,11 +1,10 @@
 ---
-import { getCollection } from 'astro:content';
 import { tazawakoGuide as guide } from '../data/tazawako-guide';
-import { getArticleSlug } from '../utils/slug';
 import TaviArticleCard from './TaviArticleCard.astro';
 import DokokaniArrivalWindows from './DokokaniArrivalWindows.astro';
 import SpotCarousel from './SpotCarousel.astro';
 import TazawakoLocalMap from './TazawakoLocalMap.astro';
+import StationCourseSection from './StationCourseSection.astro';
 const hotelOptions = guide.hotels.map((hotel) => ({
   title: hotel.title,
   alternativeLabel: hotel.shortLabel,
@@ -15,24 +14,18 @@ const hotelOptions = guide.hotels.map((hotel) => ({
   imageCredit: '楽天トラベル',
   hotelData: hotel.hotelData,
 }));
-const publishedArticles = await getCollection('articles', ({ data }) => data.lang === 'ja' && !data.draft);
-const articleUrls = new Set(publishedArticles.map((article) => `/${article.data.pref}/${getArticleSlug(article.id, article.data.pref)}/`));
-const twoNightCourses = guide.courses.filter((course) => Number(course.nights) === 2 && articleUrls.has(course.url));
 ---
-<section class="guide-section" id="course-1night"><h2>田沢湖駅からの1泊2日コース</h2>
-  <p>確定した列車とバスの接続を確認して、行き先を選びましょう。</p>
-  {guide.courses.filter((c) => c.nights === 1).map((c) => <TaviArticleCard {...c} />)}
-</section>
-<section class="guide-section" id="course-2nights"><h2>田沢湖駅からの2泊3日コース</h2>
-  {twoNightCourses.length ? twoNightCourses.map((course) => <TaviArticleCard {...course} />) : <p>準備中です。</p>}
-</section>
+<StationCourseSection stationId="tazawako" stationName="田沢湖" nights={1} id="course-1night" intro="確定した列車とバスの接続を確認して、行き先を選びましょう。" />
+<StationCourseSection stationId="tazawako" stationName="田沢湖" nights={2} id="course-2nights" />
+<StationCourseSection stationId="tazawako" stationName="田沢湖" nights={0} id="course-daytrip" />
 <section class="guide-section useful" id="travel-information"><h2>お役立ち情報</h2>
   <section><h3>東京からの到着目安</h3><p>臨時列車・時刻変更を含む目安です。運転日や実際に指定される列車は旅行前に確認してください。</p>
     <details><summary>東京発の時間帯から田沢湖着の目安を見る</summary><DokokaniArrivalWindows stationName="田沢湖" lineId="akita" headingLevel={4} /></details>
     <details><summary>東京着の時間帯から田沢湖発の目安を見る</summary><DokokaniArrivalWindows stationName="田沢湖" lineId="akita" direction="return" headingLevel={4} /></details>
     <p><a href="/special/dokokanibyun/compare/">候補駅の発着時間を比較する →</a></p>
   </section>
-  <section><h3>田沢湖駅周辺の飲食・お土産マップ</h3><TazawakoLocalMap /></section>
+  <section><h3>田沢湖駅周辺マップ</h3><TazawakoLocalMap /></section>
+  <section><h3>田沢湖駅からの観光マップ</h3><p>田沢湖や温泉地の位置関係を確認できます。交通や営業状況は出発前に確認してください。</p><TazawakoLocalMap mode="sightseeing" /></section>
   <section><h3>田沢湖駅周辺の宿泊先</h3><p>駅前ではなく、湖畔・高原エリアの宿です。バスや送迎、宿の営業を確認してください。</p><p class="disclosure">※ 宿泊予約リンクには広告を含みます。</p>
     <SpotCarousel options={hotelOptions} />
   </section>

@@ -188,6 +188,7 @@ const featuredPrefs = PREFECTURES.filter((p) => ['hokkaido', 'aomori', 'iwate', 
 const stationToc = station.id === 'tazawako' ? [
   { href: '#course-1night', label: '田沢湖駅からの1泊2日コース' },
   { href: '#course-2nights', label: '田沢湖駅からの2泊3日コース' },
+  { href: '#course-daytrip', label: '田沢湖駅からの日帰りコース' },
   { href: '#travel-information', label: 'お役立ち情報' },
 ] : [
   ...((existingCourses[station.id] || station.id === 'akita') ? [{ href: '#station-courses', label: `${station.name}駅からのモデルコース` }] : []),

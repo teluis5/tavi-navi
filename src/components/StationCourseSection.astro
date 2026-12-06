@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import { getArticleSlug } from '../utils/slug';
+import TaviArticleCard from './TaviArticleCard.astro';
+
+interface Props {
+  stationId: string;
+  stationName: string;
+  nights: number;
+  id: string;
+  intro?: string;
+}
+const { stationId, stationName, nights, id, intro } = Astro.props;
+const period = nights === 0 ? '日帰り' : `${nights}泊${nights + 1}日`;
+const [courses, articles] = await Promise.all([
+  getCollection('courses', ({ data }) => data.stationId === stationId && data.nights === nights),
+  getCollection('articles', ({ data }) => data.lang === 'ja' && !data.draft),
+]);
+const publishedUrls = new Set(articles.map((article) => `/${article.data.pref}/${getArticleSlug(article.id, article.data.pref)}/`));
+const available = courses.filter(({ data }) => publishedUrls.has(data.url)).sort((a, b) => a.data.order - b.data.order);
+---
+<section class="guide-section" id={id}>
+  <h2>{stationName}駅からの{period}コース</h2>
+  {intro && <p>{intro}</p>}
+  {available.length ? available.map(({ data }) => <TaviArticleCard {...data} />) : <p>準備中です。</p>}
+</section>
+<style>
+  .guide-section { margin-top: 40px; }
+  h2 { font-size: 20px; line-height: 1.4; margin: 0 0 14px; }
+  p { font-size: 15px; line-height: 1.8; }
+</style>

@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const articles = defineCollection({
@@ -25,4 +25,34 @@ const articles = defineCollection({
     }),
 });
 
-export const collections = { articles };
+const spots = defineCollection({
+  loader: file('src/data/spots.json'),
+  schema: z.object({
+    label: z.string().min(1),
+    type: z.string().min(1),
+    category: z.enum(['food', 'shop', 'bus', 'info', 'train', 'sight', 'onsen']),
+    lat: z.number().min(-90).max(90),
+    lon: z.number().min(-180).max(180),
+    description: z.string(),
+    source: z.string().url(),
+    mapQuery: z.string().min(1),
+    area: z.string().min(1),
+    coordinateNote: z.string(),
+    locationSource: z.string().url().optional(),
+  }),
+});
+
+const courses = defineCollection({
+  loader: file('src/data/courses.json'),
+  schema: z.object({
+    stationId: z.string().min(1),
+    nights: z.number().int().min(0),
+    title: z.string().min(1),
+    description: z.string(),
+    url: z.string().startsWith('/'),
+    image: z.string().optional(),
+    order: z.number().int().default(0),
+  }),
+});
+
+export const collections = { articles, spots, courses };
