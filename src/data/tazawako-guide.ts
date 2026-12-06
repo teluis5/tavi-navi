@@ -29,9 +29,9 @@ export const tazawakoGuide = {
     { id: 'ekimae-shokudo', title: '駅前食堂', description: '駅前で食事をしたいときの候補。営業状況は来店前に確認。', url: '/akita/dokokanibyun-tazawako-no-car/' },
   ],
   hotels: [
-    { id: 'kamenoi-tazawako', title: '亀の井ホテル 田沢湖', area: '田沢湖高原', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/11222/11222.jpg', hotelData: { hotelNo: '11222', yahooUrl: 'https://travel.yahoo.co.jp/00901542/', jalanUrl: 'https://www.jalan.net/yad399626/' } },
-    { id: 'tazawako-lake-resort', title: '天然温泉 田沢湖レイクリゾート', area: '田沢湖エリア', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/4624/4624.jpg', hotelData: { hotelNo: '4624', yahooUrl: 'https://travel.yahoo.co.jp/00904258/', jalanUrl: 'https://www.jalan.net/yad341614/' } },
-    { id: 'katakuri', title: '湖畔浪漫の宿 かたくりの花', area: '田沢湖畔', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/162793/162793.jpg', hotelData: { hotelNo: '162793', yahooUrl: 'https://travel.yahoo.co.jp/00917600/', jalanUrl: 'https://www.jalan.net/yad352096/' } },
+    { id: 'kamenoi-tazawako', title: '亀の井ホテル 田沢湖', shortLabel: '亀の井ホテル', category: '天然温泉ホテル', area: '田沢湖高原', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/11222/11222.jpg', hotelData: { hotelNo: '11222', yahooUrl: 'https://travel.yahoo.co.jp/00901542/', jalanUrl: 'https://www.jalan.net/yad399626/' } },
+    { id: 'tazawako-lake-resort', title: '天然温泉 田沢湖レイクリゾート', shortLabel: 'レイクリゾート', category: 'リゾートホテル', area: '田沢湖エリア', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/4624/4624.jpg', hotelData: { hotelNo: '4624', yahooUrl: 'https://travel.yahoo.co.jp/00904258/', jalanUrl: 'https://www.jalan.net/yad341614/' } },
+    { id: 'katakuri', title: '湖畔浪漫の宿 かたくりの花', shortLabel: 'かたくりの花', category: '温泉旅館', area: '田沢湖畔', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/162793/162793.jpg', hotelData: { hotelNo: '162793', yahooUrl: 'https://travel.yahoo.co.jp/00917600/', jalanUrl: 'https://www.jalan.net/yad352096/' } },
   ],
   trivia: [
     { id: 'lake-history', title: '田沢湖はなぜ日本一深い？', description: '湖の成り立ちやクニマスの歴史を知る。', url: '/akita/tazawako-nature-history/', image: '/thumbnails/trivia/tazawako-history.jpg' },

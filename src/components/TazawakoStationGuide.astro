@@ -3,7 +3,16 @@ import { Image } from 'astro:assets';
 import { tazawakoGuide as guide } from '../data/tazawako-guide';
 import TaviArticleCard from './TaviArticleCard.astro';
 import DokokaniArrivalWindows from './DokokaniArrivalWindows.astro';
-import SpotUnit from './SpotUnit.astro';
+import SpotCarousel from './SpotCarousel.astro';
+const hotelOptions = guide.hotels.map((hotel) => ({
+  title: hotel.title,
+  alternativeLabel: hotel.shortLabel,
+  categoryLabel: hotel.category,
+  areaLabel: hotel.area,
+  image: hotel.image,
+  imageCredit: '楽天トラベル',
+  hotelData: hotel.hotelData,
+}));
 ---
 <section class="guide-section">
   <h2>田沢湖駅からの見どころ</h2>
@@ -36,7 +45,7 @@ import SpotUnit from './SpotUnit.astro';
   <section><h3>田沢湖駅周辺のお土産</h3>{guide.souvenirs.map((item) => <TaviArticleCard {...item} />)}</section>
   <section><h3>田沢湖駅周辺の飲食店</h3>{guide.restaurants.map((item) => <TaviArticleCard {...item} />)}</section>
   <section><h3>田沢湖駅周辺の宿泊先</h3><p>駅前ではなく、湖畔・高原エリアの宿です。バスや送迎、宿の営業を確認してください。</p><p class="disclosure">※ 宿泊予約リンクには広告を含みます。</p>
-    {guide.hotels.map((hotel) => <SpotUnit title={hotel.title} areaLabel={hotel.area} image={hotel.image} imageCredit="楽天トラベル" hotelData={hotel.hotelData} />)}
+    <SpotCarousel options={hotelOptions} />
   </section>
   <section><h3>田沢湖駅周辺の旅の小ネタ</h3>{guide.trivia.map((item) => <TaviArticleCard {...item} />)}</section>
 </section>
