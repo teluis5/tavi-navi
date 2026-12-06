@@ -3,7 +3,7 @@ import Layout from '../../../layouts/Layout.astro';
 import { DOKOKANI_LINES } from '../../../data/dokokanibyun-lines';
 import { getDokokaniWindows, windows } from '../../../data/dokokani-windows';
 
-const supportedLines = DOKOKANI_LINES.filter((line) => ['tohoku', 'akita', 'yamagata'].includes(line.id));
+const supportedLines = DOKOKANI_LINES;
 const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.items.map((station) => [station.id, {
   name: station.name,
   outbound: getDokokaniWindows(station.name, line.id, 'outbound'),
@@ -22,13 +22,13 @@ const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.ite
           <label>帰り：東京の到着時間帯<select name="return"><option value="all">時間帯指定なし</option>{windows.map((w, i) => <option value={i}>{w.label}</option>)}</select></label>
         </div>
       </section>
-      <section class="panel"><h2>2. 候補駅を選ぶ</h2><p>1駅から4駅まで選べます。東北・山形・秋田新幹線の掲載駅に対応しています。</p>
+      <section class="panel"><h2>2. 候補駅を選ぶ</h2><p>1駅から4駅まで選べます。東北・山形・秋田・上越・北陸新幹線の掲載駅に対応しています。</p>
         <p class="selection-count" id="station-count" aria-live="polite">選択中：0 / 4駅</p>
         <div class="station-inputs">{supportedLines.map((line) => <fieldset><legend>{line.name}新幹線</legend><div class="station-list">{line.items.map((station) => <label class="station-option"><input type="checkbox" name="station" value={station.id} /><span>{station.name}</span></label>)}</div></fieldset>)}</div>
       </section>
     </form>
     <section class="results" aria-labelledby="result-heading" aria-live="polite"><h2 id="result-heading">比較結果</h2><div id="result-list"><p>時間帯と候補駅を選んでください。</p></div></section>
-    <aside class="note"><h2>ご利用の前に</h2><p>2026年12月2日基準の時刻データを使用しています。臨時列車や時刻変更を含む幅で、運転日・空席・実際に指定される列車を示すものではありません。到着時刻がない場合は発車時刻を目安として使用します。対象データがない場合も、運行がないとは限りません。</p><p>出発・帰着駅は東京駅のみ対応。上越・北陸新幹線や上野・大宮発着には対応していません。行き先と列車が確定したら、<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>で必ず実際の列車をご確認ください。</p></aside>
+    <aside class="note"><h2>ご利用の前に</h2><p>2026年12月2日基準の時刻データを使用しています。臨時列車や時刻変更を含む幅で、運転日・空席・実際に指定される列車を示すものではありません。到着時刻がない場合は発車時刻を目安として使用します。対象データがない場合も、運行がないとは限りません。</p><p>出発・帰着駅は東京駅のみ対応。上野・大宮発着には対応していません。行き先と列車が確定したら、<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>で必ず実際の列車をご確認ください。</p></aside>
   </article>
 </Layout>
 <script define:vars={{ stationData }}>

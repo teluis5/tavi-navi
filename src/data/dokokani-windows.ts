@@ -1,4 +1,5 @@
 import timetable from './shinkansen-timetables.json';
+import joetsuHokuriku from './joetsu-hokuriku-timetables.json';
 
 export const windows = [
   { label: '6:00〜9:59', start: '06:00', end: '10:00' },
@@ -11,7 +12,8 @@ export const windows = [
 export function getDokokaniWindows(stationName: string, lineId: string, direction: 'outbound' | 'return' = 'outbound') {
   const isReturn = direction === 'return';
 const tables = (['平日', '土休日'] as const).map((day) => {
-  const version = timetable.versions.find((v) => v.day_type === day && v.direction === (isReturn ? '上り' : '下り'));
+  const source = ['joetsu', 'hokuriku'].includes(lineId) ? joetsuHokuriku : timetable;
+  const version = source.versions.find((v) => v.day_type === day && v.direction === (isReturn ? '上り' : '下り'));
   const journeys = (version?.trains ?? []).flatMap((train) => {
     if (!['全日', '全日(時変あり)', '臨時(特定日運転)'].includes(train.run_day ?? '')) return [];
     const variants = [train.stops];
@@ -23,7 +25,7 @@ const tables = (['平日', '土休日'] as const).map((day) => {
     const destination = stops.findIndex((s, i) => i > from && s.station === (isReturn ? '東京' : stationName) && (!isReturn || s.type === '着'));
     if (from < 0 || destination < 0) return [];
     const stop = stops[destination];
-    const category = train.train_name.match(/^(はやぶさ|はやて|やまびこ|なすの|こまち|つばさ)/)?.[0];
+    const category = train.train_name.match(/^(はやぶさ|はやて|やまびこ|なすの|こまち|つばさ|とき|たにがわ|かがやき|はくたか|あさま)/)?.[0];
     if (!category) return [];
     if (category === 'こまち' && lineId !== 'akita') return [];
     if (category === 'つばさ' && lineId !== 'yamagata') return [];
