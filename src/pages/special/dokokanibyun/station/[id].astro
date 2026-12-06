@@ -220,11 +220,11 @@ const stationToc = station.id === 'tazawako' ? [
       <div class="sidebar-container">
         <div class="sidebar-toc"><h2>目次</h2><nav aria-label="このページの目次"><ul>{stationToc.map((item) => <li><a href={item.href}>{item.label}</a></li>)}</ul></nav></div>
         <div class="sidebar-menu"><h2>メニュー</h2>
-          <div class="menu-group"><p>サイト案内</p><ul><li><a href="/">🏠 全国トップ</a></li><li><a href="/special/dokokanibyun/">🚅 どこかにビューーン！</a></li><li><a href="/season/">🗓️ 旬の季節・月別ガイド</a></li></ul></div>
+          <div class="menu-group"><p>サイト案内</p><ul><li><a href="/">全国トップ</a></li><li><a href="/special/dokokanibyun/">どこかにビューーン！</a></li><li><a href="/season/">旬の季節・月別ガイド</a></li></ul></div>
           <div class="menu-scroll" tabindex="0" aria-label="エリア・月別・都道府県メニュー">
-            {CITIES.some((city) => city.prefId === station.prefId) && <div class="menu-group"><p>📍 {station.prefName}のエリア</p><div class="menu-chips"><a href={`/${station.prefId}/`}>{station.prefName}トップ</a>{CITIES.filter((city) => city.prefId === station.prefId).map((city) => <a href={`/${station.prefId}/${city.id}/`}>{city.nameJa}</a>)}</div></div>}
-            <div class="menu-group"><p>📅 {station.prefName}の月別ガイド</p><div class="menu-months">{MONTHLY_THEMES.map((m) => <a href={`/${station.prefId}/${m.month}/`}>{m.month}月</a>)}</div></div>
-            <div class="menu-group"><p>🗾 人気の都道府県</p><div class="menu-chips">{featuredPrefs.map((pref) => <a href={`/${pref.id}/`}>{pref.nameJa}</a>)}</div></div>
+            {CITIES.some((city) => city.prefId === station.prefId) && <div class="menu-group"><p>{station.prefName}のエリア</p><div class="menu-chips"><a href={`/${station.prefId}/`}>{station.prefName}トップ</a>{CITIES.filter((city) => city.prefId === station.prefId).map((city) => <a href={`/${station.prefId}/${city.id}/`}>{city.nameJa}</a>)}</div></div>}
+            <div class="menu-group"><p>{station.prefName}の月別ガイド</p><div class="menu-months">{MONTHLY_THEMES.map((m) => <a href={`/${station.prefId}/${m.month}/`}>{m.month}月</a>)}</div></div>
+            <div class="menu-group"><p>人気の都道府県</p><div class="menu-chips">{featuredPrefs.map((pref) => <a href={`/${pref.id}/`}>{pref.nameJa}</a>)}</div></div>
           </div>
         </div>
       </div>
@@ -335,21 +335,21 @@ const stationToc = station.id === 'tazawako' ? [
 
 <style>
   .station-header { max-width: 1180px; margin: 1.25rem auto 2rem; padding: 0 1.25rem 1.25rem; border-bottom: 1px solid #e2e8f0; }
-  .station-body { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem 3.5rem; display: grid; grid-template-columns: 225px minmax(0, 1fr); gap: 2rem; align-items: start; }
+  .station-body { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem 3.5rem; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 2rem; align-items: start; }
   .page { min-width: 0; color: #172b3a; }
   .station-sidebar { position: sticky; top: 84px; height: calc(100vh - 104px); }
   .sidebar-container { display: flex; flex-direction: column; height: 100%; min-height: 0; }
   .sidebar-toc { flex-shrink: 0; margin-bottom: 1.5rem; }
   .sidebar-menu { flex: 1 1 0%; min-height: 0; display: flex; flex-direction: column; }
-  .station-sidebar h2 { margin: 0 0 .75rem; padding-bottom: .35rem; border-bottom: 2px solid #0284c7; font-size: 1.05rem; color: #0f172a; }
+  .station-sidebar h2 { margin: 0 0 .75rem; padding-bottom: .35rem; border-bottom: 2px solid #0284c7; font-size: 1.05rem; color: #526474; }
   .sidebar-toc ul { list-style: none; margin: 0; padding: 0; border-left: 1px solid #e2e8f0; }
-  .sidebar-toc a { display: block; padding: .4rem 0 .4rem .9rem; color: #475569; font-size: .82rem; line-height: 1.45; text-decoration: none; }
+  .sidebar-toc a { display: block; padding: .4rem 0 .4rem .9rem; color: #64748b; font-size: .82rem; line-height: 1.45; text-decoration: none; }
   .sidebar-toc a:hover, .menu-group a:hover { color: #0284c7; }
   .menu-scroll { min-height: 0; overflow-y: auto; scrollbar-width: thin; }
   .menu-group { margin-bottom: 1.2rem; }.menu-group p { margin: 0 0 .5rem; color: #64748b; font-size: .75rem; font-weight: 700; }
-  .menu-group ul { list-style: none; padding: 0; margin: 0; }.menu-group li { margin: .45rem 0; }.menu-group a { color: #475569; text-decoration: none; font-size: .8rem; }
-  .menu-chips, .menu-months { display: flex; flex-wrap: wrap; gap: .4rem; }.menu-chips a, .menu-months a { padding: .3rem .5rem; background: #f1f5f9; border-radius: 5px; }
-  @media (max-width: 960px) { .station-body { grid-template-columns: 185px minmax(0, 1fr); gap: 1.25rem; }.sidebar-toc { max-height: 45vh; overflow-y: auto; } }
+  .menu-group ul { list-style: none; padding: 0; margin: 0; }.menu-group li { margin: .45rem 0; }.menu-group a { color: #64748b; text-decoration: none; font-size: .8rem; }
+  .menu-chips, .menu-months { display: flex; flex-wrap: wrap; gap: .4rem; }.menu-chips a, .menu-months a { padding: .3rem .5rem; background: #f1f5f9; color: #596a7e; border-radius: 5px; }
+  @media (max-width: 960px) { .station-body { grid-template-columns: 165px minmax(0, 1fr); gap: 1.25rem; }.sidebar-toc { max-height: 45vh; overflow-y: auto; } }
   @media (max-width: 767px) { .station-sidebar { display: none; }.station-body { grid-template-columns: minmax(0, 1fr); gap: 0; } }
   .breadcrumbs { padding: 16px 0; font-size: 12px; color: #526676; }
   .breadcrumbs a, .return-link { color: var(--line-color); }
