@@ -1,8 +1,10 @@
 ---
 import timetable from '../data/shinkansen-timetables.json';
 
-interface Props { stationName: string; lineId: string }
-const { stationName, lineId } = Astro.props;
+interface Props { stationName: string; lineId: string; direction?: 'outbound' | 'return' }
+const { stationName, lineId, direction = 'outbound' } = Astro.props;
+const isReturn = direction === 'return';
+const headingId = `arrival-windows-heading-${direction}`;
 const windows = [
   { label: '6:00〜9:59', start: '06:00', end: '10:00' },
   { label: '10:00〜12:59', start: '10:00', end: '13:00' },
@@ -11,7 +13,7 @@ const windows = [
   { label: '20:00〜23:59', start: '20:00', end: '24:00' },
 ];
 const tables = (['平日', '土休日'] as const).map((day) => {
-  const version = timetable.versions.find((v) => v.day_type === day && v.direction === '下り');
+  const version = timetable.versions.find((v) => v.day_type === day && v.direction === (isReturn ? '上り' : '下り'));
   const journeys = (version?.trains ?? []).flatMap((train) => {
     if (!['全日', '全日(時変あり)', '臨時(特定日運転)'].includes(train.run_day ?? '')) return [];
     const variants = [train.stops];
@@ -19,19 +21,19 @@ const tables = (['平日', '土休日'] as const).map((day) => {
       variants.push(train.stops.map((stop) => train.time_changed_stops?.find((changed) => changed.station === stop.station && changed.type === stop.type) ?? stop));
     }
     return variants.flatMap((stops) => {
-    const from = stops.findIndex((s) => s.station === '東京' && s.type === '発');
-    const destination = stops.findIndex((s, i) => i > from && s.station === stationName);
+    const from = stops.findIndex((s) => s.station === (isReturn ? stationName : '東京') && s.type === '発');
+    const destination = stops.findIndex((s, i) => i > from && s.station === (isReturn ? '東京' : stationName) && (!isReturn || s.type === '着'));
     if (from < 0 || destination < 0) return [];
     const stop = stops[destination];
     const category = train.train_name.match(/^(はやぶさ|はやて|やまびこ|なすの|こまち|つばさ)/)?.[0];
     if (!category) return [];
     if (category === 'こまち' && lineId !== 'akita') return [];
     if (category === 'つばさ' && lineId !== 'yamagata') return [];
-    return [{ category, departure: stops[from].time, time: stop.time, isArrival: stop.type === '着' }];
+    return [{ category, windowTime: isReturn ? stop.time : stops[from].time, time: isReturn ? stops[from].time : stop.time, isArrival: isReturn || stop.type === '着' }];
     });
   });
   return { day, rows: windows.flatMap((window) => {
-    const inWindow = journeys.filter((j) => j.departure >= window.start && j.departure < window.end);
+    const inWindow = journeys.filter((j) => j.windowTime >= window.start && j.windowTime < window.end);
     const categories = [...new Set(inWindow.map((j) => j.category))];
     if (!categories.length) return [{ ...window, category: '', first: undefined, last: undefined, includesDeparture: false }];
     return categories.map((category) => {
@@ -58,13 +60,13 @@ const departureGroups = windows.map((window) => {
 });
 ---
 
-<section class="arrival-windows" aria-labelledby="arrival-windows-heading">
-  <h2 id="arrival-windows-heading">東京の出発時間帯と{stationName}駅の到着目安</h2>
-  <p class="intro">東京発の時間帯別・列車別の目安です。臨時列車・時刻変更を含む幅で、運転日は判定していません。</p>
+<section class="arrival-windows" aria-labelledby={headingId}>
+  <h2 id={headingId}>{isReturn ? `東京の到着時間帯と${stationName}駅の出発目安` : `東京の出発時間帯と${stationName}駅の到着目安`}</h2>
+  <p class="intro">{isReturn ? '東京着' : '東京発'}の時間帯別・列車別の目安です。臨時列車・時刻変更を含む幅で、運転日は判定していません。</p>
   <div class="departure-list">
-    {departureGroups.map((window) => <section class="departure-group" aria-label={`東京発 ${window.label}`}>
+    {departureGroups.map((window) => <section class="departure-group" aria-label={`東京${isReturn ? '着' : '発'} ${window.label}`}>
       <div class="departure-header">
-        <h3><span>東京発</span> {window.label}</h3>
+        <h3><span>東京{isReturn ? '着' : '発'}</span> {window.label}</h3>
       </div>
       {window.groups.map((group) => <div class="day-group">
         <p class="day-label">{group.day}</p>
@@ -77,12 +79,12 @@ const departureGroups = windows.map((window) => {
       </div>)}
     </section>)}
   </div>
-  <p class="note">※ 一部は発車時刻を使用。臨時列車は特定日のみ運転し、掲載した幅の列車が毎日走るとは限りません。</p>
+  <p class="note">{!isReturn && '※ 一部は発車時刻を使用。'}臨時列車は特定日のみ運転し、掲載した幅の列車が毎日走るとは限りません。</p>
   <details class="arrival-details">
     <summary>集計条件と時刻の確認先</summary>
-    <p>※ 着時刻の記載がない途中駅では、発車時刻を到着の目安として使っています。実際の到着はその時刻より前です。</p>
+    {!isReturn && <p>※ 着時刻の記載がない途中駅では、発車時刻を到着の目安として使っています。実際の到着はその時刻より前です。</p>}
     <p>こまちは秋田新幹線の駅、つばさは山形新幹線の駅に表示しています。</p>
-    <p>2026年12月2日基準の時刻データから、東京発で当駅に停車する定期列車・臨時列車と、データに記載された時刻変更を集計。各列車の運転日や、データにない変更は判定できません。データなしは運行がないことを意味しません。列車や停車駅、時刻は旅行日によって変わります。「どこかにビューーン！」の候補列車や空席を示すものではありません。<a href="https://timetables.jreast.co.jp/2612/timetable-v/003d1.html">JR東日本の2026年12月時刻表</a>も参照し、確定した列車と最新時刻は<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>でご確認ください。</p>
+    <p>2026年12月2日基準の時刻データから、{isReturn ? '当駅発で東京に到着する' : '東京発で当駅に停車する'}定期列車・臨時列車と、データに記載された時刻変更を集計。各列車の運転日や、データにない変更は判定できません。データなしは運行がないことを意味しません。列車や停車駅、時刻は旅行日によって変わります。「どこかにビューーン！」の候補列車や空席を示すものではありません。<a href={`https://timetables.jreast.co.jp/2612/timetable-v/003${isReturn ? 'u' : 'd'}1.html`}>JR東日本の2026年12月時刻表</a>も参照し、確定した列車と最新時刻は<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>でご確認ください。</p>
   </details>
 </section>
 

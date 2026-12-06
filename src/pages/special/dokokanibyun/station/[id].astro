@@ -234,9 +234,10 @@ const accessExamples = stationAccess[station.id] ?? [];
     </section>}
 
     {['tohoku', 'akita', 'yamagata'].includes(line.id) && <section class="section arrival-section">
-      <h2>東京からの到着目安</h2>
+      <h2>新幹線の出発・到着目安</h2>
       <p>臨時列車・時刻変更を含む目安です。運転日や実際に指定される列車は旅行前に確認してください。</p>
       <details class="arrival-disclosure"><summary>出発時間帯ごとの到着目安を見る</summary><DokokaniArrivalWindows stationName={station.name} lineId={line.id} /></details>
+      <details class="arrival-disclosure"><summary>東京への到着時間帯ごとの出発目安を見る</summary><DokokaniArrivalWindows stationName={station.name} lineId={line.id} direction="return" /></details>
     </section>}
 
     <section class="section station-hotels">
