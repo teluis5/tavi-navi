@@ -6,11 +6,10 @@ const { title, url, description, image } = Astro.props;
 <a class="article-card" href={url}>
   {image && <img src={image} alt="" loading="lazy" />}
   <span><strong>{title}</strong>{description && <small>{description}</small>}</span>
-  <span class="arrow" aria-hidden="true">›</span>
 </a>
 <style>
-  .article-card { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #dce5e9; color: #075a68; text-decoration: none; }
-  img { width: 112px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; flex: none; }
-  .article-card > span:nth-last-child(2) { flex: 1; min-width: 0; } strong, small { display: block; } strong { line-height: 1.5; } small { margin-top: 4px; color: #526676; font-size: 13px; line-height: 1.6; }
-  .arrow { font-size: 25px; } @media (max-width: 360px) { img { width: 84px; } }
+  .article-card { display: flex; align-items: flex-start; gap: 16px; margin: 16px 0; color: var(--line-color, #075a68); text-decoration: none; }
+  img { width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; flex: none; }
+  .article-card > span { min-width: 0; } strong, small { display: block; } strong { line-height: 1.5; } small { color: #526676; font-size: 13px; line-height: 1.6; }
+  @media (max-width: 360px) { img { width: 100px; } }
 </style>
