@@ -25,7 +25,6 @@ const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.ite
       <section class="panel"><h2>2. 候補駅を選ぶ</h2><p>1駅から4駅まで選べます。東北・山形・秋田新幹線の掲載駅に対応しています。</p>
         <p class="selection-count" id="station-count" aria-live="polite">選択中：0 / 4駅</p>
         <div class="station-inputs">{supportedLines.map((line) => <fieldset><legend>{line.name}新幹線</legend><div class="station-list">{line.items.map((station) => <label class="station-option"><input type="checkbox" name="station" value={station.id} /><span>{station.name}</span></label>)}</div></fieldset>)}</div>
-        <button type="submit">発着時間の目安を見る</button>
       </section>
     </form>
     <section class="results" aria-labelledby="result-heading" aria-live="polite"><h2 id="result-heading">比較結果</h2><div id="result-list"><p>時間帯と候補駅を選んでください。</p></div></section>
@@ -70,8 +69,7 @@ const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.ite
     }
     return box;
   };
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
+  const renderResults = () => {
     const values = new FormData(form);
     const chosen = [...new Set(values.getAll('station').filter(Boolean))];
     results.replaceChildren();
@@ -89,7 +87,9 @@ const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.ite
       results.append(card);
     }
     results.append(make('p', '※ 到着時刻の代わりに発車時刻を使用しています。', 'proxy-note'));
-  });
+  };
+  form.addEventListener('change', renderResults);
+  form.addEventListener('submit', (event) => event.preventDefault());
 </script>
 <style>
   .page { max-width: 800px; margin: auto; padding: 16px 20px 64px; color: #172b3a; }
