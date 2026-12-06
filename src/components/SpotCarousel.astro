@@ -50,9 +50,9 @@ function cleanText(text?: string): string {
 
 <div class="spot-carousel-container" data-track-id={trackId}>
   {incomingStep && !incomingVaries && options[0] && <TransitStepBlock {...incomingTransit(options[0])} />}
-  {incomingVaries && options.map((option, index) => (
-    <div data-carousel-incoming hidden={index !== 0}><TransitStepBlock {...incomingTransit(option)} /></div>
-  ))}
+  {incomingVaries && <div class="carousel-transit-panels">{options.map((option, index) => (
+    <div data-carousel-incoming aria-hidden={index !== 0 ? 'true' : 'false'} inert={index !== 0}><TransitStepBlock {...incomingTransit(option)} /></div>
+  ))}</div>}
   {leadHeading && (
     <div class="spot-lead-heading carousel-lead-heading">
       <h3 class="lead-text">{leadHeading}</h3>
@@ -116,9 +116,9 @@ function cleanText(text?: string): string {
       </div>
     )}
   </div>
-  {outgoingVaries && options.map((option, index) => (
-    <div data-carousel-outgoing hidden={index !== 0}><TransitStepBlock {...outgoingTransit(option)} /></div>
-  ))}
+  {outgoingVaries && <div class="carousel-transit-panels">{options.map((option, index) => (
+    <div data-carousel-outgoing aria-hidden={index !== 0 ? 'true' : 'false'} inert={index !== 0}><TransitStepBlock {...outgoingTransit(option)} /></div>
+  ))}</div>}
   {outgoingStep && !outgoingVaries && options[0] && <TransitStepBlock {...outgoingTransit(options[0])} />}
 </div>
 
@@ -157,8 +157,12 @@ function cleanText(text?: string): string {
         slides.forEach((slide, i) => {
           slide.classList.toggle('is-active-slide', i === idx);
         });
-        incomingPanels.forEach((panel, i) => { panel.hidden = i !== idx; });
-        outgoingPanels.forEach((panel, i) => { panel.hidden = i !== idx; });
+        [...incomingPanels, ...outgoingPanels].forEach((panel) => {
+          const panels = panel.hasAttribute('data-carousel-incoming') ? incomingPanels : outgoingPanels;
+          const inactive = panels[idx] !== panel;
+          panel.setAttribute('aria-hidden', String(inactive));
+          panel.inert = inactive;
+        });
       };
 
       // タブクリック：画面全体の縦スクロールを一切巻き込まず、トラック内のみ横スクロール
@@ -214,10 +218,9 @@ function cleanText(text?: string): string {
     width: 100%;
     margin: 0;
   }
-  [data-carousel-incoming][hidden],
-  [data-carousel-outgoing][hidden] {
-    display: none;
-  }
+  .carousel-transit-panels { display: grid; }
+  .carousel-transit-panels > * { grid-area: 1 / 1; min-width: 0; }
+  .carousel-transit-panels > [aria-hidden="true"] { visibility: hidden; }
   .spot-lead-heading,
   .carousel-lead-heading {
     margin-bottom: 0.85rem;
