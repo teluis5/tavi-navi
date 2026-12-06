@@ -1,0 +1,16 @@
+---
+// tavi-naviの記事URLをそのまま使う、記事・コース共通カード。
+interface Props { title: string; url: string; description?: string; image?: string }
+const { title, url, description, image } = Astro.props;
+---
+<a class="article-card" href={url}>
+  {image && <img src={image} alt="" loading="lazy" />}
+  <span><strong>{title}</strong>{description && <small>{description}</small>}</span>
+  <span class="arrow" aria-hidden="true">›</span>
+</a>
+<style>
+  .article-card { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #dce5e9; color: #075a68; text-decoration: none; }
+  img { width: 112px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; flex: none; }
+  .article-card > span:nth-last-child(2) { flex: 1; min-width: 0; } strong, small { display: block; } strong { line-height: 1.5; } small { margin-top: 4px; color: #526676; font-size: 13px; line-height: 1.6; }
+  .arrow { font-size: 25px; } @media (max-width: 360px) { img { width: 84px; } }
+</style>

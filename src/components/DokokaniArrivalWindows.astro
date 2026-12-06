@@ -1,20 +1,22 @@
 ---
 import { getDokokaniWindows } from '../data/dokokani-windows';
 
-interface Props { stationName: string; lineId: string; direction?: 'outbound' | 'return' }
-const { stationName, lineId, direction = 'outbound' } = Astro.props;
+interface Props { stationName: string; lineId: string; direction?: 'outbound' | 'return'; headingLevel?: 2 | 4 }
+const { stationName, lineId, direction = 'outbound', headingLevel = 2 } = Astro.props;
+const Heading = headingLevel === 4 ? 'h4' : 'h2';
+const GroupHeading = headingLevel === 4 ? 'h5' : 'h3';
 const isReturn = direction === 'return';
 const headingId = `arrival-windows-heading-${direction}`;
 const departureGroups = getDokokaniWindows(stationName, lineId, direction);
 ---
 
 <section class="arrival-windows" aria-labelledby={headingId}>
-  <h2 id={headingId}>{isReturn ? `東京の到着時間帯と${stationName}駅の出発目安` : `東京の出発時間帯と${stationName}駅の到着目安`}</h2>
+  <Heading id={headingId}>{isReturn ? `東京の到着時間帯と${stationName}駅の出発目安` : `東京の出発時間帯と${stationName}駅の到着目安`}</Heading>
   <p class="intro">{isReturn ? '東京着' : '東京発'}の時間帯別・列車別の目安です。臨時列車・時刻変更を含む幅で、運転日は判定していません。</p>
   <div class="departure-list">
     {departureGroups.map((window) => <section class="departure-group" aria-label={`東京${isReturn ? '着' : '発'} ${window.label}`}>
       <div class="departure-header">
-        <h3><span>東京{isReturn ? '着' : '発'}</span> {window.label}</h3>
+        <GroupHeading><span>東京{isReturn ? '着' : '発'}</span> {window.label}</GroupHeading>
       </div>
       {window.groups.map((group) => <div class="day-group">
         <p class="day-label">{group.day}</p>
@@ -38,13 +40,13 @@ const departureGroups = getDokokaniWindows(stationName, lineId, direction);
 
 <style>
   .arrival-windows { margin-top: 40px; }
-  h2 { font-size: 20px; line-height: 1.4; }
+  h2, h4 { font-size: 20px; line-height: 1.4; }
   .intro { margin: 6px 0 12px; font-size: 15px; line-height: 1.6; }
   .departure-list { border-top: 1px solid #cddcdd; }
   .departure-group { padding: 10px 0; border-bottom: 1px solid #cddcdd; }
   .departure-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
-  .departure-header h3 { margin: 0; color: #123d50; font-size: 17px; line-height: 1.4; font-variant-numeric: tabular-nums; }
-  .departure-header h3 span { color: #41646b; font-size: 13px; }
+  .departure-header h3, .departure-header h5 { margin: 0; color: #123d50; font-size: 17px; line-height: 1.4; font-variant-numeric: tabular-nums; }
+  .departure-header h3 span, .departure-header h5 span { color: #41646b; font-size: 13px; }
   .day-group { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); align-items: baseline; column-gap: 8px; margin-top: 3px; }
   .day-label { margin: 0; color: #526676; font-size: 13px; font-weight: 700; }
   .train-list { margin: 0; }

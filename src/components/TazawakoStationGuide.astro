@@ -1,0 +1,65 @@
+---
+import { Image } from 'astro:assets';
+import { tazawakoGuide as guide } from '../data/tazawako-guide';
+import TaviArticleCard from './TaviArticleCard.astro';
+import DokokaniArrivalWindows from './DokokaniArrivalWindows.astro';
+import SpotUnit from './SpotUnit.astro';
+---
+<section class="guide-section">
+  <h2>田沢湖駅からの見どころ</h2>
+  <p>湖畔や温泉は駅から離れています。バス・送迎と季節ごとの営業をご確認ください。</p>
+  <div class="highlights" data-station-carousel aria-label="田沢湖駅からの見どころ">
+    <div class="slides" data-slides>
+      {guide.highlights.map((item, i) => <article class="slide" aria-label={`${i + 1} / ${guide.highlights.length}`}>
+        <Image src={item.image} alt={item.alt} width={900} format="webp" loading="lazy" />
+        <div class="slide-content"><h3>{item.title}</h3><p>{item.description}</p><a href={item.href}>関連コースを見る →</a>
+          <p class="credit">{item.caption}｜写真提供：<a href="https://akita-fun.jp/photo_gallery">一般社団法人 秋田県観光連盟「あきたファン」</a></p>
+          <div class="slide-nav"><button type="button" data-step="-1" disabled={i === 0}>← 前へ</button><span>{i + 1} / {guide.highlights.length}</span><button type="button" data-step="1" disabled={i === guide.highlights.length - 1}>次へ →</button></div>
+        </div>
+      </article>)}
+    </div>
+  </div>
+</section>
+<section class="guide-section"><h2>田沢湖駅からの1泊2日コース</h2>
+  <p>確定した列車とバスの接続を確認して、行き先を選びましょう。</p>
+  {guide.courses.filter((c) => c.nights === 1).map((c) => <TaviArticleCard {...c} />)}
+</section>
+<section class="guide-section"><h2>田沢湖駅からの2泊3日コース</h2>
+  <div class="plan"><h3>{guide.extendedCourse.title}</h3><ol>{guide.extendedCourse.days.map((day) => <li>{day}</li>)}</ol><p>{guide.extendedCourse.note}</p></div>
+</section>
+<section class="guide-section useful"><h2>お役立ち情報</h2>
+  <section><h3>東京からの到着目安</h3><p>臨時列車・時刻変更を含む目安です。運転日や実際に指定される列車は旅行前に確認してください。</p>
+    <details><summary>東京発の時間帯から田沢湖着の目安を見る</summary><DokokaniArrivalWindows stationName="田沢湖" lineId="akita" headingLevel={4} /></details>
+    <details><summary>東京着の時間帯から田沢湖発の目安を見る</summary><DokokaniArrivalWindows stationName="田沢湖" lineId="akita" direction="return" headingLevel={4} /></details>
+    <p><a href="/special/dokokanibyun/compare/">候補駅の発着時間を比較する →</a></p>
+  </section>
+  <section><h3>田沢湖駅周辺のお土産</h3>{guide.souvenirs.map((item) => <TaviArticleCard {...item} />)}</section>
+  <section><h3>田沢湖駅周辺の飲食店</h3>{guide.restaurants.map((item) => <TaviArticleCard {...item} />)}</section>
+  <section><h3>田沢湖駅周辺の宿泊先</h3><p>駅前ではなく、湖畔・高原エリアの宿です。バスや送迎、宿の営業を確認してください。</p><p class="disclosure">※ 宿泊予約リンクには広告を含みます。</p>
+    {guide.hotels.map((hotel) => <SpotUnit title={hotel.title} areaLabel={hotel.area} image={hotel.image} imageCredit="楽天トラベル" hotelData={hotel.hotelData} />)}
+  </section>
+  <section><h3>田沢湖駅周辺の旅の小ネタ</h3>{guide.trivia.map((item) => <TaviArticleCard {...item} />)}</section>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-station-carousel]').forEach((carousel) => {
+    const scroller = carousel.querySelector<HTMLElement>('[data-slides]');
+    if (!scroller) return;
+    scroller.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const slide = button.closest<HTMLElement>('.slide');
+        const target = Number(button.dataset.step) < 0 ? slide?.previousElementSibling : slide?.nextElementSibling;
+        if (target instanceof HTMLElement) scroller.scrollTo({ left: target.offsetLeft - scroller.offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      });
+    });
+  });
+</script>
+<style>
+  .guide-section { margin-top: 40px; } h2 { font-size: 20px; line-height: 1.4; margin: 0 0 14px; } h3 { font-size: 18px; line-height: 1.4; margin: 0 0 12px; }
+  p, li { font-size: 15px; line-height: 1.8; } a { color: #075a68; } .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; }
+  .slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; border: 1px solid #dce5e9; border-radius: 10px; overflow: hidden; box-sizing: border-box; }
+  .slide img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; display: block; } .slide-content { padding: 16px; }.slide-content p { margin: 6px 0; }
+  .credit { font-size: 12px; color: #526676; }.slide-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 16px; font-size: 13px; }
+  button { min-height: 44px; padding: 8px 14px; border: 1px solid #79959b; border-radius: 6px; color: #075a68; background: #fff; font-weight: 700; cursor: pointer; } button:disabled { opacity: .45; cursor: default; }
+  .plan { padding: 16px; background: #f2f6f7; border-radius: 8px; }.plan ol { margin: 0; padding-left: 1.3em; }.plan p { margin-bottom: 0; }
+  .useful > section { padding-top: 24px; margin-top: 24px; border-top: 1px solid #dce5e9; }.useful details { margin: 8px 0; padding: 12px; background: #f2f6f7; border-radius: 8px; }.useful summary { color: #075a68; cursor: pointer; font-weight: 700; }.disclosure { font-size: 13px; color: #526676; }
+</style>
