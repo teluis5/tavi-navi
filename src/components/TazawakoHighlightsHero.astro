@@ -9,14 +9,7 @@ import { tazawakoGuide as guide } from '../data/tazawako-guide';
       <div class="slide-content">
         <p class="eyebrow">田沢湖駅からの見どころ</p>
         <strong class="place">{item.title}</strong>
-        <p class="description">{item.description} <a href={item.href}>関連コースを見る →</a></p>
         <p class="credit">{item.caption}｜写真提供：<a href="https://akita-fun.jp/photo_gallery">一般社団法人 秋田県観光連盟「あきたファン」</a></p>
-        <div class="slide-nav">
-          <button type="button" data-step="-1" disabled={i === 0}>← 前へ</button>
-          <span>{i + 1} / {guide.highlights.length}</span>
-          <button type="button" data-toggle aria-label="スライドの自動再生を停止">自動再生を停止</button>
-          <button type="button" data-step="1" disabled={i === guide.highlights.length - 1}>次へ →</button>
-        </div>
       </div>
     </article>)}
   </div>
@@ -26,16 +19,11 @@ import { tazawakoGuide as guide } from '../data/tazawako-guide';
     const track = hero.querySelector<HTMLElement>('[data-slides]');
     if (!track) return;
     const slides = [...track.querySelectorAll<HTMLElement>('.slide')];
-    const toggles = [...track.querySelectorAll<HTMLButtonElement>('[data-toggle]')];
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-    let paused = reducedMotion.matches;
+    let interacting = false;
     let visible = false;
     let hovering = false;
     let lastMove = Date.now();
-    const updateButtons = () => toggles.forEach((button) => {
-      button.textContent = paused ? '自動再生を開始' : '自動再生を停止';
-      button.setAttribute('aria-label', paused ? 'スライドの自動再生を開始' : 'スライドの自動再生を停止');
-    });
     const moveTo = (index: number) => {
       const target = slides[(index + slides.length) % slides.length];
       track.scrollTo({ left: target.offsetLeft - track.offsetLeft, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
@@ -43,36 +31,26 @@ import { tazawakoGuide as guide } from '../data/tazawako-guide';
     };
     const currentIndex = () => slides.reduce((best, slide, index) =>
       Math.abs(slide.getBoundingClientRect().left - track.getBoundingClientRect().left) < Math.abs(slides[best].getBoundingClientRect().left - track.getBoundingClientRect().left) ? index : best, 0);
-    track.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((button) => button.addEventListener('click', () => {
-      paused = true; updateButtons();
-      const index = slides.indexOf(button.closest<HTMLElement>('.slide')!);
-      moveTo(index + Number(button.dataset.step));
-    }));
-    toggles.forEach((button) => button.addEventListener('click', () => { paused = !paused; lastMove = Date.now(); updateButtons(); }));
-    track.addEventListener('touchstart', () => { paused = true; updateButtons(); }, { passive: true });
-    hero.addEventListener('focusin', (event) => { if (!(event.target as HTMLElement).hasAttribute('data-toggle')) { paused = true; updateButtons(); } });
+    track.addEventListener('touchstart', () => { interacting = true; }, { passive: true });
+    track.addEventListener('touchend', () => { interacting = false; lastMove = Date.now(); }, { passive: true });
+    hero.addEventListener('focusin', () => { interacting = true; });
+    hero.addEventListener('focusout', () => { interacting = false; lastMove = Date.now(); });
     hero.addEventListener('mouseenter', () => { hovering = true; });
     hero.addEventListener('mouseleave', () => { hovering = false; lastMove = Date.now(); });
     const observer = new IntersectionObserver((entries) => { visible = entries[0]?.isIntersecting ?? false; lastMove = Date.now(); }, { threshold: 0.2 });
     observer.observe(hero);
-    updateButtons();
-    window.setInterval(() => { if (!paused && visible && !hovering && !document.hidden && Date.now() - lastMove >= 6000) moveTo(currentIndex() + 1); }, 1000);
+    window.setInterval(() => { if (!reducedMotion.matches && !interacting && visible && !hovering && !document.hidden && Date.now() - lastMove >= 6000) moveTo(currentIndex() + 1); }, 1000);
   });
 </script>
 <style>
-  .highlights { margin: 0 0 24px; }
+  .highlights { margin: 0 0 20px; }
   .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
   .slides::-webkit-scrollbar { display: none; }
   .slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; overflow: hidden; }
-  .slide img { width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: contain; background: #e8eff0; display: block; }
-  .slide-content { padding: 14px 0 4px; }
-  .eyebrow { margin: 0 0 4px; color: #526676; font-size: 12px; font-weight: 700; }
-  .place { display: block; color: #123d50; font-size: 20px; line-height: 1.4; }
-  .description { margin: 6px 0; color: #314c55; font-size: 14px; line-height: 1.6; }
-  a { color: #075a68; }
-  .credit { margin: 6px 0; font-size: 12px; line-height: 1.6; color: #526676; }
-  .slide-nav { display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-top: 8px; font-size: 13px; }
-  button { min-height: 44px; padding: 8px; border: 0; border-radius: 4px; color: #075a68; background: transparent; font-size: 13px; font-weight: 700; cursor: pointer; }
-  button:disabled { opacity: .4; cursor: default; }
-  button:focus-visible { outline: 3px solid #087887; outline-offset: 2px; }
+  .slide img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+  .slide-content { padding: 14px 0 0; }
+  .eyebrow { margin: 0 0 4px; color: #60777d; font-size: 11px; font-weight: 700; letter-spacing: .06em; }
+  .place { display: block; color: #173b43; font-size: clamp(20px, 4vw, 25px); line-height: 1.4; letter-spacing: .03em; }
+  a { color: inherit; }
+  .credit { margin: 8px 0 0; font-size: 12px; line-height: 1.6; color: #526676; }
 </style>

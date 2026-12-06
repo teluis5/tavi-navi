@@ -1,11 +1,11 @@
 // 田沢湖駅を起点とした旅行情報。駅ページ以外からも参照できる共有データ。
-import lake from '../assets/photos/akita/01田沢湖たつこ像.jpg';
+import lake from '../assets/photos/akita/01田沢湖.jpg';
 import onsen from '../assets/photos/akita/05乳頭温泉郷　鶴の湯温泉.jpg';
 import tamagawa from '../content/blog/tazawako-shared/tamagawa-geothermal.jpg';
 
 export const tazawakoGuide = {
   highlights: [
-    { title: '田沢湖・たつこ像', description: '湖畔を巡り、たつこ像や湖の景色を楽しむ。', image: lake, alt: '田沢湖の湖畔に立つたつこ像', href: '/akita/dokokanibyun-tazawako-no-car/', caption: '田沢湖・たつこ像（春の風景）' },
+    { title: '田沢湖', description: '湖畔を巡り、たつこ像や湖の景色を楽しむ。', image: lake, alt: '紅葉に彩られた田沢湖と青空', href: '/akita/dokokanibyun-tazawako-no-car/', caption: '田沢湖（秋の風景）' },
     { title: '乳頭温泉郷', description: '山あいの温泉宿へ。宿ごとにバスや送迎を確認。', image: onsen, alt: '乳頭温泉郷の鶴の湯温泉', href: '/akita/dokokanibyun-nyuto-onsen-yumeguri/', caption: '乳頭温泉郷・鶴の湯温泉（秋の風景）' },
     { title: '玉川温泉', description: '噴気が上がる温泉地へ。季節により交通・営業が変わります。', image: tamagawa, alt: '玉川温泉の噴気地帯と自然研究路', href: '/akita/dokokanibyun-shintamagawa-onsen/', caption: '玉川温泉の自然研究路（夏の風景）' },
   ],
