@@ -23,7 +23,8 @@ const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.ite
         </div>
       </section>
       <section class="panel"><h2>2. 候補駅を選ぶ</h2><p>1駅から4駅まで選べます。東北・山形・秋田新幹線の掲載駅に対応しています。</p>
-        <div class="station-inputs">{[1, 2, 3, 4].map((n) => <label>候補 {n}<select name="station"><option value="">駅を選択</option>{supportedLines.map((line) => <optgroup label={`${line.name}新幹線`}>{line.items.map((station) => <option value={station.id}>{station.name}駅</option>)}</optgroup>)}</select></label>)}</div>
+        <p class="selection-count" id="station-count" aria-live="polite">選択中：0 / 4駅</p>
+        <div class="station-inputs">{supportedLines.map((line) => <fieldset><legend>{line.name}新幹線</legend><div class="station-list">{line.items.map((station) => <label class="station-option"><input type="checkbox" name="station" value={station.id} /><span>{station.name}</span></label>)}</div></fieldset>)}</div>
         <button type="submit">発着時間の目安を見る</button>
       </section>
     </form>
@@ -34,6 +35,16 @@ const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.ite
 <script define:vars={{ stationData }}>
   const form = document.querySelector('#compare-form');
   const results = document.querySelector('#result-list');
+  const stationInputs = [...form.querySelectorAll('input[name="station"]')];
+  const stationCount = document.querySelector('#station-count');
+  const updateStations = () => {
+    const count = stationInputs.filter((input) => input.checked).length;
+    stationCount.textContent = `選択中：${count} / 4駅${count === 4 ? '（選択を解除すると変更できます）' : ''}`;
+    for (const input of stationInputs) input.disabled = count >= 4 && !input.checked;
+  };
+  stationInputs.forEach((input) => input.addEventListener('change', updateStations));
+  form.addEventListener('reset', () => setTimeout(updateStations));
+  updateStations();
   const make = (tag, text, className) => { const el = document.createElement(tag); if (text) el.textContent = text; if (className) el.className = className; return el; };
   const renderDirection = (station, direction, selected) => {
     const box = make('div', '', 'journey');
@@ -87,8 +98,18 @@ const stationData = Object.fromEntries(supportedLines.flatMap((line) => line.ite
   h1 { font-size: clamp(25px, 6vw, 34px); line-height: 1.35; margin: 0 0 12px; } header p:last-child { margin: 0; line-height: 1.7; }
   .panel, .results, .note { margin-top: 24px; } .panel { padding: 20px; border: 1px solid #cddcdd; border-radius: 12px; }
   h2 { font-size: 20px; margin: 0 0 12px; }.panel p, .note p { font-size: 14px; line-height: 1.7; }
-  .time-inputs, .station-inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  label { display: grid; gap: 6px; font-weight: 700; font-size: 14px; } select { width: 100%; min-height: 48px; border: 1px solid #78939a; border-radius: 6px; background: white; color: #172b3a; padding: 8px; font-size: 16px; }
+  .time-inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .time-inputs label { display: grid; gap: 6px; font-weight: 700; font-size: 14px; } select { width: 100%; min-height: 48px; border: 1px solid #78939a; border-radius: 6px; background: white; color: #172b3a; padding: 8px; font-size: 16px; }
+  .selection-count { font-weight: 700; color: #075a68; }
+  fieldset { border: 0; padding: 0; margin: 18px 0; min-width: 0; } legend { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+  .station-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .station-option { position: relative; cursor: pointer; }
+  .station-option input { position: absolute; opacity: 0; }
+  .station-option span { display: flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid #78939a; border-radius: 6px; background: white; font-size: 15px; font-weight: 700; }
+  .station-option input:checked + span { background: #075a68; border-color: #075a68; color: white; }
+  .station-option input:checked + span::before { content: '✓'; margin-right: 5px; }
+  .station-option input:focus-visible + span { outline: 3px solid #db8d24; outline-offset: 2px; }
+  .station-option input:disabled + span { opacity: .45; cursor: not-allowed; }
   button { margin-top: 20px; min-height: 48px; padding: 10px 24px; background: #075a68; color: white; border: 0; border-radius: 6px; font-weight: 700; font-size: 16px; cursor: pointer; }
   .results :global(.result-card) { border: 1px solid #cddcdd; border-radius: 10px; padding: 16px; margin: 12px 0; }
   .results :global(h3) { margin: 0 0 12px; font-size: 20px; }.results :global(h4) { margin: 0 0 6px; font-size: 15px; }.results :global(.journey) { padding: 10px 0; border-top: 1px solid #dce5e9; }
