@@ -201,10 +201,10 @@ const stationToc = station.id === 'tazawako' ? [
 <Layout title={title} description={description} fullWidth={true}>
   {station.id === 'tazawako' && <TazawakoHighlightsHero />}
   <div class="station-header" style={`--line-color: ${line.color}; --line-tint: ${line.tint};`}>
-    <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">トップ</a><span aria-hidden="true"> / </span><a href="/special/dokokanibyun/">駅一覧</a><span aria-hidden="true"> / </span><span>{station.name}駅</span></nav>
+    <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">トップ</a><span aria-hidden="true"> / </span><a href="/special/dokokanibyun/">{station.id === 'tazawako' ? 'どこかにビューーン！' : '駅一覧'}</a><span aria-hidden="true"> / </span><span>{station.name}駅</span></nav>
     {station.id !== 'tazawako' && <a class="return-link" href={`/special/dokokanibyun/#line-${line.id}`}>← {line.name}新幹線の駅一覧</a>}
     <header class:list={['hero', { 'hero-compact': station.id === 'tazawako' }]}>
-      {station.id !== 'tazawako' && <p class="eyebrow">{station.prefName} · {line.name}新幹線</p>}
+      <p class="eyebrow">{station.id === 'tazawako' ? 'どこかにビューーン！ 駅ガイド' : `${station.prefName} · ${line.name}新幹線`}</p>
       <h1>{station.name}<small>駅</small></h1>
       <p>{station.highlight}</p>
       {station.id !== 'tazawako' && <ul class="station-summary" aria-label="旅のポイント">
