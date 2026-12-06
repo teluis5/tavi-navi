@@ -2,6 +2,10 @@
 import Layout from '../../../../layouts/Layout.astro';
 import { DOKOKANI_LINES, stationUrl } from '../../../../data/dokokanibyun-lines';
 import DokokaniArrivalWindows from '../../../../components/DokokaniArrivalWindows.astro';
+import SpotUnit from '../../../../components/SpotUnit.astro';
+import HotelPortalHub from '../../../../components/HotelPortalHub.astro';
+import rakutenHotels from '../../../../data/dokokani-rakuten-hotels.json';
+import { coursePhotos, stationHotelKeys, stationAccess } from '../../../../data/dokokani-station-extras';
 
 export function getStaticPaths() {
   return DOKOKANI_LINES.flatMap((line) => line.items.map((station, index) => ({
@@ -170,9 +174,14 @@ const existingCourses: Record<string, { href: string; title: string; detail: str
     { href: '/aomori/dokokani-shinaomori-hakkodamaru-1night-2days/', title: '八甲田丸と青森港を巡る', detail: '1泊2日・在来線と徒歩' },
   ],
 };
+const specialHotelKeys: Record<string, string[]> = { akita: ['hotel1476', 'hotel50775'], tazawako: ['hotel15408', 'hotel14338'] };
+const stationHotels = (stationHotelKeys[station.id] ?? specialHotelKeys[station.id] ?? [])
+  .map((key) => (rakutenHotels as Record<string, { name: string; imageUrl: string; rakutenUrl: string; yahooUrl?: string; jalanUrl?: string }>)[key])
+  .filter(Boolean);
+const accessExamples = stationAccess[station.id] ?? [];
 ---
 
-<Layout title={title} description={description} noindex={station.id !== 'akita' && station.id !== 'tazawako'}>
+<Layout title={title} description={description}>
   <article class="page" style={`--line-color: ${line.color}; --line-tint: ${line.tint};`}>
     <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">トップ</a><span aria-hidden="true"> / </span><a href="/special/dokokanibyun/">駅一覧</a><span aria-hidden="true"> / </span><span>{station.name}駅</span></nav>
     <a class="return-link" href={`/special/dokokanibyun/#line-${line.id}`}>← {line.name}新幹線の駅一覧</a>
@@ -180,13 +189,26 @@ const existingCourses: Record<string, { href: string; title: string; detail: str
       <p class="eyebrow">{station.prefName} · {line.name}新幹線</p>
       <h1>{station.name}<small>駅</small></h1>
       <p>{station.highlight}</p>
+      <ul class="station-summary" aria-label="旅のポイント">
+        <li><strong>車なしの目安</strong><span>{station.noCarRating.replace(/^[◎◯△]\s*/, '')}</span></li>
+        <li><strong>見どころ</strong><span>{station.bestSpot}</span></li>
+        <li><strong>旅の組み方</strong><span>{existingCourses[station.id]?.[0]?.detail ?? '目的地ごとに移動方法を確認'}</span></li>
+      </ul>
     </header>
-
-    {['tohoku', 'akita', 'yamagata'].includes(line.id) && <DokokaniArrivalWindows stationName={station.name} lineId={line.id} />}
 
     {existingCourses[station.id] && <section class="section related">
       <h2>{station.name}駅からのモデルコース</h2>
-      {existingCourses[station.id].map((course) => <a href={course.href}><span><strong>{course.title}</strong><small>{course.detail}</small></span><span aria-hidden="true">›</span></a>)}
+      {existingCourses[station.id].map((course) => {
+        const photo = coursePhotos[course.href];
+        return <div class="course-entry">
+          <a class="course-link" href={course.href}>
+            {photo && <img src={photo.image.src} alt="" loading="lazy" />}
+            <span><strong>{course.title}</strong><small>{course.detail}</small>{photo && <small>写真：{photo.title}（撮影地・季節は記事で確認）</small>}</span>
+            <span aria-hidden="true">›</span>
+          </a>
+          {photo && <p class="photo-credit">{photo.credit} <a href={photo.sourceUrl}>写真の出典</a>{photo.licenseUrl && <>・<a href={photo.licenseUrl}>ライセンス</a></>}</p>}
+        </div>;
+      })}
     </section>}
 
     {station.id === 'akita' ? <section class="section courses">
@@ -203,12 +225,28 @@ const existingCourses: Record<string, { href: string; title: string; detail: str
       <a href="/akita/dokokanibyun-tazawako-no-car/"><img src="/thumbnails/akita-course-lake-v1.png" alt="田沢湖散策コース" loading="lazy" /><strong>田沢湖を散策する</strong><span>湖畔やたつこ像を巡る。到着後に乗れるバスと滞在時間を確認。</span></a>
       <a href="/akita/dokokanibyun-nyuto-onsen-yumeguri/"><img src="/thumbnails/akita-course-onsen-v1.png" alt="乳頭温泉郷の湯めぐりコース" loading="lazy" /><strong>乳頭温泉郷で湯めぐり</strong><span>日帰り入浴の受付時間に合わせて1日1軒を選ぶ。鶴の湯は列車の条件も確認。</span></a>
       <p><a href="/akita/dynamic-rail-tazawako-no-car/">乗りたい列車を選ぶなら、ダイナミックレールパックのコースへ →</a></p>
-    </section> : <section class="section">
-      <h2>出発時間から旅を考える</h2>
-      <p><strong>朝早い列車が取れたら</strong><br />到着後の交通を確認して、{station.bestSpot}へ足を延ばしましょう。</p>
-      <p><strong>それ以外の列車なら</strong><br />到着時刻に合わせて駅周辺の食事や散策から始め、遠方の観光は翌日も含めて計画しましょう。</p>
-      <p class="note">列車の到着時刻、現地の運行日・営業時間を確認してください。</p>
+    </section> : null}
+
+    {accessExamples.length > 0 && <section class="section station-access">
+      <h2>コース内の移動例</h2>
+      <p>行き先や便によって移動時間・運賃が変わります。各コースで運行日や予約条件をご確認ください。</p>
+      <ul>{accessExamples.map((item) => <li><a href={item.href}><strong>{item.route}</strong><span>{item.method} · 詳しい移動方法を見る →</span></a></li>)}</ul>
     </section>}
+
+    {['tohoku', 'akita', 'yamagata'].includes(line.id) && <section class="section arrival-section">
+      <h2>東京からの到着目安</h2>
+      <p>臨時列車・時刻変更を含む目安です。運転日や実際に指定される列車は旅行前に確認してください。</p>
+      <details class="arrival-disclosure"><summary>出発時間帯ごとの到着目安を見る</summary><DokokaniArrivalWindows stationName={station.name} lineId={line.id} /></details>
+    </section>}
+
+    <section class="section station-hotels">
+      <h2>宿泊先を探す</h2>
+      <p>{stationHotels.length ? 'コースで紹介している宿の例です。駅や観光先からの移動、料金、食事条件は各施設でご確認ください。' : '駅周辺の宿を探せます。目的地からの距離や移動手段をご確認ください。'}</p>
+      {station.id === 'tazawako' && <p class="note">新玉川温泉・玉川温泉は駅前ではありません。季節ごとの営業・バスの運行をご確認ください。</p>}
+      {stationHotels.length > 0 ? <details><summary>{stationHotels.length}軒の宿泊候補を見る</summary>
+        {stationHotels.map((hotel) => <SpotUnit title={hotel.name} image={hotel.imageUrl} imageCredit="楽天トラベル" hotelData={hotel} />)}
+      </details> : <HotelPortalHub title={`${station.name}駅周辺の宿を探す`} showPrice={false} />}
+    </section>
 
     <section class="section">
       <p class="eyebrow">HIGHLIGHTS</p>
@@ -278,7 +316,10 @@ const existingCourses: Record<string, { href: string; title: string; detail: str
   .eyebrow { margin: 0 0 8px; color: var(--line-color); font-size: 12px; font-weight: 700; letter-spacing: .08em; }
   .hero h1 { margin: 0 0 12px; color: #123d50; font-size: 36px; line-height: 1.3; }
   .hero h1 small { font-size: 18px; }
-  .hero > p:last-child { margin: 0; font-size: 15px; line-height: 1.8; }
+  .hero > p:not(.eyebrow) { margin: 0; font-size: 15px; line-height: 1.8; }
+  .station-summary { display: grid; gap: 6px; margin: 18px 0 0; padding: 0; list-style: none; }
+  .station-summary li { display: grid; grid-template-columns: 5em minmax(0, 1fr); gap: 8px; font-size: 14px; line-height: 1.6; }
+  .station-summary strong { color: #31545d; }
   .section { margin-top: 40px; }
   .courses > a { display: grid; grid-template-columns: 120px 1fr; column-gap: 16px; margin: 16px 0; color: var(--line-color); text-decoration: none; }
   .courses > a img { grid-row: span 2; width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
@@ -288,9 +329,21 @@ const existingCourses: Record<string, { href: string; title: string; detail: str
   .spot { margin: 0; padding: 16px; background: #f2f6f7; border-radius: 8px; font-weight: 700; }
   .section .note { color: #526676; font-size: 13px !important; }
   .travel { padding-top: 24px; border-top: 1px solid #dce5e9; }
-  .related a { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 72px; padding: 12px 4px; border-bottom: 1px solid #dce5e9; color: var(--line-color); text-decoration: none; }
-  .related a > span:last-child { font-size: 28px; }
+  .related > a, .course-link { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 72px; padding: 12px 4px; color: var(--line-color); text-decoration: none; }
+  .related > a, .course-entry { border-bottom: 1px solid #dce5e9; }
+  .related > a > span:last-child, .course-link > span:last-child { font-size: 28px; }
   .related small { display: block; color: #526676; font-size: 13px; margin-top: 4px; }
+  .course-link > span:first-of-type { flex: 1; min-width: 0; }
+  .course-link img { width: 96px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; flex: none; }
+  .section .photo-credit { margin: -5px 4px 8px; color: #526676; font-size: 12px !important; line-height: 1.5 !important; }
+  .photo-credit a { color: #075a68; }
+  .station-access ul { padding: 0; list-style: none; }
+  .station-access li { border-bottom: 1px solid #dce5e9; }
+  .station-access li a { display: block; padding: 10px 0; color: #164f5a; text-decoration: none; }
+  .station-access li span { display: block; margin-top: 3px; color: #526676; font-size: 13px; }
+  .arrival-disclosure, .station-hotels details { border: 1px solid #ccdadd; border-radius: 10px; padding: 0 14px; }
+  .arrival-disclosure summary, .station-hotels summary { cursor: pointer; padding: 12px 0; color: #075a68; font-weight: 700; }
+  .arrival-disclosure :global(.arrival-windows) { margin-top: 8px; padding-bottom: 14px; }
   .nearby { margin-top: 48px; }
   .nearby > div { display: flex; gap: 8px; }
   .nearby > div a { flex: 1; padding: 16px; background: var(--line-tint); border-radius: 8px; color: var(--line-color); text-decoration: none; }

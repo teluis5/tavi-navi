@@ -13,17 +13,22 @@ const windows = [
 const tables = (['平日', '土休日'] as const).map((day) => {
   const version = timetable.versions.find((v) => v.day_type === day && v.direction === '下り');
   const journeys = (version?.trains ?? []).flatMap((train) => {
-    // 時刻変更のある定期列車は通常時刻を使用。臨時列車は運転日を判定できないため除外する。
-    if (!['全日', '全日(時変あり)'].includes(train.run_day ?? '')) return [];
-    const from = train.stops.findIndex((s) => s.station === '東京' && s.type === '発');
-    const destination = train.stops.findIndex((s, i) => i > from && s.station === stationName);
+    if (!['全日', '全日(時変あり)', '臨時(特定日運転)'].includes(train.run_day ?? '')) return [];
+    const variants = [train.stops];
+    if (train.time_changed_stops?.length) {
+      variants.push(train.stops.map((stop) => train.time_changed_stops?.find((changed) => changed.station === stop.station && changed.type === stop.type) ?? stop));
+    }
+    return variants.flatMap((stops) => {
+    const from = stops.findIndex((s) => s.station === '東京' && s.type === '発');
+    const destination = stops.findIndex((s, i) => i > from && s.station === stationName);
     if (from < 0 || destination < 0) return [];
-    const stop = train.stops[destination];
+    const stop = stops[destination];
     const category = train.train_name.match(/^(はやぶさ|はやて|やまびこ|なすの|こまち|つばさ)/)?.[0];
     if (!category) return [];
     if (category === 'こまち' && lineId !== 'akita') return [];
     if (category === 'つばさ' && lineId !== 'yamagata') return [];
-    return [{ category, departure: train.stops[from].time, time: stop.time, isArrival: stop.type === '着' }];
+    return [{ category, departure: stops[from].time, time: stop.time, isArrival: stop.type === '着' }];
+    });
   });
   return { day, rows: windows.flatMap((window) => {
     const inWindow = journeys.filter((j) => j.departure >= window.start && j.departure < window.end);
@@ -55,7 +60,7 @@ const departureGroups = windows.map((window) => {
 
 <section class="arrival-windows" aria-labelledby="arrival-windows-heading">
   <h2 id="arrival-windows-heading">東京の出発時間帯と{stationName}駅の到着目安</h2>
-  <p class="intro">東京発の時間帯別・列車別の目安です。</p>
+  <p class="intro">東京発の時間帯別・列車別の目安です。臨時列車・時刻変更を含む幅で、運転日は判定していません。</p>
   <div class="departure-list">
     {departureGroups.map((window) => <section class="departure-group" aria-label={`東京発 ${window.label}`}>
       <div class="departure-header">
@@ -72,12 +77,12 @@ const departureGroups = windows.map((window) => {
       </div>)}
     </section>)}
   </div>
-  <p class="note">※ 途中駅の一部は発車時刻を使用。臨時列車や特定日の時刻変更は含みません。</p>
+  <p class="note">※ 一部は発車時刻を使用。臨時列車は特定日のみ運転し、掲載した幅の列車が毎日走るとは限りません。</p>
   <details class="arrival-details">
     <summary>集計条件と時刻の確認先</summary>
     <p>※ 着時刻の記載がない途中駅では、発車時刻を到着の目安として使っています。実際の到着はその時刻より前です。</p>
     <p>こまちは秋田新幹線の駅、つばさは山形新幹線の駅に表示しています。</p>
-    <p>2026年12月2日基準の時刻データから、東京発で当駅に停車する定期列車を通常時刻で集計。臨時列車や特定日の時刻変更は反映していません。データなしは運行がないことを意味しません。列車や停車駅、時刻は旅行日によって変わります。「どこかにビューーン！」の候補列車や空席を示すものではありません。<a href="https://timetables.jreast.co.jp/2612/timetable-v/003d1.html">JR東日本の2026年12月時刻表</a>も参照し、確定した列車と最新時刻は<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>でご確認ください。</p>
+    <p>2026年12月2日基準の時刻データから、東京発で当駅に停車する定期列車・臨時列車と、データに記載された時刻変更を集計。各列車の運転日や、データにない変更は判定できません。データなしは運行がないことを意味しません。列車や停車駅、時刻は旅行日によって変わります。「どこかにビューーン！」の候補列車や空席を示すものではありません。<a href="https://timetables.jreast.co.jp/2612/timetable-v/003d1.html">JR東日本の2026年12月時刻表</a>も参照し、確定した列車と最新時刻は<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>でご確認ください。</p>
   </details>
 </section>
 

@@ -629,5 +629,37 @@
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15409",
     "sourceHotelNo": "15409",
     "yahooUrl": "https://travel.yahoo.co.jp/00903943/"
+  },
+  "hotel15408": {
+    "name": "日本の山岳温泉リゾート　新玉川温泉",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15408/15408.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15408",
+    "sourceHotelNo": "15408",
+    "yahooUrl": "https://travel.yahoo.co.jp/00900409/",
+    "jalanUrl": "https://www.jalan.net/yad354300/"
+  },
+  "hotel14338": {
+    "name": "効能溢れる癒しの湯治宿　玉川温泉",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14338/14338.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14338",
+    "sourceHotelNo": "14338",
+    "yahooUrl": "https://travel.yahoo.co.jp/00900408/",
+    "jalanUrl": "https://www.jalan.net/yad353360/"
+  },
+  "hotel1476": {
+    "name": "ホテルメトロポリタン秋田",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1476/1476.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1476",
+    "sourceHotelNo": "1476",
+    "yahooUrl": "https://travel.yahoo.co.jp/00000892/",
+    "jalanUrl": "https://www.jalan.net/yad329656/"
+  },
+  "hotel50775": {
+    "name": "中通温泉　こまちの湯　ドーミーイン秋田（ドーミーイン・御宿野乃　ホテルズグループ）",
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/50775/50775.jpg",
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D50775",
+    "sourceHotelNo": "50775",
+    "yahooUrl": "https://travel.yahoo.co.jp/00080484/",
+    "jalanUrl": "https://www.jalan.net/yad391500/"
   }
 }
