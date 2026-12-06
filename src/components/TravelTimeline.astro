@@ -146,7 +146,7 @@ timelineDays.forEach(day => {
                     options={allOptions}
                     leadHeading={step.leadHeading}
                     trackId={`wide-track-${index}`}
-                    incomingStep={!previousHasAlternatives ? previousStep : undefined}
+                    incomingStep={!previousHasAlternatives && !previousStep?.connectionGuide ? previousStep : undefined}
                     outgoingStep={!isLast ? step : undefined}
                   />
                 ) : (
@@ -178,7 +178,7 @@ timelineDays.forEach(day => {
                 )}
               </div>
 
-              {!isLast && !hasAlternatives && !nextHasAlternatives && (
+              {!isLast && !hasAlternatives && (!nextHasAlternatives || !!step.connectionGuide) && (
                 <TransitStepBlock
                   transitDetail={step.transitDetail}
                   transit={step.transit}
@@ -1504,3 +1504,4 @@ timelineDays.forEach(day => {
     }
   }
 </style>
+

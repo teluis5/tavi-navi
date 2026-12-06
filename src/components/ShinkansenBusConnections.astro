@@ -53,7 +53,7 @@ const displayRows = rows.map((row, index) => ({
 ---
 
 <section class="connections" aria-labelledby="connections-heading" data-bus-date={today} data-bus-checked={busFeed.checkedAt}>
-  <h4 id="connections-heading">こまちからの接続目安</h4>
+  <h4 id="connections-heading">新幹線・バスの接続</h4>
   <div class="day-chips" role="group" aria-label="列車の曜日区分">
     {(['平日', '土休日'] as const).map((day) => <button type="button" data-day-choice={day} aria-pressed={day === '平日' ? 'true' : 'false'}>{day}</button>)}
   </div>
@@ -72,9 +72,9 @@ const displayRows = rows.map((row, index) => ({
                 <th scope="row">{row.name}{row.runDay?.includes('臨時') && '(臨時)'}{row.changedTimes.length > 0 && <small>時刻変更あり</small>}</th>
                 <td>{row.departure}</td>
                 <td>{row.station}{row.changedTimes.length > 0 && <small>変更時 {Array.from(new Set(row.changedTimes)).join('・')}</small>}</td>
-                <td data-bus-cell data-bus-part="departure" data-train-cutoff={row.cutoff} data-last-train={row.name === 'こまち13号' ? 'true' : undefined}>{row.duplicateBus ? '' : row.bus ? format(row.bus.departure) : buses.length ? (row.name === 'こまち13号' ? '13号以降接続なし' : '接続なし') : '要確認'}</td>
-                <td data-bus-cell data-bus-part="arrival">{row.duplicateBus ? '' : row.bus ? format(row.bus.arrival) : '—'}</td>
-                <td data-bus-cell data-bus-part="final">{row.duplicateBus ? '' : row.bus?.finalArrival ? format(row.bus.finalArrival) : '—'}</td>
+                <td data-bus-cell data-bus-part="departure" data-train-cutoff={row.cutoff} data-last-train={row.name === 'こまち13号' ? 'true' : undefined}>{row.duplicateBus ? '' : row.bus ? format(row.bus.departure) : buses.length ? (row.name === 'こまち13号' ? '—' : '接続なし') : '要確認'}</td>
+                <td data-bus-cell data-bus-part="arrival" colspan={row.name === 'こまち13号' && !row.bus && buses.length ? 2 : 1}>{row.name === 'こまち13号' && !row.bus && buses.length ? '13号以降接続なし' : row.duplicateBus ? '' : row.bus ? format(row.bus.arrival) : '—'}</td>
+                <td data-bus-cell data-bus-part="final" hidden={row.name === 'こまち13号' && !row.bus && buses.length > 0}>{row.duplicateBus ? '' : row.bus?.finalArrival ? format(row.bus.finalArrival) : '—'}</td>
               </tr>
             ))}
           </tbody>
@@ -97,7 +97,11 @@ const displayRows = rows.map((row, index) => ({
     const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
     const checked = Date.parse(section.dataset.busChecked || '');
     if (today !== section.dataset.busDate || !Number.isFinite(checked) || Date.now() - checked > 48 * 60 * 60 * 1000 || Date.now() < checked) {
-      section.querySelectorAll<HTMLElement>('[data-bus-cell]').forEach((cell) => { cell.textContent = cell.dataset.busPart === 'departure' ? '要確認' : '—'; });
+      section.querySelectorAll<HTMLTableCellElement>('[data-bus-cell]').forEach((cell) => {
+        cell.textContent = cell.dataset.busPart === 'departure' ? '要確認' : '—';
+        cell.colSpan = 1;
+        cell.hidden = false;
+      });
     }
   }
 </script>

@@ -18,7 +18,7 @@ const stationName = origin.replace(/前$/, '');
   <p class="status" data-status role="status">バスの時刻表を読み込んでいます。</p>
   <div data-results></div>
   {connectionGuide === 'tokyo-tazawako' && <div data-connection-guide><ShinkansenBusConnections /></div>}
-  <p class="credit">出典：<span data-publisher>羽後交通株式会社</span>（<a href="https://creativecommons.org/licenses/by/4.0/" data-license>CC BY 4.0</a>）・<a href="https://gtfs-data.jp/search?agencyId=ugokotsu" data-source>GTFS</a> <span data-updated></span></p>
+  <p class="credit">バス時刻出典：<span data-publisher>羽後交通株式会社</span>（<a href="https://creativecommons.org/licenses/by/4.0/" data-license>CC BY 4.0</a>）・<a href="https://gtfs-data.jp/search?agencyId=ugokotsu" data-source>GTFS</a> <span data-updated></span></p>
 </section>
 
 <script>
@@ -99,11 +99,11 @@ const stationName = origin.replace(/前$/, '');
           const checkDate = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', dateStyle: 'medium' }).format(checked);
           status.textContent = '';
           if (destination === '新玉川温泉' && key >= '20261201' && key <= '20261211') {
-            status.append('12月1日〜11日は臨時減便です。以下は通常ダイヤのため、実際の運行は');
+            status.append('12月1日〜11日は臨時減便。表示は通常ダイヤです。');
             const notice = document.createElement('a');
             notice.href = 'https://tazawako-kakunodate.com/wp-content/uploads/2026/11/shintamagawa_info202612.pdf';
-            notice.textContent = '臨時減便の時刻表';
-            status.append(notice, 'をご確認ください。');
+            notice.textContent = '減便時刻表を確認';
+            status.append(notice, '。');
           }
           widget.querySelector<HTMLElement>('[data-updated]')!.textContent = `${checkDate}更新`;
           for (const [from, to, heading] of [[station, destination, '行き'], [destination, station, '帰り']]) {
@@ -116,7 +116,7 @@ const stationName = origin.replace(/前$/, '');
             title.textContent = heading === '帰り' && finalStop
               ? `${heading}　${finalStop} → ${from} → ${to}`
               : `${heading}　${from} → ${to}${finalStop ? ` → ${finalStop}` : ''}`;
-            section.append(title);
+            if (!(heading === '行き' && connectionGuide)) section.append(title);
             if (heading === '行き' && connectionGuide) section.append(connectionGuide);
             const fromIds = new Set(version.stops.filter((s) => s.name === from).map((s) => s.id));
             const toIds = new Set(version.stops.filter((s) => s.name === to).map((s) => s.id));
@@ -142,12 +142,19 @@ const stationName = origin.replace(/前$/, '');
                   const cutoff = cell.dataset.trainCutoff;
                   const bus = cutoff ? rows.find((row) => row.departure >= minutes(cutoff) + 10) : undefined;
                   const duplicate = !!bus && used.has(bus.departure);
-                  cell.textContent = duplicate ? '' : bus ? formatMinutes(bus.departure) : rows.length ? (cell.dataset.lastTrain === 'true' ? '13号以降接続なし' : '接続なし') : '要確認';
+                  const noLaterConnection = !bus && rows.length > 0 && cell.dataset.lastTrain === 'true';
+                  cell.textContent = duplicate ? '' : bus ? formatMinutes(bus.departure) : rows.length ? (noLaterConnection ? '—' : '接続なし') : '要確認';
                   const trainRow = cell.parentElement;
-                  const arrivalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="arrival"]');
-                  const finalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="final"]');
-                  if (arrivalCell) arrivalCell.textContent = duplicate ? '' : bus ? formatMinutes(bus.arrival) : '—';
-                  if (finalCell) finalCell.textContent = duplicate ? '' : bus?.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival);
+                  const arrivalCell = trainRow?.querySelector<HTMLTableCellElement>('[data-bus-part="arrival"]');
+                  const finalCell = trainRow?.querySelector<HTMLTableCellElement>('[data-bus-part="final"]');
+                  if (arrivalCell) {
+                    arrivalCell.colSpan = noLaterConnection ? 2 : 1;
+                    arrivalCell.textContent = noLaterConnection ? '13号以降接続なし' : duplicate ? '' : bus ? formatMinutes(bus.arrival) : '—';
+                  }
+                  if (finalCell) {
+                    finalCell.hidden = noLaterConnection;
+                    finalCell.textContent = duplicate ? '' : bus?.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival);
+                  }
                   if (bus) used.add(bus.departure);
                 }
                 for (const bus of [...rows].reverse()) {
