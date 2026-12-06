@@ -40,7 +40,7 @@ export function gsiTransportLayers(overview: boolean): any[] {
     ...(overview ? [
       { id: 'overview-rail-base', type: 'line', source: 'overviewRail', maxzoom: 11, filter: ['==', ['get', 'kind'], 'rail'], paint: { 'line-color': '#202b30', 'line-width': 3.5 } },
       { id: 'overview-rail-dash', type: 'line', source: 'overviewRail', maxzoom: 11, filter: ['==', ['get', 'kind'], 'rail'], paint: { 'line-color': '#fff', 'line-width': 1.8, 'line-dasharray': [4.5, 4.5] } },
-      { id: 'overview-stations', type: 'symbol', source: 'overviewRail', maxzoom: 12, filter: ['==', ['get', 'kind'], 'station'], layout: { 'icon-image': 'overview-station-box', 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
+      { id: 'overview-stations', type: 'symbol', source: 'overviewRail', maxzoom: 12, filter: ['==', ['get', 'kind'], 'station'], layout: { 'icon-image': 'overview-station-box', 'icon-rotation-alignment': 'map', 'icon-rotate': ['coalesce', ['get', 'angle'], 0], 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
     ] : []),
     { id: 'ropeway', type: 'line', source: 'gsi', 'source-layer': 'RailCL', filter: ['==', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#44515a', 'line-width': 1.2 } },
     { id: 'station-outline', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['all', ['==', ['get', 'vt_sngldbl'], '駅部分'], ['!=', ['get', 'vt_rtcode'], '索道']], layout: { 'line-cap': 'square' }, paint: { 'line-color': '#202b30', 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 4, 16, 10] } },
@@ -49,14 +49,16 @@ export function gsiTransportLayers(overview: boolean): any[] {
   ];
 }
 
-function stationMidpoint(points: number[][]): number[] | null {
+function stationMidpoint(points: number[][]): { point: number[]; angle: number } | null {
   const lengths = points.slice(1).map((b, i) => Math.hypot((b[0] - points[i][0]) * Math.cos(points[i][1] * Math.PI / 180), b[1] - points[i][1]));
   const half = lengths.reduce((a, b) => a + b, 0) / 2;
   let traversed = 0;
   for (let i = 0; i < lengths.length; i++) {
     if (traversed + lengths[i] >= half && lengths[i] > 0) {
       const t = (half - traversed) / lengths[i];
-      return [points[i][0] + (points[i + 1][0] - points[i][0]) * t, points[i][1] + (points[i + 1][1] - points[i][1]) * t];
+      const dx = (points[i + 1][0] - points[i][0]) * Math.cos(points[i][1] * Math.PI / 180);
+      const dy = points[i + 1][1] - points[i][1];
+      return { point: [points[i][0] + (points[i + 1][0] - points[i][0]) * t, points[i][1] + dy * t], angle: -Math.atan2(dy, dx) * 180 / Math.PI };
     }
     traversed += lengths[i];
   }
@@ -119,7 +121,7 @@ export function attachGsiOverview(map: any, onStatus?: (failed: boolean) => void
         while (cursor < tiles.length) { const i = cursor++; results[i] = await loadTile(tiles[i][0], tiles[i][1], signal); }
       }));
       if (signal.aborted || current !== sequence) return;
-      const roads = empty(); const rail = empty(); const candidates: number[][] = []; const names: any[] = [];
+      const roads = empty(); const rail = empty(); const candidates: { point: number[]; angle: number }[] = []; const names: any[] = [];
       for (const tile of results) {
         roads.features.push(...tile.roads);
         names.push(...tile.names.filter((feature: any) => feature.geometry.type === 'Point' && [421, 422, 423].includes(feature.properties?.vt_code) && feature.properties?.vt_text));
@@ -131,8 +133,8 @@ export function attachGsiOverview(map: any, onStatus?: (failed: boolean) => void
             if (part.length < 2) continue;
             rail.features.push({ type: 'Feature', properties: { kind: 'rail' }, geometry: { type: 'LineString', coordinates: part } });
             if (props.vt_sngldbl !== '駅部分') continue;
-            const point = stationMidpoint(part); if (!point) continue;
-            candidates.push(point);
+            const candidate = stationMidpoint(part); if (!candidate) continue;
+            candidates.push(candidate);
           }
         }
       }
@@ -144,11 +146,11 @@ export function attachGsiOverview(map: any, onStatus?: (failed: boolean) => void
         const name = feature.properties.vt_text; const label = feature.geometry.coordinates;
         const distance = (p: number[]) => Math.hypot((p[0] - label[0]) * Math.cos(label[1] * Math.PI / 180), p[1] - label[1]);
         if (stations.some((station) => station.name === name && distance(station.point) < 0.004)) continue;
-        let nearest: number[] | undefined; let best = 0.004;
-        for (const candidate of candidates) { const d = distance(candidate); if (d < best) { best = d; nearest = candidate; } }
+        let nearest: { point: number[]; angle: number } | undefined; let best = 0.004;
+        for (const candidate of candidates) { const d = distance(candidate.point); if (d < best) { best = d; nearest = candidate; } }
         if (!nearest) continue;
-        stations.push({ name, point: nearest });
-        rail.features.push({ type: 'Feature', properties: { kind: 'station', name }, geometry: { type: 'Point', coordinates: nearest } });
+        stations.push({ name, point: nearest.point });
+        rail.features.push({ type: 'Feature', properties: { kind: 'station', name, angle: nearest.angle }, geometry: { type: 'Point', coordinates: nearest.point } });
       }
       map.getSource('overviewRoads')?.setData(roads);
       map.getSource('overviewRail')?.setData(rail);
