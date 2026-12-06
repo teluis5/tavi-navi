@@ -50,6 +50,9 @@ function cleanText(text?: string): string {
 
 <div class="spot-carousel-container" data-track-id={trackId}>
   {incomingStep && !incomingVaries && options[0] && <TransitStepBlock {...incomingTransit(options[0])} />}
+  {incomingVaries && options.map((option, index) => (
+    <div data-carousel-incoming hidden={index !== 0}><TransitStepBlock {...incomingTransit(option)} /></div>
+  ))}
   {leadHeading && (
     <div class="spot-lead-heading carousel-lead-heading">
       <h3 class="lead-text">{leadHeading}</h3>
@@ -80,7 +83,6 @@ function cleanText(text?: string): string {
     >
       {options.map((opt, optIdx) => (
         <div class={`carousel-slide-item ${optIdx === 0 ? 'is-active-slide' : ''}`}>
-          {incomingVaries && <TransitStepBlock {...incomingTransit(opt)} />}
           <SpotUnit
             title={opt.title}
             categoryLabel={opt.categoryLabel}
@@ -99,7 +101,6 @@ function cleanText(text?: string): string {
             spotData={opt.spotData}
             amenities={opt.amenities}
           />
-          {outgoingVaries && <TransitStepBlock {...outgoingTransit(opt)} />}
         </div>
       ))}
     </div>
@@ -115,6 +116,9 @@ function cleanText(text?: string): string {
       </div>
     )}
   </div>
+  {outgoingVaries && options.map((option, index) => (
+    <div data-carousel-outgoing hidden={index !== 0}><TransitStepBlock {...outgoingTransit(option)} /></div>
+  ))}
   {outgoingStep && !outgoingVaries && options[0] && <TransitStepBlock {...outgoingTransit(options[0])} />}
 </div>
 
@@ -128,8 +132,12 @@ function cleanText(text?: string): string {
       const tabScroll = container.querySelector<HTMLElement>('.swipe-tab-scroll');
       const dots = container.querySelectorAll<HTMLElement>('.indicator-dot');
       const slides = container.querySelectorAll<HTMLElement>('.carousel-slide-item');
+      const incomingPanels = container.querySelectorAll<HTMLElement>('[data-carousel-incoming]');
+      const outgoingPanels = container.querySelectorAll<HTMLElement>('[data-carousel-outgoing]');
 
       if (!track || slides.length === 0) return;
+      if (track.dataset.carouselReady) return;
+      track.dataset.carouselReady = 'true';
 
       const updateActive = (idx: number, scrollTab = false) => {
         tabs.forEach((tab, i) => {
@@ -149,6 +157,8 @@ function cleanText(text?: string): string {
         slides.forEach((slide, i) => {
           slide.classList.toggle('is-active-slide', i === idx);
         });
+        incomingPanels.forEach((panel, i) => { panel.hidden = i !== idx; });
+        outgoingPanels.forEach((panel, i) => { panel.hidden = i !== idx; });
       };
 
       // タブクリック：画面全体の縦スクロールを一切巻き込まず、トラック内のみ横スクロール
@@ -170,8 +180,6 @@ function cleanText(text?: string): string {
       track.addEventListener('mousedown', () => { isUserInteracting = true; }, { passive: true });
 
       track.addEventListener('scroll', () => {
-        if (!isUserInteracting) return;
-
         clearTimeout(scrollTimer);
         scrollTimer = setTimeout(() => {
           const trackRect = track.getBoundingClientRect();
@@ -190,7 +198,7 @@ function cleanText(text?: string): string {
             }
           });
 
-          updateActive(closestIdx, true);
+          updateActive(closestIdx, isUserInteracting);
         }, 50);
       }, { passive: true });
     });
@@ -205,6 +213,10 @@ function cleanText(text?: string): string {
   .spot-carousel-container {
     width: 100%;
     margin: 0;
+  }
+  [data-carousel-incoming][hidden],
+  [data-carousel-outgoing][hidden] {
+    display: none;
   }
   .spot-lead-heading,
   .carousel-lead-heading {
