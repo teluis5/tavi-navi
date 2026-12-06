@@ -213,7 +213,7 @@ const stationToc = station.id === 'tazawako' ? [
         <li><strong>旅の組み方</strong><span>{existingCourses[station.id]?.[0]?.detail ?? '目的地ごとに移動方法を確認'}</span></li>
       </ul>}
     </header>
-    {station.id === 'tazawako' && <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">トップ</a><span aria-hidden="true"> / </span><a href="/special/dokokanibyun/">どこかにビューーン！</a><span aria-hidden="true"> / </span><span>{station.name}駅</span></nav>}
+    {station.id === 'tazawako' && <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/special/dokokanibyun/">どこかにビューーン！</a><span aria-hidden="true"> / </span><a href={`/special/dokokanibyun/#line-${line.id}`}>{line.name}新幹線</a><span aria-hidden="true"> / </span><span>{station.name}駅</span></nav>}
   </div>
   <div class="station-body" style={`--line-color: ${line.color}; --line-tint: ${line.tint};`}>
     <aside class="station-sidebar" aria-label="目次とサイトメニュー">
