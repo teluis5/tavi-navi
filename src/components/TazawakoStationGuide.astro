@@ -5,6 +5,7 @@ import { getArticleSlug } from '../utils/slug';
 import TaviArticleCard from './TaviArticleCard.astro';
 import DokokaniArrivalWindows from './DokokaniArrivalWindows.astro';
 import SpotCarousel from './SpotCarousel.astro';
+import TazawakoLocalMap from './TazawakoLocalMap.astro';
 const hotelOptions = guide.hotels.map((hotel) => ({
   title: hotel.title,
   alternativeLabel: hotel.shortLabel,
@@ -31,8 +32,7 @@ const twoNightCourses = guide.courses.filter((course) => Number(course.nights) =
     <details><summary>東京着の時間帯から田沢湖発の目安を見る</summary><DokokaniArrivalWindows stationName="田沢湖" lineId="akita" direction="return" headingLevel={4} /></details>
     <p><a href="/special/dokokanibyun/compare/">候補駅の発着時間を比較する →</a></p>
   </section>
-  <section><h3>田沢湖駅周辺のお土産</h3>{guide.souvenirs.map((item) => <TaviArticleCard {...item} />)}</section>
-  <section><h3>田沢湖駅周辺の飲食店</h3>{guide.restaurants.map((item) => <TaviArticleCard {...item} />)}</section>
+  <section><h3>田沢湖駅周辺の飲食・お土産マップ</h3><TazawakoLocalMap /></section>
   <section><h3>田沢湖駅周辺の宿泊先</h3><p>駅前ではなく、湖畔・高原エリアの宿です。バスや送迎、宿の営業を確認してください。</p><p class="disclosure">※ 宿泊予約リンクには広告を含みます。</p>
     <SpotCarousel options={hotelOptions} />
   </section>

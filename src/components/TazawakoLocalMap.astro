@@ -1,0 +1,85 @@
+---
+import { tazawakoGuide } from '../data/tazawako-guide';
+const places = tazawakoGuide.localMap;
+---
+<div class="local-map-section" data-local-map data-places={JSON.stringify(places)}>
+  <div class="map-layout">
+  <div class="map-column">
+    <div class="map" data-map role="region" aria-label="田沢湖駅周辺の飲食店とお土産の地図"></div>
+    <p class="map-status" data-map-status>地図を読み込めない場合は、施設一覧から各施設の地図を確認できます。</p>
+  </div>
+  <ul class="places">{places.map((place, index) => <li>
+    <button type="button" data-place-index={index} aria-pressed="false"><span class:list={['number', { station: place.id === 'station' }]}>{index + 1}</span><span><strong>{place.label}</strong><small>{place.type}</small></span></button>
+    <p>{place.description}</p><div class="links"><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`} target="_blank" rel="noopener noreferrer">地図で開く ↗</a><a href={place.source} target="_blank" rel="noopener noreferrer">施設情報 ↗</a></div>
+  </li>)}</ul>
+  </div>
+  <p class="note">地図は道路・線路・水面を、地図記号を参考に簡略表示しています。営業時間・取扱商品は変わる場合がありますので、訪問前に各施設へご確認ください。</p>
+</div>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+<script is:inline src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script is:inline>
+  document.querySelectorAll('[data-local-map]').forEach((root) => {
+    const container = root.querySelector('[data-map]');
+    const status = root.querySelector('[data-map-status]');
+    if (!window.maplibregl || !container) return;
+    try {
+      const points = JSON.parse(root.dataset.places);
+      const roadWidth = ['match', ['get', 'vt_rnkwidth'], '19.5m以上', 7, '13m-19.5m未満', 6, '5.5m-13m未満', 5, '3m-5.5m未満', 3.5, 2.8];
+      const map = new maplibregl.Map({
+        container, center: [140.7229, 39.70005], zoom: 16, minZoom: 4, maxZoom: 19, dragRotate: false,
+        style: {
+          version: 8,
+          glyphs: 'https://gsi-cyberjapan.github.io/optimal_bvmap/glyphs/{fontstack}/{range}.pbf',
+          sources: {
+            gsi: { type: 'vector', tiles: ['https://cyberjapandata.gsi.go.jp/xyz/optimal_bvmap-v1/{z}/{x}/{y}.pbf'], minzoom: 4, maxzoom: 16, attribution: '<a href="https://maps.gsi.go.jp/development/vt_expt.html" target="_blank" rel="noopener noreferrer">地理院地図Vector（加工）</a>' },
+          },
+          layers: [
+            { id: 'land-background', type: 'background', paint: { 'background-color': ['step', ['zoom'], '#dceff3', 8, '#f5f5f3'] } },
+            { id: 'land', type: 'fill', source: 'gsi', 'source-layer': 'AdmArea', maxzoom: 8, paint: { 'fill-color': '#f5f5f3' } },
+            { id: 'water', type: 'fill', source: 'gsi', 'source-layer': 'WA', paint: { 'fill-color': '#dceff3', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10, ['case', ['in', ['get', 'vt_code'], ['literal', [5201, 5202, 5203, 5211, 5212, 5290]]], 0, 1], 11, 1] } },
+            { id: 'rivers', type: 'line', source: 'gsi', 'source-layer': 'RvrCL', paint: { 'line-color': '#c8e6ec', 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 1, 16, 3, 19, 5] } },
+            { id: 'roads-outline', type: 'line', source: 'gsi', 'source-layer': 'RdCL', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#a29788', 'line-width': roadWidth } },
+            { id: 'roads-fill', type: 'line', source: 'gsi', 'source-layer': 'RdCL', layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': '#fffdf8', 'line-width': ['max', 1, ['-', roadWidth, 1.5]] } },
+            { id: 'rail-base', type: 'line', source: 'gsi', 'source-layer': 'RailCL', filter: ['!=', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#202b30', 'line-width': 5 } },
+            { id: 'rail-dash', type: 'line', source: 'gsi', 'source-layer': 'RailCL', filter: ['!=', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#fff', 'line-width': 2.8, 'line-dasharray': [4.5, 4.5] } },
+            { id: 'ropeway', type: 'line', source: 'gsi', 'source-layer': 'RailCL', filter: ['==', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#44515a', 'line-width': 1.2 } },
+            { id: 'station-outline', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['all', ['==', ['get', 'vt_sngldbl'], '駅部分'], ['!=', ['get', 'vt_rtcode'], '索道']], layout: { 'line-cap': 'square' }, paint: { 'line-color': '#202b30', 'line-width': 10 } },
+            { id: 'station-fill', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['all', ['==', ['get', 'vt_sngldbl'], '駅部分'], ['!=', ['get', 'vt_rtcode'], '索道']], layout: { 'line-cap': 'butt' }, paint: { 'line-color': '#fff', 'line-width': 7 } },
+            { id: 'station-names', type: 'symbol', source: 'gsi', 'source-layer': 'Anno', minzoom: 12, filter: ['in', ['get', 'vt_code'], ['literal', [421, 422, 423]]], layout: { 'text-field': ['get', 'vt_text'], 'text-font': ['NotoSansJP-Regular'], 'text-size': 12, 'text-offset': [0, -1.2], 'text-anchor': 'bottom' }, paint: { 'text-color': '#202b30', 'text-halo-color': '#fff', 'text-halo-width': 1.5 } },
+          ],
+        },
+      });
+      map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
+      map.scrollZoom.disable();
+      map.touchZoomRotate.disableRotation();
+      const markers = points.map((place, index) => {
+        const element = document.createElement('button');
+        element.type = 'button'; element.className = `local-map-marker ${place.id === 'station' ? 'station' : 'food'}`;
+        element.textContent = String(index + 1); element.setAttribute('aria-label', place.label);
+        const label = document.createElement('strong'); label.textContent = place.label;
+        const marker = new maplibregl.Marker({ element }).setLngLat([place.lon, place.lat]).setPopup(new maplibregl.Popup({ offset: 20 }).setDOMContent(label)).addTo(map);
+        element.addEventListener('click', () => setSelected(index, false));
+        return marker;
+      });
+      function setSelected(index, showPopup) {
+        root.querySelectorAll('[data-place-index]').forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+        if (showPopup) { map.panTo(markers[index].getLngLat()); if (!markers[index].getPopup().isOpen()) markers[index].togglePopup(); }
+      }
+      root.querySelectorAll('[data-place-index]').forEach((button) => button.addEventListener('click', () => setSelected(Number(button.dataset.placeIndex), true)));
+      map.on('load', () => { status.hidden = true; });
+      map.on('error', (event) => { console.warn('Map data could not be loaded', event.error); status.hidden = false; });
+    } catch (error) { console.warn('Map could not be initialized', error); }
+  });
+</script>
+<style>
+  .map { height: 320px; width: 100%; border-radius: 8px; background: #f5f5f3; overflow: hidden; }.map-status, .note { color: #526676; font-size: 13px; line-height: 1.7; }.map-status[hidden] { display: none; }
+  .places { list-style: none; margin: 16px 0; padding: 0; }.places li { padding: 12px 0; border-bottom: 1px solid #dce5e9; }.places button { display: flex; gap: 10px; align-items: center; width: 100%; border: 0; padding: 4px 0; text-align: left; background: transparent; color: #173b43; cursor: pointer; }.places button[aria-pressed="true"] strong { color: #a13627; }.places strong, .places small { display: block; }.places small { color: #526676; margin-top: 3px; }.places p { margin: 4px 0 4px 38px; color: #526676; font-size: 14px; line-height: 1.6; }.links { margin-left: 38px; display: flex; gap: 16px; }.links a { color: #075a68; font-size: 13px; }
+  .number, :global(.local-map-marker) { width: 28px; height: 28px; display: inline-flex; justify-content: center; align-items: center; flex: none; border-radius: 50%; background: #b74432; color: white; font-size: 14px; font-weight: 700; }.number.station, :global(.local-map-marker.station) { background: #126b77; }:global(.local-map-marker) { width: 30px; height: 30px; border: 2px solid #fff; box-sizing: border-box; box-shadow: 0 1px 4px #0006; }
+  @media (min-width: 1024px) {
+    .map-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 32%); gap: 24px; align-items: start; }
+    .map-column { min-width: 0; }
+    .map { height: 600px; }
+    .places { margin: 0; max-height: 600px; overflow-y: auto; }
+    .places li:first-child { padding-top: 0; }
+  }
+</style>

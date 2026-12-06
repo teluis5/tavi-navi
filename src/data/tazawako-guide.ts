@@ -4,6 +4,12 @@ import onsen from '../assets/photos/akita/05乳頭温泉郷　鶴の湯温泉.jp
 import tamagawa from '../content/blog/tazawako-shared/tamagawa-geothermal.jpg';
 
 export const tazawakoGuide = {
+  localMap: [
+    { id: 'station', label: '田沢湖駅・NewDays', type: '駅・お土産', lat: 39.700331, lon: 140.722691, description: 'NewDaysは駅1階の改札外、待合室の脇。', source: 'https://shop.jr-cross.co.jp/eki/spot/detail?code=1552496', mapQuery: 'NewDays KIOSK 田沢湖駅店' },
+    { id: 'tazawako-ichi', label: '田沢湖市・そば五郎', type: 'お土産・飲食', lat: 39.699931, lon: 140.723158, description: '駅前物産館と館内のそば店。位置は公式地図の表示中心を使った目安です。', source: 'https://www.tsurunoyu.com/soba/access.html', mapQuery: '駅前物産館 田沢湖市' },
+    { id: 'ekimae-shokudo', label: '駅前食堂', type: '飲食', lat: 39.700194, lon: 140.723064, description: '田沢湖駅前の食堂。営業状況は出発前に確認。', source: 'https://tazawako-kakunodate.com/spots/6192/', mapQuery: '駅前食堂 田沢湖' },
+    { id: 'momoya', label: '割烹 桃屋', type: '飲食', lat: 39.699493, lon: 140.723882, description: '駅周辺の食事候補。営業日や貸切の有無を事前に確認。', source: 'https://tazawako-kakunodate.com/spots/6196/', mapQuery: '割烹 桃屋 田沢湖' },
+  ],
   highlights: [
     { title: '田沢湖', description: '湖畔を巡り、たつこ像や湖の景色を楽しむ。', image: lake, alt: '紅葉に彩られた田沢湖と青空', href: '/akita/dokokanibyun-tazawako-no-car/', caption: '田沢湖（秋の風景）' },
     { title: '乳頭温泉郷', description: '山あいの温泉宿へ。宿ごとにバスや送迎を確認。', image: onsen, alt: '乳頭温泉郷の鶴の湯温泉', href: '/akita/dokokanibyun-nyuto-onsen-yumeguri/', caption: '乳頭温泉郷・鶴の湯温泉（秋の風景）' },
