@@ -1,5 +1,4 @@
 ---
-import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { tazawakoGuide as guide } from '../data/tazawako-guide';
 import { getArticleSlug } from '../utils/slug';
@@ -19,21 +18,6 @@ const publishedArticles = await getCollection('articles', ({ data }) => data.lan
 const articleUrls = new Set(publishedArticles.map((article) => `/${article.data.pref}/${getArticleSlug(article.id, article.data.pref)}/`));
 const twoNightCourses = guide.courses.filter((course) => Number(course.nights) === 2 && articleUrls.has(course.url));
 ---
-<section class="guide-section">
-  <h2>田沢湖駅からの見どころ</h2>
-  <p>湖畔や温泉は駅から離れています。バス・送迎と季節ごとの営業をご確認ください。</p>
-  <div class="highlights" data-station-carousel aria-label="田沢湖駅からの見どころ">
-    <div class="slides" data-slides>
-      {guide.highlights.map((item, i) => <article class="slide" aria-label={`${i + 1} / ${guide.highlights.length}`}>
-        <Image src={item.image} alt={item.alt} width={900} format="webp" loading="lazy" />
-        <div class="slide-content"><h3>{item.title}</h3><p>{item.description}</p><a href={item.href}>関連コースを見る →</a>
-          <p class="credit">{item.caption}｜写真提供：<a href="https://akita-fun.jp/photo_gallery">一般社団法人 秋田県観光連盟「あきたファン」</a></p>
-          <div class="slide-nav"><button type="button" data-step="-1" disabled={i === 0}>← 前へ</button><span>{i + 1} / {guide.highlights.length}</span><button type="button" data-step="1" disabled={i === guide.highlights.length - 1}>次へ →</button></div>
-        </div>
-      </article>)}
-    </div>
-  </div>
-</section>
 <section class="guide-section"><h2>田沢湖駅からの1泊2日コース</h2>
   <p>確定した列車とバスの接続を確認して、行き先を選びましょう。</p>
   {guide.courses.filter((c) => c.nights === 1).map((c) => <TaviArticleCard {...c} />)}
@@ -54,25 +38,9 @@ const twoNightCourses = guide.courses.filter((course) => Number(course.nights) =
   </section>
   <section><h3>田沢湖駅周辺の旅の小ネタ</h3>{guide.trivia.map((item) => <TaviArticleCard {...item} />)}</section>
 </section>
-<script>
-  document.querySelectorAll<HTMLElement>('[data-station-carousel]').forEach((carousel) => {
-    const scroller = carousel.querySelector<HTMLElement>('[data-slides]');
-    if (!scroller) return;
-    scroller.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((button) => {
-      button.addEventListener('click', () => {
-        const slide = button.closest<HTMLElement>('.slide');
-        const target = Number(button.dataset.step) < 0 ? slide?.previousElementSibling : slide?.nextElementSibling;
-        if (target instanceof HTMLElement) scroller.scrollTo({ left: target.offsetLeft - scroller.offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
-      });
-    });
-  });
-</script>
+
 <style>
   .guide-section { margin-top: 40px; } h2 { font-size: 20px; line-height: 1.4; margin: 0 0 14px; } h3 { font-size: 18px; line-height: 1.4; margin: 0 0 12px; }
-  p, li { font-size: 15px; line-height: 1.8; } a { color: #075a68; } .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; }
-  .slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; border: 1px solid #dce5e9; border-radius: 10px; overflow: hidden; box-sizing: border-box; }
-  .slide img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; display: block; } .slide-content { padding: 16px; }.slide-content p { margin: 6px 0; }
-  .credit { font-size: 12px; color: #526676; }.slide-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 16px; font-size: 13px; }
-  button { min-height: 44px; padding: 8px 14px; border: 1px solid #79959b; border-radius: 6px; color: #075a68; background: #fff; font-weight: 700; cursor: pointer; } button:disabled { opacity: .45; cursor: default; }
+  p, li { font-size: 15px; line-height: 1.8; } a { color: #075a68; }
   .useful > section { padding-top: 24px; margin-top: 24px; border-top: 1px solid #dce5e9; }.useful details { margin: 8px 0; padding: 12px; background: #f2f6f7; border-radius: 8px; }.useful summary { color: #075a68; cursor: pointer; font-weight: 700; }.disclosure { font-size: 13px; color: #526676; }
 </style>
