@@ -41,12 +41,73 @@ export function gsiTransportLayers(overview: boolean): any[] {
       { id: 'overview-rail-base', type: 'line', source: 'overviewRail', maxzoom: 11, filter: ['==', ['get', 'kind'], 'rail'], paint: { 'line-color': '#202b30', 'line-width': 3.5 } },
       { id: 'overview-rail-dash', type: 'line', source: 'overviewRail', maxzoom: 11, filter: ['==', ['get', 'kind'], 'rail'], paint: { 'line-color': '#fff', 'line-width': 1.8, 'line-dasharray': [4.5, 4.5] } },
       { id: 'overview-stations', type: 'symbol', source: 'overviewRail', maxzoom: 12, filter: ['==', ['get', 'kind'], 'station'], layout: { 'icon-image': 'overview-station-box', 'icon-rotation-alignment': 'map', 'icon-rotate': ['coalesce', ['get', 'angle'], 0], 'icon-allow-overlap': true, 'icon-ignore-placement': true } },
+      { id: 'overview-station-hit', type: 'circle', source: 'overviewRail', maxzoom: 12, filter: ['==', ['get', 'kind'], 'station'], paint: { 'circle-radius': 12, 'circle-color': '#000', 'circle-opacity': 0.01 } },
     ] : []),
     { id: 'ropeway', type: 'line', source: 'gsi', 'source-layer': 'RailCL', filter: ['==', ['get', 'vt_rtcode'], '索道'], paint: { 'line-color': '#44515a', 'line-width': 1.2 } },
     { id: 'station-outline', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['all', ['==', ['get', 'vt_sngldbl'], '駅部分'], ['!=', ['get', 'vt_rtcode'], '索道']], layout: { 'line-cap': 'square' }, paint: { 'line-color': '#202b30', 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 4, 16, 10] } },
     { id: 'station-fill', type: 'line', source: 'gsi', 'source-layer': 'RailCL', minzoom: 12, filter: ['all', ['==', ['get', 'vt_sngldbl'], '駅部分'], ['!=', ['get', 'vt_rtcode'], '索道']], layout: { 'line-cap': 'butt' }, paint: { 'line-color': '#fff', 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 2, 16, 7] } },
     { id: 'station-names', type: 'symbol', source: 'gsi', 'source-layer': 'Anno', minzoom: 12, filter: ['in', ['get', 'vt_code'], ['literal', [421, 422, 423]]], layout: { 'text-field': ['get', 'vt_text'], 'text-font': ['NotoSansJP-Regular'], 'text-size': 12, 'text-offset': [0, -1.2], 'text-anchor': 'bottom' }, paint: { 'text-color': '#202b30', 'text-halo-color': '#fff', 'text-halo-width': 1.5 } },
   ];
+}
+
+/** Station names are independent of the map's station or tourism content. */
+export function attachGsiStationInfo(map: any, maplibre: any, overview: boolean) {
+  const supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)');
+  let hoverPopup: any; let selectedPopup: any; let selectedKey = '';
+  const findStation = (event: any, layer: string) => {
+    const feature = event.features?.[0];
+    if (!feature) return null;
+    if (layer === 'overview-station-hit') {
+      const name = feature.properties?.name;
+      return name && feature.geometry?.type === 'Point' ? { name, point: feature.geometry.coordinates } : null;
+    }
+    // At street zoom, the GSI station section is a line; match it to the
+    // closest official station annotation rather than infer a name from tracks.
+    const parts = feature.geometry?.type === 'LineString' ? [feature.geometry.coordinates] : feature.geometry?.type === 'MultiLineString' ? feature.geometry.coordinates : [];
+    const locations = parts.map(stationMidpoint).filter(Boolean);
+    if (!locations.length) return null;
+    const labels = map.querySourceFeatures('gsi', { sourceLayer: 'Anno' });
+    let best = 0.004; let result: any = null;
+    for (const label of labels) {
+      if (label.geometry?.type !== 'Point' || ![421, 422, 423].includes(label.properties?.vt_code) || !label.properties?.vt_text) continue;
+      const [lon, lat] = label.geometry.coordinates;
+      for (const station of locations) {
+        const distance = Math.hypot((station.point[0] - lon) * Math.cos(lat * Math.PI / 180), station.point[1] - lat);
+        if (distance < best) { best = distance; result = { name: label.properties.vt_text, point: station.point }; }
+      }
+    }
+    return result;
+  };
+  const closeHover = () => { hoverPopup?.remove(); hoverPopup = undefined; map.getCanvas().style.cursor = ''; };
+  const show = (station: any, pinned: boolean) => {
+    if (!station) { if (!pinned) closeHover(); return; }
+    const key = `${station.name}:${station.point.join(',')}`;
+    if (pinned) {
+      closeHover();
+      if (selectedPopup && selectedKey === key) { selectedPopup.remove(); selectedPopup = undefined; selectedKey = ''; return; }
+      selectedPopup?.remove(); selectedKey = key;
+      selectedPopup = new maplibre.Popup({ closeButton: true, closeOnClick: false, offset: 12 }).setLngLat(station.point).setText(station.name).addTo(map);
+      selectedPopup.on('close', () => { selectedPopup = undefined; selectedKey = ''; });
+    } else {
+      if (!supportsHover.matches || selectedPopup) return;
+      map.getCanvas().style.cursor = 'pointer';
+      if (!hoverPopup) hoverPopup = new maplibre.Popup({ closeButton: false, closeOnClick: false, offset: 12 });
+      hoverPopup.setLngLat(station.point).setText(station.name).addTo(map);
+    }
+  };
+  map.on('load', () => {
+    const layers = overview ? ['overview-station-hit', 'station-outline'] : ['station-outline'];
+    layers.forEach((layer) => {
+      map.on('mousemove', layer, (event: any) => show(findStation(event, layer), false));
+      map.on('mouseleave', layer, closeHover);
+      map.on('click', layer, (event: any) => show(findStation(event, layer), true));
+    });
+    map.on('click', (event: any) => {
+      if (!selectedPopup) return;
+      if (!map.queryRenderedFeatures(event.point, { layers }).length) { selectedPopup.remove(); selectedPopup = undefined; selectedKey = ''; }
+    });
+  });
+  map.on('remove', () => { hoverPopup?.remove(); selectedPopup?.remove(); });
 }
 
 function stationMidpoint(points: number[][]): { point: number[]; angle: number } | null {

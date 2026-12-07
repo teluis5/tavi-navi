@@ -36,7 +36,7 @@ const icons = {
   <p class="note">地図は道路・線路・水面を簡略表示しています。施設の営業や交通は出発前にご確認ください。{!isSightseeing && <> 田沢湖市とそば五郎は同じ建物内のため、ピンを左右にずらしています。観光案内所の位置：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></>}</p>
 </div>
 <script>
-  import { attachGsiOverview, gsiArchiveUrl, gsiOverviewSources, gsiTransportLayers, registerGsiProtocol } from '../lib/gsi-overview';
+  import { attachGsiOverview, attachGsiStationInfo, gsiArchiveUrl, gsiOverviewSources, gsiTransportLayers, registerGsiProtocol } from '../lib/gsi-overview';
   if (!window.taviMapLibraryPromise) {
     window.taviMapLibraryPromise = () => {
       if (window.taviMapLoading) return window.taviMapLoading;
@@ -92,6 +92,7 @@ const icons = {
         const overviewStatus = root.querySelector('[data-overview-status]');
         if (overviewStatus) overviewStatus.hidden = !failed;
       });
+      attachGsiStationInfo(map, window.maplibregl, sightseeing);
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
       map.scrollZoom.disable();
       map.touchZoomRotate.disableRotation();
