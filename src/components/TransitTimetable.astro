@@ -167,9 +167,8 @@ const stationName = origin.replace(/前$/, '');
                 if (start > 0) start--; // 接続できない直前の定期列車を１本表示する。
                 const lastBusArrival = rows.at(-1)?.arrival;
                 const anchor = trains.find((train) => train.name === 'こまち32号');
-                const endAfter = Math.max(lastBusArrival === undefined ? 0 : lastBusArrival + 10, anchor ? minutes(anchor.station) : 0);
-                const nextRegular = trains.find((train) => !train.limited && minutes(train.station) > endAfter);
-                const end = nextRegular ? minutes(nextRegular.station) : Infinity;
+                const finalConnectingTrain = lastBusArrival === undefined ? undefined : trains.find((train) => !train.limited && earliestDeparture(train) >= lastBusArrival + 10);
+                const end = anchor ? minutes(anchor.station) : finalConnectingTrain ? minutes(finalConnectingTrain.station) : 0;
                 let lastShownBus = -1;
                 for (const train of firstPossible < 0 ? [] : trains.slice(start).filter((item) => minutes(item.station) <= end)) {
                   const bus = [...rows].reverse().find((item) => earliestDeparture(train) >= item.arrival + 10);
