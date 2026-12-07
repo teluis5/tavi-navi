@@ -12,7 +12,7 @@ export interface Props {
   transitBadge?: string;
   transitRoute?: string;
   transitSpecs?: string[];
-  connectionGuide?: 'tokyo-tazawako';
+  connectionGuide?: 'tokyo-tazawako' | 'tazawako-tokyo';
   timetable?: {
     destination?: string;
     finalStop?: string;
@@ -216,3 +216,4 @@ const hasContent = !!(method || route || specs.length > 0 || timetable || transi
     color: #0c4a5e;
   }
 </style>
+

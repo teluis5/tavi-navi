@@ -1,5 +1,6 @@
 ---
 import ShinkansenBusConnections from './ShinkansenBusConnections.astro';
+import ReturnTrainConnections from './ReturnTrainConnections.astro';
 interface Props {
   destination?: string;
   origin?: string;
@@ -7,7 +8,7 @@ interface Props {
   direction?: 'outbound' | 'return' | 'both';
   destinations?: string[];
   finalStop?: string;
-  connectionGuide?: 'tokyo-tazawako';
+  connectionGuide?: 'tokyo-tazawako' | 'tazawako-tokyo';
 }
 const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop, connectionGuide } = Astro.props;
 const stationName = origin.replace(/前$/, '');
@@ -18,6 +19,7 @@ const stationName = origin.replace(/前$/, '');
   <p class="status" data-status role="status">バスの時刻表を読み込んでいます。</p>
   <div data-results></div>
   {connectionGuide === 'tokyo-tazawako' && <div data-connection-guide><ShinkansenBusConnections /></div>}
+  {connectionGuide === 'tazawako-tokyo' && <div data-return-connection-guide><ReturnTrainConnections /></div>}
   <p class="credit">バス時刻出典：<span data-publisher>羽後交通株式会社</span>（<a href="https://creativecommons.org/licenses/by/4.0/" data-license>CC BY 4.0</a>）・<a href="https://gtfs-data.jp/search?agencyId=ugokotsu" data-source>GTFS</a> <span data-updated></span></p>
 </section>
 
@@ -41,6 +43,16 @@ const stationName = origin.replace(/前$/, '');
     const status = widget.querySelector<HTMLElement>('[data-status]')!;
     const results = widget.querySelector<HTMLElement>('[data-results]')!;
     const connectionGuide = widget.querySelector<HTMLElement>('[data-connection-guide]');
+    const returnGuide = widget.querySelector<HTMLElement>('[data-return-connection-guide]');
+    const returnSection = returnGuide?.querySelector<HTMLElement>('[data-return-guide]');
+    type ReturnTrain = { day: string; name: string; station: string; tokyo: string; changed: string[]; tokyoChanged: string[]; limited: boolean };
+    const returnTrains: ReturnTrain[] = returnSection ? JSON.parse(returnSection.dataset.trains || '[]') : [];
+    returnSection?.querySelectorAll<HTMLButtonElement>('[data-return-day]').forEach((button) => {
+      button.addEventListener('click', () => {
+        returnSection.querySelectorAll<HTMLButtonElement>('[data-return-day]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+        returnSection.querySelectorAll<HTMLElement>('[data-return-panel]').forEach((panel) => { panel.hidden = panel.dataset.returnPanel !== button.dataset.returnDay; });
+      });
+    });
     const station = widget.dataset.originName || '田沢湖駅前';
     const stopSelector = widget.querySelector<HTMLSelectElement>('[data-stop]');
     const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
@@ -67,6 +79,7 @@ const stationName = origin.replace(/前$/, '');
         const render = () => {
           const destination = stopSelector?.value || widget.dataset.destination || '乳頭蟹場温泉';
           if (connectionGuide) widget.insertBefore(connectionGuide, results.nextSibling);
+          if (returnGuide) widget.insertBefore(returnGuide, results.nextSibling);
           results.replaceChildren();
           const key = selectedDate.replaceAll('-', '');
           const version = versions.find((v) => v.start <= key && key <= v.end);
@@ -118,6 +131,7 @@ const stationName = origin.replace(/前$/, '');
               : `${heading}　${from} → ${to}${finalStop ? ` → ${finalStop}` : ''}`;
             if (!(heading === '行き' && connectionGuide)) section.append(title);
             if (heading === '行き' && connectionGuide) section.append(connectionGuide);
+            if (heading === '帰り' && returnGuide) section.append(returnGuide);
             const fromIds = new Set(version.stops.filter((s) => s.name === from).map((s) => s.id));
             const toIds = new Set(version.stops.filter((s) => s.name === to).map((s) => s.id));
             const finalIds = new Set(version.stops.filter((s) => s.name === finalStop).map((s) => s.id));
@@ -134,6 +148,40 @@ const stationName = origin.replace(/前$/, '');
               }
             }
             rows.sort((a, b) => a.departure - b.departure);
+            if (heading === '帰り' && returnSection) {
+              for (const panel of returnSection.querySelectorAll<HTMLElement>('[data-return-panel]')) {
+                const body = panel.querySelector<HTMLTableSectionElement>('[data-return-body]')!;
+                body.replaceChildren();
+                const trains = returnTrains.filter((train) => train.day === panel.dataset.returnPanel && !train.limited)
+                  .sort((a, b) => minutes(a.station) - minutes(b.station));
+                for (const bus of rows) {
+                  const train = trains.find((item) => Math.min(...[item.station, ...item.changed].map(minutes)) >= bus.arrival + 10);
+                  const row = document.createElement('tr');
+                  const values = [bus.firstDeparture === undefined ? '—' : formatMinutes(bus.firstDeparture), formatMinutes(bus.departure), formatMinutes(bus.arrival), train?.name || '接続なし', train?.station || '—', train?.tokyo || '—'];
+                  values.forEach((value, index) => {
+                    const cell = document.createElement('td');
+                    cell.textContent = value;
+                    const changes = index === 4 ? train?.changed : index === 5 ? train?.tokyoChanged : undefined;
+                    if (changes?.length) {
+                      const note = document.createElement('small');
+                      note.textContent = `変更時 ${[...new Set(changes)].join('・')}`;
+                      note.style.display = 'block';
+                      cell.append(note);
+                    }
+                    row.append(cell);
+                  });
+                  body.append(row);
+                }
+                if (!rows.length) {
+                  const row = document.createElement('tr');
+                  const cell = document.createElement('td');
+                  cell.colSpan = 6;
+                  cell.textContent = 'この日の直通便は確認できません。';
+                  row.append(cell);
+                  body.append(row);
+                }
+              }
+            }
             if (heading === '行き' && connectionGuide) {
               for (const body of connectionGuide.querySelectorAll<HTMLTableSectionElement>('tbody')) {
                 body.querySelectorAll('[data-bus-only]').forEach((row) => row.remove());
@@ -186,7 +234,7 @@ const stationName = origin.replace(/前$/, '');
               const empty = document.createElement('p');
               empty.textContent = 'この日の直通便は確認できません。';
               section.append(empty);
-            } else if (!(heading === '行き' && connectionGuide)) {
+            } else if (!(heading === '行き' && connectionGuide) && !(heading === '帰り' && returnGuide)) {
               const list = document.createElement('ul');
               list.className = 'departures';
               for (const row of rows) {
