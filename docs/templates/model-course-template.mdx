@@ -1,0 +1,76 @@
+---
+# 下書き用のひな形。src/content/articles/ にコピーし、確認済み情報へ置換する。
+title: "{出発地・目的地・日数}"
+description: "{交通手段・行程・成立条件}"
+pubDate: 2026-01-01
+lang: "ja"
+pref: "{都道府県slug}"
+category: "モデルコース"
+season: "{対象季節}"
+departure: "{出発地}"
+duration: "1泊2日"
+cities: []
+tags: []
+draft: true
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+{/* 使用前に model-course-transit.md を読む。仮文字・未確認情報を残して公開しない。 */}
+
+（目的地と楽しみ、日数、移動手段を短く紹介する。）
+
+<TrainCondition text="{予約・運行・営業などの成立条件}" />
+
+## {旅の魅力}を楽しむ旅程
+
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '{出発地} → {宿泊先}',
+    steps: [
+      {
+        leadHeading: '{出発時の楽しみ}',
+        title: '{到着駅}',
+        points: ['{確認した交通・乗換条件}'],
+        transitDetail: { method: '{共通の移動手段}', route: '{駅 → 宿泊エリア}' }
+      },
+      {
+        leadHeading: '{宿で楽しめること}',
+        title: '宿泊先を選ぶ',
+        alternatives: [
+          {
+            alternativeLabel: '{宿A}', title: '{宿Aの名称}',
+            points: ['{宿Aの魅力と営業条件}'],
+            incomingTransitDetail: { method: '{宿Aへの移動}', route: '{駅 → 宿A}' },
+            transitDetail: { method: '{宿Aからの移動}', route: '{宿A → 次の場所}' }
+          },
+          {
+            alternativeLabel: '{宿B}', title: '{宿Bの名称}',
+            points: ['{宿Bの魅力と営業条件}'],
+            incomingTransitDetail: { method: '{宿Bへの移動}', route: '{駅 → 宿B}' },
+            transitDetail: { method: '{宿Bからの移動}', route: '{宿B → 次の場所}' }
+          }
+        ]
+      },
+      { leadHeading: '{立ち寄り先の楽しみ}', title: '{立ち寄り先}', points: ['{見どころ・営業条件}'] }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '{宿泊先} → {帰着地}',
+    steps: [
+      { leadHeading: '{朝の過ごし方}', title: '{宿泊先を出発}', transitDetail: { method: '{帰りの移動手段}', route: '{宿泊先 → 駅}' } },
+      { leadHeading: '{帰路の楽しみ}', title: '{帰着駅}', points: ['{帰りの接続条件}'] }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+（対象期間、営業日、必要な予約、最終便や運休時の判断を確認済みの公式情報に基づき記載する。）
+
+{/* 実在する関連記事だけ指定。必要に応じて CourseBudget や TransitBookingHub を追加する。 */}
+<RelatedCourseCards pref="{都道府県slug}" currentSlug="{現在の記事slug}" />
+
