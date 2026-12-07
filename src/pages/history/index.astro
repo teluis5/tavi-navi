@@ -3,6 +3,22 @@ import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 import { PREFECTURES } from '../../data/prefectures';
 import { getArticleSlug } from '../../utils/slug';
+import triviaDb from '../../data/trivia.json';
+
+const triviaBySlug = new Map(
+  triviaDb.items.map((item) => [item.slug, item])
+);
+
+const stationMap = new Map<string, { id: string; name: string; count: number }>();
+for (const item of triviaDb.items) {
+  if (item.status !== 'published') continue;
+  for (const st of item.shinkansenStations || []) {
+    const cur = stationMap.get(st.id);
+    if (cur) cur.count += 1;
+    else stationMap.set(st.id, { id: st.id, name: st.name, count: 1 });
+  }
+}
+const stationFilters = Array.from(stationMap.values()).sort((a, b) => b.count - a.count);
 
 const historyArticles = (
   await getCollection('articles', ({ data }) => {
@@ -109,6 +125,20 @@ const collectionSchema = {
         ))}
       </div>
 
+      {stationFilters.length > 0 && (
+        <div class="history-station-bar" role="group" aria-label="新幹線駅（どこかにビューーン！対応）で絞り込む">
+          <span class="history-station-bar-label">🚅 新幹線駅:</span>
+          <button type="button" class="history-station-btn is-active" data-station-filter="all">
+            すべて
+          </button>
+          {stationFilters.map((st) => (
+            <button type="button" class="history-station-btn" data-station-filter={st.id}>
+              {st.name}（{st.count}）
+            </button>
+          ))}
+        </div>
+      )}
+
       {prefGroups.length > 0 && (
         <div class="history-pref-pills" aria-label="エリア別ショートカット">
           {prefGroups.map((group) => (
@@ -137,9 +167,14 @@ const collectionSchema = {
             const url = `/${post.data.pref}/${slug}/`;
             const displayDate = (post.data.updatedDate ?? post.data.pubDate).toLocaleDateString('ja-JP');
             const tags = (post.data.tags || []).slice(0, 4);
-            const theme = getThemeInfo(post.data.tags);
+            const dbItem = triviaBySlug.get(post.id.replace(/\.mdx?$/, '')) || triviaBySlug.get(`${post.data.pref}-${slug}`);
+            const themeId = dbItem ? dbItem.theme : getThemeInfo(post.data.tags).id;
+            const themeLabel =
+              triviaDb.themes.find((t) => t.id === themeId)?.label ?? getThemeInfo(post.data.tags).label;
+            const stations = dbItem?.shinkansenStations ?? [];
+            const stationIds = stations.map((s) => s.id).join(',');
             return (
-              <article class="history-card" data-theme={theme.id}>
+              <article class="history-card" data-theme={themeId} data-stations={stationIds}>
                 <a href={url} class="history-card-link">
                   {post.data.heroImage && (
                     <div class="history-card-thumb-wrap">
@@ -148,7 +183,7 @@ const collectionSchema = {
                   )}
                   <div class="history-card-body">
                     <div class="history-card-meta">
-                      <span class="history-theme-badge">{theme.label}</span>
+                      <span class="history-theme-badge">{themeLabel}</span>
                       <span class="history-card-pref">{group.nameJa}</span>
                       <time datetime={(post.data.updatedDate ?? post.data.pubDate).toISOString()}>
                         {displayDate}
@@ -156,8 +191,11 @@ const collectionSchema = {
                     </div>
                     <h3 class="history-card-title">{post.data.title}</h3>
                     <p class="history-card-desc">{post.data.description}</p>
-                    {tags.length > 0 && (
+                    {(stations.length > 0 || tags.length > 0) && (
                       <div class="history-card-tags">
+                        {stations.map((st) => (
+                          <span class="history-card-station">🚅 {st.name}駅</span>
+                        ))}
                         {tags.map((tag) => (
                           <span class="history-card-tag">#{tag}</span>
                         ))}
@@ -191,25 +229,44 @@ const collectionSchema = {
 
 <script is:inline>
   (function () {
-    const buttons = document.querySelectorAll('[data-theme-filter]');
+    const themeButtons = document.querySelectorAll('[data-theme-filter]');
+    const stationButtons = document.querySelectorAll('[data-station-filter]');
     const cards = document.querySelectorAll('.history-card[data-theme]');
     const sections = document.querySelectorAll('[data-pref-section]');
 
-    buttons.forEach((btn) => {
+    let activeTheme = 'all';
+    let activeStation = 'all';
+
+    function applyFilters() {
+      cards.forEach((card) => {
+        const cardTheme = card.getAttribute('data-theme');
+        const cardStations = (card.getAttribute('data-stations') || '').split(',').filter(Boolean);
+        const matchTheme = activeTheme === 'all' || cardTheme === activeTheme;
+        const matchStation = activeStation === 'all' || cardStations.includes(activeStation);
+        card.style.display = matchTheme && matchStation ? '' : 'none';
+      });
+
+      sections.forEach((sec) => {
+        const visible = sec.querySelectorAll('.history-card:not([style*="display: none"])').length;
+        sec.style.display = visible > 0 ? '' : 'none';
+      });
+    }
+
+    themeButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const target = btn.getAttribute('data-theme-filter');
-        buttons.forEach((b) => b.classList.remove('is-active'));
+        activeTheme = btn.getAttribute('data-theme-filter') || 'all';
+        themeButtons.forEach((b) => b.classList.remove('is-active'));
         btn.classList.add('is-active');
+        applyFilters();
+      });
+    });
 
-        cards.forEach((card) => {
-          const cardTheme = card.getAttribute('data-theme');
-          card.style.display = target === 'all' || cardTheme === target ? '' : 'none';
-        });
-
-        sections.forEach((sec) => {
-          const visible = sec.querySelectorAll('.history-card:not([style*="display: none"])').length;
-          sec.style.display = visible > 0 ? '' : 'none';
-        });
+    stationButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeStation = btn.getAttribute('data-station-filter') || 'all';
+        stationButtons.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        applyFilters();
       });
     });
   })();
@@ -297,6 +354,44 @@ const collectionSchema = {
     background: #ffffff;
     color: #0f172a;
     border-color: #ffffff;
+  }
+
+  .history-station-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 0.85rem;
+  }
+
+  .history-station-bar-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #bae6fd;
+    margin-right: 0.2rem;
+  }
+
+  .history-station-btn {
+    appearance: none;
+    cursor: pointer;
+    border: 1px solid rgba(186, 230, 253, 0.35);
+    background: rgba(15, 23, 42, 0.35);
+    color: #e0f2fe;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.28rem 0.72rem;
+    border-radius: 999px;
+    transition: background 0.16s ease, color 0.16s ease;
+  }
+
+  .history-station-btn:hover {
+    background: rgba(14, 165, 233, 0.3);
+  }
+
+  .history-station-btn.is-active {
+    background: #0284c7;
+    color: #ffffff;
+    border-color: #38bdf8;
   }
 
   .history-pref-pills {
@@ -462,6 +557,16 @@ const collectionSchema = {
     flex-wrap: wrap;
     gap: 0.4rem;
     margin-bottom: 0.9rem;
+  }
+
+  .history-card-station {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #075985;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
   }
 
   .history-card-tag {

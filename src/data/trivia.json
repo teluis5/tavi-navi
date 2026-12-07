@@ -1,0 +1,258 @@
+{
+  "$schema": "https://tavi-navi.net/schemas/trivia-v1.json",
+  "version": "1.0",
+  "updatedAt": "2026-12-07",
+  "themes": [
+    { "id": "nature", "label": "🏔️ 地形・自然のなぜ" },
+    { "id": "science", "label": "♨️ 温泉の科学" },
+    { "id": "history", "label": "🏛️ 歴史・文化" },
+    { "id": "gourmet", "label": "🍲 ご当地グルメの由来" }
+  ],
+  "items": [
+    {
+      "id": "tazawako-nature-history",
+      "status": "published",
+      "slug": "akita-tazawako-nature-history",
+      "url": "/akita/tazawako-nature-history/",
+      "prefId": "akita",
+      "cityIds": ["senboku"],
+      "theme": "nature",
+      "title": "田沢湖の成り立ちと歴史｜日本一深い湖とクニマスを学ぶ",
+      "summary": "最大水深423.4m・湖底は海面下約174m。カルデラ地形と不凍湖の理由、玉川の導水、クニマスと辰子伝説を解説。",
+      "tags": ["秋田", "仙北市", "田沢湖", "地形", "歴史", "クニマス", "カルデラ", "不凍湖"],
+      "shinkansenStations": [
+        { "id": "tazawako", "name": "田沢湖", "line": "秋田新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/tazawako-history.jpg",
+      "watchPoints": [
+        "岸からすぐ先で濃い瑠璃色へ深まる水深の変化",
+        "西岸のたつこ像と背後の秋田駒ヶ岳・カルデラ地形の位置関係",
+        "冬でも凍らない「不凍湖」の湖面"
+      ],
+      "sources": [
+        "https://tazawako-kakunodate.com/about/tazawako/",
+        "https://www.jstage.jst.go.jp/article/geosoc/126/5/126_2020.0001/_article/-char/ja",
+        "https://www.thr.mlit.go.jp/tamagawa/01dam/04tyuwagaiyo/index.html"
+      ],
+      "relatedCourseSlugs": [
+        "akita-dokokanibyun-tazawako-no-car",
+        "akita-dokokanibyun-nyuto-onsen-yumeguri",
+        "akita-dokokanibyun-shintamagawa-onsen"
+      ]
+    },
+    {
+      "id": "kakunodate-history",
+      "status": "published",
+      "slug": "akita-kakunodate-history",
+      "url": "/akita/kakunodate-history/",
+      "prefId": "akita",
+      "cityIds": ["senboku"],
+      "theme": "history",
+      "title": "角館の武家屋敷の成り立ちと歴史｜なぜ「みちのくの小京都」と呼ばれるのか",
+      "summary": "1620年の蘆名義勝による町割り、内町・外町を分ける「火除」、佐竹北家と京文化・シダレザクラのつながりを解説。",
+      "tags": ["秋田", "仙北市", "角館", "武家屋敷", "歴史", "城下町", "佐竹北家", "小京都"],
+      "shinkansenStations": [
+        { "id": "kakunodate", "name": "角館", "line": "秋田新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/kakunodate-history.webp",
+      "watchPoints": [
+        "「火除」を境に外町（商人町）と内町（武家地）の雰囲気が一変する境界",
+        "江戸の町割りのまま残る広い道幅と一直線の黒板塀",
+        "京文化との縁を伝えるシダレザクラの大木"
+      ],
+      "sources": [
+        "https://kunishitei.bunka.go.jp/",
+        "https://www.city.semboku.akita.jp/sightseeing/"
+      ],
+      "relatedCourseSlugs": [
+        "akita-dokokani-kakunodate-bukeyashiki-daytrip",
+        "akita-kakunodate-bukeyashiki",
+        "akita-winter-kakunodate-nyuto-onsen"
+      ]
+    },
+    {
+      "id": "nyuto-onsen-history",
+      "status": "published",
+      "slug": "akita-nyuto-onsen-history",
+      "url": "/akita/nyuto-onsen-history/",
+      "prefId": "akita",
+      "cityIds": ["senboku"],
+      "theme": "history",
+      "title": "乳頭温泉郷の成り立ちと歴史｜佐竹藩の湯治場と7湯の泉質を学ぶ",
+      "summary": "1638年の佐竹藩主湯治記録と鶴の湯・茅葺き「本陣」の由来、独自源泉を持つ7湯の建築と歴史を解説。",
+      "tags": ["秋田", "仙北市", "乳頭温泉郷", "鶴の湯", "温泉", "歴史", "湯治場"],
+      "shinkansenStations": [
+        { "id": "tazawako", "name": "田沢湖", "line": "秋田新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/nyuto-history-roten.jpg",
+      "watchPoints": [
+        "鶴の湯の茅葺き長屋「本陣」の黒板壁と重厚な造り",
+        "ネオンや土産街のないブナの森に7湯が点在する湯治場の静けさ",
+        "大釜温泉（廃校移築）や孫六温泉など宿ごとの建築の違い"
+      ],
+      "sources": [
+        "https://www.tsurunoyu.com/",
+        "https://www.city.semboku.akita.jp/sightseeing/"
+      ],
+      "relatedCourseSlugs": [
+        "akita-dokokanibyun-nyuto-onsen-yumeguri",
+        "akita-nyuto-tsurunoyu-onsen",
+        "akita-dynamic-rail-tazawako-no-car"
+      ]
+    },
+    {
+      "id": "towadako-oirase-nature-history",
+      "status": "published",
+      "slug": "aomori-towadako-oirase-nature-history",
+      "url": "/aomori/towadako-oirase-nature-history/",
+      "prefId": "aomori",
+      "cityIds": ["towada"],
+      "theme": "nature",
+      "title": "十和田湖と奥入瀬渓流の成り立ちと歴史｜二重式カルデラと日本第3位の深さを学ぶ",
+      "summary": "約20万年前からの噴火で生まれた二重式カルデラ、中湖の水深327m、915年の大噴火、唯一の流出河川・奥入瀬渓流の形成を解説。",
+      "tags": ["青森", "十和田湖", "奥入瀬渓流", "カルデラ", "地形", "歴史", "不凍湖"],
+      "shinkansenStations": [
+        { "id": "hachinohe", "name": "八戸", "line": "東北新幹線", "isDokokani": true },
+        { "id": "shichinohe-towada", "name": "七戸十和田", "line": "東北新幹線", "isDokokani": true },
+        { "id": "shinaomori", "name": "新青森", "line": "東北新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/towadako-oirase.jpg",
+      "watchPoints": [
+        "発荷峠などから見下ろす外側カルデラと南部「中湖」の二重構造",
+        "子ノ口で広大な十和田湖からたった1本の奥入瀬川が流れ出す川口",
+        "天然のダム効果で水量が安定し、岩に豊かな苔が育つ奥入瀬渓流"
+      ],
+      "sources": [
+        "https://www.env.go.jp/park/towada/",
+        "https://www.city.towada.lg.jp/"
+      ],
+      "relatedCourseSlugs": [
+        "aomori-towadako-oirase-1night-2days",
+        "aomori-dokokani-shichinohe-towada-art-daytrip"
+      ]
+    },
+    {
+      "id": "tamagawa-onsen-science",
+      "status": "published",
+      "slug": "akita-tamagawa-onsen-science",
+      "url": "/akita/tamagawa-onsen-science/",
+      "prefId": "akita",
+      "cityIds": ["senboku"],
+      "theme": "science",
+      "title": "玉川温泉はなぜ強酸性（pH1.2）なのか｜大噴の湧出量・北投石・中和の仕組みを学ぶ",
+      "summary": "塩酸を主成分とする日本一の強酸性pH1.2、単一湧出口日本一の大噴（毎分9,000L・98度）、青森ヒバ浴槽、北投石、中和処理施設を解説。",
+      "tags": ["秋田", "仙北市", "玉川温泉", "温泉の科学", "強酸性", "北投石", "pH1.2"],
+      "shinkansenStations": [
+        { "id": "tazawako", "name": "田沢湖", "line": "秋田新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/tamagawa-science.jpg",
+      "watchPoints": [
+        "強酸性の腐食を避けるため浴槽や柱まで総青森ヒバ造りで組まれた大浴場",
+        "「源泉50%」と「源泉100%」の肌への刺激の違い",
+        "自然研究路の大噴の轟音と湯の川沿いの硫黄・北投石"
+      ],
+      "sources": [
+        "https://www.thr.mlit.go.jp/tamagawa/01dam/04tyuwagaiyo/index.html",
+        "https://www.tamagawa-onsen.jp/",
+        "https://www.akihaku.jp/"
+      ],
+      "relatedCourseSlugs": [
+        "akita-dokokanibyun-shintamagawa-onsen",
+        "akita-tazawako-nature-history",
+        "akita-dokokanibyun-tazawako-no-car"
+      ]
+    },
+    {
+      "id": "nyuto-onsen-science",
+      "status": "published",
+      "slug": "akita-nyuto-onsen-science",
+      "url": "/akita/nyuto-onsen-science/",
+      "prefId": "akita",
+      "cityIds": ["senboku"],
+      "theme": "science",
+      "title": "乳頭温泉郷はなぜ白濁するのか｜硫黄泉が白く濁る仕組みと7湯の泉質の違いを学ぶ",
+      "summary": "無色透明の源泉が空気に触れて酸化し、コロイド状硫黄が光を乱反射する仕組みと、鉄の酸化で茶褐色になる「金の湯」との違いを解説。",
+      "tags": ["秋田", "仙北市", "乳頭温泉郷", "温泉の科学", "白濁湯", "硫黄泉", "泉質"],
+      "shinkansenStations": [
+        { "id": "tazawako", "name": "田沢湖", "line": "秋田新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/nyuto-science.jpg",
+      "watchPoints": [
+        "湯口付近の透明な湯が浴槽で白濁していく色のグラデーション",
+        "妙乃湯「金の湯（鉄の酸化）」と鶴の湯・黒湯「白濁湯（硫黄の酸化）」の対比",
+        "鶴の湯の露天風呂で足元の砂利から湧き出す自噴の湯"
+      ],
+      "sources": [
+        "https://www.env.go.jp/nature/onsen/"
+      ],
+      "relatedCourseSlugs": [
+        "akita-dokokanibyun-nyuto-onsen-yumeguri",
+        "akita-nyuto-tsurunoyu-onsen",
+        "akita-nyuto-onsen-history"
+      ]
+    },
+    {
+      "id": "kiritanpo-inaniwa-trivia",
+      "status": "published",
+      "slug": "akita-kiritanpo-inaniwa-trivia",
+      "url": "/akita/kiritanpo-inaniwa-trivia/",
+      "prefId": "akita",
+      "cityIds": ["akita", "senboku"],
+      "theme": "gourmet",
+      "title": "きりたんぽ鍋とだまこ鍋の違いは？稲庭うどんの製法まで秋田グルメの由来を学ぶ",
+      "summary": "県北部発祥のきりたんぽ鍋と県南部のだまこ鍋の違い、油を使わず「手綯い」で気泡を生む稲庭うどんの製法、比内地鶏の背景を解説。",
+      "tags": ["秋田", "ご当地グルメ", "きりたんぽ", "だまこ鍋", "稲庭うどん", "比内地鶏", "旅の小ネタ"],
+      "shinkansenStations": [
+        { "id": "akita", "name": "秋田", "line": "秋田新幹線", "isDokokani": true },
+        { "id": "tazawako", "name": "田沢湖", "line": "秋田新幹線", "isDokokani": true },
+        { "id": "kakunodate", "name": "角館", "line": "秋田新幹線", "isDokokani": true },
+        { "id": "omagari", "name": "大曲", "line": "秋田新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/akita-gourmet.webp",
+      "watchPoints": [
+        "きりたんぽ表面の香ばしい焼き色と煮崩れしにくさ",
+        "だまこ鍋の丸い団子にスープが染み込むもっちり食感",
+        "稲庭うどんのわずかに平たい断面と透明感のあるつや"
+      ],
+      "sources": [
+        "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/area/akita.html"
+      ],
+      "relatedCourseSlugs": [
+        "akita-dokokani-gourmet-1night-2days",
+        "akita-shimin-ichiba",
+        "akita-dokokanibyun-tazawako-no-car"
+      ]
+    },
+    {
+      "id": "deepest-lakes-japan",
+      "status": "published",
+      "slug": "akita-deepest-lakes-japan",
+      "url": "/akita/deepest-lakes-japan/",
+      "prefId": "akita",
+      "cityIds": ["senboku"],
+      "theme": "nature",
+      "title": "日本の深い湖ランキングTOP5｜なぜ1位の田沢湖から十和田湖までカルデラ湖ばかりなのか",
+      "summary": "国土地理院データによる日本の湖水深TOP5（田沢湖・支笏湖・十和田湖・池田湖・摩周湖）比較と、カルデラ湖が深く澄む地形的理由を解説。",
+      "tags": ["日本の湖", "田沢湖", "十和田湖", "カルデラ", "地形", "旅の小ネタ", "水深ランキング"],
+      "shinkansenStations": [
+        { "id": "tazawako", "name": "田沢湖", "line": "秋田新幹線", "isDokokani": true },
+        { "id": "hachinohe", "name": "八戸", "line": "東北新幹線", "isDokokani": true },
+        { "id": "shichinohe-towada", "name": "七戸十和田", "line": "東北新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/deepest-lakes.jpg",
+      "watchPoints": [
+        "田沢湖・十和田湖・摩周湖を囲む急峻な外輪山（カルデラ壁）の角度",
+        "大きな流入河川がないため土砂で埋まりにくく水質が澄む立地",
+        "湖面の標高と最大水深を比べたときのスケール感"
+      ],
+      "sources": [
+        "https://www.gsi.go.jp/"
+      ],
+      "relatedCourseSlugs": [
+        "akita-tazawako-nature-history",
+        "aomori-towadako-oirase-nature-history",
+        "akita-dokokanibyun-tazawako-no-car"
+      ]
+    }
+  ]
+}
