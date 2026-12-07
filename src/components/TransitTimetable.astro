@@ -152,16 +152,35 @@ const stationName = origin.replace(/前$/, '');
               for (const panel of returnSection.querySelectorAll<HTMLElement>('[data-return-panel]')) {
                 const body = panel.querySelector<HTMLTableSectionElement>('[data-return-body]')!;
                 body.replaceChildren();
-                const trains = returnTrains.filter((train) => train.day === panel.dataset.returnPanel && !train.limited)
-                  .sort((a, b) => minutes(a.station) - minutes(b.station));
-                for (const bus of rows) {
-                  const train = trains.find((item) => Math.min(...[item.station, ...item.changed].map(minutes)) >= bus.arrival + 10);
+                const uniqueTrains = new Map<string, ReturnTrain>();
+                for (const train of returnTrains.filter((item) => item.day === panel.dataset.returnPanel)) {
+                  const key = `${train.name}|${train.station}|${train.tokyo}`;
+                  const previous = uniqueTrains.get(key);
+                  uniqueTrains.set(key, previous ? { ...train, changed: [...new Set([...previous.changed, ...train.changed])], tokyoChanged: [...new Set([...previous.tokyoChanged, ...train.tokyoChanged])] } : train);
+                }
+                const trains = [...uniqueTrains.values()].sort((a, b) => minutes(a.station) - minutes(b.station));
+                const earliestDeparture = (train: ReturnTrain) => Math.min(...[train.station, ...train.changed].map(minutes));
+                const firstBusArrival = rows[0]?.arrival;
+                const firstPossible = firstBusArrival === undefined ? -1 : trains.findIndex((train) => earliestDeparture(train) >= firstBusArrival + 10);
+                let start = firstPossible;
+                while (start > 0 && trains[start - 1].limited) start--;
+                if (start > 0) start--; // 接続できない直前の定期列車を１本表示する。
+                const lastBusArrival = rows.at(-1)?.arrival;
+                const anchor = trains.find((train) => train.name === 'こまち32号');
+                const endAfter = Math.max(lastBusArrival === undefined ? 0 : lastBusArrival + 10, anchor ? minutes(anchor.station) : 0);
+                const nextRegular = trains.find((train) => !train.limited && minutes(train.station) > endAfter);
+                const end = nextRegular ? minutes(nextRegular.station) : Infinity;
+                let lastShownBus = -1;
+                for (const train of firstPossible < 0 ? [] : trains.slice(start).filter((item) => minutes(item.station) <= end)) {
+                  const bus = [...rows].reverse().find((item) => earliestDeparture(train) >= item.arrival + 10);
+                  const showBus = !!bus && bus.arrival !== lastShownBus;
+                  if (showBus && bus) lastShownBus = bus.arrival;
                   const row = document.createElement('tr');
-                  const values = [bus.firstDeparture === undefined ? '—' : formatMinutes(bus.firstDeparture), formatMinutes(bus.departure), formatMinutes(bus.arrival), train?.name || '接続なし', train?.station || '—', train?.tokyo || '—'];
+                  const values = [showBus && bus?.firstDeparture !== undefined ? formatMinutes(bus.firstDeparture) : '', showBus && bus ? formatMinutes(bus.departure) : !bus ? '接続なし' : '', showBus && bus ? formatMinutes(bus.arrival) : '', `${train.name}${train.limited ? '(臨時)' : ''}`, train.station, train.tokyo];
                   values.forEach((value, index) => {
                     const cell = document.createElement('td');
                     cell.textContent = value;
-                    const changes = index === 4 ? train?.changed : index === 5 ? train?.tokyoChanged : undefined;
+                    const changes = index === 4 ? train.changed.filter((time) => time !== train.station) : index === 5 ? train.tokyoChanged.filter((time) => time !== train.tokyo) : undefined;
                     if (changes?.length) {
                       const note = document.createElement('small');
                       note.textContent = `変更時 ${[...new Set(changes)].join('・')}`;
