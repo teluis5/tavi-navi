@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import { getArticleSlug } from '../utils/slug';
 import TaviArticleCard from './TaviArticleCard.astro';
+import { coursePhotos } from '../data/dokokani-station-extras';
 
 interface Props {
   stationId: string;
@@ -22,10 +23,14 @@ const available = courses.filter(({ data }) => publishedUrls.has(data.url)).sort
 <section class="guide-section" id={id}>
   <h2>{stationName}駅からの{period}コース</h2>
   {intro && <p>{intro}</p>}
-  {available.length ? available.map(({ data }) => <TaviArticleCard {...data} />) : <p>準備中です。</p>}
+  {available.length ? available.map(({ data }) => {
+    const photo = data.image ? undefined : coursePhotos[data.url];
+    return <div><TaviArticleCard {...data} image={data.image ?? photo?.image.src} />{photo && <p class="photo-credit">{photo.title}｜{photo.credit} <a href={photo.sourceUrl}>写真の出典</a>{photo.licenseUrl && <>・<a href={photo.licenseUrl}>ライセンス</a></>}</p>}</div>;
+  }) : <p>準備中です。</p>}
 </section>
 <style>
   .guide-section { margin-top: 40px; }
   h2 { font-size: 20px; line-height: 1.4; margin: 0 0 14px; }
   p { font-size: 15px; line-height: 1.8; }
+  .photo-credit { margin: 4px 0 12px; color: #526676; font-size: 12px; line-height: 1.6; }
 </style>

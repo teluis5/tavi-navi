@@ -28,5 +28,882 @@
     "image": "/thumbnails/akita-course-onsen-v1.png",
     "stationId": "tazawako",
     "order": 3
+  },
+  {
+    "id": "station-course-shinjo-1",
+    "stationId": "shinjo",
+    "nights": 1,
+    "title": "新庄まつりの山車と城跡を巡る",
+    "description": "1泊2日・徒歩中心",
+    "url": "/yamagata/dokokani-shinjo-matsuri-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-shinjo-2",
+    "stationId": "shinjo",
+    "nights": 1,
+    "title": "雪国の暮らしと鉄道を知る",
+    "description": "1泊2日・月曜休館に注意",
+    "url": "/yamagata/dokokani-shinjo-snow-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-shinjo-3",
+    "stationId": "shinjo",
+    "nights": 1,
+    "title": "肘折温泉の湯治場に泊まる",
+    "description": "1泊2日・村営バス",
+    "url": "/yamagata/dokokani-shinjo-hijiori-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-oishida-1",
+    "stationId": "oishida",
+    "nights": 1,
+    "title": "銀山温泉の旅館に泊まる",
+    "description": "1泊2日・冬季は交通規制に注意",
+    "url": "/yamagata/dokokani-oishida-ginzan-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-oishida-2",
+    "stationId": "oishida",
+    "nights": 1,
+    "title": "聴禽書屋と最上川の町を歩く",
+    "description": "1泊2日・資料館の休館日に注意",
+    "url": "/yamagata/dokokani-oishida-history-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-oishida-3",
+    "stationId": "oishida",
+    "nights": 1,
+    "title": "大石田そば街道を味わう",
+    "description": "1泊2日・タクシー",
+    "url": "/yamagata/dokokani-oishida-soba-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-murayama-1",
+    "stationId": "murayama",
+    "nights": 1,
+    "title": "東沢バラ公園と碁点温泉",
+    "description": "1泊2日・公園は冬季休業",
+    "url": "/yamagata/dokokani-murayama-rose-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-murayama-2",
+    "stationId": "murayama",
+    "nights": 1,
+    "title": "最上川美術館と板そば",
+    "description": "1泊2日・水曜の休みに注意",
+    "url": "/yamagata/dokokani-murayama-art-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-murayama-3",
+    "stationId": "murayama",
+    "nights": 1,
+    "title": "最上川三難所舟下りへ",
+    "description": "1泊2日・運航と集合場所を確認",
+    "url": "/yamagata/dokokani-murayama-boat-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-sakuranbo-higashine-1",
+    "stationId": "sakuranbo-higashine",
+    "nights": 1,
+    "title": "果樹園で旬の果物を楽しむ",
+    "description": "1泊2日・果物狩りは季節限定",
+    "url": "/yamagata/dokokani-higashine-fruit-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-sakuranbo-higashine-2",
+    "stationId": "sakuranbo-higashine",
+    "nights": 1,
+    "title": "東の杜と大ケヤキを訪ねる",
+    "description": "1泊2日・タクシー",
+    "url": "/yamagata/dokokani-higashine-history-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-sakuranbo-higashine-3",
+    "stationId": "sakuranbo-higashine",
+    "nights": 1,
+    "title": "あそびあランドで親子旅",
+    "description": "1泊2日・休園日に注意",
+    "url": "/yamagata/dokokani-higashine-family-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-shizukuishi-1",
+    "stationId": "shizukuishi",
+    "nights": 1,
+    "title": "小岩井農場の風景と食を楽しむ",
+    "description": "1泊2日・タクシー",
+    "url": "/iwate/dokokani-shizukuishi-koiwai-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-shizukuishi-2",
+    "stationId": "shizukuishi",
+    "nights": 1,
+    "title": "鶯宿温泉の湯宿に泊まる",
+    "description": "1泊2日・送迎要予約",
+    "url": "/iwate/dokokani-shizukuishi-oshuku-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-shizukuishi-3",
+    "stationId": "shizukuishi",
+    "nights": 1,
+    "title": "岩手山麓の網張温泉へ",
+    "description": "1泊2日・タクシーを手配",
+    "url": "/iwate/dokokani-shizukuishi-amihari-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-iwatenumakunai-1",
+    "stationId": "iwatenumakunai",
+    "nights": 1,
+    "title": "石神の丘でアートと自然を楽しむ",
+    "description": "1泊2日・徒歩中心",
+    "url": "/iwate/dokokani-iwatenumakunai-art-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-iwatenumakunai-2",
+    "stationId": "iwatenumakunai",
+    "nights": 1,
+    "title": "北上川源泉・弓弭の泉へ",
+    "description": "1泊2日・IGRと徒歩",
+    "url": "/iwate/dokokani-iwatenumakunai-yuhazu-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-iwatenumakunai-3",
+    "stationId": "iwatenumakunai",
+    "nights": 1,
+    "title": "奥中山高原のホテルに泊まる",
+    "description": "1泊2日・IGRと要予約送迎",
+    "url": "/iwate/dokokani-iwatenumakunai-okunakayama-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-ninohe-1",
+    "stationId": "ninohe",
+    "nights": 1,
+    "title": "九戸城跡を訪ねる",
+    "description": "1泊2日・城跡の工事情報に注意",
+    "url": "/iwate/dokokani-ninohe-kunohe-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-ninohe-2",
+    "stationId": "ninohe",
+    "nights": 1,
+    "title": "天台寺と浄法寺漆へ",
+    "description": "1泊2日・路線バスと徒歩",
+    "url": "/iwate/dokokani-ninohe-tendaiji-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-ninohe-3",
+    "stationId": "ninohe",
+    "nights": 1,
+    "title": "デザインと科学に触れる",
+    "description": "1泊2日・徒歩またはタクシー",
+    "url": "/iwate/dokokani-ninohe-design-science-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-kitakami-1",
+    "stationId": "kitakami",
+    "nights": 1,
+    "title": "展勝地とみちのく民俗村へ",
+    "description": "1泊2日・バスまたはタクシー",
+    "url": "/iwate/dokokani-kitakami-tenshochi-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-kitakami-2",
+    "stationId": "kitakami",
+    "nights": 1,
+    "title": "鬼の館で民俗芸能を知る",
+    "description": "1泊2日・バスは木曜のみ",
+    "url": "/iwate/dokokani-kitakami-oni-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-kitakami-3",
+    "stationId": "kitakami",
+    "nights": 1,
+    "title": "元湯夏油に泊まる",
+    "description": "1泊2日・冬季休業・送迎要予約",
+    "url": "/iwate/dokokani-kitakami-geto-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-mizusawaesashi-1",
+    "stationId": "mizusawaesashi",
+    "nights": 1,
+    "title": "えさし藤原の郷へ",
+    "description": "1泊2日・タクシー",
+    "url": "/iwate/dokokani-mizusawaesashi-fujiwara-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-mizusawaesashi-2",
+    "stationId": "mizusawaesashi",
+    "nights": 1,
+    "title": "高野長英と水沢を歩く",
+    "description": "1泊2日・バスまたはタクシー",
+    "url": "/iwate/dokokani-mizusawaesashi-choei-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-mizusawaesashi-3",
+    "stationId": "mizusawaesashi",
+    "nights": 1,
+    "title": "奥州宇宙遊学館を訪ねる",
+    "description": "1泊2日・バスまたはタクシー",
+    "url": "/iwate/dokokani-mizusawaesashi-space-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-kurikomakogen-1",
+    "stationId": "kurikomakogen",
+    "nights": 1,
+    "title": "伊豆沼の自然を観察する",
+    "description": "1泊2日・タクシー",
+    "url": "/miyagi/dokokani-kurikomakogen-izunuma-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-kurikomakogen-2",
+    "stationId": "kurikomakogen",
+    "nights": 1,
+    "title": "くりでんの歴史を巡る",
+    "description": "1泊2日・タクシー",
+    "url": "/miyagi/dokokani-kurikomakogen-kuriden-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-kurikomakogen-3",
+    "stationId": "kurikomakogen",
+    "nights": 1,
+    "title": "栗駒山麓の大地を学ぶ",
+    "description": "1泊2日・タクシー片道約40分",
+    "url": "/miyagi/dokokani-kurikomakogen-geopark-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-furukawa-1",
+    "stationId": "furukawa",
+    "nights": 1,
+    "title": "吉野作造記念館とまち歩き",
+    "description": "1泊2日・徒歩またはタクシー",
+    "url": "/miyagi/dokokani-furukawa-yoshino-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-furukawa-2",
+    "stationId": "furukawa",
+    "nights": 1,
+    "title": "旧有備館と庭園を訪ねる",
+    "description": "1泊2日・陸羽東線",
+    "url": "/miyagi/dokokani-furukawa-yubikan-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-furukawa-3",
+    "stationId": "furukawa",
+    "nights": 1,
+    "title": "鳴子温泉の宿に泊まる",
+    "description": "1泊2日・陸羽東線",
+    "url": "/miyagi/dokokani-furukawa-naruko-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-shiroishizao-1",
+    "stationId": "shiroishizao",
+    "nights": 1,
+    "title": "白石城と武家屋敷を巡る",
+    "description": "1泊2日・タクシーまたは貸自転車",
+    "url": "/miyagi/dokokani-shiroishizao-castle-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-shiroishizao-2",
+    "stationId": "shiroishizao",
+    "nights": 1,
+    "title": "鎌先温泉と弥治郎こけし村",
+    "description": "1泊2日・送迎予約とバスの運行日に注意",
+    "url": "/miyagi/dokokani-shiroishizao-kokeshi-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-shiroishizao-3",
+    "stationId": "shiroishizao",
+    "nights": 1,
+    "title": "宮城蔵王キツネ村を訪ねる",
+    "description": "1泊2日・バスまたはタクシー",
+    "url": "/miyagi/dokokani-shiroishizao-fox-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-nasushiobara-1",
+    "stationId": "nasushiobara",
+    "nights": 1,
+    "title": "黒磯の駅前と公園を歩く",
+    "description": "1泊2日・東北本線と徒歩",
+    "url": "/tochigi/dokokani-nasushiobara-kuroiso-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-nasushiobara-2",
+    "stationId": "nasushiobara",
+    "nights": 1,
+    "title": "塩原温泉と紅の吊橋へ",
+    "description": "1泊2日・送迎は要予約",
+    "url": "/tochigi/dokokani-nasushiobara-shiobara-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-nasushiobara-3",
+    "stationId": "nasushiobara",
+    "nights": 1,
+    "title": "那須どうぶつ王国を楽しむ",
+    "description": "1泊2日・往復送迎は要予約",
+    "url": "/tochigi/dokokani-nasushiobara-animal-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-tendo-1",
+    "stationId": "tendo",
+    "nights": 1,
+    "title": "将棋のまちと温泉を歩く",
+    "description": "1泊2日・徒歩中心",
+    "url": "/yamagata/dokokani-tendo-shogi-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-tendo-2",
+    "stationId": "tendo",
+    "nights": 1,
+    "title": "広重と陶磁の美術館を巡る",
+    "description": "1泊2日・休館日に注意",
+    "url": "/yamagata/dokokani-tendo-art-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-tendo-3",
+    "stationId": "tendo",
+    "nights": 1,
+    "title": "天童温泉から山寺へ",
+    "description": "1泊2日・バスは2027年1月末まで",
+    "url": "/yamagata/dokokani-tendo-yamadera-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-kaminoyama-onsen-1",
+    "stationId": "kaminoyama-onsen",
+    "nights": 1,
+    "title": "上山城と武家屋敷を巡る",
+    "description": "1泊2日・温泉宿に宿泊",
+    "url": "/yamagata/dokokani-kaminoyama-castle-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-kaminoyama-onsen-2",
+    "stationId": "kaminoyama-onsen",
+    "nights": 1,
+    "title": "斎藤茂吉記念館を訪ねる",
+    "description": "1泊2日・在来線と徒歩",
+    "url": "/yamagata/dokokani-kaminoyama-mokichi-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-kaminoyama-onsen-3",
+    "stationId": "kaminoyama-onsen",
+    "nights": 1,
+    "title": "楢下宿とこんにゃく料理へ",
+    "description": "1泊2日・タクシーを手配",
+    "url": "/yamagata/dokokani-kaminoyama-narage-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-akayu-1",
+    "stationId": "akayu",
+    "nights": 1,
+    "title": "赤湯温泉と烏帽子山を歩く",
+    "description": "1泊2日・温泉旅館に宿泊",
+    "url": "/yamagata/dokokani-akayu-onsen-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-akayu-2",
+    "stationId": "akayu",
+    "nights": 1,
+    "title": "熊野大社と温泉を巡る",
+    "description": "1泊2日・フラワー長井線",
+    "url": "/yamagata/dokokani-akayu-kumano-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-akayu-3",
+    "stationId": "akayu",
+    "nights": 1,
+    "title": "温泉街のワインを探す",
+    "description": "1泊2日・店の営業日に注意",
+    "url": "/yamagata/dokokani-akayu-wine-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-takahata-1",
+    "stationId": "takahata",
+    "nights": 1,
+    "title": "ワイナリーと温泉を楽しむ",
+    "description": "1泊2日・駅から徒歩",
+    "url": "/yamagata/dokokani-takahata-winery-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-takahata-2",
+    "stationId": "takahata",
+    "nights": 1,
+    "title": "浜田広介記念館を訪ねる",
+    "description": "1泊2日・徒歩またはタクシー",
+    "url": "/yamagata/dokokani-takahata-hirosuke-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-takahata-3",
+    "stationId": "takahata",
+    "nights": 1,
+    "title": "旧鉄道跡の緑道を巡る",
+    "description": "1泊2日・降雪時は自転車休止",
+    "url": "/yamagata/dokokani-takahata-greenway-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-shinshirakawa-1",
+    "stationId": "shinshirakawa",
+    "nights": 1,
+    "title": "小峰城と歴史館を巡る",
+    "description": "1泊2日・東北本線と徒歩",
+    "url": "/fukushima/dokokani-shinshirakawa-komine-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-shinshirakawa-2",
+    "stationId": "shinshirakawa",
+    "nights": 1,
+    "title": "南湖公園と翠楽苑を歩く",
+    "description": "1泊2日・路線バスと徒歩",
+    "url": "/fukushima/dokokani-shinshirakawa-nanko-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-shinshirakawa-3",
+    "stationId": "shinshirakawa",
+    "nights": 1,
+    "title": "白河関跡と関の森公園へ",
+    "description": "1泊2日・バスは本数に注意",
+    "url": "/fukushima/dokokani-shinshirakawa-seki-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-shinhanamaki-1",
+    "stationId": "shinhanamaki",
+    "nights": 1,
+    "title": "宮沢賢治記念館を訪ねる",
+    "description": "1泊2日・釜石線とバス",
+    "url": "/iwate/dokokani-shinhanamaki-kenji-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-shinhanamaki-2",
+    "stationId": "shinhanamaki",
+    "nights": 1,
+    "title": "宮沢賢治童話村へ",
+    "description": "1泊2日・釜石線とバス",
+    "url": "/iwate/dokokani-shinhanamaki-dowamura-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-shinhanamaki-3",
+    "stationId": "shinhanamaki",
+    "nights": 1,
+    "title": "花巻温泉の宿に泊まる",
+    "description": "1泊2日・要予約送迎",
+    "url": "/iwate/dokokani-shinhanamaki-hanamakionsen-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-yonezawa-1",
+    "stationId": "yonezawa",
+    "nights": 1,
+    "title": "上杉神社と博物館を巡る",
+    "description": "1泊2日・市街地循環バス",
+    "url": "/yamagata/dokokani-yonezawa-uesugi-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-yonezawa-2",
+    "stationId": "yonezawa",
+    "nights": 1,
+    "title": "上杉家廟所と酒蔵を訪ねる",
+    "description": "1泊2日・バスと徒歩",
+    "url": "/yamagata/dokokani-yonezawa-sake-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-yonezawa-3",
+    "stationId": "yonezawa",
+    "nights": 1,
+    "title": "小野川温泉の旅館に泊まる",
+    "description": "1泊2日・路線バス",
+    "url": "/yamagata/dokokani-yonezawa-onogawa-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-koriyama-1",
+    "stationId": "koriyama",
+    "nights": 1,
+    "title": "科学館と駅前を楽しむ",
+    "description": "1泊2日・徒歩中心",
+    "url": "/fukushima/dokokani-koriyama-space-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-koriyama-2",
+    "stationId": "koriyama",
+    "nights": 1,
+    "title": "磐梯熱海温泉の宿に泊まる",
+    "description": "1泊2日・磐越西線",
+    "url": "/fukushima/dokokani-koriyama-bandaiatami-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-koriyama-3",
+    "stationId": "koriyama",
+    "nights": 1,
+    "title": "猪苗代の野口英世記念館へ",
+    "description": "1泊2日・磐越西線とバス",
+    "url": "/fukushima/dokokani-koriyama-inawashiro-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-ichinoseki-1",
+    "stationId": "ichinoseki",
+    "nights": 1,
+    "title": "平泉の中尊寺と毛越寺へ",
+    "description": "1泊2日・東北本線とバス",
+    "url": "/iwate/dokokani-ichinoseki-hiraizumi-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-ichinoseki-2",
+    "stationId": "ichinoseki",
+    "nights": 1,
+    "title": "厳美渓を散策する",
+    "description": "1泊2日・路線バス",
+    "url": "/iwate/dokokani-ichinoseki-genbikei-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-ichinoseki-3",
+    "stationId": "ichinoseki",
+    "nights": 1,
+    "title": "猊鼻渓の舟下りへ",
+    "description": "1泊2日・大船渡線",
+    "url": "/iwate/dokokani-ichinoseki-geibikei-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-morioka-1",
+    "stationId": "morioka",
+    "nights": 1,
+    "title": "城下町の歴史を歩く",
+    "description": "1泊2日・徒歩中心",
+    "url": "/iwate/dokokani-morioka-castle-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-morioka-2",
+    "stationId": "morioka",
+    "nights": 1,
+    "title": "岩手県立美術館を訪ねる",
+    "description": "1泊2日・徒歩またはバス",
+    "url": "/iwate/dokokani-morioka-art-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-morioka-3",
+    "stationId": "morioka",
+    "nights": 1,
+    "title": "手づくり村とつなぎ温泉へ",
+    "description": "1泊2日・路線バス",
+    "url": "/iwate/dokokani-morioka-tsunagi-onsen-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-yamagata-1",
+    "stationId": "yamagata",
+    "nights": 1,
+    "title": "仙山線で山寺へ",
+    "description": "1泊2日・仙山線と徒歩",
+    "url": "/yamagata/dokokani-yamadera-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-yamagata-2",
+    "stationId": "yamagata",
+    "nights": 1,
+    "title": "山形城跡と文翔館を巡る",
+    "description": "1泊2日・徒歩と路線バス",
+    "url": "/yamagata/dokokani-castle-city-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-yamagata-3",
+    "stationId": "yamagata",
+    "nights": 1,
+    "title": "蔵王温泉の旅館に泊まる",
+    "description": "1泊2日・路線バス",
+    "url": "/yamagata/dokokani-zao-onsen-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-sendai-1",
+    "stationId": "sendai",
+    "nights": 1,
+    "title": "瑞鳳殿と仙台城跡を巡る",
+    "description": "1泊2日・観光バス",
+    "url": "/miyagi/dokokani-sendai-date-history-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-sendai-2",
+    "stationId": "sendai",
+    "nights": 1,
+    "title": "松島と瑞巌寺へ行く",
+    "description": "1泊2日・仙石線と徒歩",
+    "url": "/miyagi/dokokani-sendai-matsushima-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-sendai-3",
+    "stationId": "sendai",
+    "nights": 1,
+    "title": "秋保温泉の宿に泊まる",
+    "description": "1泊2日・路線バス",
+    "url": "/miyagi/dokokani-sendai-akiu-onsen-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-fukushima-1",
+    "stationId": "fukushima",
+    "nights": 1,
+    "title": "古関裕而ゆかりの施設を巡る",
+    "description": "1泊2日・徒歩とバス",
+    "url": "/fukushima/dokokani-koseki-music-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-fukushima-2",
+    "stationId": "fukushima",
+    "nights": 1,
+    "title": "写真と美術に出会う",
+    "description": "1泊2日・徒歩と飯坂線",
+    "url": "/fukushima/dokokani-art-photo-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-fukushima-3",
+    "stationId": "fukushima",
+    "nights": 1,
+    "title": "飯坂温泉の湯宿に泊まる",
+    "description": "1泊2日・飯坂線と徒歩",
+    "url": "/fukushima/dokokani-iizaka-onsen-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-kakunodate-1",
+    "stationId": "kakunodate",
+    "nights": 1,
+    "title": "武家屋敷と樺細工を巡る",
+    "description": "1泊2日・徒歩中心",
+    "url": "/akita/dokokani-kakunodate-bukeyashiki-daytrip/",
+    "order": 1
+  },
+  {
+    "id": "station-course-kakunodate-2",
+    "stationId": "kakunodate",
+    "nights": 1,
+    "title": "美術と文学に触れる",
+    "description": "1泊2日・徒歩中心・美術館の休館日に注意",
+    "url": "/akita/dokokani-kakunodate-art-literature-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-kakunodate-3",
+    "stationId": "kakunodate",
+    "nights": 1,
+    "title": "樺細工づくりを体験する",
+    "description": "1泊2日・体験は10日前までに要予約",
+    "url": "/akita/dokokani-kakunodate-kabazaiku-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-omagari-1",
+    "stationId": "omagari",
+    "nights": 1,
+    "title": "花火文化と大曲の味を巡る",
+    "description": "1泊2日・徒歩とタクシー",
+    "url": "/akita/dokokani-omagari-hanabi-1night-2days/",
+    "order": 1
+  },
+  {
+    "id": "station-course-omagari-2",
+    "stationId": "omagari",
+    "nights": 1,
+    "title": "横手のかまくら文化と城跡",
+    "description": "1泊2日・在来線と徒歩",
+    "url": "/akita/dokokani-omagari-yokote-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-omagari-3",
+    "stationId": "omagari",
+    "nights": 1,
+    "title": "増田の内蔵とまんが美術館",
+    "description": "1泊2日・在来線とバス",
+    "url": "/akita/dokokani-omagari-masuda-manga-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-hachinohe-1",
+    "stationId": "hachinohe",
+    "nights": 0,
+    "title": "八食センターを楽しむ",
+    "description": "日帰り・バス",
+    "url": "/aomori/dokokani-hachinohe-hasshoku-daytrip/",
+    "order": 1
+  },
+  {
+    "id": "station-course-hachinohe-2",
+    "stationId": "hachinohe",
+    "nights": 1,
+    "title": "種差海岸を歩く",
+    "description": "1泊2日・八戸線と徒歩",
+    "url": "/aomori/dokokani-hachinohe-tanesashi-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-hachinohe-3",
+    "stationId": "hachinohe",
+    "nights": 1,
+    "title": "本八戸の美術館とはっちへ",
+    "description": "1泊2日・八戸線と徒歩",
+    "url": "/aomori/dokokani-hachinohe-art-city-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-shichinohe-towada-1",
+    "stationId": "shichinohe-towada",
+    "nights": 0,
+    "title": "十和田市現代美術館を訪ねる",
+    "description": "日帰り・2027年4月から館内休館予定",
+    "url": "/aomori/dokokani-shichinohe-towada-art-daytrip/",
+    "order": 1
+  },
+  {
+    "id": "station-course-shichinohe-towada-2",
+    "stationId": "shichinohe-towada",
+    "nights": 1,
+    "title": "鷹山宇一記念美術館と道の駅",
+    "description": "1泊2日・徒歩中心",
+    "url": "/aomori/dokokani-shichinohe-towada-takayamamuseum-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-shichinohe-towada-3",
+    "stationId": "shichinohe-towada",
+    "nights": 1,
+    "title": "二ツ森貝塚と縄文文化",
+    "description": "1泊2日・タクシー・冬季閉鎖あり",
+    "url": "/aomori/dokokani-shichinohe-towada-futatsumori-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-shinaomori-1",
+    "stationId": "shinaomori",
+    "nights": 0,
+    "title": "ねぶたと青森駅前を巡る",
+    "description": "日帰り・在来線利用",
+    "url": "/aomori/dokokani-shinaomori-warasse-daytrip/",
+    "order": 1
+  },
+  {
+    "id": "station-course-shinaomori-2",
+    "stationId": "shinaomori",
+    "nights": 1,
+    "title": "三内丸山遺跡と美術館へ",
+    "description": "1泊2日・在来線とバス",
+    "url": "/aomori/dokokani-shinaomori-jomon-art-1night-2days/",
+    "order": 2
+  },
+  {
+    "id": "station-course-shinaomori-3",
+    "stationId": "shinaomori",
+    "nights": 1,
+    "title": "八甲田丸と青森港を巡る",
+    "description": "1泊2日・在来線と徒歩",
+    "url": "/aomori/dokokani-shinaomori-hakkodamaru-1night-2days/",
+    "order": 3
+  },
+  {
+    "id": "station-course-akita-gourmet",
+    "stationId": "akita",
+    "nights": 1,
+    "title": "秋田グルメ食い倒れ",
+    "description": "比内地鶏、稲庭うどんなど秋田の味覚を巡る。",
+    "url": "/akita/dokokani-gourmet-1night-2days/",
+    "image": "/thumbnails/akita-course-gourmet-v1.webp",
+    "order": 1
+  },
+  {
+    "id": "station-course-akita-city",
+    "stationId": "akita",
+    "nights": 1,
+    "title": "市内名所と秋田犬ふれあい",
+    "description": "千秋公園や秋田犬ステーションなどを巡る。",
+    "url": "/akita/dokokani-akita-city-1night-2days/",
+    "image": "/thumbnails/akita-course-akitainu-v1.webp",
+    "order": 2
+  },
+  {
+    "id": "station-course-akita-oga",
+    "stationId": "akita",
+    "nights": 1,
+    "title": "男鹿温泉郷で湯宿に泊まる",
+    "description": "JR男鹿線となまはげシャトルの予約・接続を確認。",
+    "url": "/akita/dokokani-oga-onsen-1night-2days/",
+    "image": "/thumbnails/akita-course-oga-v1.webp",
+    "order": 3
+  },
+  {
+    "id": "station-course-akita-two",
+    "stationId": "akita",
+    "nights": 2,
+    "title": "秋田市内と男鹿温泉郷",
+    "description": "秋田市内と男鹿を巡る。",
+    "url": "/akita/dokokani-akita-oga-2nights-3days/",
+    "image": "/thumbnails/akita-course-hub-v1.webp",
+    "order": 4
   }
 ]

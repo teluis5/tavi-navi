@@ -39,6 +39,7 @@ const spots = defineCollection({
     area: z.string().min(1),
     coordinateNote: z.string(),
     locationSource: z.string().url().optional(),
+    mapOffsetX: z.number().optional(),
   }),
 });
 
@@ -55,4 +56,16 @@ const courses = defineCollection({
   }),
 });
 
-export const collections = { articles, spots, courses };
+const stationTrivia = defineCollection({
+  loader: file('src/data/station-trivia.json'),
+  schema: z.object({
+    stationId: z.string().min(1),
+    title: z.string().min(1),
+    description: z.string(),
+    url: z.string().startsWith('/'),
+    image: z.string().optional(),
+    order: z.number().int().default(0),
+  }),
+});
+
+export const collections = { articles, spots, courses, stationTrivia };

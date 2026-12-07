@@ -30,9 +30,4 @@ export const tazawakoGuide = {
     { id: 'tazawako-lake-resort', title: '天然温泉 田沢湖レイクリゾート', shortLabel: 'レイクリゾート', category: 'リゾートホテル', area: '田沢湖エリア', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/4624/4624.jpg', hotelData: { hotelNo: '4624', yahooUrl: 'https://travel.yahoo.co.jp/00904258/', jalanUrl: 'https://www.jalan.net/yad341614/' } },
     { id: 'katakuri', title: '湖畔浪漫の宿 かたくりの花', shortLabel: 'かたくりの花', category: '温泉旅館', area: '田沢湖畔', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/162793/162793.jpg', hotelData: { hotelNo: '162793', yahooUrl: 'https://travel.yahoo.co.jp/00917600/', jalanUrl: 'https://www.jalan.net/yad352096/' } },
   ],
-  trivia: [
-    { id: 'lake-history', title: '田沢湖はなぜ日本一深い？', description: '湖の成り立ちやクニマスの歴史を知る。', url: '/akita/tazawako-nature-history/', image: '/thumbnails/trivia/tazawako-history.jpg' },
-    { id: 'tamagawa-science', title: '玉川温泉はなぜ強酸性？', description: '温泉の成分や北投石、中和の仕組みを紹介。', url: '/akita/tamagawa-onsen-science/', image: '/thumbnails/trivia/tamagawa-science.jpg' },
-    { id: 'nyuto-history', title: '乳頭温泉郷の歴史', description: '温泉郷の歴史をたどる。', url: '/akita/nyuto-onsen-history/' },
-  ],
 } as const;

@@ -1,14 +1,18 @@
 ---
-import { tazawakoGuide } from '../data/tazawako-guide';
+import { getStationMapSpotIds } from '../data/station-map-config';
 import { getEntry } from 'astro:content';
-const { mode = 'local' } = Astro.props;
+const { mode = 'local', stationId = 'tazawako', stationName = '田沢湖' } = Astro.props;
 const isSightseeing = mode === 'sightseeing';
-const spotIds = isSightseeing ? tazawakoGuide.sightseeingSpotIds : tazawakoGuide.localSpotIds;
+const isTazawako = stationId === 'tazawako';
+const spotIds = getStationMapSpotIds(stationId, isSightseeing ? 'sightseeing' : 'local');
 const places = await Promise.all(spotIds.map(async (id) => {
   const entry = await getEntry('spots', id);
   if (!entry) throw new Error(`Unknown spot: ${id}`);
   return { id: entry.id, ...entry.data };
 }));
+const stationOrigin = isTazawako ? null : await getEntry('spots', `station-origin-${stationId}`);
+if (!isTazawako && !stationOrigin) throw new Error(`Unknown station origin: ${stationId}`);
+const origin = isTazawako ? [140.7229, 39.70005] : [stationOrigin!.data.lon, stationOrigin!.data.lat];
 // Lucide icons (ISC license); the onsen symbol uses the same line style.
 const icons = {
   food: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" /><path d="M7 2v20" /><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" /></svg>',
@@ -20,20 +24,20 @@ const icons = {
   onsen: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11c-2-2 2-3 0-6M12 11c-2-2 2-3 0-6M16 11c-2-2 2-3 0-6M5 14c-2 1.5-1 4 1 5 3.5 2 8.5 2 12 0 2-1 3-3.5 1-5M7 16c3 2 7 2 10 0"/></svg>',
 };
 ---
-<div class="local-map-section" data-local-map data-places={JSON.stringify(places)} data-icons={JSON.stringify(icons)} data-mode={mode}>
+<div class="local-map-section" data-local-map data-places={JSON.stringify(places)} data-icons={JSON.stringify(icons)} data-mode={mode} data-origin={JSON.stringify(origin)} data-tazawako={String(isTazawako)}>
   <div class="map-layout">
   <div class="map-column">
-    <div class="map" data-map role="region" aria-label={isSightseeing ? "田沢湖駅からの観光マップ" : "田沢湖駅周辺の食事・買い物・交通マップ"}></div>
+    <div class="map" data-map role="region" aria-label={isSightseeing ? `${stationName}駅からの観光マップ` : `${stationName}駅周辺マップ`}></div>
     <p class="map-status" data-map-status>地図を読み込めない場合は、施設一覧から各施設の地図を確認できます。</p>
-    <p class="map-status" data-overview-status hidden>広域の道路・鉄道の更新情報を取得できませんでした。保存済みのデータを表示している場合があります。</p>
+    <p class="map-status" data-overview-status hidden>広域の道路・鉄道を取得できませんでした。一部の路線が表示されない場合があります。</p>
   </div>
   <p class="map-selection-hint">地図のピンをタップすると、施設の情報が表示されます。</p>
   <ul class="places">{places.map((place, index) => <li>
     <button type="button" data-place-index={index} aria-pressed="false"><span class:list={['place-icon', place.category]} set:html={icons[place.category]}></span><span><strong>{place.label}</strong><small>{place.type}</small></span></button>
-    <p>{place.description}</p><div class="links"><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`} target="_blank" rel="noopener noreferrer">地図で開く ↗</a><a href={place.source} target="_blank" rel="noopener noreferrer">施設情報 ↗</a></div>
+    <p>{place.description}</p><div class="links"><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.mapQuery)}`} target="_blank" rel="noopener noreferrer">地図で開く ↗</a><a href={place.source} target="_blank" rel="noopener noreferrer">{!isTazawako && place.category === 'train' ? '位置の出典 ↗' : '施設情報 ↗'}</a></div>
   </li>)}</ul>
   </div>
-  <p class="note">地図は道路・線路・水面を簡略表示しています。施設の営業や交通は出発前にご確認ください。{!isSightseeing && <> 田沢湖市とそば五郎は同じ建物内のため、ピンを左右にずらしています。観光案内所の位置：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></>}</p>
+  <p class="note">地図は道路・線路・水面を簡略表示しています。施設の営業や交通は出発前にご確認ください。{!isTazawako && <> 駅の位置：<a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html" target="_blank" rel="noopener noreferrer">国土交通省「国土数値情報 鉄道データ」（加工）</a>。</>}{isTazawako && !isSightseeing && <> 田沢湖市とそば五郎は同じ建物内のため、ピンを左右にずらしています。観光案内所の位置：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></>}</p>
 </div>
 <script>
   import { attachGsiOverview, attachGsiStationInfo, gsiArchiveUrl, gsiOverviewSources, gsiTransportLayers, registerGsiProtocol } from '../lib/gsi-overview';
@@ -68,16 +72,18 @@ const icons = {
       const points = JSON.parse(root.dataset.places);
       const icons = JSON.parse(root.dataset.icons);
       const sightseeing = root.dataset.mode === 'sightseeing';
+      const isTazawako = root.dataset.tazawako === 'true';
+      const origin = JSON.parse(root.dataset.origin);
       const map = new maplibregl.Map({
-        container, center: sightseeing ? [140.71, 39.83] : [140.7229, 39.70005], zoom: sightseeing ? 9.6 : 16.5,
-        maxBounds: sightseeing ? [[140.30, 39.50], [141.15, 40.20]] : [[140.68, 39.67], [140.76, 39.73]],
+        container, center: isTazawako && sightseeing ? [140.71, 39.83] : origin, zoom: sightseeing ? 9.6 : 16.5,
+        maxBounds: isTazawako ? (sightseeing ? [[140.30, 39.50], [141.15, 40.20]] : [[140.68, 39.67], [140.76, 39.73]]) : (sightseeing ? [[origin[0] - .42, origin[1] - .35], [origin[0] + .42, origin[1] + .35]] : [[origin[0] - .04, origin[1] - .03], [origin[0] + .04, origin[1] + .03]]),
         minZoom: sightseeing ? 8 : 12, maxZoom: 19, dragRotate: false,
         style: {
           version: 8,
           glyphs: 'https://gsi-cyberjapan.github.io/optimal_bvmap/glyphs/{fontstack}/{range}.pbf',
           sources: {
             gsi: { type: 'vector', url: `pmtiles://${gsiArchiveUrl}`, attribution: '<a href="https://maps.gsi.go.jp/development/vt_expt.html" target="_blank" rel="noopener noreferrer">地理院地図Vector（加工）</a>' },
-            ...(sightseeing ? gsiOverviewSources('/data/tazawako-overview-roads.geojson', '/data/tazawako-overview-rail.geojson') : {}),
+            ...(sightseeing ? (isTazawako ? gsiOverviewSources('/data/tazawako-overview-roads.geojson', '/data/tazawako-overview-rail.geojson') : gsiOverviewSources()) : {}),
           },
           layers: [
             { id: 'land-background', type: 'background', paint: { 'background-color': ['step', ['zoom'], '#dceff3', 8, '#f5f5f3'] } },
@@ -96,7 +102,7 @@ const icons = {
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-left');
       map.scrollZoom.disable();
       map.touchZoomRotate.disableRotation();
-      if (sightseeing) {
+      if (sightseeing && points.length > 1) {
         const bounds = new maplibregl.LngLatBounds();
         points.forEach((place) => bounds.extend([place.lon, place.lat]));
         map.fitBounds(bounds, { padding: 52, maxZoom: 11, duration: 0 });
@@ -106,7 +112,7 @@ const icons = {
         element.type = 'button'; element.className = `local-map-marker ${place.category}`;
         element.innerHTML = icons[place.category] || ''; element.setAttribute('aria-label', `${place.type}：${place.label}`);
         const label = document.createElement('strong'); label.textContent = place.label;
-        const offset = place.id === 'akita-tazawako-tazawako-ichi' ? [-18, 0] : place.id === 'akita-tazawako-soba-goro' ? [18, 0] : [0, 0];
+        const offset = [place.mapOffsetX ?? 0, 0];
         const marker = new maplibregl.Marker({ element, anchor: 'bottom', offset }).setLngLat([place.lon, place.lat]).setPopup(new maplibregl.Popup({ offset: 36 }).setDOMContent(label)).addTo(map);
         element.setAttribute('aria-label', `${place.type}：${place.label}`);
         element.addEventListener('click', () => setSelected(index, false));

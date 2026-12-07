@@ -1,0 +1,28 @@
+[
+  {
+    "id": "akita-tazawako-lake-history",
+    "title": "田沢湖はなぜ日本一深い？",
+    "description": "湖の成り立ちやクニマスの歴史を知る。",
+    "url": "/akita/tazawako-nature-history/",
+    "image": "/thumbnails/trivia/tazawako-history.jpg",
+    "stationId": "tazawako",
+    "order": 1
+  },
+  {
+    "id": "akita-tazawako-tamagawa-science",
+    "title": "玉川温泉はなぜ強酸性？",
+    "description": "温泉の成分や北投石、中和の仕組みを紹介。",
+    "url": "/akita/tamagawa-onsen-science/",
+    "image": "/thumbnails/trivia/tamagawa-science.jpg",
+    "stationId": "tazawako",
+    "order": 2
+  },
+  {
+    "id": "akita-tazawako-nyuto-history",
+    "title": "乳頭温泉郷の歴史",
+    "description": "温泉郷の歴史をたどる。",
+    "url": "/akita/nyuto-onsen-history/",
+    "stationId": "tazawako",
+    "order": 3
+  }
+]
