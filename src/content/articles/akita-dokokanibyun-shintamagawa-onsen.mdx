@@ -21,6 +21,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import transportFares from '../../data/transport-fares.json';
 import hotels from '../../data/rakuten-hotels.json';
+import hotelPrices from '../../../public/data/hotel-prices/rakuten.json';
+import courseBudgets from '../../data/course-budget-estimates.json';
 import { findTransportFare } from '../../utils/transportFares';
 import photoHanazen from '../blog/tazawako-shared/hanazen-torimeshi.jpg';
 import photoSoba from '../blog/tazawako-shared/akita-soba.jpg';
@@ -45,6 +47,8 @@ export const busFareRecord = transportFares.fares.find((fare) => fare.id === bus
 export const activeBusFare = findTransportFare(busFareId);
 export const shinTamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '15408');
 export const tamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '14338');
+export const hotelEstimate = hotelPrices.hotels['15408']?.twoMeals?.weekday;
+export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-onsen'];
 
 <TemporaryNotice title="休館・バス臨時減便のお知らせ" start="2026-11-30" end="2026-12-11">
   <p>新玉川温泉は2026年11月30日〜12月11日休館、12月12日営業再開予定です。12月1日〜11日は路線バスも臨時減便となり、記事の表は通常ダイヤを表示しています。</p>
@@ -287,13 +291,13 @@ export const tamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '14338');
 <CourseBudget
   variant="ticket"
   shinkansen="6,000 pt"
-  hotel={14500}
+  hotel={hotelEstimate ?? '要確認'}
   localTransit={activeBusFare ? activeBusFare.amountYen * 2 : '要確認'}
   fareValidFrom={busFareRecord?.validFrom}
   fareValidUntil={busFareRecord?.validUntil}
   localTransitNote={activeBusFare ? `田沢湖駅前〜新玉川温泉の往復。冬季片道${activeBusFare.amountYen.toLocaleString('ja-JP')}円（${activeBusFare.checkedAt}確認）` : "対象期間外のため最新運賃を確認してください。"}
-  hotelNote="1泊の予算例。食事条件・利用日・人数で変動"
-  meals={4000}
+  hotelNote="1泊2食付き・平日2名1室の1人あたり目安"
+  meals={courseEstimate.mealsAndExperiencesYen}
   showTotalNote={false}
 />
 

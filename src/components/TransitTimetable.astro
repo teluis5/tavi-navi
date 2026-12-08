@@ -1,6 +1,7 @@
 ---
 import ShinkansenBusConnections from './ShinkansenBusConnections.astro';
 import ReturnTrainConnections from './ReturnTrainConnections.astro';
+import shinkansenValidity from '../data/shinkansen-timetable-validity.json';
 interface Props {
   destination?: string;
   origin?: string;
@@ -13,14 +14,17 @@ interface Props {
 }
 const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop, connectionGuide, temporaryNoticeAtTop = false } = Astro.props;
 const stationName = origin.replace(/前$/, '');
+const todayAtBuild = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const trainsExpired = todayAtBuild > shinkansenValidity.validUntil;
 ---
 <section class="timetable" data-compact={connectionGuide === 'tokyo-tazawako' ? 'true' : undefined} data-notice-at-top={temporaryNoticeAtTop ? 'true' : undefined} data-timetable data-feed={feed} data-origin-name={origin} data-station-name={stationName} data-destination={destination} data-direction={direction} data-final-stop={finalStop}>
   {destinations.length > 1 && <label class="stop-selector">利用する温泉のバス停 <select data-stop>{destinations.map((stop) => <option value={stop} selected={stop === destination}>{stop}</option>)}</select></label>}
   <div data-periods class="periods" aria-label="ダイヤの期間"></div>
   <p class="status" data-status role="status">バスの時刻表を読み込んでいます。</p>
   <div data-results></div>
-  {connectionGuide === 'tokyo-tazawako' && <div data-connection-guide><details class="connection-disclosure"><summary>新幹線・バスの接続表を見る</summary><ShinkansenBusConnections /></details></div>}
-  {connectionGuide === 'tazawako-tokyo' && <div data-return-connection-guide><details class="connection-disclosure"><summary>バス・新幹線の接続表を見る</summary><ReturnTrainConnections /></details></div>}
+  {connectionGuide && <p data-train-expired hidden={!trainsExpired}>新幹線の参考時刻は更新を確認中です。旅行日の列車とバスは<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通</a>でご確認ください。</p>}
+  {connectionGuide === 'tokyo-tazawako' && <div data-connection-guide data-train-contents data-valid-until={shinkansenValidity.validUntil} hidden={trainsExpired}><details class="connection-disclosure"><summary>新幹線・バスの接続表を見る</summary><ShinkansenBusConnections /></details></div>}
+  {connectionGuide === 'tazawako-tokyo' && <div data-return-connection-guide data-train-contents data-valid-until={shinkansenValidity.validUntil} hidden={trainsExpired}><details class="connection-disclosure"><summary>バス・新幹線の接続表を見る</summary><ReturnTrainConnections /></details></div>}
   <p class="credit">バス時刻出典：<span data-publisher>羽後交通株式会社</span>（<a href="https://creativecommons.org/licenses/by/4.0/" data-license>CC BY 4.0</a>）・<a href="https://gtfs-data.jp/search?agencyId=ugokotsu" data-source>GTFS</a> <span data-updated></span></p>
 </section>
 
@@ -57,6 +61,13 @@ const stationName = origin.replace(/前$/, '');
     const station = widget.dataset.originName || '田沢湖駅前';
     const stopSelector = widget.querySelector<HTMLSelectElement>('[data-stop]');
     const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    const trainContents = widget.querySelector<HTMLElement>('[data-train-contents]');
+    const trainWarning = widget.querySelector<HTMLElement>('[data-train-expired]');
+    if (trainContents && trainWarning) {
+      const expired = !trainContents.dataset.validUntil || today > trainContents.dataset.validUntil;
+      trainContents.hidden = expired;
+      trainWarning.hidden = !expired;
+    }
     let selectedDate = today;
 
     fetch(`/data/transit/${encodeURIComponent(widget.dataset.feed || '')}.json`)

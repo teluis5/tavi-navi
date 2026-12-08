@@ -1,4 +1,5 @@
 ---
+import shinkansenValidity from '../data/shinkansen-timetable-validity.json';
 interface Props {
   title: string;
   description: string;
@@ -106,6 +107,24 @@ const enURL = new URL(`/en${pathWithoutLang === '/' ? '/' : pathWithoutLang}`, A
     w.addEventListener(evt, loadGTM, { once: true, passive: true });
   });
 })(window,document,'script','dataLayer','GTM-M3BFR377');
+</script>
+<script is:inline define:vars={{ shinkansenValidUntil: shinkansenValidity.validUntil }}>
+  (() => {
+    const showWarning = () => {
+      const isAdmin = document.cookie.split(';').some((value) => value.trim() === 'teluis_admin=true');
+      if (!isAdmin || !shinkansenValidUntil || document.getElementById('train-data-expired')) return;
+      const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      if (today <= shinkansenValidUntil) return;
+      const alert = document.createElement('aside');
+      alert.id = 'train-data-expired';
+      alert.setAttribute('role', 'alert');
+      alert.style.cssText = 'position:fixed;bottom:16px;right:16px;z-index:999998;max-width:min(340px,calc(100vw - 32px));padding:12px 16px;border:1px solid #9a3412;border-radius:8px;background:#fff7ed;color:#7c2d12;box-shadow:0 4px 16px #0002;font-size:14px;line-height:1.5';
+      alert.textContent = `管理者向け：新幹線時刻データの管理期限（${shinkansenValidUntil}）が過ぎています。データと期限を更新してください。`;
+      document.body.appendChild(alert);
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', showWarning, { once: true });
+    else showWarning();
+  })();
 </script>
 <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8011635154814608" crossorigin="anonymous"></script>
 <meta charset="utf-8" />
