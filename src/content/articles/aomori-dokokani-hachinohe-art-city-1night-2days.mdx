@@ -11,7 +11,6 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "八戸駅", "本八戸駅", "八戸市美術館", "はっち", "車なし"]
 draft: false
 ---
-import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import aomoriPhoto5075 from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/aomori_5075.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import facilityCatalog from '../../data/facilities.json';
@@ -31,21 +30,31 @@ export const hacchi = facilityCatalog.facilities.find((facility) => facility.id 
 
 <TravelTimeline days={[
   { dayNumber: 1, title: '東京駅 → 八戸駅 → 駅前に宿泊', steps: [
-    { leadHeading: '新幹線で八戸へ', title: '八戸駅に到着', points: ['到着後は駅周辺で夕食を選び、翌日の列車と帰りの新幹線を確認。到着が遅い場合は夕食を先に手配します。'], transitDetail: { method: '徒歩約1分', route: '八戸駅東口 → JR東日本ホテルメッツ 八戸' } },
-    { leadHeading: '駅前に泊まり、翌朝の移動を軽やかに', title: 'JR東日本ホテルメッツ 八戸', image: rakutenHotels.hotel16115.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel16115, points: ['八戸駅東口から徒歩1分。駅に近い宿を拠点に、翌朝の八戸線へ向かいます。', '朝食や荷物の預かり、チェックアウト時刻は予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] }
+    { leadHeading: '新幹線で八戸へ', title: '八戸駅に到着', points: ['到着後は駅周辺で夕食を選び、翌日の列車と帰りの新幹線を確認。到着が遅い場合は夕食を先に手配します。'], transitDetail: { method: '徒歩', route: '八戸駅東口 → 駅前の宿' } },
+    { leadHeading: '駅前に泊まり、翌朝の移動を軽やかに', title: '八戸駅前の宿を選ぶ', alternatives: [
+      { alternativeLabel: 'ホテルメッツ', title: 'JR東日本ホテルメッツ 八戸', image: rakutenHotels.hotel16115.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel16115, points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線へ。', '朝食や荷物の預かり、チェックアウト時刻は予約時に確認。'], incomingTransitDetail: { method: '徒歩約1分', route: '八戸駅東口 → ホテルメッツ 八戸' }, links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] },
+      { alternativeLabel: 'コンフォートホテル', title: 'コンフォートホテル八戸', image: rakutenHotels.hotel78159.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel78159, points: ['八戸駅東口から徒歩約2分。朝の八戸線に向かいやすい駅前の宿。', '朝食やプランの条件は予約時に確認。'], incomingTransitDetail: { method: '徒歩約2分', route: '八戸駅東口 → コンフォートホテル八戸' } },
+      { alternativeLabel: 'ユートリー', title: 'ユートリー', image: rakutenHotels.hotel142671.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel142671, points: ['八戸駅から連絡通路でアクセス。駅に近い宿を探すときの候補です。', '食事や荷物の預かりは予約前に確認。'], incomingTransitDetail: { method: '連絡通路・徒歩', route: '八戸駅 → ユートリー' } }
+    ] }
+
   ] },
   { dayNumber: 2, title: '八戸駅 → 本八戸駅 → 美術館・はっち → 八戸駅', steps: [
     { leadHeading: 'ローカル線で中心街へ', title: '八戸線で本八戸駅へ', points: ['八戸駅から本八戸駅まで八戸線で約10分。帰りの列車も出発前に調べておくと、鑑賞時間を決めやすくなります。', '八戸線は新幹線と別運賃。'], transitDetail: { method: 'JR八戸線・徒歩', route: '八戸駅 → 本八戸駅 → 八戸市美術館', specs: ['本八戸駅から美術館へ徒歩約10分。待ち時間は列車の時刻により異なります。'] }, links: [{ label: '八戸市美術館：来館案内', href: museum.sourceUrl }] },
-    { leadHeading: '展示を入り口に、八戸の表現に出会う', title: museum.name, points: ['鑑賞の目安は約90分。企画展のテーマを先に調べ、気になる展示からゆっくり巡ります。', `${museum.hours}。${museum.closed}。観覧料は展示ごとに異なるため事前確認。`], links: [{ label: '来館案内・観覧料', href: museum.sourceUrl }, { label: '2026年度の開館予定', href: museum.calendarUrl }], transitDetail: { method: '徒歩', route: '八戸市美術館 → はっち', specs: ['同じ中心街にある２施設を歩いて巡ります。'] } },
-    { leadHeading: 'まちの文化に触れ、中心街を歩く', title: hacchi.name, image: aomoriPhoto5075, imageCredit: '青森県観光国際交流機構（八戸ポータルミュージアム はっち）', points: ['見学の目安は45〜60分。その日の展示や企画を確認し、八戸の文化やものづくりに触れます。', `${hacchi.hours}。${hacchi.closed}。展示・店舗の時間は別途確認。`], links: [{ label: 'はっち：開館・休館案内', href: hacchi.sourceUrl }], transitDetail: { method: '徒歩・JR八戸線', route: 'はっち → 本八戸駅 → 八戸駅', specs: ['駅までの徒歩、列車待ち、新幹線の乗換に余裕を確保。'] } },
+    { leadHeading: '展示を入り口に、八戸の表現に出会う', title: museum.name, points: ['鑑賞の目安は約90分。企画展のテーマを先に調べ、気になる展示からゆっくり巡ります。', '入口を入ると、展示や交流の場となる大きな「ジャイアントルーム」。作品だけでなく建物の空間にも目を向けてみましょう。', `${museum.hours}。${museum.closed}。観覧料は展示ごとに異なるため事前確認。`], links: [{ label: '来館案内・観覧料', href: museum.sourceUrl }, { label: '2026年度の開館予定', href: museum.calendarUrl }], transitDetail: { method: '徒歩', route: '八戸市美術館 → はっち', specs: ['同じ中心街にある２施設を歩いて巡ります。'] } },
+    { leadHeading: 'まちの文化に触れ、中心街を歩く', title: hacchi.name, image: aomoriPhoto5075, imageCredit: '青森県観光国際交流機構（八戸ポータルミュージアム はっち）', points: ['見学の目安は45〜60分。館内の展示や企画から、八戸の文化やものづくりに触れます。', 'その日によって催しや店舗の営業が異なります。気になる企画があれば、旅の前に公式案内を確認しましょう。', `${hacchi.hours}。${hacchi.closed}。展示・店舗の時間は別途確認。`], links: [{ label: 'はっち：開館・休館案内', href: hacchi.sourceUrl }], transitDetail: { method: '徒歩・JR八戸線', route: 'はっち → 本八戸駅 → 八戸駅', specs: ['駅までの徒歩、列車待ち、新幹線の乗換に余裕を確保。'] } },
     { leadHeading: '旅の余韻と一緒に帰路へ', title: '八戸駅で食事・買い物', points: ['時間に合わせて駅周辺で食事や買い物を。預けた荷物を受け取り、指定列車の発車前に改札へ向かいます。'] }
   ] }
 ]} />
 
-<DokokaniHotelChoices hotels={[
-  { ...rakutenHotels.hotel78159, note: '八戸駅東口から徒歩約2分。朝の八戸線への乗り換えにも便利です。' },
-  { ...rakutenHotels.hotel142671, note: '八戸駅東口から連絡通路でアクセス。駅に近い宿を探すときの候補です。' }
-]} />
+
+
+## このコースの楽しみ方
+
+**美術館では「展示」と「空間」の両方を。** 八戸市美術館は、大きなジャイアントルームの周囲に、それぞれ役割の異なる部屋を配置しています。開催中の展覧会を見るだけでなく、人が集い活動する空間にも注目すると、このまちのアートの楽しみ方が見えてきます。[美術館について](https://hachinohe-art-museum.jp/about/)
+
+**はっちでは、その日だけの出会いを。** 地域の文化を紹介する展示や企画を手がかりに、中心街を歩く前に気になるものを探してみましょう。見たい展示や体験がある場合は、開催日・予約の要否を先に確認します。[はっちのイベント案内](https://hacchi.jp/)
+
+**食事と買い物は帰りの列車に合わせて。** 美術館とはっちの周辺で昼食を取るか、八戸駅に戻ってから食べるかを、八戸線と新幹線の時刻に合わせて選びます。駅周辺でお土産を探す時間も、帰りの列車の前に確保しておくと安心です。
 
 ## 予約前に確認
 
