@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "facilities": [
+    {
+      "id": "tamagawa-nature-trail",
+      "name": "大噴・自然研究路と天然岩盤浴",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "自然散策・天然岩盤浴",
+      "seasonNote": "冬期は玉川温泉が休館し、園地へ行けない場合がある。積雪・通行規制や施設案内を確認",
+      "sourceUrl": "https://www.shintamagawa.jp/hot_stoned_bath/",
+      "checkedAt": null
+    },
+    {
+      "id": "shintamagawa-indoor-bedrock",
+      "name": "新玉川温泉の屋内岩盤浴",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "岩盤浴",
+      "eligibility": "新玉川温泉の宿泊者限定。到着後にフロントで予約",
+      "sourceUrl": "https://www.shintamagawa.jp/care/",
+      "checkedAt": null
+    }
+  ]
+}

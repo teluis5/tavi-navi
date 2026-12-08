@@ -18,7 +18,9 @@ import storeCatalog from '../../data/stores.json';
 import LodgingChoiceController from '../../components/LodgingChoiceController.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import CourseBudget from '../../components/CourseBudget.astro';
-import TemporaryNotice from '../../components/TemporaryNotice.astro';
+import TravelNotices from '../../components/TravelNotices.astro';
+import facilityCatalog from '../../data/facilities.json';
+import routeCatalog from '../../data/transit-routes.json';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import transportFares from '../../data/transport-fares.json';
@@ -44,6 +46,9 @@ import photoShinBedrock from '../blog/tazawako-shared/shintamagawa-bedrock.jpg';
 
 import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
 
+export const route = routeCatalog.routes.find((item) => item.id === 'ugokotsu-tazawako-tamagawa');
+export const natureTrail = facilityCatalog.facilities.find((item) => item.id === 'tamagawa-nature-trail');
+export const indoorBedrock = facilityCatalog.facilities.find((item) => item.id === 'shintamagawa-indoor-bedrock');
 export const busFareId = 'ugokotsu-tazawako-shintamagawa-winter-2026';
 export const busFareRecord = transportFares.fares.find((fare) => fare.id === busFareId);
 export const activeBusFare = findTransportFare(busFareId);
@@ -58,10 +63,7 @@ export const hotelEstimate = hotelPrices.hotels['15408']?.twoMeals?.weekday;
 export const tamagawaHotelEstimate = hotelPrices.hotels['14338']?.twoMeals?.weekday;
 export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-onsen'];
 
-<TemporaryNotice title="休館・バス臨時減便のお知らせ" start="2026-11-30" end="2026-12-11">
-  <p>新玉川温泉は2026年11月30日〜12月11日休館、12月12日営業再開予定です。12月1日〜11日は路線バスも臨時減便となり、記事の表は通常ダイヤを表示しています。</p>
-  <p><a href="https://www.shintamagawa.jp/information/page.php?id=97">宿の休館案内</a>・<a href="https://tazawako-kakunodate.com/wp-content/uploads/2026/11/shintamagawa_info202612.pdf">臨時減便の時刻表</a></p>
-</TemporaryNotice>
+<TravelNotices subjects={[`hotel:${shinTamagawaHotel.hotelNo}`, `route:${route.id}`]} />
 
 田沢湖駅から山間へ、バスで約1時間。新玉川温泉に泊まり、強酸性の湯と館内の岩盤浴を楽しむ1泊2日です。
 
@@ -94,7 +96,7 @@ export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-ons
           transitDetail: {
             method: "田沢湖駅前 → 新玉川温泉（バス）",
             specs: [
-              "冬は一部区間で一般車通行不可。最終バスに注意。"
+              route.seasonNote
             ]
           }
         },
@@ -149,7 +151,7 @@ export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-ons
         {
           leadHeading: "湯けむりの向こうに、源泉を訪ねる〈冬季閉鎖〉",
           areaLabel: "玉川温泉園地（新玉川温泉とは別の場所）",
-          title: "大噴・自然研究路と天然岩盤浴", links: [{ label: "天然岩盤浴・大噴の案内", href: "https://www.shintamagawa.jp/hot_stoned_bath/" }],
+          title: natureTrail.name, links: [{ label: "天然岩盤浴・大噴の案内", href: natureTrail.sourceUrl }],
           categoryLabel: "季節限定の立ち寄り",
           imageLayout: "grid-2",
           images: [
@@ -162,7 +164,7 @@ export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-ons
             "自然研究路は一周約30分。地熱を利用した天然岩盤浴も楽しめる",
             "姉妹館の入浴や湯めぐりの利用方法は、宿のフロントで確認",
             "両館の間は宿泊者向け無料の湯めぐり号（冬季運休）で約7分。出発時刻と運行状況を確認",
-            "冬期は玉川温泉が休館し、園地へ行けない場合がある。積雪・通行規制や施設案内を確認"
+            natureTrail.seasonNote
           ],
           lodgingTransits: [
             { lodging: "shin", detail: { method: "湯めぐり号または路線バス", route: "玉川温泉園地 → 新玉川温泉", specs: ["湯めぐり号は冬季運休。運行期間と時刻を確認"], links: [{ label: "湯めぐり号の案内", href: "https://www.shintamagawa.jp/access/" }] } },
@@ -173,12 +175,12 @@ export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-ons
           lodgingOnly: "shin",
           leadHeading: "館内の岩盤浴で、じんわり温まる",
           areaLabel: "新玉川温泉館内",
-          title: "新玉川温泉の屋内岩盤浴", links: [{ label: "屋内岩盤浴の案内", href: "https://www.shintamagawa.jp/care/" }],
+          title: indoorBedrock.name, links: [{ label: "屋内岩盤浴の案内", href: indoorBedrock.sourceUrl }],
           categoryLabel: "岩盤浴",
           image: photoShinBedrock,
           imageCredit: "田沢湖・角館観光協会",
           points: [
-            "新玉川温泉の宿泊者限定。到着後にフロントで予約",
+            indoorBedrock.eligibility,
             "7:00〜20:50、利用料800円。作務衣・タオルは別料金"
           ]
         }

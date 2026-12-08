@@ -1,0 +1,13 @@
+---
+import TemporaryNotice from './TemporaryNotice.astro';
+import catalog from '../data/travel-notices.json';
+interface Props { subjects: string[] }
+const { subjects = [] } = Astro.props;
+const notices = catalog.notices.filter((notice) => notice.subjects.some((subject) => subjects.includes(subject)));
+---
+{notices.map((notice) => (
+  <TemporaryNotice title={notice.title} start={notice.start} end={notice.end}>
+    <p>{notice.message}</p>
+    {notice.links.length > 0 && <p>{notice.links.map((link, index) => <>{index > 0 && '・'}<a href={link.href}>{link.label}</a></>)}</p>}
+  </TemporaryNotice>
+))}

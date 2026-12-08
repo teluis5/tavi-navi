@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "notices": [
+    {
+      "id": "shintamagawa-closure-bus-reduction-2026-12",
+      "title": "休館・バス臨時減便のお知らせ",
+      "start": "2026-11-30",
+      "end": "2026-12-11",
+      "subjects": [
+        "hotel:15408",
+        "route:ugokotsu-tazawako-tamagawa"
+      ],
+      "message": "新玉川温泉は2026年11月30日〜12月11日休館、12月12日営業再開予定です。12月1日〜11日は路線バスも臨時減便となり、記事の表は通常ダイヤを表示しています。",
+      "links": [
+        {
+          "label": "宿の休館案内",
+          "href": "https://www.shintamagawa.jp/information/page.php?id=97"
+        },
+        {
+          "label": "臨時減便の時刻表",
+          "href": "https://tazawako-kakunodate.com/wp-content/uploads/2026/11/shintamagawa_info202612.pdf"
+        }
+      ],
+      "checkedAt": null
+    }
+  ]
+}
