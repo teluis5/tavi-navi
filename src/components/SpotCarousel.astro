@@ -155,7 +155,11 @@ function cleanText(text?: string): string {
         });
 
         slides.forEach((slide, i) => {
-          slide.classList.toggle('is-active-slide', i === idx);
+          const active = i === idx;
+          if (!active && slide.contains(document.activeElement)) track.focus({ preventScroll: true });
+          slide.classList.toggle('is-active-slide', active);
+          slide.inert = !active;
+          slide.setAttribute('aria-hidden', String(!active));
         });
         [...incomingPanels, ...outgoingPanels].forEach((panel) => {
           const panels = panel.hasAttribute('data-carousel-incoming') ? incomingPanels : outgoingPanels;
@@ -164,6 +168,8 @@ function cleanText(text?: string): string {
           panel.inert = inactive;
         });
       };
+
+      updateActive(0);
 
       // タブクリック：画面全体の縦スクロールを一切巻き込まず、トラック内のみ横スクロール
       tabs.forEach((tab) => {
