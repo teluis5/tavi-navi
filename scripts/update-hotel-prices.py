@@ -25,8 +25,7 @@ for hotel in hotel_list:
     if not hotel_id.isdigit() or hotel_id in seen_hotel_ids or not hotel.get('name'):
         sys.exit('ホテル一覧の施設番号・施設名が不正、または重複しています')
     seen_hotel_ids.add(hotel_id)
-    if hotel.get('priceRefresh', True):
-        hotel_ids.append(hotel_id)
+    hotel_ids.append(hotel_id)
 
 now = datetime.now(JST)
 base_date = now.date()

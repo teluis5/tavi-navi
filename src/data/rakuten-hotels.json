@@ -297,7 +297,6 @@
     "hotelNo": "141267",
     "name": "カーサホテル新白河",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "casaShinshirakawa"
     ],
@@ -309,7 +308,6 @@
     "hotelNo": "72754",
     "name": "ホテル松の薫一関",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "matsunokaIchinoseki"
     ],
@@ -322,7 +320,6 @@
     "hotelNo": "147636",
     "name": "ホテルルートイン奥州",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "routeInnOshu"
     ],
@@ -335,7 +332,6 @@
     "hotelNo": "32073",
     "name": "二戸パークホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "ninohePark"
     ],
@@ -348,7 +344,6 @@
     "hotelNo": "16180",
     "name": "ホテル エポカ",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotelEpoca"
     ],
@@ -361,7 +356,6 @@
     "hotelNo": "31208",
     "name": "かみのやま温泉 葉山舘",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hayamakan"
     ],
@@ -374,7 +368,6 @@
     "hotelNo": "1721",
     "name": "ホテルフォルクローロ高畠",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "folkloroTakahata"
     ],
@@ -387,7 +380,6 @@
     "hotelNo": "5954",
     "name": "天童ホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "tendoHotel"
     ],
@@ -400,7 +392,6 @@
     "hotelNo": "389",
     "name": "ホテルメトロポリタン仙台",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "metropolitanSendai"
     ],
@@ -413,7 +404,6 @@
     "hotelNo": "8538",
     "name": "横手プラザホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel8538"
     ],
@@ -426,7 +416,6 @@
     "hotelNo": "196217",
     "name": "ピースワン七戸十和田",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel196217"
     ],
@@ -438,7 +427,6 @@
     "hotelNo": "53174",
     "name": "ホテルグローバルビュー郡山",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel53174"
     ],
@@ -451,7 +439,6 @@
     "hotelNo": "1668",
     "name": "南部ホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel1668"
     ],
@@ -464,7 +451,6 @@
     "hotelNo": "395",
     "name": "ホテルメトロポリタン盛岡　本館",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel395"
     ],
@@ -477,7 +463,6 @@
     "hotelNo": "8533",
     "name": "ホテルグランシェール花巻",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel8533"
     ],
@@ -490,7 +475,6 @@
     "hotelNo": "7163",
     "name": "スマイルホテル古川（旧プラザホテル古川）",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel7163"
     ],
@@ -503,7 +487,6 @@
     "hotelNo": "20502",
     "name": "ベネシアンホテル白石蔵王",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel20502"
     ],
@@ -516,7 +499,6 @@
     "hotelNo": "198329",
     "name": "東横ＩＮＮ那須塩原駅西口",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel198329"
     ],
@@ -529,7 +511,6 @@
     "hotelNo": "1701",
     "name": "ホテルメトロポリタン山形",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel1701"
     ],
@@ -542,7 +523,6 @@
     "hotelNo": "31472",
     "name": "東横ＩＮＮ米沢駅前",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel31472"
     ],
@@ -555,7 +535,6 @@
     "hotelNo": "15988",
     "name": "磐梯熱海温泉　ホテル華の湯",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel15988"
     ],
@@ -566,7 +545,6 @@
     "hotelNo": "42001",
     "name": "ＪＲ東日本ホテルメッツ福島",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel42001"
     ],
@@ -579,7 +557,6 @@
     "hotelNo": "164673",
     "name": "ホテル奥中山高原",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel164673"
     ],
@@ -590,7 +567,6 @@
     "hotelNo": "10629",
     "name": "盛岡つなぎ温泉　ホテル紫苑",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel10629"
     ],
@@ -601,7 +577,6 @@
     "hotelNo": "13485",
     "name": "花巻温泉　ホテル花巻",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel13485"
     ],
@@ -614,7 +589,6 @@
     "hotelNo": "9300",
     "name": "鳴子温泉　源蔵の湯　鳴子観光ホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel9300"
     ],
@@ -627,7 +601,6 @@
     "hotelNo": "29475",
     "name": "秋保温泉　ホテルニュー水戸屋",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel29475"
     ],
@@ -638,7 +611,6 @@
     "hotelNo": "27978",
     "name": "時音の宿　湯主一條",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel27978"
     ],
@@ -649,7 +621,6 @@
     "hotelNo": "182177",
     "name": "那須塩原温泉タキガワテラス｜旧ゆとりろ那須塩原",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel182177"
     ],
@@ -662,7 +633,6 @@
     "hotelNo": "109154",
     "name": "小野川温泉　うめや旅館＜山形県＞",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel109154"
     ],
@@ -673,7 +643,6 @@
     "hotelNo": "5722",
     "name": "蔵王温泉　おおみや旅館",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel5722"
     ],
@@ -684,7 +653,6 @@
     "hotelNo": "192183",
     "name": "ＲｅＬａｂｏ　ＭｅｄｉｃａｌＳｐａ＆Ｓｔａｙ",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel192183"
     ],
@@ -696,7 +664,6 @@
     "hotelNo": "11339",
     "name": "さくらんぼ東根温泉　のゝか本郷館(ののか)",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel11339"
     ],
@@ -709,7 +676,6 @@
     "hotelNo": "167461",
     "name": "スーパーホテル山形・さくらんぼ東根駅前　天然温泉　桜桃の湯",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel167461"
     ],
@@ -722,7 +688,6 @@
     "hotelNo": "165978",
     "name": "村山西口ホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel165978"
     ],
@@ -733,7 +698,6 @@
     "hotelNo": "38446",
     "name": "碁点温泉　クアハウス碁点",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel38446"
     ],
@@ -744,7 +708,6 @@
     "hotelNo": "19279",
     "name": "あったまりランド深堀「虹の館」",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel19279"
     ],
@@ -755,7 +718,6 @@
     "hotelNo": "44176",
     "name": "ホテルルートイン新庄駅前",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel44176"
     ],
@@ -768,7 +730,6 @@
     "hotelNo": "70310",
     "name": "休暇村　岩手網張温泉",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel70310"
     ],
@@ -779,7 +740,6 @@
     "hotelNo": "30801",
     "name": "雫石プリンスホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel30801"
     ],
@@ -790,7 +750,6 @@
     "hotelNo": "67443",
     "name": "鶯宿温泉　竹あかりの宿　加賀助",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel67443"
     ],
@@ -801,7 +760,6 @@
     "hotelNo": "19512",
     "name": "ホテルモントレ仙台",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel19512"
     ],
@@ -814,7 +772,6 @@
     "hotelNo": "160731",
     "name": "ホテルメトロポリタン仙台イースト",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel160731"
     ],
@@ -827,7 +784,6 @@
     "hotelNo": "70882",
     "name": "東横ＩＮＮ一ノ関駅前",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel70882"
     ],
@@ -840,7 +796,6 @@
     "hotelNo": "54959",
     "name": "一関グリーンホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel54959"
     ],
@@ -852,7 +807,6 @@
     "hotelNo": "27923",
     "name": "かみのやま温泉　日本の宿　古窯",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel27923"
     ],
@@ -865,7 +819,6 @@
     "hotelNo": "5323",
     "name": "季節のこだわりバイキングと美肌の湯の宿　仙渓園　月岡ホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel5323"
     ],
@@ -878,7 +831,6 @@
     "hotelNo": "1482",
     "name": "ホテルＪＡＬシティ青森",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel1482"
     ],
@@ -891,7 +843,6 @@
     "hotelNo": "167605",
     "name": "ダイワロイネットホテル青森",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel167605"
     ],
@@ -904,7 +855,6 @@
     "hotelNo": "12655",
     "name": "山形駅西口ワシントンホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel12655"
     ],
@@ -917,7 +867,6 @@
     "hotelNo": "182853",
     "name": "ダイワロイネットホテル山形駅前",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel182853"
     ],
@@ -930,7 +879,6 @@
     "hotelNo": "55778",
     "name": "ホテルプラザアネックス横手",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel55778"
     ],
@@ -943,7 +891,6 @@
     "hotelNo": "78228",
     "name": "東横ＩＮＮ新白河駅前",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel78228"
     ],
@@ -956,7 +903,6 @@
     "hotelNo": "70337",
     "name": "スマイルホテル白河",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel70337"
     ],
@@ -969,7 +915,6 @@
     "hotelNo": "53746",
     "name": "天童温泉　ほほえみの宿　滝の湯",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel53746"
     ],
@@ -982,7 +927,6 @@
     "hotelNo": "75264",
     "name": "天童温泉　ホテル王将",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel75264"
     ],
@@ -995,7 +939,6 @@
     "hotelNo": "396",
     "name": "ホテルメトロポリタン盛岡ニューウイング",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel396"
     ],
@@ -1008,7 +951,6 @@
     "hotelNo": "183248",
     "name": "ダイワロイネットホテル盛岡駅前",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel183248"
     ],
@@ -1021,7 +963,6 @@
     "hotelNo": "84591",
     "name": "ホテルモントビュー米沢",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel84591"
     ],
@@ -1034,7 +975,6 @@
     "hotelNo": "29675",
     "name": "ホテルベネックス米沢",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel29675"
     ],
@@ -1047,7 +987,6 @@
     "hotelNo": "53094",
     "name": "スマイルホテルさくらんぼ東根",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel53094"
     ],
@@ -1060,7 +999,6 @@
     "hotelNo": "158751",
     "name": "ダイワロイネットホテル郡山駅前",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel158751"
     ],
@@ -1073,7 +1011,6 @@
     "hotelNo": "51245",
     "name": "コンフォートホテル郡山",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel51245"
     ],
@@ -1086,7 +1023,6 @@
     "hotelNo": "18448",
     "name": "赤湯温泉　上杉の御湯　御殿守",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel18448"
     ],
@@ -1099,7 +1035,6 @@
     "hotelNo": "13459",
     "name": "山形座　瀧波",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel13459"
     ],
@@ -1112,7 +1047,6 @@
     "hotelNo": "17757",
     "name": "ニューグランドホテル＜山形県新庄市＞",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel17757"
     ],
@@ -1125,7 +1059,6 @@
     "hotelNo": "76399",
     "name": "コンフォートホテル北上",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel76399"
     ],
@@ -1138,7 +1071,6 @@
     "hotelNo": "67908",
     "name": "リッチモンドホテル福島駅前",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel67908"
     ],
@@ -1151,7 +1083,6 @@
     "hotelNo": "5431",
     "name": "飯坂温泉　飯坂ホテルジュラク",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel5431"
     ],
@@ -1164,7 +1095,6 @@
     "hotelNo": "5574",
     "name": "水沢グリーンホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel5574"
     ],
@@ -1177,7 +1107,6 @@
     "hotelNo": "5363",
     "name": "水沢グランドホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel5363"
     ],
@@ -1190,7 +1119,6 @@
     "hotelNo": "78180",
     "name": "那須ミッドシティホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel78180"
     ],
@@ -1203,7 +1131,6 @@
     "hotelNo": "5884",
     "name": "塩原温泉　常盤ホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel5884"
     ],
@@ -1216,7 +1143,6 @@
     "hotelNo": "167781",
     "name": "ホテル狩野",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel167781"
     ],
@@ -1228,7 +1154,6 @@
     "hotelNo": "13483",
     "name": "花巻温泉　ホテル紅葉館",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel13483"
     ],
@@ -1241,7 +1166,6 @@
     "hotelNo": "67980",
     "name": "ホテルルートイン古川駅前（ふるかわえきまえ）＜宮城県＞",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel67980"
     ],
@@ -1254,7 +1178,6 @@
     "hotelNo": "8656",
     "name": "天然温泉　黎明の湯　二戸シティホテル",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel8656"
     ],
@@ -1266,7 +1189,6 @@
     "hotelNo": "11371",
     "name": "ホテルグランドプラザ浦島",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel11371"
     ],
@@ -1279,7 +1201,6 @@
     "hotelNo": "15409",
     "name": "ホテル　志ばたや",
     "categories": [],
-    "priceRefresh": false,
     "legacyKeys": [
       "hotel15409"
     ],
