@@ -164,15 +164,40 @@ const rakutenWidgetIframeUrl = `https://static.affiliate.rakuten.co.jp/widget/ht
 {renderType === 'adsense' && targetSlot && (
   <div class={`adsense-wrapper ad-pos-${position}`}>
     <div class="adsense-label">広告</div>
-    <div class="adsense-body">
+    <div class="adsense-body" data-ad-slot={targetSlot}>
       <ins class="adsbygoogle"
            style="display:block; text-align:center;"
            data-ad-client={client}
            data-ad-slot={targetSlot}
            data-ad-format="auto"
            data-full-width-responsive="true"></ins>
-      <script is:inline>
-        (adsbygoogle = window.adsbygoogle || []).push({});
+      <script is:inline define:vars={{ targetSlot }}>
+        (() => {
+          const script = document.currentScript;
+          const body = script ? script.closest('.adsense-body') : null;
+          let isAdmin = false;
+          try {
+            if (window.__teluis_admin) isAdmin = true;
+            const ds = document.documentElement.dataset;
+            if (ds.teluisAdmin === 'true' || ds.admin === 'true') isAdmin = true;
+            if (document.cookie.indexOf('teluis_admin=true') !== -1) isAdmin = true;
+            if (localStorage.getItem('teluis_admin') === 'true') isAdmin = true;
+          } catch (e) {}
+          if (isAdmin && body) {
+            const ins = body.querySelector('ins.adsbygoogle');
+            if (ins) ins.remove();
+            if (!body.querySelector('.adsense-admin-dummy')) {
+              const dummy = document.createElement('div');
+              dummy.className = 'adsense-admin-dummy';
+              dummy.innerHTML =
+                '<span class="adsense-admin-dummy-badge">🛡️ 管理者モード：AdSense 非表示（ダミー枠）</span>' +
+                '<span class="adsense-admin-dummy-meta">Slot: ' + targetSlot + ' / auto</span>';
+              body.appendChild(dummy);
+            }
+            return;
+          }
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        })();
       </script>
     </div>
   </div>
@@ -306,24 +331,46 @@ const rakutenWidgetIframeUrl = `https://static.affiliate.rakuten.co.jp/widget/ht
           const isFirstH2Ad = idx === 1;
 
           if ((isFirstH2Ad || (showYomileeFirstH2Ad && idx === 0)) && isAdEnabled) {
-            // 1つ目のH2前: Google AdSense（AdSense有効時）
-            adWrapper.innerHTML = `
-              <div class="adsense-label" style="display:block; width:100%; text-align:center; font-size:0.7rem; color:#94a3b8; font-weight:500; letter-spacing:0.08em; margin-bottom:0.35rem;">広告</div>
-              <div class="adsense-body" style="width:100%; margin:0 auto; text-align:center;">
-                <ins class="adsbygoogle"
-                     style="display:block; text-align:center;"
-                     data-ad-client="${client}"
-                     data-ad-slot="${slotId}"
-                     data-ad-format="auto"
-                     data-full-width-responsive="true"></ins>
-              </div>
-            `;
-            anchor.before(adWrapper);
-
+            let isAdmin = false;
             try {
-              (window.adsbygoogle = window.adsbygoogle || []).push({});
-            } catch (e) {
-              console.debug('[AdSense] in-article push notice:', e);
+              if (window.__teluis_admin) isAdmin = true;
+              const ds = document.documentElement.dataset;
+              if (ds.teluisAdmin === 'true' || ds.admin === 'true') isAdmin = true;
+              if (document.cookie.indexOf('teluis_admin=true') !== -1) isAdmin = true;
+              if (localStorage.getItem('teluis_admin') === 'true') isAdmin = true;
+            } catch (e) {}
+
+            if (isAdmin) {
+              adWrapper.innerHTML = `
+                <div class="adsense-label" style="display:block; width:100%; text-align:center; font-size:0.7rem; color:#94a3b8; font-weight:500; letter-spacing:0.08em; margin-bottom:0.35rem;">広告</div>
+                <div class="adsense-body" style="width:100%; margin:0 auto; text-align:center;">
+                  <div class="adsense-admin-dummy">
+                    <span class="adsense-admin-dummy-badge">🛡️ 管理者モード：AdSense 非表示（ダミー枠）</span>
+                    <span class="adsense-admin-dummy-meta">記事内 H2前 / Slot: ${slotId}</span>
+                  </div>
+                </div>
+              `;
+              anchor.before(adWrapper);
+            } else {
+              // 1つ目のH2前: Google AdSense（AdSense有効時）
+              adWrapper.innerHTML = `
+                <div class="adsense-label" style="display:block; width:100%; text-align:center; font-size:0.7rem; color:#94a3b8; font-weight:500; letter-spacing:0.08em; margin-bottom:0.35rem;">広告</div>
+                <div class="adsense-body" style="width:100%; margin:0 auto; text-align:center;">
+                  <ins class="adsbygoogle"
+                       style="display:block; text-align:center;"
+                       data-ad-client="${client}"
+                       data-ad-slot="${slotId}"
+                       data-ad-format="auto"
+                       data-full-width-responsive="true"></ins>
+                </div>
+              `;
+              anchor.before(adWrapper);
+
+              try {
+                (window.adsbygoogle = window.adsbygoogle || []).push({});
+              } catch (e) {
+                console.debug('[AdSense] in-article push notice:', e);
+              }
             }
           } else if (idx === 2 || (!isAdEnabled && isFirstH2Ad)) {
             // 2つ目のH2前（またはAdSense未合格ドメインの1つ目）: 楽天モーションウィジェット ＋ 買いまわりイベント訴求帯
@@ -390,6 +437,35 @@ const rakutenWidgetIframeUrl = `https://static.affiliate.rakuten.co.jp/widget/ht
 )}
 
 <style is:global>
+  html[data-teluis-admin="true"] ins.adsbygoogle,
+  html[data-admin="true"] ins.adsbygoogle {
+    display: none !important;
+  }
+  .adsense-admin-dummy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    min-height: 100px;
+    padding: 1rem 1.25rem;
+    border: 2px dashed #94a3b8;
+    border-radius: 10px;
+    background: #f8fafc;
+    color: #475569;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  .adsense-admin-dummy-badge {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #334155;
+  }
+  .adsense-admin-dummy-meta {
+    font-size: 0.68rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: #64748b;
+  }
   .adsense-wrapper {
     margin: 2rem auto;
     text-align: center;
