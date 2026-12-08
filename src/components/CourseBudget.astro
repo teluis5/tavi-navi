@@ -31,7 +31,7 @@ const {
   total: propTotal,
   totalPerPerson,
   totalNote,
-  personLabel = '大人1名あたり（2名1室利用時・概算目安）',
+  personLabel = '2名1室利用時・概算目安',
   title = 'このコースの概算予算・費用内訳',
   items: propItems,
   shinkansen,
@@ -116,10 +116,7 @@ const points = variant === 'ticket' ? budgetItems.filter((item) => typeof item.a
 
 <div class="course-budget-section" data-variant={variant} data-fare-valid-from={fareValidFrom} data-fare-valid-until={fareValidUntil} aria-labelledby="course-budget">
   <div class="budget-section-header">
-    <h2 class="budget-title" id="course-budget">
-      <span class="budget-badge">費用目安</span>
-      <span>{title}</span>
-    </h2>
+    <h2 id="course-budget">{title}</h2>
   </div>
 
   <div class="budget-content-wrap">
