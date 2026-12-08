@@ -1,0 +1,26 @@
+---
+interface Props {
+  title: string;
+  start: string;
+  end: string;
+}
+const { title, start, end } = Astro.props;
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const active = start <= today && today <= end;
+---
+<aside class="temporary-notice" data-temporary-notice data-start={start} data-end={end} hidden={!active} aria-label={title}>
+  <strong>{title}</strong>
+  <div><slot /></div>
+</aside>
+<script>
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  document.querySelectorAll<HTMLElement>('[data-temporary-notice]').forEach((notice) => {
+    notice.hidden = !notice.dataset.start || !notice.dataset.end || today < notice.dataset.start || today > notice.dataset.end;
+  });
+</script>
+<style>
+  .temporary-notice { margin: 1rem 0; padding: 1rem 1.1rem; border-left: 4px solid #b45309; border-radius: 6px; background: #fffbeb; color: #713f12; line-height: 1.6; }
+  .temporary-notice[hidden] { display: none; }
+  .temporary-notice strong { display: block; margin-bottom: .25rem; font-size: .95rem; }
+  .temporary-notice :global(p) { margin: .25rem 0; font-size: .9rem; }
+</style>

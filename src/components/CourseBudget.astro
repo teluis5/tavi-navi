@@ -22,6 +22,9 @@ export interface Props {
   hotelNote?: string;
   localTransitNote?: string;
   mealsNote?: string;
+  variant?: 'default' | 'ticket';
+  fareValidFrom?: string;
+  fareValidUntil?: string;
 }
 
 const {
@@ -39,6 +42,9 @@ const {
   hotelNote,
   localTransitNote,
   mealsNote,
+  variant = 'default',
+  fareValidFrom,
+  fareValidUntil,
 } = Astro.props;
 
 let budgetItems: BudgetItem[] = propItems || [];
@@ -79,6 +85,7 @@ if (!propItems || propItems.length === 0) {
 // 合計金額の算出
 let displayTotal = totalPerPerson || propTotal;
 if (!displayTotal) {
+  const hasUnconfirmed = budgetItems.some((item) => item.amount === '要確認');
   const numSum = budgetItems.reduce((acc, item) => {
     if (typeof item.amount === 'number') {
       return acc + item.amount;
@@ -87,7 +94,9 @@ if (!displayTotal) {
     return !isNaN(parsed) && !String(item.amount).includes('pt') ? acc + parsed : acc;
   }, 0);
 
-  if (numSum > 0) {
+  if (hasUnconfirmed) {
+    displayTotal = '要確認';
+  } else if (numSum > 0) {
     displayTotal = `約${numSum.toLocaleString('ja-JP')}円〜`;
   } else {
     displayTotal = 'プランによる';
@@ -102,9 +111,10 @@ const formatAmount = (val: number | string) => {
   }
   return String(val);
 };
+const points = variant === 'ticket' ? budgetItems.filter((item) => typeof item.amount === 'string' && /pt/i.test(item.amount)).map((item) => item.amount).join(' + ') : '';
 ---
 
-<div class="course-budget-section" aria-labelledby="course-budget">
+<div class="course-budget-section" data-variant={variant} data-fare-valid-from={fareValidFrom} data-fare-valid-until={fareValidUntil} aria-labelledby="course-budget">
   <div class="budget-section-header">
     <h2 class="budget-title" id="course-budget">
       <span class="budget-badge">費用目安</span>
@@ -116,7 +126,8 @@ const formatAmount = (val: number | string) => {
     <div class="budget-summary-bar">
       <div class="budget-total-box">
         <span class="total-label">1人あたり合計目安</span>
-        <span class="total-value">{displayTotal}</span>
+        <span class="total-value" data-budget-total>{displayTotal}</span>
+        {points && <span class="points-value">＋ {points}</span>}
       </div>
       <span class="budget-person-label">{personLabel}</span>
     </div>
@@ -128,10 +139,10 @@ const formatAmount = (val: number | string) => {
             <th scope="row" class="budget-col-category">
               <div class="category-text-group">
                 <span class="item-category-text">{item.category}</span>
-                {item.note && <span class="item-note-text">{item.note}</span>}
+                {item.note && <span class="item-note-text" data-fare-note={item.category === '現地交通（バス・路線）' && fareValidUntil ? 'true' : undefined}>{item.note}</span>}
               </div>
             </th>
-            <td class="budget-col-amount">
+            <td class="budget-col-amount" data-fare-amount={item.category === '現地交通（バス・路線）' && fareValidUntil ? 'true' : undefined}>
               <span class="amount-value">{formatAmount(item.amount)}</span>
             </td>
           </tr>
@@ -147,10 +158,28 @@ const formatAmount = (val: number | string) => {
   </div>
 </div>
 
+<script>
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  document.querySelectorAll<HTMLElement>('.course-budget-section[data-fare-valid-until]').forEach((section) => {
+    if (today < (section.dataset.fareValidFrom || '') || today > (section.dataset.fareValidUntil || '')) {
+      const amount = section.querySelector<HTMLElement>('[data-fare-amount]');
+      const note = section.querySelector<HTMLElement>('[data-fare-note]');
+      const total = section.querySelector<HTMLElement>('[data-budget-total]');
+      if (amount) amount.textContent = '要確認';
+      if (note) note.textContent = '対象期間外のため最新運賃を確認してください。';
+      if (total) total.textContent = '要確認';
+    }
+  });
+</script>
+
 <style>
   .course-budget-section {
     margin: 1rem 0 2rem;
   }
+  .course-budget-section[data-variant="ticket"] .budget-content-wrap { border: 1px solid #d6e5e6; border-radius: 14px; overflow: hidden; background: #fff; }
+  .course-budget-section[data-variant="ticket"] .budget-summary-bar { background: #eef7f7; border-bottom: 1px dashed #aac3c3; padding: 1rem 1.25rem; margin: 0; }
+  .course-budget-section[data-variant="ticket"] .budget-footer-note { margin: 0 1.25rem 1rem; padding: .75rem 0 0; }
+  .points-value { color: #12627c; font-weight: 800; font-size: 1rem; white-space: nowrap; }
 
   .budget-section-header {
     margin-bottom: 1rem;
@@ -189,6 +218,7 @@ const formatAmount = (val: number | string) => {
   .budget-total-box {
     display: flex;
     align-items: baseline;
+    flex-wrap: wrap;
     gap: 0.45rem;
   }
 

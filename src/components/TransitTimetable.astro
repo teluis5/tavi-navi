@@ -9,11 +9,12 @@ interface Props {
   destinations?: string[];
   finalStop?: string;
   connectionGuide?: 'tokyo-tazawako' | 'tazawako-tokyo';
+  temporaryNoticeAtTop?: boolean;
 }
-const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop, connectionGuide } = Astro.props;
+const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop, connectionGuide, temporaryNoticeAtTop = false } = Astro.props;
 const stationName = origin.replace(/前$/, '');
 ---
-<section class="timetable" data-compact={connectionGuide === 'tokyo-tazawako' ? 'true' : undefined} data-timetable data-feed={feed} data-origin-name={origin} data-station-name={stationName} data-destination={destination} data-direction={direction} data-final-stop={finalStop}>
+<section class="timetable" data-compact={connectionGuide === 'tokyo-tazawako' ? 'true' : undefined} data-notice-at-top={temporaryNoticeAtTop ? 'true' : undefined} data-timetable data-feed={feed} data-origin-name={origin} data-station-name={stationName} data-destination={destination} data-direction={direction} data-final-stop={finalStop}>
   {destinations.length > 1 && <label class="stop-selector">利用する温泉のバス停 <select data-stop>{destinations.map((stop) => <option value={stop} selected={stop === destination}>{stop}</option>)}</select></label>}
   <div data-periods class="periods" aria-label="ダイヤの期間"></div>
   <p class="status" data-status role="status">バスの時刻表を読み込んでいます。</p>
@@ -111,7 +112,7 @@ const stationName = origin.replace(/前$/, '');
           }
           const checkDate = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', dateStyle: 'medium' }).format(checked);
           status.textContent = '';
-          if (destination === '新玉川温泉' && key >= '20261201' && key <= '20261211') {
+          if (destination === '新玉川温泉' && widget.dataset.noticeAtTop !== 'true' && key >= '20261201' && key <= '20261211') {
             status.append('12/1〜11は臨時減便。表示は通常ダイヤです。');
             const notice = document.createElement('a');
             notice.href = 'https://tazawako-kakunodate.com/wp-content/uploads/2026/11/shintamagawa_info202612.pdf';
@@ -315,4 +316,3 @@ const stationName = origin.replace(/前$/, '');
   .stop-selector select { max-width: 100%; margin-left: 4px; padding: 5px; }
   .timetable .credit { color: #526676; font-size: .75rem; }
 </style>
-

@@ -66,7 +66,7 @@ export interface TimelineStep {
   transitDetail?: TimelineTransitDetail;
   incomingTransitDetail?: TimelineTransitDetail; // 候補ごとに異なる前の地点からの移動
   transitBadge?: string;
-  timetable?: { destination: string; destinations?: string[]; finalStop?: string; direction: 'outbound' | 'return' | 'both' };
+  timetable?: { destination: string; destinations?: string[]; finalStop?: string; direction: 'outbound' | 'return' | 'both'; temporaryNoticeAtTop?: boolean };
   connectionGuide?: 'tokyo-tazawako' | 'tazawako-tokyo';
 
   // 横スワイプ候補（カルーセル）機能
@@ -1509,4 +1509,3 @@ timelineDays.forEach(day => {
     }
   }
 </style>
-

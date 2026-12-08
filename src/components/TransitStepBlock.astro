@@ -20,6 +20,7 @@ export interface Props {
     stationId?: string;
     trainFilter?: string;
     busFilter?: string;
+    temporaryNoticeAtTop?: boolean;
   };
 }
 
@@ -216,4 +217,3 @@ const hasContent = !!(method || route || specs.length > 0 || timetable || transi
     color: #0c4a5e;
   }
 </style>
-
