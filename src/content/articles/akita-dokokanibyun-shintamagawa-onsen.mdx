@@ -20,6 +20,7 @@ import TemporaryNotice from '../../components/TemporaryNotice.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import transportFares from '../../data/transport-fares.json';
+import hotels from '../../data/rakuten-hotels.json';
 import { findTransportFare } from '../../utils/transportFares';
 import photoHanazen from '../blog/tazawako-shared/hanazen-torimeshi.jpg';
 import photoSoba from '../blog/tazawako-shared/akita-soba.jpg';
@@ -42,6 +43,8 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
 export const busFareId = 'ugokotsu-tazawako-shintamagawa-winter-2026';
 export const busFareRecord = transportFares.fares.find((fare) => fare.id === busFareId);
 export const activeBusFare = findTransportFare(busFareId);
+export const shinTamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '15408');
+export const tamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '14338');
 
 <TemporaryNotice title="休館・バス臨時減便のお知らせ" start="2026-11-30" end="2026-12-11">
   <p>新玉川温泉は2026年11月30日〜12月11日休館、12月12日営業再開予定です。12月1日〜11日は路線バスも臨時減便となり、記事の表は通常ダイヤを表示しています。</p>
@@ -88,12 +91,8 @@ export const activeBusFare = findTransportFare(busFareId);
             {
               alternativeLabel: "新玉川温泉",
               title: "新玉川温泉に宿泊",
-              categoryLabel: "温泉旅館",
-              hotelData: {
-                hotelNo: "15408",
-                yahooUrl: "https://travel.yahoo.co.jp/00900409/",
-                jalanUrl: "https://www.jalan.net/yad354300/"
-              },
+              categoryLabel: shinTamagawaHotel?.categories[0],
+              hotelData: shinTamagawaHotel,
               imageLayout: "pip",
               images: [
                 { image: photoShinBath, caption: "新玉川温泉の浴場" },
@@ -114,12 +113,8 @@ export const activeBusFare = findTransportFare(busFareId);
             {
               alternativeLabel: "玉川温泉（夏）",
               title: "玉川温泉に宿泊",
-              categoryLabel: "温泉旅館",
-              hotelData: {
-                hotelNo: "14338",
-                yahooUrl: "https://travel.yahoo.co.jp/00900408/",
-                jalanUrl: "https://www.jalan.net/yad353360/"
-              },
+              categoryLabel: tamagawaHotel?.categories[0],
+              hotelData: tamagawaHotel,
               image: photoTamagawaRyokan,
               imageCredit: "Akita Prefecture",
               points: [

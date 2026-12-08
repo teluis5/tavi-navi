@@ -1,17 +1,211 @@
 [
-  { "hotelNo": "1720", "name": "ホテル B4T 角館" },
-  { "hotelNo": "161208", "name": "町家ホテル角館" },
-  { "hotelNo": "11222", "name": "亀の井ホテル 田沢湖" },
-  { "hotelNo": "4624", "name": "天然温泉 田沢湖レイクリゾート" },
-  { "hotelNo": "129680", "name": "ホテルグランド天空" },
-  { "hotelNo": "162793", "name": "湖畔浪漫の宿 かたくりの花" },
-  { "hotelNo": "70672", "name": "田沢湖ローズパークホテル" },
-  { "hotelNo": "15408", "name": "新玉川温泉" },
-  { "hotelNo": "14338", "name": "玉川温泉" },
-  { "hotelNo": "1476", "name": "ホテルメトロポリタン秋田" },
-  { "hotelNo": "50775", "name": "中通温泉 こまちの湯 ドーミーイン秋田" },
-  { "hotelNo": "73983", "name": "リッチモンドホテル秋田駅前" },
-  { "hotelNo": "52102", "name": "男鹿温泉 湯けむりリゾート セイコーグランドホテル" },
-  { "hotelNo": "9676", "name": "男鹿温泉 湯けむりリゾート 男鹿観光ホテル" },
-  { "hotelNo": "20504", "name": "男鹿温泉 結いの宿 別邸 つばき" }
+  {
+    "hotelNo": "1720",
+    "name": "ホテル B4T 角館",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00909428/",
+    "jalanUrl": "https://www.jalan.net/yad318568/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-kakunodate-bukeyashiki-daytrip.mdx"
+    ]
+  },
+  {
+    "hotelNo": "161208",
+    "name": "町家ホテル角館",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00908421/",
+    "jalanUrl": "https://www.jalan.net/yad351928/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-kakunodate-bukeyashiki-daytrip.mdx"
+    ]
+  },
+  {
+    "hotelNo": "11222",
+    "name": "亀の井ホテル 田沢湖",
+    "categories": [
+      "天然温泉ホテル",
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00901542/",
+    "jalanUrl": "https://www.jalan.net/yad399626/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokanibyun-nyuto-onsen-yumeguri.mdx",
+      "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx",
+      "src/content/articles/akita-dynamic-rail-tazawako-no-car.mdx"
+    ]
+  },
+  {
+    "hotelNo": "4624",
+    "name": "天然温泉 田沢湖レイクリゾート",
+    "categories": [
+      "リゾートホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00904258/",
+    "jalanUrl": "https://www.jalan.net/yad341614/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokanibyun-nyuto-onsen-yumeguri.mdx",
+      "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx"
+    ]
+  },
+  {
+    "hotelNo": "129680",
+    "name": "ホテルグランド天空",
+    "categories": [
+      "天然温泉ホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00918705/",
+    "jalanUrl": "https://www.jalan.net/yad396598/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokanibyun-nyuto-onsen-yumeguri.mdx",
+      "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx"
+    ]
+  },
+  {
+    "hotelNo": "162793",
+    "name": "湖畔浪漫の宿 かたくりの花",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00917600/",
+    "jalanUrl": "https://www.jalan.net/yad352096/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx"
+    ]
+  },
+  {
+    "hotelNo": "70672",
+    "name": "田沢湖ローズパークホテル",
+    "categories": [
+      "リゾートホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00031054/",
+    "jalanUrl": "https://www.jalan.net/yad334029/",
+    "ikyuUrl": "https://www.ikyu.com/00031054/",
+    "sourceArticles": [
+      "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx"
+    ]
+  },
+  {
+    "hotelNo": "15408",
+    "name": "新玉川温泉",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00900409/",
+    "jalanUrl": "https://www.jalan.net/yad354300/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokanibyun-shintamagawa-onsen.mdx"
+    ]
+  },
+  {
+    "hotelNo": "14338",
+    "name": "玉川温泉",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00900408/",
+    "jalanUrl": "https://www.jalan.net/yad353360/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokanibyun-shintamagawa-onsen.mdx"
+    ]
+  },
+  {
+    "hotelNo": "1476",
+    "name": "ホテルメトロポリタン秋田",
+    "categories": [
+      "シティホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00000892/",
+    "jalanUrl": "https://www.jalan.net/yad329656/",
+    "ikyuUrl": "https://www.ikyu.com/00000892/",
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-akita-city-1night-2days.mdx",
+      "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
+      "src/content/articles/akita-dokokani-gourmet-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "50775",
+    "name": "中通温泉 こまちの湯 ドーミーイン秋田",
+    "categories": [
+      "天然温泉ホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00080484/",
+    "jalanUrl": "https://www.jalan.net/yad391500/",
+    "ikyuUrl": "https://www.ikyu.com/00080484/",
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-akita-city-1night-2days.mdx",
+      "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
+      "src/content/articles/akita-dokokani-gourmet-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "73983",
+    "name": "リッチモンドホテル秋田駅前",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00080055/",
+    "jalanUrl": "https://www.jalan.net/yad371528/",
+    "ikyuUrl": "https://www.ikyu.com/00080055/",
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-akita-city-1night-2days.mdx",
+      "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
+      "src/content/articles/akita-dokokani-gourmet-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "52102",
+    "name": "男鹿温泉 湯けむりリゾート セイコーグランドホテル",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00900436/",
+    "jalanUrl": "https://www.jalan.net/yad360962/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
+      "src/content/articles/akita-dokokani-oga-onsen-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "9676",
+    "name": "男鹿温泉 湯けむりリゾート 男鹿観光ホテル",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00900448/",
+    "jalanUrl": "https://www.jalan.net/yad335716/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
+      "src/content/articles/akita-dokokani-oga-onsen-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "20504",
+    "name": "男鹿温泉 結いの宿 別邸 つばき",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00000911/",
+    "jalanUrl": "https://www.jalan.net/yad324840/",
+    "ikyuUrl": "https://www.ikyu.com/00000911/",
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
+      "src/content/articles/akita-dokokani-oga-onsen-1night-2days.mdx"
+    ]
+  }
 ]
