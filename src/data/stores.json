@@ -47,6 +47,16 @@
       "hoursDataId": "newdays-tazawako",
       "sourceUrl": "https://shop.jr-cross.co.jp/eki/spot/detail?code=1552496",
       "checkedAt": null
+    },
+    {
+      "id": "tazawako-ichi",
+      "name": "駅前物産館 田沢湖市（いち）",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "お土産",
+      "phone": null,
+      "sourceUrl": null,
+      "checkedAt": null
     }
   ]
 }
