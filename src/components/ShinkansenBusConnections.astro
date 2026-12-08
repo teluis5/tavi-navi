@@ -53,11 +53,13 @@ const displayRows = rows.map((row, index) => ({
 ---
 
 <section class="connections" aria-labelledby="connections-heading" data-bus-date={today} data-bus-checked={busFeed.checkedAt}>
-  <h4 id="connections-heading">新幹線・バスの接続</h4>
-  <div class="day-chips" role="group" aria-label="列車の曜日区分">
-    {(['平日', '土休日'] as const).map((day) => <button type="button" data-day-choice={day} aria-pressed={day === '平日' ? 'true' : 'false'}>{day}</button>)}
+  <div class="connections-header">
+    <h4 id="connections-heading">新幹線・バスの接続</h4>
+    <div class="day-chips" role="group" aria-label="列車の曜日区分">
+      {(['平日', '土休日'] as const).map((day) => <button type="button" data-day-choice={day} aria-pressed={day === '平日' ? 'true' : 'false'}>{day}</button>)}
+    </div>
+    <p class="scroll-hint">横スクロール →</p>
   </div>
-  <p class="scroll-hint">表は横にスクロールできます</p>
   {(['平日', '土休日'] as const).map((day) => (
     <div class="day-schedule" data-day-panel={day} hidden={day !== '平日'}>
       <div class="table-wrap" tabindex="0" role="region" aria-label={`${day}の列車とバスの接続表`}>
@@ -107,14 +109,15 @@ const displayRows = rows.map((row, index) => ({
 </script>
 
 <style>
-  .connections { margin: .75rem 0 1rem; min-width: 0; }
-  .connections h4 { margin: 0 0 .4rem; font-size: .95rem; color: #123d50; }
+  .connections { margin: .5rem 0; min-width: 0; }
+  .connections-header { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+  .connections h4 { margin: 0; font-size: .95rem; color: #123d50; }
   .connections p { font-size: .8rem; line-height: 1.6; }
-  .day-chips { display: flex; gap: 6px; margin: .75rem 0; }
-  .connections .scroll-hint { display: none; color: #526676; font-size: .75rem; }
+  .day-chips { display: flex; gap: 6px; margin: 0; }
+  .connections .scroll-hint { display: none; margin: 0; color: #526676; font-size: .75rem; }
   .day-chips button { padding: 7px 9px; border: 1px solid #aac3c3; border-radius: 20px; background: #fff; color: #24545b; font: inherit; font-size: .8rem; cursor: pointer; }
   .day-chips button[aria-pressed="true"] { background: #24545b; color: #fff; }
-  .day-schedule { margin: .75rem 0; border: 1px solid #d6e5e6; border-radius: 10px; overflow: hidden; background: #fff; }
+  .day-schedule { margin: .5rem 0; border: 1px solid #d6e5e6; border-radius: 10px; overflow: hidden; background: #fff; }
   .day-chips button:focus-visible, .table-wrap:focus-visible { outline: 2px solid #12627c; outline-offset: -2px; }
   .table-wrap { overflow-x: auto; }
   .connections table { width: 100%; min-width: 560px; margin: 0; border-collapse: collapse; font-size: .8rem; font-variant-numeric: tabular-nums; }

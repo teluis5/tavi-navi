@@ -13,7 +13,7 @@ interface Props {
 const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop, connectionGuide } = Astro.props;
 const stationName = origin.replace(/前$/, '');
 ---
-<section class="timetable" data-timetable data-feed={feed} data-origin-name={origin} data-station-name={stationName} data-destination={destination} data-direction={direction} data-final-stop={finalStop}>
+<section class="timetable" data-compact={connectionGuide === 'tokyo-tazawako' ? 'true' : undefined} data-timetable data-feed={feed} data-origin-name={origin} data-station-name={stationName} data-destination={destination} data-direction={direction} data-final-stop={finalStop}>
   {destinations.length > 1 && <label class="stop-selector">利用する温泉のバス停 <select data-stop>{destinations.map((stop) => <option value={stop} selected={stop === destination}>{stop}</option>)}</select></label>}
   <div data-periods class="periods" aria-label="ダイヤの期間"></div>
   <p class="status" data-status role="status">バスの時刻表を読み込んでいます。</p>
@@ -112,7 +112,7 @@ const stationName = origin.replace(/前$/, '');
           const checkDate = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', dateStyle: 'medium' }).format(checked);
           status.textContent = '';
           if (destination === '新玉川温泉' && key >= '20261201' && key <= '20261211') {
-            status.append('12月1日〜11日は臨時減便。表示は通常ダイヤです。');
+            status.append('12/1〜11は臨時減便。表示は通常ダイヤです。');
             const notice = document.createElement('a');
             notice.href = 'https://tazawako-kakunodate.com/wp-content/uploads/2026/11/shintamagawa_info202612.pdf';
             notice.textContent = '減便時刻表を確認';
@@ -296,6 +296,8 @@ const stationName = origin.replace(/前$/, '');
 </script>
 <style>
   .timetable { margin: 24px 0; padding: 16px 0; border-top: 1px solid #d6e5e6; border-bottom: 1px solid #d6e5e6; }
+  .timetable[data-compact="true"] { margin: 8px 0; padding: 8px 0; }
+  .timetable[data-compact="true"] .status { margin: 4px 0; }
   .periods { display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; }
   .periods :global(button) { flex: 0 0 auto; white-space: nowrap; padding: 7px 9px; border: 1px solid #aac3c3; border-radius: 20px; background: white; color: #24545b; font: inherit; font-size: .8rem; cursor: pointer; }
   .periods :global(button[aria-pressed="true"]) { background: #24545b; color: white; }
