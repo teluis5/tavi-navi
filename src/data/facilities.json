@@ -67,6 +67,17 @@
       "sourceUrl": "https://www.849net.com/",
       "calendarUrl": "https://www.849net.com/calendar/",
       "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-book-center",
+      "name": "八戸ブックセンター",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "書店・文化施設",
+      "hours": "10:00〜20:00（日曜・祝日は19:00まで）",
+      "closed": "火曜（祝日の場合は翌日）、12月29日〜1月1日",
+      "sourceUrl": "https://8book.jp/information/access/",
+      "checkedAt": "2026-12-08"
     }
   ]
 }

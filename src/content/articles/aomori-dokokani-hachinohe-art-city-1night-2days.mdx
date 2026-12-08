@@ -11,7 +11,6 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "八戸駅", "本八戸駅", "八戸市美術館", "はっち", "車なし"]
 draft: false
 ---
-import hachishokuPhoto from '../blog/aomori-dokokani-hachinohe-hasshoku-daytrip/aomori_5066.jpg';
 import aomoriPhoto5075 from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/aomori_5075.jpg';
 import rakutenHotels from '../../data/dokokani-rakuten-hotels.json';
 import facilityCatalog from '../../data/facilities.json';
@@ -21,25 +20,25 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 
 export const youtree = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-youtree');
-export const hasshoku = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-hasshoku');
+export const bookCenter = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-book-center');
 export const museum = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-art-museum');
 export const hacchi = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-hacchi');
 
-１日目は八戸駅から、南部せんべいや市場の味に触れる寄り道へ。駅前に泊まり、２日目は本八戸の美術館と「はっち」を歩いて巡る、車なしの1泊2日です。
+１日目は南部の手仕事と本に出会い、２日目は八戸市美術館とはっちへ。作品を見る時間だけでなく、土地の文化をじっくり味わいたい人の、車なし１泊２日です。
 
 <TrainCondition text="初日の到着時刻・施設の営業と、２日目の美術館とはっちの開館・展示、帰りの接続を先に確認。どこかにビューーン！は列車を選べず、八戸線は別運賃です。" />
 
 ## 八戸のアートとまちを巡る旅程
 
 <TravelTimeline days={[
-  { dayNumber: 1, title: '東京駅 → 八戸駅 → 八戸の味と手仕事 → 駅前泊', steps: [
+  { dayNumber: 1, title: '東京駅 → 八戸駅 → 手仕事・本 → 駅前泊', steps: [
     { leadHeading: '新幹線で八戸へ', title: '八戸駅に到着', points: ['まず到着時刻と帰りの新幹線を確認。初日の寄り道は施設の営業時間と往復バスに間に合う場合のプランです。', '荷物は宿や駅で預けられるか事前に確認し、身軽に出発。'], transitDetail: { method: '連絡通路・徒歩', route: '八戸駅 → ユートリー' } },
-    { leadHeading: '駅に着いたら、南部の手仕事に触れる', title: youtree.name, points: ['駅に隣接する施設で八戸のお土産や手仕事を見て、旅の始まりに立ち寄ります。', '南部せんべいの手焼き体験は約10〜15分。開催曜日・受付・予約条件は事前に公式案内で確認。', '到着が遅く営業時間に間に合わなければ、翌日、帰りの列車に余裕がある場合に立ち寄る。'], links: [{ label: 'ユートリー：体験案内', href: youtree.sourceUrl }], transitDetail: { method: '徒歩・路線バス', route: 'ユートリー → 八戸駅東口 → 八食センター', specs: ['八戸駅東口4番のりばから八食センター行き。往復の便と営業時間を先に確認。'] } },
-    { leadHeading: '早めに着いたら、市場で八戸の味を探す', title: hasshoku.name, image: hachishokuPhoto, imageCredit: '青森県観光国際交流機構（八食センター）', points: ['魚介や地元の食材が並ぶ市場を歩き、夕食やお土産を探します。', '七厘村では市場で買った食材を焼いて楽しめます。席・受付時間・利用条件は事前に確認。', '市場棟は水曜を基本に休業、例外あり。営業時間と帰りのバスに余裕がない場合は省略し、駅周辺で夕食を選びます。'], links: [{ label: '営業カレンダー', href: hasshoku.calendarUrl }, { label: 'バスの時刻・運賃', href: 'https://www.849net.com/access/' }, { label: '七厘村の案内', href: 'https://www.849net.com/map/shop/shichirin.html' }], transitDetail: { method: '路線バス・徒歩', route: '八食センター → 八戸駅東口 → 駅前の宿', specs: ['帰りのバスと宿のチェックイン時刻を確認。'] } },
+    { leadHeading: '駅に着いたら、南部の手仕事に触れる', title: youtree.name, points: ['駅隣接のユートリーでは、布に幾何学模様を刺す南部菱刺や、古布を織り直す南部裂織に出会えます。', '時間が合えば実演を見学。南部菱刺の体験は約２時間、南部裂織は約１時間半〜２時間。いずれも開催日・事前予約を公式案内で確認。', '到着が遅い場合は体験を省略し、翌日の美術館とはっちをゆっくり巡ります。'], links: [{ label: '工芸の実演案内', href: 'https://www.youtree.com/kannai/' }, { label: '体験・予約案内', href: youtree.sourceUrl }], transitDetail: { method: '徒歩・JR八戸線・徒歩', route: 'ユートリー → 八戸駅 → 本八戸駅 → 八戸ブックセンター', specs: ['本八戸駅から徒歩約10分。列車の往復時刻と閉館時間を先に確認。'] } },
+    { leadHeading: '早めに着いたら、本を通して八戸に出会う', title: bookCenter.name, points: ['本のまち八戸の拠点。翌日の展示を見る前に、気になる本を手に取り、まちの文化に思いを巡らせます。', `${bookCenter.hours}。${bookCenter.closed}。営業時間は変更される場合があります。`, '往復の八戸線と滞在時間を確保できない場合は省略し、駅前で夕食を取って宿へ。'], links: [{ label: '開館時間・アクセス', href: bookCenter.sourceUrl }], transitDetail: { method: '徒歩・JR八戸線', route: '八戸ブックセンター → 本八戸駅 → 八戸駅', specs: ['八戸駅へ戻る列車と宿のチェックイン時刻を確認。'] } },
     { leadHeading: '駅前に泊まり、翌朝の移動を軽やかに', title: '八戸駅前の宿を選ぶ', alternatives: [
-      { alternativeLabel: 'ホテルメッツ', title: 'JR東日本ホテルメッツ 八戸', image: rakutenHotels.hotel16115.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel16115, points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線へ。', '朝食や荷物の預かり、チェックアウト時刻は予約時に確認。'], incomingTransitDetail: { method: '路線バス・徒歩', route: '八食センター → 八戸駅 → ホテルメッツ 八戸', specs: ['市場を省略する場合は八戸駅東口から徒歩約1分。'] }, links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] },
-      { alternativeLabel: 'コンフォートホテル', title: 'コンフォートホテル八戸', image: rakutenHotels.hotel78159.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel78159, points: ['八戸駅東口から徒歩約2分。朝の八戸線に向かいやすい駅前の宿。', '朝食やプランの条件は予約時に確認。'], incomingTransitDetail: { method: '路線バス・徒歩', route: '八食センター → 八戸駅 → コンフォートホテル八戸', specs: ['市場を省略する場合は八戸駅東口から徒歩約2分。'] } },
-      { alternativeLabel: 'ユートリー', title: 'ユートリー', image: rakutenHotels.hotel142671.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel142671, points: ['八戸駅から連絡通路でアクセス。駅に近い宿を探すときの候補です。', '食事や荷物の預かりは予約前に確認。'], incomingTransitDetail: { method: '路線バス・連絡通路', route: '八食センター → 八戸駅 → ユートリー', specs: ['市場を省略する場合は駅から連絡通路で宿へ。'] } }
+      { alternativeLabel: 'ホテルメッツ', title: 'JR東日本ホテルメッツ 八戸', image: rakutenHotels.hotel16115.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel16115, points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線へ。', '朝食や荷物の預かり、チェックアウト時刻は予約時に確認。'], incomingTransitDetail: { method: '徒歩・JR八戸線・徒歩', route: '八戸ブックセンター → 本八戸駅 → 八戸駅 → ホテルメッツ 八戸', specs: ['中心街を省略する場合は八戸駅東口から徒歩約1分。'] }, links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] },
+      { alternativeLabel: 'コンフォートホテル', title: 'コンフォートホテル八戸', image: rakutenHotels.hotel78159.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel78159, points: ['八戸駅東口から徒歩約2分。朝の八戸線に向かいやすい駅前の宿。', '朝食やプランの条件は予約時に確認。'], incomingTransitDetail: { method: '徒歩・JR八戸線・徒歩', route: '八戸ブックセンター → 本八戸駅 → 八戸駅 → コンフォートホテル八戸', specs: ['中心街を省略する場合は八戸駅東口から徒歩約2分。'] } },
+      { alternativeLabel: 'ユートリー', title: 'ユートリー', image: rakutenHotels.hotel142671.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel142671, points: ['八戸駅から連絡通路でアクセス。駅に近い宿を探すときの候補です。', '食事や荷物の預かりは予約前に確認。'], incomingTransitDetail: { method: '徒歩・JR八戸線・連絡通路', route: '八戸ブックセンター → 本八戸駅 → 八戸駅 → ユートリー', specs: ['中心街を省略する場合は駅から連絡通路で宿へ。'] } }
     ] }
 
   ] },
@@ -63,10 +62,10 @@ export const hacchi = facilityCatalog.facilities.find((facility) => facility.id 
 
 ## 予約前に確認
 
-1. **初日の寄り道に間に合うか**：ユートリーの体験の開催日・予約と、八食センターの営業日・往復バスを確認。遅い到着や休業日なら市場は省略し、駅前で夕食を取ります。
+1. **初日の寄り道に間に合うか**：ユートリーの実演・体験の開催日・予約と、ブックセンターの開館・八戸線の往復を確認。遅い到着や休館日なら寄り道を省略し、駅前で夕食を取ります。
 2. **２日目に両施設へ入れるか**：美術館とはっちは原則火曜が休館。祝日・年末年始・展示替え等の例外もあるため、旅行日の[美術館の予定](https://hachinohe-art-museum.jp/news/1614/)と[はっちの案内](https://hacchi.jp/about_hacchi/overview.html)を確認します。
 3. **帰りの時間に余裕があるか**：見学の目安は合計約２時間15分〜２時間30分。これに食事、駅までの徒歩、八戸線の待ち時間と新幹線への乗換を加え、指定列車に間に合うか確認します。
-4. **必要な費用は何か**：新幹線のJRE POINTに加え、八戸線や市場へ向かうバスの運賃、体験料、展示の観覧料、宿泊・食事代が必要です。展示料金や宿泊費は日程によって異なります。
+4. **必要な費用は何か**：新幹線のJRE POINTに加え、八戸線の運賃、工芸体験料、展示の観覧料、宿泊・食事代が必要です。展示料金や宿泊費は日程によって異なります。
 
 <TransitBookingHub destination="八戸" station="八戸駅" pref="aomori" ticketType="dokokani" />
 
