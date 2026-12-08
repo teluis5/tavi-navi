@@ -14,6 +14,7 @@ heroImage: "/thumbnails/akita-course-shintamagawa-v1.png"
 tags: ["どこかにビューーン！", "新幹線", "レンタカー", "田沢湖", "秋田", "秋田新幹線", "乳頭温泉郷", "鶴の湯温泉", "車なし", "モデルコース", "温泉"]
 ---
 import TravelTimeline from '../../components/TravelTimeline.astro';
+import storeCatalog from '../../data/stores.json';
 import LodgingChoiceController from '../../components/LodgingChoiceController.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import CourseBudget from '../../components/CourseBudget.astro';
@@ -48,6 +49,11 @@ export const busFareRecord = transportFares.fares.find((fare) => fare.id === bus
 export const activeBusFare = findTransportFare(busFareId);
 export const shinTamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '15408');
 export const tamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '14338');
+export const storeById = (id) => { const store = storeCatalog.stores.find((item) => item.id === id); if (!store) throw new Error(`店舗データが見つかりません: ${id}`); return store; };
+export const momoya = storeById('tazawako-momoya');
+export const ekimae = storeById('tazawako-ekimae-shokudo');
+export const sobagoro = storeById('tazawako-sobagoro');
+export const newdays = storeById('newdays-tazawako');
 export const hotelEstimate = hotelPrices.hotels['15408']?.twoMeals?.weekday;
 export const tamagawaHotelEstimate = hotelPrices.hotels['14338']?.twoMeals?.weekday;
 export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-onsen'];
@@ -206,45 +212,45 @@ export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-ons
           alternatives: [
             {
               alternativeLabel: "比内地鶏の親子丼",
-              title: "割烹 桃屋", linksInList: true,
+              title: momoya.name, linksInList: true,
               categoryLabel: "駅前ランチ",
               image: photoOyakodon,
               imageCredit: "Akita Prefecture",
               isImageSample: true,
               points: [
                 "比内地鶏の親子丼が候補。写真は親子丼のイメージ",
-                "田沢湖駅から徒歩約2分。定休日は水曜・木曜、貸切などによる臨時休業もあるため事前確認"
+                `田沢湖駅から徒歩約2分。定休日は${momoya.closed}、貸切などによる臨時休業もあるため事前確認`
               ],
-              links: [{ label: "電話 0187-43-0031", href: "tel:0187430031" }, { label: "店舗情報", href: "https://tazawako-kakunodate.com/spots/6196/" }]
+              links: [{ label: `電話 ${momoya.phone}`, href: `tel:${momoya.phone.replaceAll("-", "")}` }, { label: "店舗情報", href: momoya.sourceUrl }]
             },
             {
               alternativeLabel: "駅前食堂",
-              title: "駅前食堂", linksInList: true,
+              title: ekimae.name, linksInList: true,
               categoryLabel: "駅前ランチ",
               image: photoEkimaeUdon,
               imageCredit: "Akita Prefecture",
               isImageSample: true,
               points: [
                 "稲庭うどんやもつ煮が楽しめる。写真は稲庭うどんのイメージ",
-                "田沢湖駅の目の前。10:00〜19:00、金曜定休。営業時間は来店前に確認"
+                `田沢湖駅の目の前。${ekimae.regularHours}、${ekimae.closed}定休。営業時間は来店前に確認`
               ],
-              links: [{ label: "電話 0187-43-0483", href: "tel:0187430483" }, { label: "店舗情報", href: "https://tazawako-kakunodate.com/spots/6192/" }]
+              links: [{ label: `電話 ${ekimae.phone}`, href: `tel:${ekimae.phone.replaceAll("-", "")}` }, { label: "店舗情報", href: ekimae.sourceUrl }]
             },
             {
               alternativeLabel: "駅前でそば",
-              title: "そば五郎", links: [{ label: "そば五郎の案内", href: "https://www.akita-nairiku.com/others/gourmet-route.php" }],
+              title: sobagoro.name, links: [{ label: "そば五郎の案内", href: sobagoro.sourceUrl }],
               categoryLabel: "駅前ランチ",
               image: photoSoba,
               imageCredit: "Akita Prefecture",
               isImageSample: true,
               points: [
                 "十割そばや比内地鶏のつけそばを楽しむ。写真は秋田のそばのイメージ",
-                "11:00〜17:30ラストオーダー、不定休。帰りの列車までの時間を確認"
+                `${sobagoro.regularHours}、${sobagoro.closed}。帰りの列車までの時間を確認`
               ]
             },
             {
               alternativeLabel: "鶏めし駅弁",
-              title: "NewDays KIOSK 田沢湖駅店", businessHoursId: "newdays-tazawako", links: [{ label: "電話 0187-58-0081", href: "tel:0187580081" }, { label: "参照元", href: "https://common3.pref.akita.lg.jp/akitamai/wp-content/uploads/2022/12/1a9efa3e1273344980c6834b22bd9191-2.pdf" }],
+              title: newdays.name, businessHoursId: newdays.hoursDataId, links: [{ label: `電話 ${newdays.phone}`, href: `tel:${newdays.phone.replaceAll("-", "")}` }, { label: "参照元", href: "https://common3.pref.akita.lg.jp/akitamai/wp-content/uploads/2022/12/1a9efa3e1273344980c6834b22bd9191-2.pdf" }],
               categoryLabel: "駅弁テイクアウト",
               image: photoHanazen,
               imageCredit: "Akita Prefecture",

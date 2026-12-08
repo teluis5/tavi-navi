@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "stores": [
+    {
+      "id": "tazawako-momoya",
+      "name": "割烹 桃屋",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "飲食店",
+      "phone": "0187-43-0031",
+      "regularHours": null,
+      "closed": "水曜・木曜",
+      "sourceUrl": "https://tazawako-kakunodate.com/spots/6196/",
+      "checkedAt": null
+    },
+    {
+      "id": "tazawako-ekimae-shokudo",
+      "name": "駅前食堂",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "飲食店",
+      "phone": "0187-43-0483",
+      "regularHours": "10:00〜19:00",
+      "closed": "金曜",
+      "sourceUrl": "https://tazawako-kakunodate.com/spots/6192/",
+      "checkedAt": null
+    },
+    {
+      "id": "tazawako-sobagoro",
+      "name": "そば五郎",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "飲食店",
+      "phone": null,
+      "regularHours": "11:00〜17:30ラストオーダー",
+      "closed": "不定休",
+      "sourceUrl": "https://www.akita-nairiku.com/others/gourmet-route.php",
+      "checkedAt": null
+    },
+    {
+      "id": "newdays-tazawako",
+      "name": "NewDays KIOSK 田沢湖駅店",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "駅売店",
+      "phone": "0187-58-0081",
+      "hoursDataId": "newdays-tazawako",
+      "sourceUrl": "https://shop.jr-cross.co.jp/eki/spot/detail?code=1552496",
+      "checkedAt": null
+    }
+  ]
+}
