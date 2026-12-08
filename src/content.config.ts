@@ -20,6 +20,7 @@ const articles = defineCollection({
       subtitle: z.string().optional(),  // e.g. 副題・キャッチコピー
       cities: z.array(z.string()).default([]), // e.g. ["furano", "biei"]
       heroImage: z.string().optional(),
+      heroImageAsset: z.string().optional(),
       tags: z.array(z.string()).default([]),
       draft: z.boolean().default(false),
     }),

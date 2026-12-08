@@ -1,5 +1,6 @@
 ---
 import type { ImageMetadata } from 'astro';
+import PhotoCredit, { type PhotoMetadata } from './PhotoCredit.astro';
 
 export interface PhotoItem {
   image: string | ImageMetadata;
@@ -15,6 +16,7 @@ export interface Props {
   images?: (string | ImageMetadata | PhotoItem)[];
   imageLayout?: 'single' | 'carousel' | 'grid-2' | 'grid-3' | 'pip';
   imageCredit?: string;
+  imageMetadata?: PhotoMetadata;
   isImageSample?: boolean;
   standalone?: boolean;
   spotData?: any;
@@ -32,6 +34,7 @@ const {
   images,
   imageLayout: propLayout,
   imageCredit,
+  imageMetadata,
   isImageSample,
   standalone = false,
   spotData,
@@ -272,7 +275,7 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
       </div>
       <div class="overlay-bottom-bar">
         <div class="overlay-meta-right">
-          {creditText && <span class="photo-credit-tag tiny-credit">{creditText}</span>}
+          {imageMetadata ? <span class="photo-credit-tag tiny-credit structured-credit"><PhotoCredit metadata={imageMetadata} /></span> : creditText && <span class="photo-credit-tag tiny-credit">{creditText}</span>}
         </div>
         {hotelData && (hotelData.rating || hotelData.priceText) && (
           <div class="overlay-hotel-rating">
@@ -389,6 +392,7 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
     white-space: nowrap;
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
   }
+  .photo-credit-tag.structured-credit { font-size: 0.7rem; line-height: 1.5; color: white; white-space: normal; pointer-events: auto; }
   /* 宿の評価・レビュー・料金 */
   .overlay-hotel-rating {
     display: flex;

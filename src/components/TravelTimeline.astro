@@ -1,5 +1,6 @@
 ---
 import type { ImageMetadata } from 'astro';
+import type { PhotoMetadata } from './PhotoCredit.astro';
 import SpotCard, { type SpotData, type SpotAmenity } from './SpotCard.astro';
 import SpotUnit from './SpotUnit.astro';
 import SpotCarousel from './SpotCarousel.astro';
@@ -53,6 +54,7 @@ export interface TimelineStep {
   categoryLabel?: HotelCategory | string; // 宿の場合は8大カテゴリ（温泉旅館/天然温泉ホテル/大浴場付きホテル/ラグジュアリー/シティホテル/ビジネスホテル/リゾートホテル/ゲストハウス）
   isImageSample?: boolean; // 食事等で実際の店舗メニューでない場合の「※写真はイメージです」表記
   image?: string | ImageMetadata; // サムネイル・ワイド画像URLまたはインポート画像
+  imageMetadata?: PhotoMetadata;
   imageCredit?: string;   // 写真クレジット提供元（例: "秋田県観光連盟"）
   images?: (string | ImageMetadata | TimelinePhotoItem)[]; // 単一箇所での複数写真
   imageLayout?: 'carousel' | 'grid-2' | 'grid-3' | 'pip'; // 写真のレイアウト形式（pip: ピクチャーインピクチャ、メイン大＋右上に子写真小）
@@ -168,6 +170,7 @@ timelineDays.forEach(day => {
                       images={step.images}
                       imageLayout={step.imageLayout}
                       imageCredit={step.imageCredit}
+                      imageMetadata={step.imageMetadata}
                       isImageSample={step.isImageSample}
                       points={step.points}
                       links={step.links}
@@ -225,7 +228,8 @@ timelineDays.forEach(day => {
     });
     // 1. スポット全画面ダイアログの開閉
     document.querySelectorAll('[data-open-spot]').forEach((card) => {
-      card.addEventListener('click', () => {
+      card.addEventListener('click', (event) => {
+        if ((event.target as Element).closest('a, button')) return;
         const spotId = card.getAttribute('data-open-spot');
         if (!spotId) return;
         const dialog = document.getElementById(`dialog-${spotId}`) as HTMLDialogElement | null;
@@ -235,6 +239,7 @@ timelineDays.forEach(day => {
         }
       });
       card.addEventListener('keydown', (e: any) => {
+        if ((e.target as Element).closest('a, button')) return;
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
           (card as HTMLElement).click();
