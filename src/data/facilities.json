@@ -48,6 +48,25 @@
       "closed": "火曜（休日の場合は翌日）、12月31日・1月1日",
       "sourceUrl": "https://hacchi.jp/about_hacchi/overview.html",
       "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-youtree",
+      "name": "ユートリー",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "観光物産・体験",
+      "sourceUrl": "https://www.youtree.com/taiken/",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-hasshoku",
+      "name": "八食センター",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "市場",
+      "sourceUrl": "https://www.849net.com/",
+      "calendarUrl": "https://www.849net.com/calendar/",
+      "checkedAt": "2026-12-08"
     }
   ]
 }
