@@ -12,6 +12,7 @@ export interface Props {
   items?: BudgetItem[];
   totalPerPerson?: string;
   totalNote?: string;
+  showTotalNote?: boolean;
   // 簡易指定用プロパティ
   shinkansen?: number | string;
   hotel?: number | string;
@@ -31,6 +32,7 @@ const {
   total: propTotal,
   totalPerPerson,
   totalNote,
+  showTotalNote = true,
   personLabel = '2名1室利用時・概算目安',
   title = 'このコースの概算予算・費用内訳',
   items: propItems,
@@ -147,7 +149,7 @@ const points = variant === 'ticket' ? budgetItems.filter((item) => typeof item.a
       </tbody>
     </table>
 
-    {(totalNote || budgetItems.length > 0) && (
+    {showTotalNote && (totalNote || budgetItems.length > 0) && (
       <div class="budget-footer-note">
         <p>{totalNote || '※表示料金は調査時点の標準的な目安です。宿泊日・予約タイミング・利用プランにより変動します。'}</p>
       </div>

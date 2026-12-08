@@ -294,10 +294,8 @@ export const tamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '14338');
   localTransitNote={activeBusFare ? `田沢湖駅前〜新玉川温泉の往復。冬季片道${activeBusFare.amountYen.toLocaleString('ja-JP')}円（${activeBusFare.checkedAt}確認）` : "対象期間外のため最新運賃を確認してください。"}
   hotelNote="1泊の予算例。食事条件・利用日・人数で変動"
   meals={4000}
-  totalNote="宿泊費と食事代は予約前の予算例です。バス運賃は冬季の参考額です。実際の料金とポイント数は予約時に確認してください。"
+  showTotalNote={false}
 />
-
-冬季バスの運賃は、新玉川温泉の[2026年12月〜2027年4月の案内](https://www.shintamagawa.jp/access/pdf/2026.12.1_bus_timetable.pdf)を参照しています。
 
 <TransitBookingHub
   destination="新玉川温泉・田沢湖"
