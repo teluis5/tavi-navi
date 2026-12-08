@@ -1,0 +1,168 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_8241",
+  "asset_id": "aomori_8241",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_8241.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_8241.html",
+    "raw_id": "8241",
+    "photoId": "8241"
+  },
+  "subject": {
+    "photoId": "8241",
+    "titleJa": "是川縄文館の合掌土偶",
+    "titleEn": "Gassho Dogu Clay Figurine at Korekawa Jomonkan Museum",
+    "title_ja": "是川縄文館",
+    "title_en": "是川縄文館",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "cityEn": "八戸 City",
+    "region": "",
+    "area": "八戸市",
+    "categories": [
+      "歴史・文化"
+    ],
+    "category": "歴史・文化",
+    "description": "",
+    "orientation": "横",
+    "rawTitleJa": "是川縄文館",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "historic",
+    "environment": "indoor",
+    "primaryEntities": [
+      "合掌土偶",
+      "土偶",
+      "展示ケース"
+    ],
+    "tags": [
+      "是川縄文館",
+      "青森県",
+      "八戸市",
+      "縄文時代",
+      "国宝",
+      "土偶",
+      "歴史",
+      "美術館・博物館"
+    ],
+    "tagsEn": [
+      "Korekawa Jomonkan",
+      "Aomori",
+      "Dogu",
+      "Jomon period",
+      "museum",
+      "artifact"
+    ]
+  },
+  "specs": {
+    "width": 5408,
+    "height": 3600,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 7554089,
+    "sha256": "c5e6b2493ca69e6223160b80ca84e85347c0455eafe2583e87b8b3d42af6e463",
+    "filename": "aomori_8241.jpg",
+    "originalFilename": "8241_是川縄文館.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "是川縄文館の合掌土偶（青森県）- 是川縄文館に展示されている国宝・合掌土偶。祈りを捧げるような印象的な姿が美しくライトアップされています。",
+      "caption": "是川縄文館に展示されている国宝・合掌土偶。祈りを捧げるような印象的な姿が美しくライトアップされています。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "Gassho Dogu Clay Figurine at Korekawa Jomonkan Museum - The National Treasure Gassho Dogu clay figurine on display at Korekawa Jomonkan Museum, beautifully lit in a dark exhibition room.",
+      "caption": "The National Treasure Gassho Dogu clay figurine on display at Korekawa Jomonkan Museum, beautifully lit in a dark exhibition room.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_8241.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 22302,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "是川縄文館に展示されている国宝・合掌土偶。祈りを捧げるような印象的な姿が美しくライトアップされています。",
+    "descriptionEn": "The National Treasure Gassho Dogu clay figurine on display at Korekawa Jomonkan Museum, beautifully lit in a dark exhibition room.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "dark",
+    "mood": [
+      "serene",
+      "nostalgic",
+      "majestic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "国宝・合掌土偶の見どころ紹介",
+      "青森県の歴史・文化スポット巡り",
+      "是川縄文館の展示物案内"
+    ]
+  }
+}
