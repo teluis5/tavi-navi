@@ -78,6 +78,18 @@
       "closed": "火曜（祝日の場合は翌日）、12月29日〜1月1日",
       "sourceUrl": "https://8book.jp/information/access/",
       "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-korekawa-jomon",
+      "name": "八戸市埋蔵文化財センター 是川縄文館",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "博物館",
+      "hours": "9:00〜17:00（入館は16:30まで）",
+      "closed": "月曜（祝日等は開館）・祝日等の翌日（一部例外あり）・年末年始・臨時休館",
+      "sourceUrl": "https://www.korekawa-jomon.jp/guide/",
+      "checkedAt": "2026-12-08",
+      "feeNote": "個人の常設展は一般250円、特別展は別料金"
     }
   ]
 }
