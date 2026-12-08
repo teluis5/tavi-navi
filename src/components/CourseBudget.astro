@@ -6,6 +6,7 @@ export interface BudgetItem {
 }
 
 export interface Props {
+  id?: string;
   total?: number | string;
   personLabel?: string;
   title?: string;
@@ -29,6 +30,7 @@ export interface Props {
 }
 
 const {
+  id = 'course-budget',
   total: propTotal,
   totalPerPerson,
   totalNote,
@@ -116,9 +118,9 @@ const formatAmount = (val: number | string) => {
 const points = variant === 'ticket' ? budgetItems.filter((item) => typeof item.amount === 'string' && /pt/i.test(item.amount)).map((item) => item.amount).join(' + ') : '';
 ---
 
-<div class="course-budget-section" data-variant={variant} data-fare-valid-from={fareValidFrom} data-fare-valid-until={fareValidUntil} aria-labelledby="course-budget">
+<div class="course-budget-section" data-variant={variant} data-fare-valid-from={fareValidFrom} data-fare-valid-until={fareValidUntil} aria-labelledby={id}>
   <div class="budget-section-header">
-    <h2 id="course-budget">{title}</h2>
+    <h2 id={id}>{title}</h2>
   </div>
 
   <div class="budget-content-wrap">

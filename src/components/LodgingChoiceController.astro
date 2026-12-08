@@ -1,0 +1,75 @@
+<div class="lodging-selection-bar" hidden aria-label="選択中の宿泊先">
+  <div class="lodging-selection-inner">
+    <span><span class="lodging-selection-label">選択中</span> <strong data-lodging-name>新玉川温泉</strong></span>
+    <a href="#lodging-choice">宿の詳細・予約へ ↑</a>
+  </div>
+</div>
+
+<script>
+  const choice = document.querySelector<HTMLElement>('#lodging-choice');
+  const bar = document.querySelector<HTMLElement>('.lodging-selection-bar');
+  if (choice && bar) {
+    const tabs = Array.from(choice.querySelectorAll<HTMLButtonElement>('.swipe-tab-btn'));
+    const name = bar.querySelector<HTMLElement>('[data-lodging-name]');
+    const header = document.querySelector<HTMLElement>('.site-header');
+    const outbound = document.querySelector<HTMLElement>('#lodging-outbound');
+    const returning = document.querySelector<HTMLElement>('#lodging-return');
+    let selected = '';
+    const notes = [outbound, returning].map((step) => {
+      const timetable = step?.querySelector<HTMLElement>('.timetable');
+      if (!timetable) return null;
+      const note = document.createElement('p');
+      note.dataset.lodgingAltBus = '';
+      note.hidden = true;
+      note.append('玉川温泉は夏季営業です。発着バスと列車の接続は');
+      const link = document.createElement('a');
+      link.href = 'https://ugokotsu.co.jp/rosen/timetable/index';
+      link.textContent = '羽後交通の時刻表';
+      note.append(link, 'でご確認ください。');
+      timetable.after(note);
+      return { timetable, note };
+    });
+    const updateBar = () => {
+      const headerBottom = Math.max(0, header?.getBoundingClientRect().bottom ?? 0);
+      bar.style.top = `${headerBottom}px`;
+      bar.hidden = choice.getBoundingClientRect().bottom > headerBottom;
+    };
+    const update = () => {
+      const active = tabs.findIndex((tab) => tab.getAttribute('aria-pressed') === 'true');
+      const next = active === 1 ? 'tama' : 'shin';
+      if (next === selected) return;
+      selected = next;
+      if (name) name.textContent = next === 'tama' ? '玉川温泉' : '新玉川温泉';
+      document.querySelectorAll<HTMLElement>('[data-lodging-only]').forEach((el) => {
+        el.hidden = el.dataset.lodgingOnly !== next;
+      });
+      notes.forEach((item) => {
+        if (!item) return;
+        item.timetable.hidden = next === 'tama';
+        item.note.hidden = next !== 'tama';
+      });
+      const outboundTitle = outbound?.querySelector<HTMLElement>('.transit-method-title');
+      if (outboundTitle) outboundTitle.textContent = `田沢湖駅前 → ${next === 'tama' ? '玉川温泉' : '新玉川温泉'}（バス）`;
+      const returnRoute = returning?.querySelector<HTMLElement>('.transit-route-flow');
+      if (returnRoute) returnRoute.textContent = `${next === 'tama' ? '玉川温泉' : '新玉川温泉'} → 田沢湖駅前`;
+      updateBar();
+    };
+    const observer = new MutationObserver(update);
+    tabs.forEach((tab) => observer.observe(tab, { attributes: true, attributeFilter: ['aria-pressed'] }));
+    window.addEventListener('scroll', updateBar, { passive: true });
+    window.addEventListener('resize', updateBar, { passive: true });
+    update();
+  }
+</script>
+
+<style is:global>
+  [data-lodging-only][hidden], [data-lodging-alt-bus][hidden], .lodging-selection-bar[hidden], #lodging-outbound .timetable[hidden], #lodging-return .timetable[hidden] { display: none !important; }
+  #lodging-choice { scroll-margin-top: 145px; }
+  [data-lodging-alt-bus] { margin: .75rem 0; font-size: .9rem; line-height: 1.65; }
+</style>
+<style>
+  .lodging-selection-bar { position: fixed; z-index: 90; left: 0; right: 0; background: #f3faf9; border-bottom: 1px solid #c8dedd; box-shadow: 0 2px 8px #123c3d19; color: #173f41; }
+  .lodging-selection-inner { max-width: 1100px; min-height: 48px; margin: auto; padding: .55rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; font-size: .9rem; }
+  .lodging-selection-label { color: #526b6c; font-size: .78rem; }
+  a { color: #12585b; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; white-space: nowrap; }
+</style>
