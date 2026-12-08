@@ -207,5 +207,44 @@
       "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
       "src/content/articles/akita-dokokani-oga-onsen-1night-2days.mdx"
     ]
+  },
+  {
+    "hotelNo": "16115",
+    "name": "JR東日本ホテルメッツ 八戸",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00081045/",
+    "jalanUrl": "https://www.jalan.net/yad309606/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/aomori-dokokani-hachinohe-art-city-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "78159",
+    "name": "コンフォートホテル八戸",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00080182/",
+    "jalanUrl": "https://www.jalan.net/yad310505/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/aomori-dokokani-hachinohe-art-city-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "142671",
+    "name": "ユートリー",
+    "categories": [
+      "宿泊施設"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00924604/",
+    "jalanUrl": "https://www.jalan.net/yad326586/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/aomori-dokokani-hachinohe-art-city-1night-2days.mdx"
+    ]
   }
 ]
