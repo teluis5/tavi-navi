@@ -20,13 +20,17 @@
       if (!timetable) return null;
       const note = document.createElement('p');
       note.dataset.lodgingAltBus = '';
-      note.hidden = true;
+      note.setAttribute('aria-hidden', 'true');
+      note.inert = true;
       note.append('玉川温泉は夏季営業です。発着バスと列車の接続は');
       const link = document.createElement('a');
       link.href = 'https://ugokotsu.co.jp/rosen/timetable/index';
       link.textContent = '羽後交通の時刻表';
       note.append(link, 'でご確認ください。');
-      timetable.after(note);
+      const options = document.createElement('div');
+      options.className = 'lodging-transit-options';
+      timetable.before(options);
+      options.append(timetable, note);
       return { timetable, note };
     });
     const updateBar = () => {
@@ -45,8 +49,11 @@
       });
       notes.forEach((item) => {
         if (!item) return;
-        item.timetable.hidden = next === 'tama';
-        item.note.hidden = next !== 'tama';
+        const isTama = next === 'tama';
+        item.timetable.setAttribute('aria-hidden', String(isTama));
+        item.timetable.inert = isTama;
+        item.note.setAttribute('aria-hidden', String(!isTama));
+        item.note.inert = !isTama;
       });
       const outboundTitle = outbound?.querySelector<HTMLElement>('.transit-method-title');
       if (outboundTitle) outboundTitle.textContent = `田沢湖駅前 → ${next === 'tama' ? '玉川温泉' : '新玉川温泉'}（バス）`;
@@ -63,7 +70,10 @@
 </script>
 
 <style is:global>
-  [data-lodging-only][hidden], [data-lodging-alt-bus][hidden], .lodging-selection-bar[hidden], #lodging-outbound .timetable[hidden], #lodging-return .timetable[hidden] { display: none !important; }
+  [data-lodging-only][hidden], .lodging-selection-bar[hidden] { display: none !important; }
+  .lodging-transit-options { display: grid; }
+  .lodging-transit-options > * { grid-area: 1 / 1; min-width: 0; align-self: start; }
+  .lodging-transit-options > [aria-hidden="true"] { visibility: hidden; }
   #lodging-choice { scroll-margin-top: 145px; }
   [data-lodging-alt-bus] { margin: .75rem 0; font-size: .9rem; line-height: 1.65; }
 </style>
