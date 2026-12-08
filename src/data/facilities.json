@@ -25,6 +25,29 @@
       "sourceUrl": "https://www.shintamagawa.jp/care/",
       "checkedAt": null,
       "hoursAndFeesNote": "7:00〜20:50、利用料800円。作務衣・タオルは別料金"
+    },
+    {
+      "id": "hachinohe-art-museum",
+      "name": "八戸市美術館",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "美術館",
+      "hours": "10:00〜19:00（年末年始は短縮あり）",
+      "closed": "火曜を基本とし、祝日等に例外・臨時休館あり",
+      "sourceUrl": "https://hachinohe-art-museum.jp/visitor/",
+      "calendarUrl": "https://hachinohe-art-museum.jp/news/1614/",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-hacchi",
+      "name": "八戸ポータルミュージアム はっち",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "文化交流施設",
+      "hours": "9:00〜21:00（店舗・企画により異なる）",
+      "closed": "火曜（休日の場合は翌日）、12月31日・1月1日",
+      "sourceUrl": "https://hacchi.jp/about_hacchi/overview.html",
+      "checkedAt": "2026-12-08"
     }
   ]
 }
