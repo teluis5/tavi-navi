@@ -31,7 +31,7 @@ export const jomon = facilityCatalog.facilities.find((facility) => facility.id =
 export const museum = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-art-museum');
 export const hacchi = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-hacchi');
 
-１日目は国宝「合掌土偶」に出会い、２日目は八戸市美術館とはっちへ。縄文の造形と現代の表現を楽しむ、車なしの１泊２日です。
+１日目は国宝「合掌土偶」に出会い、２日目ははっちと八戸市美術館へ。縄文の造形と現代の表現を楽しむ、車なしの１泊２日です。
 
 <TrainCondition text="是川縄文館は月曜を基本に休館、八戸市美術館とはっちは原則火曜休館。旅行日の開館・往復バスと帰りの列車を先に確認。どこかにビューーン！は列車を選べず、八戸線は別運賃です。" />
 
@@ -48,10 +48,10 @@ export const hacchi = facilityCatalog.facilities.find((facility) => facility.id 
     ] }
 
   ] },
-  { dayNumber: 2, title: '八戸駅 → 本八戸駅 → 美術館・はっち → 八戸駅', steps: [
-    { leadHeading: 'ローカル線で中心街へ', title: '八戸線で本八戸駅へ', points: ['八戸駅から本八戸駅まで八戸線で約10分。帰りの列車も出発前に調べておくと、鑑賞時間を決めやすくなります。', '八戸線は新幹線と別運賃。'], transitDetail: { method: 'JR八戸線・徒歩', route: '八戸駅 → 本八戸駅 → 八戸市美術館', specs: ['本八戸駅から美術館へ徒歩約10分。待ち時間は列車の時刻により異なります。'] }, links: [{ label: '八戸市美術館：来館案内', href: museum.sourceUrl }] },
-    { leadHeading: '展示を入り口に、八戸の表現に出会う', title: museum.name, image: museumPhoto, imageMetadata: museumPhotoMetadata, points: ['鑑賞の目安は約90分。企画展のテーマを先に調べ、気になる展示からゆっくり巡ります。', '入口を入ると、展示や交流の場となる大きな「ジャイアントルーム」。作品だけでなく建物の空間にも目を向けてみましょう。', `${museum.hours}。${museum.closed}。観覧料は展示ごとに異なるため事前確認。`], links: [{ label: '来館案内・観覧料', href: museum.sourceUrl }, { label: '2026年度の開館予定', href: museum.calendarUrl }], transitDetail: { method: '徒歩', route: '八戸市美術館 → はっち', specs: ['同じ中心街にある２施設を歩いて巡ります。'] } },
-    { leadHeading: 'まちの文化に触れ、中心街を歩く', title: hacchi.name, image: aomoriPhoto5075, imageCredit: '青森県観光国際交流機構（八戸ポータルミュージアム はっち）', points: ['見学の目安は45〜60分。館内の展示や企画から、八戸の文化やものづくりに触れます。', 'その日によって催しや店舗の営業が異なります。気になる企画があれば、旅の前に公式案内を確認しましょう。', `${hacchi.hours}。${hacchi.closed}。展示・店舗の時間は別途確認。`], links: [{ label: 'はっち：開館・休館案内', href: hacchi.sourceUrl }], transitDetail: { method: '徒歩・JR八戸線', route: 'はっち → 本八戸駅 → 八戸駅', specs: ['駅までの徒歩、列車待ち、新幹線の乗換に余裕を確保。'] } },
+  { dayNumber: 2, title: '八戸駅 → 本八戸駅 → はっち → 美術館 → 八戸駅', steps: [
+    { leadHeading: 'ローカル線で中心街へ', title: '八戸線で本八戸駅へ', points: ['八戸駅から本八戸駅まで八戸線で約10分。帰りの列車も出発前に調べておくと、鑑賞時間を決めやすくなります。', '八戸線は新幹線と別運賃。'], transitDetail: { method: 'JR八戸線・徒歩', route: '八戸駅 → 本八戸駅 → はっち', specs: ['本八戸駅から中心街へ徒歩で向かいます。待ち時間は列車の時刻により異なります。'] }, links: [{ label: 'はっち：交通案内', href: 'https://hacchi.jp/access/' }] },
+    { leadHeading: 'まちの文化に触れ、中心街を歩く', title: hacchi.name, image: aomoriPhoto5075, imageCredit: '青森県観光国際交流機構（八戸ポータルミュージアム はっち）', points: ['見学の目安は45〜60分。9時から開館しているので、美術館が開く前にも立ち寄れます。', 'その日によって催しや店舗の営業が異なります。気になる企画があれば、旅の前に公式案内を確認しましょう。', `${hacchi.hours}。${hacchi.closed}。展示・店舗の時間は別途確認。`], links: [{ label: 'はっち：開館・休館案内', href: hacchi.sourceUrl }], transitDetail: { method: '徒歩', route: 'はっち → 八戸市美術館', specs: ['同じ中心街にある２施設を歩いて巡ります。'] } },
+    { leadHeading: '展示を入り口に、八戸の表現に出会う', title: museum.name, image: museumPhoto, imageMetadata: museumPhotoMetadata, points: ['鑑賞の目安は約90分。企画展のテーマを先に調べ、気になる展示からゆっくり巡ります。', '入口を入ると、展示や交流の場となる大きな「ジャイアントルーム」。作品だけでなく建物の空間にも目を向けてみましょう。', `${museum.hours}。${museum.closed}。観覧料は展示ごとに異なるため事前確認。`], links: [{ label: '来館案内・観覧料', href: museum.sourceUrl }, { label: '2026年度の開館予定', href: museum.calendarUrl }], transitDetail: { method: '徒歩・JR八戸線', route: '八戸市美術館 → 本八戸駅 → 八戸駅', specs: ['駅までの徒歩、列車待ち、新幹線の乗換に余裕を確保。'] } },
     { leadHeading: '旅の余韻と一緒に帰路へ', title: '八戸駅で食事・買い物', points: ['時間に合わせて駅周辺で食事や買い物を。預けた荷物を受け取り、指定列車の発車前に改札へ向かいます。'] }
   ] }
 ]} />
