@@ -20,5 +20,16 @@
     "storeIds": ["hachinohe-kiraku", "hachinohe-matsuzen", "hachinohe-jizake-cafe", "hachinohe-botejuu", "hachinohe-noen-marche", "hachinohe-ekiben", "hachinohe-kaneiri-hacchi", "hachinohe-youtree-souvenir", "hachinohe-gurutto"],
     "hotelIds": ["16115", "78159", "142671"],
     "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-shizukuishi-koiwai-1night-2days",
+    "stationId": "shizukuishi",
+    "nights": 1,
+    "transportModes": ["shinkansen", "taxi"],
+    "themes": ["牧場", "温泉", "食事"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["30801"],
+    "routeIds": []
   }
 ]
