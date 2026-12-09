@@ -15,6 +15,7 @@ export interface Props {
   imageLayout?: 'single' | 'carousel' | 'grid-2' | 'grid-3' | 'pip';
   imageCredit?: string;
   imageMetadata?: PhotoMetadata;
+  video?: { youtubeId: string; title: string };
   isImageSample?: boolean;
   points?: string[];
   links?: { label: string; href: string }[];
@@ -37,6 +38,7 @@ const {
   imageLayout,
   imageCredit,
   imageMetadata,
+  video,
   isImageSample,
   points,
   links,
@@ -99,6 +101,11 @@ const hasPhoto = Boolean(image || images?.some((item) => typeof item === 'string
     spotData={spotData}
     hotelData={hotelData}
   /> : <div class="spot-text-heading">{title}</div>}
+
+  {video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId) && <div class="spot-video">
+    <iframe src={`https://www.youtube.com/embed/${video.youtubeId}?mute=1`} title={video.title} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <p><a href={`https://www.youtube.com/watch?v=${video.youtubeId}`} target="_blank" rel="noopener noreferrer">動画をYouTubeで見る</a></p>
+  </div>}
 
   <div class="wide-spot-body">
     <div class="spot-body-main">
@@ -171,6 +178,11 @@ const hasPhoto = Boolean(image || images?.some((item) => typeof item === 'string
   .clickable-unit:active :global(.wide-photo-img) {
     transform: scale(1.02);
   }
+
+  .spot-video { padding: 0.9rem 1rem 0; }
+  .spot-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; }
+  .spot-video p { margin: 0.4rem 0 0; font-size: 0.8rem; }
+  .spot-video a { color: #12627c; text-decoration: underline; }
 
   /* スポット本文（カード下部：縦幅伸長＆フッター下揃え） */
   .wide-spot-body {

@@ -55,6 +55,7 @@ export interface TimelineStep {
   isImageSample?: boolean; // 食事等で実際の店舗メニューでない場合の「※写真はイメージです」表記
   image?: string | ImageMetadata; // サムネイル・ワイド画像URLまたはインポート画像
   imageMetadata?: PhotoMetadata;
+  video?: { youtubeId: string; title: string };
   imageCredit?: string;   // 写真クレジット提供元（例: "秋田県観光連盟"）
   images?: (string | ImageMetadata | TimelinePhotoItem)[]; // 単一箇所での複数写真
   imageLayout?: 'carousel' | 'grid-2' | 'grid-3' | 'pip'; // 写真のレイアウト形式（pip: ピクチャーインピクチャ、メイン大＋右上に子写真小）
@@ -171,6 +172,7 @@ timelineDays.forEach(day => {
                       imageLayout={step.imageLayout}
                       imageCredit={step.imageCredit}
                       imageMetadata={step.imageMetadata}
+                      video={step.video}
                       isImageSample={step.isImageSample}
                       points={step.points}
                       links={step.links}
