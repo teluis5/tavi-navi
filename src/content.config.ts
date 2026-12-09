@@ -57,6 +57,21 @@ const courses = defineCollection({
   }),
 });
 
+// 各記事のIDをキーに、検索・分類用の情報だけを保持する。
+const modelCourses = defineCollection({
+  loader: file('src/data/model-courses.json'),
+  schema: z.object({
+    stationId: z.string().min(1).optional(),
+    nights: z.number().int().min(0),
+    transportModes: z.array(z.enum(['shinkansen', 'train', 'bus', 'walk', 'car', 'taxi', 'bicycle', 'boat', 'airplane', 'other'])).min(1),
+    themes: z.array(z.string().min(1)).min(1),
+    facilityIds: z.array(z.string().min(1)).default([]),
+    storeIds: z.array(z.string().min(1)).default([]),
+    hotelIds: z.array(z.string().min(1)).default([]),
+    routeIds: z.array(z.string().min(1)).default([]),
+  }),
+});
+
 const stationTrivia = defineCollection({
   loader: file('src/data/station-trivia.json'),
   schema: z.object({
@@ -69,4 +84,4 @@ const stationTrivia = defineCollection({
   }),
 });
 
-export const collections = { articles, spots, courses, stationTrivia };
+export const collections = { articles, spots, courses, modelCourses, stationTrivia };

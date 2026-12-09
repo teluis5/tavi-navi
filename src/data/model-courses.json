@@ -1,0 +1,24 @@
+[
+  {
+    "id": "akita-dokokanibyun-shintamagawa-onsen",
+    "stationId": "tazawako",
+    "nights": 1,
+    "transportModes": ["shinkansen", "bus", "walk"],
+    "themes": ["温泉", "岩盤浴", "郷土料理"],
+    "facilityIds": ["tamagawa-nature-trail", "shintamagawa-indoor-bedrock"],
+    "storeIds": ["tazawako-momoya", "tazawako-ekimae-shokudo", "tazawako-sobagoro", "newdays-tazawako", "tazawako-ichi"],
+    "hotelIds": ["15408", "14338"],
+    "routeIds": ["ugokotsu-tazawako-tamagawa"]
+  },
+  {
+    "id": "aomori-dokokani-hachinohe-art-city-1night-2days",
+    "stationId": "hachinohe",
+    "nights": 1,
+    "transportModes": ["shinkansen", "train", "bus", "walk"],
+    "themes": ["美術館", "縄文文化", "郷土料理", "街歩き"],
+    "facilityIds": ["hachinohe-korekawa-jomon", "hachinohe-art-museum", "hachinohe-hacchi"],
+    "storeIds": ["hachinohe-kiraku", "hachinohe-matsuzen", "hachinohe-jizake-cafe", "hachinohe-botejuu", "hachinohe-noen-marche", "hachinohe-ekiben", "hachinohe-kaneiri-hacchi", "hachinohe-youtree-souvenir", "hachinohe-gurutto"],
+    "hotelIds": ["16115", "78159", "142671"],
+    "routeIds": []
+  }
+]
