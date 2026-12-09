@@ -16,6 +16,14 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import hotelCatalog from '../../data/rakuten-hotels.json';
+import photo5011 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5011.webp';
+import metadata5011 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5011.webp.source.json';
+import photo5062 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5062.webp';
+import metadata5062 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5062.webp.source.json';
+import photo5063 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5063.webp';
+import metadata5063 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5063.webp.source.json';
+import photo8877 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_8877.webp';
+import metadata8877 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_8877.webp.source.json';
 
 export const michill = hotelCatalog.find((hotel) => hotel.hotelNo === '196698');
 
@@ -34,15 +42,15 @@ export const michill = hotelCatalog.find((hotel) => hotel.hotelNo === '196698');
 
 <TravelTimeline days={[{ dayNumber: 1, title: '八戸駅 → 本八戸・中心街 → 中心街に宿泊', steps: [
   { title: '指定された新幹線で八戸駅へ', points: ['どこかにビューーン！の指定列車の到着時刻を確認。八戸駅から中心街までは八戸線や路線バスで移動します。宿に荷物を預けられるかも確認。'] },
-  { title: '中心街を散策し、八戸の夜を味わう', points: ['中心街の横丁や飲食店で、海の幸やせんべい汁と地酒を楽しみます。店ごとの営業時間や予約状況を確認。', '翌朝の朝市への移動を考え、中心街の宿を選びます。いさば号の乗り場と運行便を前日に確認しましょう。'], links: [{ label: '八戸中心街へのアクセス', href: 'https://hacchi.jp/access/' }] }
+  { title: '中心街を散策し、八戸の夜を味わう', image: photo5062, imageMetadata: metadata5062, points: ['中心街の横丁や飲食店で、海の幸やせんべい汁と地酒を楽しみます。店ごとの営業時間や予約状況を確認。', '翌朝の朝市への移動を考え、中心街の宿を選びます。いさば号の乗り場と運行便を前日に確認しましょう。'], links: [{ label: '八戸中心街へのアクセス', href: 'https://hacchi.jp/access/' }] }
 ]}]} />
 
 ## ２日目・日曜：館鼻岸壁朝市から種差海岸へ
 
 <TravelTimeline days={[{ dayNumber: 2, title: '中心街 → 館鼻岸壁朝市 → 種差海岸 → ミチル種差', steps: [
   { title: '館鼻岸壁朝市で朝ごはん', points: ['日曜早朝、岸壁に並ぶ店を歩いて朝食を探します。魚介だけでなく、惣菜や焼きたての食べ物も楽しみ。売り切れや閉店が早い店もあります。', '中心街からは運行日に限り「いさば号」が利用できます。朝は冷えやすいため、季節に合わせて羽織るものを用意。'], links: [{ label: 'いさば号の運行情報', href: 'https://visithachinohe.com/stories/asaichi-junkan-bus/' }] },
-  { title: '種差海岸の天然芝生地を歩く', points: ['朝市後は八戸線などで種差海岸方面へ。列車の本数と接続を確認し、宿への荷物預けも相談します。', '海に向かって広がる天然芝生地を散策。天候が悪い日は無理をせず、散策時間を調整します。'], links: [{ label: '種差海岸インフォメーションセンター', href: 'https://www.tanesashi.info/' }] },
-  { title: 'michill TANESASHI（ミチル種差）に宿泊', hotelData: michill, points: ['種差海岸駅から徒歩約２分。リビングとベッドルーム、畳スペースを備えた戸建てタイプの宿で、海辺の時間を楽しみます。', '食事の有無や内容はプランにより異なります。月曜朝の出発時刻に合うか確認して予約しましょう。満室時は八戸市内などの別の宿も検討。'], links: [{ label: 'ミチル種差 公式', href: 'https://michill-tanesashi.com/' }] }
+  { title: '種差海岸の天然芝生地を歩く', image: photo5011, imageMetadata: metadata5011, points: ['朝市後は八戸線などで種差海岸方面へ。列車の本数と接続を確認し、宿への荷物預けも相談します。', '海に向かって広がる天然芝生地を散策。天候が悪い日は無理をせず、散策時間を調整します。'], links: [{ label: '種差海岸インフォメーションセンター', href: 'https://www.tanesashi.info/' }] },
+  { title: 'michill TANESASHI（ミチル種差）に宿泊', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/196698/196698.jpg', imageCredit: '楽天トラベル', hotelData: michill, points: ['種差海岸駅から徒歩約２分。リビングとベッドルーム、畳スペースを備えた戸建てタイプの宿で、海辺の時間を楽しみます。', '食事の有無や内容はプランにより異なります。月曜朝の出発時刻に合うか確認して予約しましょう。満室時は八戸市内などの別の宿も検討。'], links: [{ label: 'ミチル種差 公式', href: 'https://michill-tanesashi.com/' }] }
 ]}]} />
 
 ## ３日目・月曜：陸奥湊の朝市と「陸奥八仙」の酒蔵
@@ -50,8 +58,8 @@ export const michill = hotelCatalog.find((hotel) => hotel.hotelNo === '196698');
 八戸線は便数が限られます。JR東日本の2026年12月号の平日ダイヤでは、種差海岸8:20発・陸奥湊8:38着の列車があります。次の八戸方面は10:27発のため、朝食や市場の営業時間、酒蔵の予約とあわせて、旅行日・祝日の運行を[JR東日本の時刻表](https://timetables.jreast.co.jp/2612/timetable/tt0971/0971020.html)で再確認してください。
 
 <TravelTimeline days={[{ dayNumber: 3, title: 'ミチル種差 → 陸奥湊駅前朝市 → 八戸酒造 → 八戸駅', steps: [
-  { title: '朝の過ごし方を選ぶ', points: ['朝市を優先するなら早めに宿を出て、陸奥湊駅前の市場や周辺店で朝食を探します。出発前に市場・各店の営業を確認。', '宿の朝食を楽しむなら、食後に移動して酒蔵へ向かう方法も。市場の朝食時間に間に合わない場合があります。'] },
-  { title: '八戸酒造の蔵見学', points: ['陸奥湊駅から徒歩約５分。「陸奥八仙」「陸奥男山」を醸す酒蔵で、予約した時間に見学と試飲を楽しみます。', '蔵見学は原則平日10〜16時、約40分・500円。仕込みや営業の都合を含め、旅行日の受け入れを直接確認してください。'], links: [{ label: '見学と予約の案内', href: 'https://mutsu8000.com/kura/' }] },
+  { title: '朝の過ごし方を選ぶ', image: photo5063, imageMetadata: metadata5063, points: ['朝市を優先するなら早めに宿を出て、陸奥湊駅前の市場や周辺店で朝食を探します。出発前に市場・各店の営業を確認。', '宿の朝食を楽しむなら、食後に移動して酒蔵へ向かう方法も。市場の朝食時間に間に合わない場合があります。'] },
+  { title: '八戸酒造の蔵見学', image: photo8877, imageMetadata: metadata8877, points: ['陸奥湊駅から徒歩約５分。「陸奥八仙」「陸奥男山」を醸す酒蔵で、予約した時間に見学と試飲を楽しみます。', '蔵見学は原則平日10〜16時、約40分・500円。仕込みや営業の都合を含め、旅行日の受け入れを直接確認してください。'], links: [{ label: '見学と予約の案内', href: 'https://mutsu8000.com/kura/' }] },
   { title: '八戸駅に戻って帰路へ', points: ['陸奥湊駅から八戸線で八戸駅へ。列車待ちと新幹線への乗り換え、土産選びの時間を確保します。復路が早い場合は、予約できる見学時間を先に確認。'] }
 ]}]} />
 

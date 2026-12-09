@@ -1,0 +1,168 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_5011",
+  "asset_id": "aomori_5011",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_5011.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_5011.html",
+    "raw_id": "5011",
+    "photoId": "5011"
+  },
+  "subject": {
+    "photoId": "5011",
+    "titleJa": "種差天然芝生地",
+    "titleEn": "Tanesashi Natural Lawn",
+    "title_ja": "種差天然芝生地",
+    "title_en": "種差天然芝生地",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "cityEn": "八戸 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "自然・景観"
+    ],
+    "category": "自然・景観",
+    "description": "天然芝の草原が広がる種差海岸は、日本でも稀有な場所として知られている。雄大な太平洋の眺望と広大な芝が広がる開放的な風景は、多くの文人や画家などを魅了した。夏の晴れた日には、青空と青々したみどり色に彩られ、多くの家族連れなどがピクニックを楽しんでいる。",
+    "orientation": "横",
+    "rawTitleJa": "種差天然芝生地",
+    "season": "summer",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "seasonalHighlight": "summer_nature",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "天然芝生",
+      "太平洋",
+      "海岸",
+      "散策する人々"
+    ],
+    "tags": [
+      "種差天然芝生地",
+      "八戸市",
+      "青森県",
+      "海岸美",
+      "太平洋",
+      "夏景色",
+      "絶景スポット",
+      "みちのく潮風トレイル"
+    ],
+    "tagsEn": [
+      "Tanesashi Coast",
+      "Hachinohe",
+      "Aomori",
+      "natural lawn",
+      "Pacific Ocean",
+      "summer landscape"
+    ]
+  },
+  "specs": {
+    "width": 4256,
+    "height": 2832,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 4710336,
+    "sha256": "0cbb9be33c8f882fb97501e0926de9965f2bcc441ece3925ee0d057823b0f543",
+    "filename": "aomori_5011.jpg",
+    "originalFilename": "5011_種差天然芝生地.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "種差天然芝生地（青森県）- 青い海と青空のコントラストが美しい、太平洋に面した広大な種差天然芝生地の開放的な景観。",
+      "caption": "青い海と青空のコントラストが美しい、太平洋に面した広大な種差天然芝生地の開放的な景観。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "Tanesashi Natural Lawn - An open and scenic landscape of the vast Tanesashi Natural Lawn facing the Pacific Ocean under a bright blue sky.",
+      "caption": "An open and scenic landscape of the vast Tanesashi Natural Lawn facing the Pacific Ocean under a bright blue sky.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_5011.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 35254,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青い海と青空のコントラストが美しい、太平洋に面した広大な種差天然芝生地の開放的な景観。",
+    "descriptionEn": "An open and scenic landscape of the vast Tanesashi Natural Lawn facing the Pacific Ocean under a bright blue sky.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": true,
+    "peopleStyle": "silhouette_or_back",
+    "dominantColor": "green",
+    "mood": [
+      "serene",
+      "majestic",
+      "vibrant"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森県の絶景スポット紹介",
+      "八戸の観光モデルコース",
+      "夏旅・海岸散策の魅力"
+    ]
+  },
+  "derivative": {
+    "filename": "aomori_5011.webp",
+    "width": 1600,
+    "height": 1065,
+    "sha256": "d34bc33a2cd7f5b580b7e0412809fcdf9d24c2bb4cab1eee9934b055fb32d996",
+    "transformation": "Resized to fit within 1600 pixels and converted to WebP"
+  }
+}
