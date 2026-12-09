@@ -22,6 +22,51 @@ jobs:
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check changed article hero images
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess
+          from pathlib import Path
+
+          before = os.environ.get('BEFORE', '')
+          if os.environ.get('EVENT_NAME') != 'push' or not re.fullmatch(r'[0-9a-f]{40}', before) or set(before) == {'0'}:
+              print('No push baseline; article gate skipped. Existing articles are not audited by this run.')
+              raise SystemExit(0)
+          try:
+              changed = subprocess.check_output(['git', 'diff', '--name-only', '--diff-filter=ACMR', before, 'HEAD', '--', 'src/content/articles', 'src/content/blog'], text=True).splitlines()
+          except subprocess.CalledProcessError:
+              raise SystemExit('Cannot determine changed articles; refusing to deploy.')
+          errors = []
+          checked = 0
+          for name in changed:
+              path = Path(name)
+              if path.suffix.lower() not in ('.md', '.mdx') or not path.is_file():
+                  continue
+              source = path.read_text(encoding='utf-8-sig')
+              front = re.match(r'^---\s*\n(.*?)\n---(?:\s*\n|$)', source, re.S)
+              if not front:
+                  errors.append(f'{name}: frontmatter missing'); continue
+              header = front.group(1)
+              if re.search(r'^draft:\s*true\s*$', header, re.M):
+                  continue
+              checked += 1
+              hero = re.search(r'^\s*(heroImageAsset|heroImage):\s*["\']?([^"\'\s#]+)', header, re.M)
+              if not hero:
+                  errors.append(f'{name}: heroImageAsset / heroImage missing'); continue
+              kind, value = hero.groups()
+              if kind == 'heroImageAsset':
+                  asset = Path('src/content/blog') / value
+                  if not asset.is_file(): errors.append(f'{name}: hero asset not found: {asset}')
+          for error in errors:
+              print('::error::' + error)
+          print(f'Checked {checked} changed published articles. Image suitability, rights and content still require review.')
+          if errors: raise SystemExit(1)
+          PY
       - name: Install, build, and upload your site
         uses: withastro/action@v3
         with:
