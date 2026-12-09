@@ -1,7 +1,7 @@
 {
   "$schema": "https://tavi-navi.net/schemas/trivia-v1.json",
   "version": "1.0",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-09",
   "themes": [
     { "id": "nature", "label": "🏔️ 地形・自然のなぜ" },
     { "id": "science", "label": "♨️ 温泉の科学" },
@@ -252,6 +252,37 @@
         "akita-tazawako-nature-history",
         "aomori-towadako-oirase-nature-history",
         "akita-dokokanibyun-tazawako-no-car"
+      ]
+    },
+    {
+      "id": "koiwai-farm-history",
+      "status": "published",
+      "slug": "iwate-koiwai-farm-history",
+      "url": "/iwate/koiwai-farm-history/",
+      "prefId": "iwate",
+      "cityIds": ["shizukuishi"],
+      "theme": "history",
+      "title": "小岩井農場の成り立ちと歴史｜名前の由来・火山灰の開拓・一本桜と重文21棟を学ぶ",
+      "summary": "「小岩井」は創業者3人（小野・岩崎・井上）の頭文字。鉄道敷設の悔恨から始まった開拓、火山灰地を変えた防風林、牛の日よけだった一本桜、現役の重要文化財21棟を解説。",
+      "tags": ["岩手", "雫石", "小岩井農場", "歴史", "重要文化財", "一本桜", "宮沢賢治", "旅の小ネタ"],
+      "shinkansenStations": [
+        { "id": "shizukuishi", "name": "雫石", "line": "秋田新幹線", "isDokokani": true },
+        { "id": "morioka", "name": "盛岡", "line": "東北・秋田新幹線", "isDokokani": true }
+      ],
+      "heroImage": "/thumbnails/trivia/koiwai-history.jpg",
+      "watchPoints": [
+        "上丸牛舎エリアで展示物ではなく今も現役で使われている重要文化財の煉瓦サイロ・木造牛舎",
+        "牧草地の外周で岩手山おろしの吹雪から牧場を守る防風林",
+        "かつて牛たちが涼んでいた「日陰樹」としての歴史を伝える一本桜"
+      ],
+      "sources": [
+        "https://kunishitei.bunka.go.jp/",
+        "https://www.koiwai.co.jp/"
+      ],
+      "relatedCourseSlugs": [
+        "iwate-dokokani-shizukuishi-koiwai-1night-2days",
+        "iwate-dokokani-shizukuishi-oshuku-1night-2days",
+        "iwate-dokokani-morioka-castle-1night-2days"
       ]
     }
   ]
