@@ -166,11 +166,16 @@
       "八戸の観光スポット紹介"
     ]
   },
-  "derivative": {
+  "creator": "公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_8877.html",
+  "license": "利用条件",
+  "licenseUrl": "https://aomori-tourism.com/photos/index.html",
+  "derivativeDetails": {
     "filename": "aomori_8877.webp",
     "width": 1600,
     "height": 1067,
     "sha256": "4d7ab20cef404753e2a3a16be238c1d403e511666ea62c769170de39d9d6646b",
     "transformation": "Resized to fit within 1600 pixels and converted to WebP"
-  }
+  },
+  "derivative": "縮小・WebP変換"
 }

@@ -158,11 +158,16 @@
       "夏旅・海岸散策の魅力"
     ]
   },
-  "derivative": {
+  "creator": "公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_5011.html",
+  "license": "利用条件",
+  "licenseUrl": "https://aomori-tourism.com/photos/index.html",
+  "derivativeDetails": {
     "filename": "aomori_5011.webp",
     "width": 1600,
     "height": 1065,
     "sha256": "d34bc33a2cd7f5b580b7e0412809fcdf9d24c2bb4cab1eee9934b055fb32d996",
     "transformation": "Resized to fit within 1600 pixels and converted to WebP"
-  }
+  },
+  "derivative": "縮小・WebP変換"
 }

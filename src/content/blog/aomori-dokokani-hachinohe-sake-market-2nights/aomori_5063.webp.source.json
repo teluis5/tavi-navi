@@ -165,11 +165,16 @@
       "ローカルな旅のモデルコース"
     ]
   },
-  "derivative": {
+  "creator": "公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_5063.html",
+  "license": "利用条件",
+  "licenseUrl": "https://aomori-tourism.com/photos/index.html",
+  "derivativeDetails": {
     "filename": "aomori_5063.webp",
     "width": 1600,
     "height": 1068,
     "sha256": "0ec8b072f980ff03429eb90be7ceb80df091233236bb62c2358d646a262916b2",
     "transformation": "Resized to fit within 1600 pixels and converted to WebP"
-  }
+  },
+  "derivative": "縮小・WebP変換"
 }

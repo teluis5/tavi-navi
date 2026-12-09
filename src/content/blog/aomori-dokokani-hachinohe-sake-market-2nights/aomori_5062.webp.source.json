@@ -166,11 +166,16 @@
       "ローカル居酒屋・屋台村特集"
     ]
   },
-  "derivative": {
+  "creator": "公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_5062.html",
+  "license": "利用条件",
+  "licenseUrl": "https://aomori-tourism.com/photos/index.html",
+  "derivativeDetails": {
     "filename": "aomori_5062.webp",
     "width": 1600,
     "height": 1065,
     "sha256": "5f7bd89a88c7196bdf22cbd090a480e9c74e100e7e466b5038910fabdd52d07d",
     "transformation": "Resized to fit within 1600 pixels and converted to WebP"
-  }
+  },
+  "derivative": "縮小・WebP変換"
 }
