@@ -1,0 +1,168 @@
+{
+  "creator": "公益財団法人 岩手県観光協会（雫石スキー場）",
+  "sourceUrl": "https://iwatetabi.jp/downloadimage/downloadimage_category/ski-resort/",
+  "subject": "雫石スキー場からの雪景色",
+  "termsUrl": "https://iwatetabi.jp/usage/",
+  "license": "観光PR用写真",
+  "originalMetadata": {
+    "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+    "schemaVersion": "2.0",
+    "schema_version": "2.0.0",
+    "assetId": "iwate_00000145-1",
+    "asset_id": "iwate_00000145-1",
+    "provider": {
+      "id": "iwatetabi",
+      "source_id": "iwatetabi",
+      "nameJa": "公益財団法人 岩手県観光協会",
+      "nameEn": "Iwate Tourism Association",
+      "source_name": "いわての旅 観光写真ダウンロード",
+      "organization": "公益財団法人 岩手県観光協会",
+      "libraryName": "観光写真ダウンロード",
+      "official_url": "https://iwatetabi.jp/downloadimage/",
+      "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+      "raw_id": "00000145-1",
+      "photoId": "00000145-1"
+    },
+    "subject": {
+      "photoId": "00000145-1",
+      "titleJa": "雫石スキー場からの雪景色",
+      "titleEn": "Snow Scenery from Shizukuishi Ski Resort",
+      "title_ja": "雫石スキー場①",
+      "title_en": "雫石スキー場①",
+      "prefecture": "岩手県",
+      "city": "雫石町",
+      "cityEn": "雫石 Town",
+      "region": "県央エリア",
+      "area": "県央エリア",
+      "categories": [
+        "スキー場"
+      ],
+      "category": "スキー場",
+      "declared_size": "jpg:319.33 KB",
+      "rawTitleJa": "雫石スキー場①",
+      "season": "winter",
+      "months": [
+        1,
+        2,
+        3
+      ],
+      "seasonalHighlight": "snow_scape",
+      "sceneType": "activity",
+      "environment": "outdoor",
+      "primaryEntities": [
+        "スキーヤー",
+        "雪山",
+        "ゲレンデ",
+        "晴天"
+      ],
+      "tags": [
+        "雫石スキー場",
+        "岩手県",
+        "スキー",
+        "スノーボード",
+        "雪景色",
+        "冬の旅行",
+        "絶景",
+        "ウインタースポーツ"
+      ],
+      "tagsEn": [
+        "Shizukuishi Ski Resort",
+        "Iwate",
+        "Skiing",
+        "Snowboard",
+        "Snow landscape",
+        "Winter travel"
+      ]
+    },
+    "specs": {
+      "width": 1280,
+      "height": 1024,
+      "orientation": "landscape",
+      "aspectRatio": "5:4",
+      "fileSizeBytes": 326991,
+      "sha256": "cefcded163cac1ab8bf902b0699129b96b700e140d1098009c67194d1c156346",
+      "filename": "iwate_00000145-1.jpg",
+      "originalFilename": "00000145-1.jpg"
+    },
+    "rights": {
+      "licenseType": "terms_accepted_free",
+      "commercialUse": true,
+      "creditRequired": true,
+      "creditNotice": "© 岩手県観光協会",
+      "termsUrl": "https://iwatetabi.jp/usage/"
+    },
+    "policy": {
+      "terms_type": "terms_accepted_free",
+      "commercial_use": "permitted_with_conditions",
+      "credit_required": true,
+      "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+      "terms_url": "https://iwatetabi.jp/usage/",
+      "published_url": "https://tavi-navi.net",
+      "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+    },
+    "i18n": {
+      "ja": {
+        "alt": "雫石スキー場からの雪景色（岩手県）- 岩手県の雫石スキー場から望む壮大な雪山と、ゲレンデを楽しむスキーヤーの爽快な風景です。",
+        "caption": "岩手県の雫石スキー場から望む壮大な雪山と、ゲレンデを楽しむスキーヤーの爽快な風景です。（写真提供：公益財団法人 岩手県観光協会）",
+        "credit": "© 岩手県観光協会",
+        "creditShort": "岩手県観光協会",
+        "credits": [
+          "岩手県観光協会"
+        ]
+      },
+      "en": {
+        "alt": "Snow Scenery from Shizukuishi Ski Resort - A magnificent snow-covered mountain view from Shizukuishi Ski Resort in Iwate Prefecture, featuring skiers enjoying the slopes under a clear blue sky.",
+        "caption": "A magnificent snow-covered mountain view from Shizukuishi Ski Resort in Iwate Prefecture, featuring skiers enjoying the slopes under a clear blue sky.",
+        "credit": "© Iwate Tourism Association",
+        "creditShort": "Iwate Tourism Association",
+        "credits": [
+          "Iwate Tourism Association"
+        ]
+      }
+    },
+    "aiProxy": {
+      "path": "ai_thumbs/iwate_00000145-1.webp",
+      "format": "webp",
+      "width": 768,
+      "height": 614,
+      "fileSizeBytes": 64400,
+      "targetMaxTokens": 258
+    },
+    "visual": {
+      "schemaSubVersion": "2.1",
+      "descriptionJa": "岩手県の雫石スキー場から望む壮大な雪山と、ゲレンデを楽しむスキーヤーの爽快な風景です。",
+      "descriptionEn": "A magnificent snow-covered mountain view from Shizukuishi Ski Resort in Iwate Prefecture, featuring skiers enjoying the slopes under a clear blue sky.",
+      "timeOfDay": "daytime",
+      "weather": "sunny",
+      "composition": "wide_landscape",
+      "focalPosition": "center",
+      "textSafeArea": [
+        "top"
+      ],
+      "satoriTemplate": "split_right",
+      "hasPeople": true,
+      "peopleStyle": "silhouette_or_back",
+      "dominantColor": "blue",
+      "mood": [
+        "majestic",
+        "serene",
+        "vibrant"
+      ],
+      "appealScore": 5,
+      "bestRole": "hero",
+      "isHeroReady": true,
+      "suitableFor": [
+        "solo",
+        "couple",
+        "family",
+        "inbound"
+      ],
+      "bestFor": [
+        "冬の東北観光ガイド",
+        "スキー場紹介",
+        "雪山の絶景スポット"
+      ]
+    }
+  },
+  "derivative": "表示枠によるトリミング"
+}

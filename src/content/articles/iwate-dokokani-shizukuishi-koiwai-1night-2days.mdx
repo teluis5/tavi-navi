@@ -1,6 +1,7 @@
 ---
 title: "雫石駅から小岩井農場へ｜冬のイルミネーションと温泉を楽しむ1泊2日"
 description: "どこかにビューーン！で雫石駅へ。小岩井農場の冬のイルミネーションと食事、雫石プリンスホテルの温泉、翌朝の雪遊びを楽しむ車なし1泊2日。送迎の予約、列車との接続、料金を紹介します。"
+heroImageAsset: "iwate-dokokani-shizukuishi-koiwai-1night-2days/iwate_00000064-1.jpg"
 pubDate: 2026-12-05
 updatedDate: 2026-12-09
 lang: "ja"
@@ -17,8 +18,11 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import CourseBudget from '../../components/CourseBudget.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import TourismPhoto from '../../components/TourismPhoto.astro';
 import entrance from '../blog/iwate-dokokani-shizukuishi-koiwai-1night-2days/koiwai-entrance-2017.jpg';
+import entranceMeta from '../blog/iwate-dokokani-shizukuishi-koiwai-1night-2days/koiwai-entrance-2017.jpg.source.json';
+import skiPhoto from '../blog/iwate-dokokani-shizukuishi-koiwai-1night-2days/iwate_00000145-1.jpg';
+import skiMeta from '../blog/iwate-dokokani-shizukuishi-koiwai-1night-2days/iwate_00000145-1.jpg.source.json';
+import trainPhoto from '../blog/tazawako-shared/komachi-outbound.jpg';
 import hotels from '../../data/rakuten-hotels.json';
 
 export const hotel = hotels.find((item) => item.hotelNo === '30801');
@@ -27,9 +31,7 @@ export const hotel = hotels.find((item) => item.hotelNo === '30801');
 
 雫石駅から昼のまきば園へ向かい、温泉宿に荷物を置いてから、夜は送迎で再び農場へ。翌朝は宿のそばで雪遊びを楽しむ、車なしの1泊2日です。町と農場の紹介は[雫石町の公式案内](https://www.town.shizukuishi.iwate.jp/pr_rainbow/pr_spot03.html)を参照しました。
 
-<TourismPhoto src={entrance} alt="小岩井農場まきば園の入場門、2017年7月撮影" caption="小岩井農場まきば園の入口。写真は2017年7月撮影で、冬の風景ではありません。" credit="掬茶 / Wikimedia Commons" creditUrl="https://commons.wikimedia.org/wiki/File:Entrance_of_the_Koiwai_Farm.jpg" />
-
-写真：掬茶、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)。表示用にサイズと形式を調整しています。
+冒頭の写真は、2日目に訪れる雫石スキー場の雪景色です。
 
 <TrainCondition text="以下は2026年12月26日〜2027年1月10日出発の冬の例です。往路は昼の農場を楽しめる早い列車、復路は翌日の雪遊びと駅への移動時間を確保できる列車が必要です。どこかにビューーン！の行き先と列車は指定できません。送迎・夕食・タクシーの手配を確認してから宿を予約してください。" />
 
@@ -45,6 +47,8 @@ export const hotel = hotels.find((item) => item.hotelNo === '30801');
       {
         leadHeading: '秋田新幹線で岩手山の麓へ',
         title: '東京駅 → 雫石駅',
+        image: trainPhoto,
+        imageCredit: '一般社団法人 秋田県観光連盟（秋田県大仙市の秋田新幹線）',
         points: ['移動中に昼食を済ませ、雫石駅から予約したタクシーで農場へ。昼の営業は12:00〜15:00なので、少なくとも1時間ほど過ごせる到着を目安にします。', 'JRの2026年12月時刻表では、雫石駅を11時38分・12時49分に発車する下り列車があります。駅の発車時刻であり、到着時刻や対象列車の確約ではありません。'],
         links: [{ label: 'JR東日本：雫石駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0782.html' }],
         transitDetail: { method: 'タクシー', route: '雫石駅 → 小岩井農場まきば園', specs: ['所要時間・料金を配車時に確認。帰りの迎えも手配'] }
@@ -52,7 +56,9 @@ export const hotel = hotels.find((item) => item.hotelNo === '30801');
       {
         leadHeading: '冬のまきば園に立ち寄る',
         title: '小岩井農場まきば園・昼の営業',
-        points: ['12:00〜15:00は一部施設を利用できます。大人400円、5歳〜小学生150円。15:00にいったん退園するため、営業中の施設と残り時間を入口で確認します。', '園外ショップ＆フードはイベント期間中も営業。午後は農場の歴史や商品に触れ、予約したタクシーで宿へ。'],
+        image: entrance,
+        imageMetadata: entranceMeta,
+        points: ['写真は2017年7月のまきば園入口で、冬の風景ではありません。12:00〜15:00は一部施設を利用できます。大人400円、5歳〜小学生150円。15:00にいったん退園するため、営業中の施設と残り時間を入口で確認します。', '園外ショップ＆フードはイベント期間中も営業。午後は農場の歴史や商品に触れ、予約したタクシーで宿へ。'],
         links: [{ label: '小岩井農場：昼と夜の営業案内', href: 'https://www.koiwaifarm.com/event/post-4119/' }],
         transitDetail: { method: 'タクシー', route: '小岩井農場まきば園 → 雫石プリンスホテル', specs: ['事前に迎えを手配。ホテルの17:30発送迎に余裕を持って到着'] }
       },
@@ -87,8 +93,10 @@ export const hotel = hotels.find((item) => item.hotelNo === '30801');
     steps: [
       {
         leadHeading: '朝食を取って雪遊びへ',
-        title: 'Shizukuishiスノーランド',
-        points: ['チュービングやスノーエスカレーターで雪を楽しめるエリア。2026年12月26日〜2027年1月11日は毎日9:00〜16:00、1名1,500円です。', '雪遊びは1〜2時間を目安に。昼食候補は山麓駅舎内「ラーメンあねっこ」。冬季の営業日・営業時間を確認し、チェックアウトと配車の時間を確保します。'],
+        title: '雫石スキー場（スノーランド）',
+        image: skiPhoto,
+        imageMetadata: skiMeta,
+        points: ['写真は雫石スキー場のゲレンデです。スノーランドではチュービングやスノーエスカレーターを楽しめます。2026年12月26日〜2027年1月11日は毎日9:00〜16:00、1名1,500円です。', '雪遊びは1〜2時間を目安に。昼食候補は山麓駅舎内「ラーメンあねっこ」。冬季の営業日・営業時間を確認し、チェックアウトと配車の時間を確保します。'],
         links: [{ label: 'ホテル公式：冬のイベント・営業日', href: 'https://www.princehotels.co.jp/shizukuishi/informations/snova_shizukuishi2026/' }, { label: 'スキー場公式：レストラン', href: 'https://www.princehotels.co.jp/ski/shizukuishi/winter/store/' }],
         transitDetail: { method: '徒歩でホテルへ戻り、タクシー', route: 'スノーランド → ホテル → 雫石駅', specs: ['チェックアウト・荷物の受け取り・配車・乗車前の余裕を確保'] }
       },
