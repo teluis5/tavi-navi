@@ -1,0 +1,303 @@
+{
+  "purpose": "管理用・読者向けページには表示しない",
+  "method": "取得できた各サイトの5点満点の総合評価をサイトごとに均等平均し、四捨五入して1〜5の星に換算した暫定値。口コミ件数は判断材料として別記し、件数による重み付けは行わない。検索キャッシュの可能性があり、取材や個人的な宿泊体験に基づく評価ではない。",
+  "hotels": [
+    {
+      "hotelNo": "1720",
+      "stars": 4,
+      "reviewAverage": 4.135,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.29,
+          "reviewCount": 811,
+          "url": "https://travel.rakuten.co.jp/HOTEL/1720/1720.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 3.98,
+          "reviewCount": 15,
+          "url": "https://travel.yahoo.co.jp/00909428/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "161208",
+      "stars": 4,
+      "reviewAverage": 4.06,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.06,
+          "reviewCount": 459,
+          "url": "https://travel.rakuten.co.jp/HOTEL/161208/161208.html"
+        }
+      ]
+    },
+    {
+      "hotelNo": "11222",
+      "stars": 4,
+      "reviewAverage": 3.915,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 3.97,
+          "reviewCount": 1804,
+          "url": "https://travel.rakuten.co.jp/HOTEL/11222/11222.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 3.86,
+          "reviewCount": 66,
+          "url": "https://travel.yahoo.co.jp/00901542/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "4624",
+      "stars": 4,
+      "reviewAverage": 4.125,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.15,
+          "reviewCount": 2070,
+          "url": "https://travel.rakuten.co.jp/HOTEL/4624/4624.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.1,
+          "reviewCount": 52,
+          "url": "https://travel.yahoo.co.jp/00904258/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "129680",
+      "stars": 4,
+      "reviewAverage": 4.43,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.43,
+          "reviewCount": 479,
+          "url": "https://travel.rakuten.co.jp/HOTEL/129680/129680.html"
+        }
+      ]
+    },
+    {
+      "hotelNo": "162793",
+      "stars": 4,
+      "reviewAverage": 4.425,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.33,
+          "reviewCount": 105,
+          "url": "https://travel.rakuten.co.jp/HOTEL/162793/162793.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.52,
+          "reviewCount": 16,
+          "url": "https://travel.yahoo.co.jp/00917600/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "70672",
+      "stars": 5,
+      "reviewAverage": 4.7,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.7,
+          "reviewCount": 175,
+          "url": "https://travel.rakuten.co.jp/HOTEL/70672/70672.html"
+        }
+      ]
+    },
+    {
+      "hotelNo": "15408",
+      "stars": 4,
+      "reviewAverage": 4.325,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.42,
+          "reviewCount": 1954,
+          "url": "https://travel.rakuten.co.jp/HOTEL/15408/15408.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.23,
+          "reviewCount": 116,
+          "url": "https://travel.yahoo.co.jp/00900409/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "14338",
+      "stars": 4,
+      "reviewAverage": 4.41,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.47,
+          "reviewCount": 1288,
+          "url": "https://travel.rakuten.co.jp/HOTEL/14338/14338.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.35,
+          "reviewCount": 59,
+          "url": "https://travel.yahoo.co.jp/00900408/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "1476",
+      "stars": 5,
+      "reviewAverage": 4.52,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.5,
+          "reviewCount": 3376,
+          "url": "https://travel.rakuten.co.jp/HOTEL/1476/1476.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.54,
+          "reviewCount": 105,
+          "url": "https://travel.yahoo.co.jp/00000892/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "50775",
+      "stars": 4,
+      "reviewAverage": 4.49,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.42,
+          "reviewCount": 9567,
+          "url": "https://travel.rakuten.co.jp/HOTEL/50775/50775.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.56,
+          "reviewCount": 137,
+          "url": "https://travel.yahoo.co.jp/00080484/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "73983",
+      "stars": 5,
+      "reviewAverage": 4.51,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.44,
+          "reviewCount": 4033,
+          "url": "https://travel.rakuten.co.jp/HOTEL/73983/73983.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.58,
+          "reviewCount": 71,
+          "url": "https://travel.yahoo.co.jp/00080055/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "52102",
+      "stars": 4,
+      "reviewAverage": 4.27,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.14,
+          "reviewCount": 736,
+          "url": "https://travel.rakuten.co.jp/HOTEL/52102/52102.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.4,
+          "reviewCount": 13,
+          "url": "https://travel.yahoo.co.jp/00900436/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "9676",
+      "stars": 4,
+      "reviewAverage": 3.985,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 3.97,
+          "reviewCount": 682,
+          "url": "https://travel.rakuten.co.jp/HOTEL/9676/9676.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4,
+          "reviewCount": 17,
+          "url": "https://travel.yahoo.co.jp/00900448/"
+        }
+      ]
+    },
+    {
+      "hotelNo": "20504",
+      "stars": 5,
+      "reviewAverage": 4.61,
+      "checkedAt": "2026-12-08",
+      "status": "provisional",
+      "sources": [
+        {
+          "provider": "楽天トラベル",
+          "score": 4.54,
+          "reviewCount": 512,
+          "url": "https://travel.rakuten.co.jp/HOTEL/20504/20504.html"
+        },
+        {
+          "provider": "Yahoo!トラベル",
+          "score": 4.68,
+          "reviewCount": 76,
+          "url": "https://travel.yahoo.co.jp/00000911/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+---
+interface Props { targetId: string }
+const { targetId } = Astro.props;
+---
+<div class="lodging-bar" data-lodging-target={targetId} hidden aria-label="選択中の宿泊先">
+  <div class="lodging-bar-inner">
+    <span><span class="lodging-bar-label">選択中</span> <strong data-selected-name></strong></span>
+    <a href={`#${targetId}`}>宿の詳細・予約へ ↑</a>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.lodging-bar[data-lodging-target]').forEach((bar) => {
+    const choice = document.getElementById(bar.dataset.lodgingTarget || '');
+    const name = bar.querySelector<HTMLElement>('[data-selected-name]');
+    if (!choice || !name) return;
+    const tabs = Array.from(choice.querySelectorAll<HTMLButtonElement>('.swipe-tab-btn'));
+    const slides = Array.from(choice.querySelectorAll<HTMLElement>('.carousel-slide-item'));
+    const header = document.querySelector<HTMLElement>('.site-header');
+    if (!tabs.length || !slides.length) return;
+    choice.style.scrollMarginTop = '145px';
+
+    const update = () => {
+      const active = tabs.findIndex((tab) => tab.getAttribute('aria-pressed') === 'true');
+      const selected = slides[active]?.querySelector<HTMLElement>('[data-spot-title]');
+      name.textContent = selected?.dataset.spotTitle || '';
+      const headerBottom = Math.max(0, header?.getBoundingClientRect().bottom ?? 0);
+      bar.style.top = `${headerBottom}px`;
+      bar.hidden = !name.textContent || choice.getBoundingClientRect().bottom > headerBottom;
+    };
+    const observer = new MutationObserver(update);
+    tabs.forEach((tab) => observer.observe(tab, { attributes: true, attributeFilter: ['aria-pressed'] }));
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    update();
+  });
+</script>
+<style>
+  .lodging-bar[hidden] { display: none; }
+  .lodging-bar { position: fixed; z-index: 90; left: 0; right: 0; background: #f3faf9; border-bottom: 1px solid #c8dedd; box-shadow: 0 2px 8px #123c3d19; color: #173f41; }
+  .lodging-bar-inner { max-width: 1100px; min-height: 48px; margin: auto; padding: .55rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: .75rem; font-size: .9rem; }
+  .lodging-bar-label { color: #526b6c; font-size: .78rem; }
+  a { color: #12585b; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; white-space: nowrap; }
+</style>

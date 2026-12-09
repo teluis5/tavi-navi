@@ -1,0 +1,53 @@
+---
+title: "どこかにビューーン！郡山駅から科学館と駅前を楽しむ1泊2日"
+description: "郡山駅近くに泊まり、ふれあい科学館の展示やプラネタリウムを楽しむ徒歩中心の旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "郡山駅", "スペースパーク", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+福島県中部の交通の結節点、郡山駅へ。駅前の高層ビルにある科学館で宇宙展示やプラネタリウムに触れ、街の食事を楽しむ1泊2日です。
+
+<TrainCondition text="科学館の休館日、プラネタリウムの投映時刻・販売状況と復路新幹線を確認してください。展示と投映を両方楽しめる時間が必要です。" />
+
+郡山市、科学館と宿の公式案内に基づく計画です（2026年12月5日確認）。開館・投映条件は旅行日に再確認してください。
+
+## 1日目：郡山駅周辺で夕食
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 郡山駅 → 駅周辺 → 駅前泊', steps: [
+  { title: '東京駅から指定列車で郡山駅へ', points: ['駅周辺で夕食を選び、翌日の科学館のプログラムを確認します。'], transitDetail: { method: '徒歩約4分', route: '郡山駅 → ホテルグローバルビュー郡山' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.rio-hotels.co.jp/koriyama/details.html' }] },
+  { title: 'ホテルグローバルビュー郡山に宿泊', image: rakutenHotels.hotel53174.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel53174, points: ['郡山駅から徒歩約4分の宿。翌日は駅前を歩いて科学館へ向かえます。宿泊費、朝食、荷物の扱いは予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.rio-hotels.co.jp/koriyama/' }] }
+]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel158751, note: '郡山駅西口から徒歩約1分。駅前で宿を選びたいときの候補です。' },
+  { ...rakutenHotels.hotel51245, note: '郡山駅東口から徒歩約2分、改札からは徒歩約8分。移動に余裕を持ちましょう。' }
+]} />
+
+## 2日目：駅前の科学館を見学
+
+<TravelTimeline days={[{ dayNumber: 2, title: '駅前の宿 → 郡山市ふれあい科学館 → 郡山駅', steps: [
+  { title: '朝食後、科学館のあるビッグアイへ', points: ['郡山駅前のビッグアイに入り、科学館の利用案内と投映時間を確認します。'], transitDetail: { method: '徒歩', route: '駅前の宿 → ビッグアイ内の科学館' }, links: [{ label: '郡山市：ふれあい科学館', href: 'https://www.city.koriyama.lg.jp/site/kosodate/1246.html' }] },
+  { title: '高柳電設工業スペースパーク（郡山市ふれあい科学館）', duration: '展示・投映の目安 2時間', points: ['展示ゾーンや宇宙劇場で、科学と宇宙を楽しみます。番組と投映開始は日によって異なります。', '郡山市の案内では月曜休館、祝日の場合は翌日。臨時休館・料金と当日の開館時間を確認。'], links: [{ label: '科学館公式：利用案内', href: 'https://space-park.jp/guide/' }], transitDetail: { method: '徒歩', route: 'ビッグアイ → 郡山駅周辺' } },
+  { title: '郡山駅周辺で昼食・買い物、指定列車で帰路へ', points: ['荷物を預けた場合は回収時間を取り、新幹線の発車前に改札へ。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTとは別に、展示・宇宙劇場の料金、宿泊費、食事代が必要です。投映時間に加え、入場・展示見学、食事と荷物受取を見込み、帰りの列車に間に合うか確認します。
+
+<TransitBookingHub destination="郡山" station="郡山駅" pref="fukushima" ticketType="dokokani" />
+
+[郡山駅ガイドへ戻る](/special/dokokanibyun/station/koriyama/)

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_8608",
+  "asset_id": "aomori_8608",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_8608.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_8608.html",
+    "raw_id": "8608",
+    "photoId": "8608"
+  },
+  "subject": {
+    "photoId": "8608",
+    "titleJa": "八戸名物「八戸前沖サバ」の押し寿司",
+    "titleEn": "Hachinohe Maeoki Mackerel Pressed Sushi",
+    "title_ja": "八戸前沖サバ",
+    "title_en": "八戸前沖サバ",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "cityEn": "八戸 City",
+    "region": "",
+    "area": "八戸市",
+    "categories": [
+      "食"
+    ],
+    "category": "食",
+    "description": "",
+    "orientation": "横",
+    "rawTitleJa": "八戸前沖サバ",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "gourmet",
+    "environment": "indoor",
+    "primaryEntities": [
+      "八戸前沖サバ",
+      "押し寿司",
+      "箸"
+    ],
+    "tags": [
+      "八戸前沖サバ",
+      "寿司",
+      "ご当地グルメ",
+      "青森グルメ",
+      "郷土料理",
+      "海鮮",
+      "八戸市",
+      "ランチ"
+    ],
+    "tagsEn": [
+      "Mackerel sushi",
+      "Local cuisine",
+      "Aomori food",
+      "Seafood",
+      "Hachinohe"
+    ]
+  },
+  "specs": {
+    "width": 6538,
+    "height": 4359,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 13093665,
+    "sha256": "6939404fb3002691220842cbadfe6f46a7da271fc14d12345f37b881ccf63b6b",
+    "filename": "aomori_8608.jpg",
+    "originalFilename": "8608_八戸前沖サバ.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "八戸名物「八戸前沖サバ」の押し寿司（青森県）- 脂がのった青森県八戸の名産「八戸前沖サバ」を使った美しい黄色の押し寿司。箸ですくい上げるシズル感あふれる一品。",
+      "caption": "脂がのった青森県八戸の名産「八戸前沖サバ」を使った美しい黄色の押し寿司。箸ですくい上げるシズル感あふれる一品。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "Hachinohe Maeoki Mackerel Pressed Sushi - Delicious pressed sushi made with famous Hachinohe Maeoki mackerel from Aomori, beautifully wrapped and lifted with chopsticks.",
+      "caption": "Delicious pressed sushi made with famous Hachinohe Maeoki mackerel from Aomori, beautifully wrapped and lifted with chopsticks.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_8608.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 41020,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "脂がのった青森県八戸の名産「八戸前沖サバ」を使った美しい黄色の押し寿司。箸ですくい上げるシズル感あふれる一品。",
+    "descriptionEn": "Delicious pressed sushi made with famous Hachinohe Maeoki mackerel from Aomori, beautifully wrapped and lifted with chopsticks.",
+    "timeOfDay": "daytime",
+    "weather": "indoor",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "left",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": true,
+    "peopleStyle": "face_visible",
+    "dominantColor": "warm",
+    "mood": [
+      "appetizing",
+      "luxury"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森県の絶品ご当地グルメ紹介",
+      "八戸前沖サバの魅力と食べ方",
+      "旅先で味わいたい海鮮ランチ特集"
+    ]
+  }
+}

@@ -19,10 +19,12 @@ if not app_id or not access_key:
 
 hotel_list = json.loads(HOTEL_LIST.read_text(encoding='utf-8'))
 hotel_ids = []
+seen_hotel_ids = set()
 for hotel in hotel_list:
     hotel_id = str(hotel['hotelNo'])
-    if not hotel_id.isdigit() or hotel_id in hotel_ids or not hotel.get('name'):
+    if not hotel_id.isdigit() or hotel_id in seen_hotel_ids or not hotel.get('name'):
         sys.exit('ホテル一覧の施設番号・施設名が不正、または重複しています')
+    seen_hotel_ids.add(hotel_id)
     hotel_ids.append(hotel_id)
 
 now = datetime.now(JST)

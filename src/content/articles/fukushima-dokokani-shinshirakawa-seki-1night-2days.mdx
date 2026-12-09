@@ -1,0 +1,54 @@
+---
+title: "どこかにビューーン！新白河駅から白河関跡を訪ねる1泊2日"
+description: "新白河駅前を拠点に、白河関跡と隣接する関の森公園を訪ねる歴史散策。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "新白河駅", "白河関跡", "関の森公園"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+奥州への入り口とされた白河関跡へ。森に囲まれた史跡と隣接する公園で、旅人が行き交った歴史をたどります。
+
+<TrainCondition text="東京〜新白河は指定された新幹線、白河関方面のバスは別運賃です。バスは本数が少なく、平日と土日祝で便が異なります。往復便と帰りの新幹線が接続する日を選び、合わない場合はタクシーやレンタカーを手配してください。年末年始の運休にも注意。" />
+
+白河市、福島交通、宿の公式案内をもとにしています（2026年12月5日確認）。道路・運行状況と天候は当日も確認します。
+
+## 1日目：新白河駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新白河駅 → 駅前泊', steps: [
+  { title: '指定された新幹線で新白河駅へ', points: ['翌日の白河の関方面の往復便と、帰りの新幹線を確認します。'], transitDetail: { method: '徒歩', route: '新白河駅東口 → カーサホテル新白河', specs: ['徒歩約2分。'] } },
+  { title: 'カーサホテル新白河に宿泊', image: rakutenHotels.casaShinshirakawa.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.casaShinshirakawa, points: ['駅周辺で夕食。宿泊料金と食事は予約時に確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.casahotel.jp/access.php' }] }
+]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel78228, note: '新白河駅西口から徒歩約1分。駅前で宿を選びたいときの候補です。' },
+  { ...rakutenHotels.hotel70337, note: '新白河駅西口から徒歩約8分。プランや食事条件は予約時に確認しましょう。' }
+]} />
+
+## 2日目：奥州の玄関口へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '新白河駅 → 関の森公園 → 白河関跡 → 新白河駅', steps: [
+  { title: '新白河駅から福島交通バスに乗車', points: ['白河駅前・旗宿経由の白河の関方面へ。時刻表で関の森公園まで行く便を確認します。'], transitDetail: { method: '福島交通バス', route: '新白河駅 → 関の森公園', specs: ['本数が少ないため往復を先に決めます。'] }, links: [{ label: '福島交通：白河地区の時刻表', href: 'https://www.fukushima-koutu.co.jp/route/data/paper-timetable/23.pdf' }] },
+  { title: '白河関の森公園', duration: '散策の目安 30分', points: ['森の中の園地を散策し、隣接する史跡へ向かいます。管理棟は季節によって営業時間・休業日が異なります。'], transitDetail: { method: '徒歩', route: '関の森公園 → 白河関跡', specs: ['公園に隣接する史跡へ。'] }, links: [{ label: '白河市：白河関跡と関の森公園', href: 'https://www.city.shirakawa.fukushima.jp/page/page001743.html' }] },
+  { title: '国指定史跡 白河関跡', duration: '見学の目安 45分', points: ['遺跡や周辺の地形から、古代の関と後世の旅人たちに思いを巡らせます。散策路では歩きやすい靴を。'], transitDetail: { method: '徒歩・福島交通バス', route: '白河関跡 → 関の森公園 → 新白河駅', specs: ['帰りの便が少ないため発車時刻までにバス停へ。'] }, links: [{ label: '福島交通：関の森公園発の時刻', href: 'https://busget.fukushima-koutu.co.jp/timetable/result/5195/1/' }] },
+  { title: '新白河駅から指定列車で帰る', points: ['宿に預けた荷物の受け取りと、道路混雑を見込んで余裕を取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、バス往復またはタクシー・レンタカー、宿泊・食事代が必要です。土日祝の時刻表には新白河10時発・関の森公園11時30分発などの組み合わせがありますが、年末年始は運休する便もあるため最新情報を確認します。
+
+<TransitBookingHub destination="白河" station="新白河駅" pref="fukushima" ticketType="dokokani" />
+
+[新白河駅ガイドへ戻る](/special/dokokanibyun/station/shinshirakawa/)

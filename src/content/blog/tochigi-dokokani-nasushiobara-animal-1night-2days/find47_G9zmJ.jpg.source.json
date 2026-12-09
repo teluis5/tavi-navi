@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_G9zmJ",
+  "provider": {
+    "nameJa": "9689tatsuya",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/G9zmJ.html"
+  },
+  "subject": {
+    "titleJa": "秋燃ゆる那須岳",
+    "sourceFields": {
+      "photoNo": "NO.00004593",
+      "h1Raw": "栃木県 秋燃ゆる那須岳",
+      "area": "kanto-koshinetsu",
+      "areaNameJa": "関東甲信越",
+      "description": "那須岳の紅葉です。最高に色づいてました。",
+      "photographerUrl": "https://app.find47.jp/ja/u/hpv5r",
+      "shootingProfile": {
+        "カメラ": "NIKON CORPORATION NIKON D500",
+        "レンズ": "TAMRON SP 24-70mm F2.8 Di VC USD A007N",
+        "撮影日時": "2020-10-18 11:12:28 +0900",
+        "ISO感度": "500",
+        "露出時間": "1/1000",
+        "露光補正値": "-1/3",
+        "絞り": "5.6",
+        "焦点距離": "87 mm",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 57,
+      "downloads": 1200,
+      "latitude": 37.1426503,
+      "longitude": 139.9552878,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=37.1426503,139.9552878&ll=37.1426503,139.9552878&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/593/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/593/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "栃木県"
+  },
+  "specs": {
+    "filename": "find47_G9zmJ.jpg",
+    "width": 1920,
+    "height": 1280,
+    "fileSizeBytes": 1516297,
+    "sha256": "a348a7825174e5f5c7e25427e1f6433f9a4bdcfa89c42be24e017555a81f6576"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "秋燃ゆる那須岳、©9689tatsuya、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "秋燃ゆる那須岳（©9689tatsuya、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/G9zmJ.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=kanto-koshinetsu%26page=48.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/004/593/m.jpg",
+    "retrievedAt": "2026-11-30T07:27:38.503744+00:00"
+  }
+}

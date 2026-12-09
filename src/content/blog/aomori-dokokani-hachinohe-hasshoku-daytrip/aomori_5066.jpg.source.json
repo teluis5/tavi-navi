@@ -1,0 +1,158 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_5066",
+  "asset_id": "aomori_5066",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_5066.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_5066.html",
+    "raw_id": "5066",
+    "photoId": "5066"
+  },
+  "subject": {
+    "photoId": "5066",
+    "titleJa": "八食センターの外観",
+    "titleEn": "Exterior of Hachinohe Hachishoku Center",
+    "title_ja": "八食センター：外観",
+    "title_en": "八食センター：外観",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "cityEn": "八戸 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "食"
+    ],
+    "category": "食",
+    "description": "八戸駅からバスで10分ほどで行くことができる、市の内陸部に位置する郊外型食品市場。場内では魚介類を豊富に扱い、朝市の雰囲気を持ちながら買い物を楽しめる。また、店内で買った食材を炭火で焼いて食べる店や、新鮮な魚介類を味わえる2つの飲食街もある。",
+    "orientation": "横",
+    "rawTitleJa": "八食センター：外観",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "facility",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "八食センター",
+      "建物外観",
+      "駐車場",
+      "タクシー"
+    ],
+    "tags": [
+      "八食センター",
+      "八戸市",
+      "青森県",
+      "市場",
+      "グルメ",
+      "お土産",
+      "外観",
+      "観光施設"
+    ],
+    "tagsEn": [
+      "Hachishoku Center",
+      "Hachinohe",
+      "Aomori",
+      "seafood market",
+      "gourmet",
+      "exterior",
+      "shopping"
+    ]
+  },
+  "specs": {
+    "width": 4288,
+    "height": 2848,
+    "orientation": "landscape",
+    "aspectRatio": "1.51:1",
+    "fileSizeBytes": 3760659,
+    "sha256": "237c4d4b6ff564e6fd31483f582548f5adfcb8604aae9a4e017171da5b8b35e2",
+    "filename": "aomori_5066.jpg",
+    "originalFilename": "5066_八食センター：外観.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "八食センターの外観（青森県）- 新鮮な海鮮やご当地グルメが集まる青森県八戸市の巨大市場「八食センター」の外観です。",
+      "caption": "新鮮な海鮮やご当地グルメが集まる青森県八戸市の巨大市場「八食センター」の外観です。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Exterior of Hachinohe Hachishoku Center - The exterior view of Hachishoku Center in Hachinohe, Aomori, a large food market offering fresh seafood and local delicacies.",
+      "caption": "The exterior view of Hachishoku Center in Hachinohe, Aomori, a large food market offering fresh seafood and local delicacies."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_5066.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 510,
+    "fileSizeBytes": 35908,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "新鮮な海鮮やご当地グルメが集まる青森県八戸市の巨大市場「八食センター」の外観です。",
+    "descriptionEn": "The exterior view of Hachishoku Center in Hachinohe, Aomori, a large food market offering fresh seafood and local delicacies.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "vibrant",
+      "nostalgic"
+    ],
+    "appealScore": 3,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "family",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "八食センターへのアクセス方法",
+      "八戸のグルメスポット紹介",
+      "市場での買い物の楽しみ方"
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "facilities": [
+    {
+      "id": "tamagawa-nature-trail",
+      "name": "大噴・自然研究路と天然岩盤浴",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "自然散策・天然岩盤浴",
+      "seasonNote": "冬期は玉川温泉が休館し、園地へ行けない場合がある。積雪・通行規制や施設案内を確認",
+      "sourceUrl": "https://www.shintamagawa.jp/hot_stoned_bath/",
+      "checkedAt": null,
+      "highlights": [
+        "大噴は約98℃の源泉が湧き出す場所。施設公式はpH1.2で日本一の強酸性と案内",
+        "自然研究路は一周約30分。地熱を利用した天然岩盤浴も楽しめる"
+      ]
+    },
+    {
+      "id": "shintamagawa-indoor-bedrock",
+      "name": "新玉川温泉の屋内岩盤浴",
+      "prefecture": "秋田県",
+      "locality": "仙北市",
+      "category": "岩盤浴",
+      "eligibility": "新玉川温泉の宿泊者限定。到着後にフロントで予約",
+      "sourceUrl": "https://www.shintamagawa.jp/care/",
+      "checkedAt": null,
+      "hoursAndFeesNote": "7:00〜20:50、利用料800円。作務衣・タオルは別料金"
+    },
+    {
+      "id": "hachinohe-art-museum",
+      "name": "八戸市美術館",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "美術館",
+      "hours": "10:00〜19:00（年末年始は短縮あり）",
+      "closed": "火曜を基本とし、祝日等に例外・臨時休館あり",
+      "sourceUrl": "https://hachinohe-art-museum.jp/visitor/",
+      "calendarUrl": "https://hachinohe-art-museum.jp/news/1614/",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-hacchi",
+      "name": "八戸ポータルミュージアム はっち",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "文化交流施設",
+      "hours": "9:00〜21:00（店舗・企画により異なる）",
+      "closed": "火曜（休日の場合は翌日）、12月31日・1月1日",
+      "sourceUrl": "https://hacchi.jp/about_hacchi/overview.html",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-youtree",
+      "name": "ユートリー",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "観光物産・体験",
+      "sourceUrl": "https://www.youtree.com/taiken/",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-hasshoku",
+      "name": "八食センター",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "市場",
+      "sourceUrl": "https://www.849net.com/",
+      "calendarUrl": "https://www.849net.com/calendar/",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-book-center",
+      "name": "八戸ブックセンター",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "書店・文化施設",
+      "hours": "10:00〜20:00（日曜・祝日は19:00まで）",
+      "closed": "火曜（祝日の場合は翌日）、12月29日〜1月1日",
+      "sourceUrl": "https://8book.jp/information/access/",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "hachinohe-korekawa-jomon",
+      "name": "八戸市埋蔵文化財センター 是川縄文館",
+      "prefecture": "青森県",
+      "locality": "八戸市",
+      "category": "博物館",
+      "hours": "9:00〜17:00（入館は16:30まで）",
+      "closed": "月曜（祝日等は開館）・祝日等の翌日（一部例外あり）・年末年始・臨時休館",
+      "sourceUrl": "https://www.korekawa-jomon.jp/guide/",
+      "checkedAt": "2026-12-08",
+      "feeNote": "個人の常設展は一般250円、特別展は別料金"
+    }
+  ]
+}

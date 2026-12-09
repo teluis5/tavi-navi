@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_2HOIJ",
+  "provider": {
+    "nameJa": "SQUAREZERO",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/2HOIJ.html"
+  },
+  "subject": {
+    "titleJa": "めがね橋を走るSL銀河ナイトクルーズ",
+    "sourceFields": {
+      "photoNo": "NO.00002694",
+      "h1Raw": "岩手県 めがね橋を走るSL銀河ナイトクルーズ",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "宮沢賢治の代表作「銀河鉄道の夜」の世界観を再現した一夜限定のナイトクルーズ列車。\nこの日は通称”めがね橋”こと宮守川橋梁がライトアップされた。\n現在、SL銀河は日中に不定期運行している。",
+      "photographerUrl": "https://app.find47.jp/ja/u/MGBho",
+      "shootingProfile": {
+        "カメラ": "NIKON CORPORATION NIKON D3S",
+        "撮影日時": "2014-12-06 17:45:11 +0900",
+        "ISO感度": "10000",
+        "露出時間": "1/80",
+        "露光補正値": "0",
+        "絞り": "2.8",
+        "焦点距離": "50 mm",
+        "ホワイトバランス": "5000K"
+      },
+      "views": 404,
+      "downloads": 2948,
+      "latitude": 39.3472091,
+      "longitude": 141.3495908,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.3472091,141.3495908&ll=39.3472091,141.3495908&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 851 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/694/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1277 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/694/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_2HOIJ.jpg",
+    "width": 1920,
+    "height": 1277,
+    "fileSizeBytes": 1819285,
+    "sha256": "9df4bd3dfc265dc8db42d07c6ea3e923e5ab84b436f9a36a4385ced9c2fb907e"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "めがね橋を走るSL銀河ナイトクルーズ、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "めがね橋を走るSL銀河ナイトクルーズ（©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/2HOIJ.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=9.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/002/694/m.jpg",
+    "retrievedAt": "2026-11-30T06:56:10.771383+00:00"
+  }
+}

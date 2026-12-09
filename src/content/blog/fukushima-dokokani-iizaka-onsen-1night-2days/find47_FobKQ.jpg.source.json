@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_FobKQ",
+  "provider": {
+    "nameJa": "T-KIMURA",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/FobKQ.html"
+  },
+  "subject": {
+    "titleJa": "福島県 福島市渡利 花見山公園の桜",
+    "sourceFields": {
+      "photoNo": "NO.00003868",
+      "h1Raw": "福島県 福島県　福島市渡利　花見山公園の桜",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "花見山公園は桜が入り口だけでなく桜がメインです。",
+      "photographerUrl": "https://app.find47.jp/ja/u/ugvpk",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS 40D",
+        "レンズ": "EF-S17-85mm f/4-5.6 IS USM",
+        "撮影日時": "2008-04-12 11:23:50 +0900",
+        "ISO感度": "250",
+        "露出時間": "1/200",
+        "露光補正値": "0",
+        "絞り": "11.0",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 64,
+      "downloads": 3223,
+      "latitude": 37.7381889,
+      "longitude": 140.4959201,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=37.7381889,140.4959201&ll=37.7381889,140.4959201&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/868/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/868/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2339 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/868/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "3888 x 2592 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/868/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "福島県"
+  },
+  "specs": {
+    "filename": "find47_FobKQ.jpg",
+    "width": 3888,
+    "height": 2592,
+    "fileSizeBytes": 6407824,
+    "sha256": "7a4bad30baeefade993e34e3e074c96840134df031ef561ef975e059ba2ddad7"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "福島県 福島市渡利 花見山公園の桜、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "福島県 福島市渡利 花見山公園の桜（©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/FobKQ.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=14.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/003/868/xl.jpg",
+    "retrievedAt": "2026-11-30T07:00:21.421602+00:00"
+  }
+}

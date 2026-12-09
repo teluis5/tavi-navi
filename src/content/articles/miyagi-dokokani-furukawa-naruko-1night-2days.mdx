@@ -1,0 +1,46 @@
+---
+title: "どこかにビューーン！古川駅から鳴子温泉に泊まる1泊2日"
+description: "古川駅で陸羽東線に乗り換えて鳴子温泉へ。温泉宿と共同浴場を楽しみます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "古川駅", "鳴子温泉", "陸羽東線"]
+draft: false
+---
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+古川駅から「奥の細道湯けむりライン」陸羽東線で鳴子温泉へ。駅近くの温泉宿に泊まり、翌日は共同浴場にも立ち寄ります。
+
+<TrainCondition text="東京〜古川は指定された直通新幹線。古川〜鳴子温泉の陸羽東線は別運賃です。鳴子温泉〜新庄間は大雨の影響で運転見合わせ中（2026年12月5日確認）。駅周辺の一部の足湯・手湯も休止中です。運行と営業を旅行日に確認してください。" />
+
+JR東日本、大崎市、鳴子温泉郷観光協会、宿の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：鳴子温泉の宿へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 古川駅 → 鳴子温泉駅 → 鳴子観光ホテル', steps: [
+  { title: '古川駅で陸羽東線へ', points: ['新幹線の到着と在来線の接続を確認し、鳴子温泉へ向かいます。'], transitDetail: { method: 'JR陸羽東線', route: '古川駅 → 鳴子温泉駅', specs: ['新幹線とは別運賃。'] }, links: [{ label: 'JR東日本：古川駅の時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1388/1388040.html' }, { label: 'JR東日本：東北エリア運行情報', href: 'https://traininfo.jreast.co.jp/train_info/tohoku.aspx' }] },
+  { title: '鳴子観光ホテルに宿泊', image: rakutenHotels.hotel9300.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel9300, points: ['鳴子温泉駅から徒歩約2分。食事開始時刻と宿泊料金は予約時に確認。'], links: [{ label: '鳴子観光ホテル公式：交通', href: 'https://www.narukokankouhotel.co.jp/access/' }] }
+]}]} />
+
+## 2日目：温泉街と共同浴場
+
+<TravelTimeline days={[{ dayNumber: 2, title: '鳴子観光ホテル → 滝の湯 → 鳴子温泉駅 → 古川駅', steps: [
+  { title: '温泉街を散策', points: ['帰りの陸羽東線を先に確認し、ゆとりを持って共同浴場へ向かいます。'], transitDetail: { method: '徒歩', route: '鳴子温泉街 → 滝の湯', specs: ['足元や混雑状況を確認。'] } },
+  { title: '共同浴場・滝の湯', duration: '入浴の目安 45分', points: ['白濁した湯と板張りの浴槽を楽しみます。7時30分〜21時、最終受付20時30分。大人300円。タオルは持参。'], transitDetail: { method: '徒歩・JR陸羽東線', route: '滝の湯 → 鳴子温泉駅 → 古川駅', specs: ['列車の本数と新幹線への接続を確認。'] }, links: [{ label: '大崎市：滝の湯', href: 'https://www.city.osaki.miyagi.jp/kanko/atatamaru/1/5543.html' }, { label: '鳴子温泉郷観光協会：足湯・手湯の休止', href: 'https://www.naruko.gr.jp/%E6%89%8B%E6%B9%AF-%E8%B6%B3%E6%B9%AF-%E5%88%A9%E7%94%A8%E4%BC%91%E6%AD%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E5%BD%93%E9%9D%A2%E3%81%AE%E9%96%93/' }] },
+  { title: '古川駅から指定新幹線で帰る', points: ['宿に荷物を預ける場合は鳴子温泉駅に戻る前に受け取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、陸羽東線往復、宿泊・食事、滝の湯の入浴料が必要です。湯めぐりチケットは現在販売休止中のため、共同浴場では現金で支払います。
+
+<TransitBookingHub destination="鳴子温泉" station="古川駅" pref="miyagi" ticketType="dokokani" />
+
+[古川駅ガイドへ戻る](/special/dokokanibyun/station/furukawa/)

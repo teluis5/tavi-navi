@@ -1,0 +1,54 @@
+---
+title: "どこかにビューーン！新白河駅から南湖公園と日本庭園へ1泊2日"
+description: "新白河駅前に泊まり、バスで南湖公園と翠楽苑を訪ねる湖畔の旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "新白河駅", "南湖公園", "翠楽苑", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+白河藩主・松平定信が身分を越えた憩いの場として築いた南湖へ。湖畔を歩き、日本庭園で季節の景色を楽しみます。
+
+<TrainCondition text="東京〜新白河は指定された新幹線です。南湖へのバスは別運賃で、本数と復路の接続を要確認。翠楽苑の休園日・呈茶の提供状況も事前に確認してください。" />
+
+白河市、地域観光案内、宿の公式情報をもとにしています（2026年12月5日確認）。
+
+## 1日目：新白河駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新白河駅 → 駅前泊', steps: [
+  { title: '指定された新幹線で新白河駅へ', points: ['翌日のバスと復路新幹線の時刻を確認。'], transitDetail: { method: '徒歩', route: '新白河駅東口 → カーサホテル新白河', specs: ['徒歩約2分。'] } },
+  { title: 'カーサホテル新白河に宿泊', image: rakutenHotels.casaShinshirakawa.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.casaShinshirakawa, points: ['駅周辺で夕食。宿泊料金や朝食の条件は予約時に確認します。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.casahotel.jp/access.php' }] }
+]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel78228, note: '新白河駅西口から徒歩約1分。駅前で宿を選びたいときの候補です。' },
+  { ...rakutenHotels.hotel70337, note: '新白河駅西口から徒歩約8分。プランや食事条件は予約時に確認しましょう。' }
+]} />
+
+## 2日目：南湖と翠楽苑
+
+<TravelTimeline days={[{ dayNumber: 2, title: '新白河駅 → 南湖公園 → 翠楽苑 → 新白河駅', steps: [
+  { title: '新白河駅から南湖公園へ', points: ['棚倉方面のJRバスで「南湖公園」へ。運行時刻と帰りの便を先に調べます。'], transitDetail: { method: 'JRバス関東', route: '新白河駅 → 南湖公園', specs: ['交通・道路状況により所要時間が変わります。'] }, links: [{ label: '福島県南観光：南湖公園のアクセス', href: 'https://shirakawa-area-navi.jp/highlight.php?code=79&mode=detail' }] },
+  { title: '南湖公園の湖畔を散策', duration: '散策の目安 60〜90分', points: ['湖畔の小径を歩き、四季の景色と松平定信の「士民共楽」の理念に触れます。天候や足元に応じて距離を調整。'], transitDetail: { method: '徒歩', route: '南湖公園 → 翠楽苑', specs: ['公園周辺の案内表示に沿って移動。'] }, links: [{ label: '白河市：南湖公園を歩こう', href: 'https://www.city.shirakawa.fukushima.jp/page/page001742.html' }] },
+  { title: '翠楽苑で庭園を楽しむ', duration: '見学の目安 60分', points: ['池泉回遊式の庭園を歩きます。市の案内では一般入園350円、呈茶とのセット850円。受付や提供状況を確認。'], transitDetail: { method: '徒歩・JRバス関東', route: '翠楽苑 → 南湖公園バス停 → 新白河駅', specs: ['帰りの停留所・運行時刻を確認し、指定列車に間に合う便を選択。'] }, links: [{ label: '白河市：翠楽苑の案内', href: 'https://www.city.shirakawa.fukushima.jp/page/page001742.html' }] },
+  { title: '新白河駅から指定列車で帰路へ', points: ['宿に荷物を預けた場合は受け取り時間を確保。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、バス往復、宿泊・食事、庭園入園、呈茶を頼む場合はその料金が必要です。帰りのバスが合わない場合はタクシーを含めて検討します。
+
+<TransitBookingHub destination="白河" station="新白河駅" pref="fukushima" ticketType="dokokani" />
+
+[新白河駅ガイドへ戻る](/special/dokokanibyun/station/shinshirakawa/)

@@ -1,0 +1,150 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_7325",
+  "asset_id": "aomori_7325",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_7325.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_7325.html",
+    "raw_id": "7325",
+    "photoId": "7325"
+  },
+  "subject": {
+    "photoId": "7325",
+    "titleJa": "七戸町立鷹山宇一記念美術館の外観",
+    "titleEn": "Takayama Uichi Memorial Museum of Art in Shichinohe",
+    "title_ja": "七戸町立鷹山宇一記念美術館",
+    "title_en": "七戸町立鷹山宇一記念美術館",
+    "prefecture": "青森県",
+    "city": "七戸町",
+    "cityEn": "七戸 Town",
+    "region": "南部",
+    "area": "南部",
+    "categories": [],
+    "category": "",
+    "description": "",
+    "orientation": "横",
+    "rawTitleJa": "七戸町立鷹山宇一記念美術館",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "facility",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "鷹山宇一記念美術館",
+      "建物外観",
+      "駐車場"
+    ],
+    "tags": [
+      "七戸町立鷹山宇一記念美術館",
+      "美術館",
+      "青森県",
+      "七戸町",
+      "文化施設",
+      "観光スポット",
+      "アート"
+    ],
+    "tagsEn": [
+      "Takayama Uichi Memorial Museum of Art",
+      "art museum",
+      "Shichinohe",
+      "Aomori",
+      "sightseeing"
+    ]
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 3031782,
+    "sha256": "1213df0e7518d4441ccaac326a9ebe267229f547ab8d9247f3389578f7ee93aa",
+    "filename": "aomori_7325.jpg",
+    "originalFilename": "7325_七戸町立鷹山宇一記念美術館.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "七戸町立鷹山宇一記念美術館の外観（青森県）- 青森県七戸町にある七戸町立鷹山宇一記念美術館の建物外観。落ち着いた雰囲気の近代的な美術館です。",
+      "caption": "青森県七戸町にある七戸町立鷹山宇一記念美術館の建物外観。落ち着いた雰囲気の近代的な美術館です。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Takayama Uichi Memorial Museum of Art in Shichinohe - Exterior view of the Takayama Uichi Memorial Museum of Art in Shichinohe, Aomori Prefecture, featuring a modern architectural design.",
+      "caption": "Exterior view of the Takayama Uichi Memorial Museum of Art in Shichinohe, Aomori Prefecture, featuring a modern architectural design."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_7325.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 34246,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青森県七戸町にある七戸町立鷹山宇一記念美術館の建物外観。落ち着いた雰囲気の近代的な美術館です。",
+    "descriptionEn": "Exterior view of the Takayama Uichi Memorial Museum of Art in Shichinohe, Aomori Prefecture, featuring a modern architectural design.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "dark",
+    "mood": [
+      "serene"
+    ],
+    "appealScore": 2,
+    "bestRole": "sub_info",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior"
+    ],
+    "bestFor": [
+      "美術館・文化施設の紹介",
+      "七戸町の観光スポット案内"
+    ]
+  }
+}

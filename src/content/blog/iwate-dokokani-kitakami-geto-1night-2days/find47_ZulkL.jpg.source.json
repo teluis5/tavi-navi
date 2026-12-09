@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_ZulkL",
+  "provider": {
+    "nameJa": "北上市",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/ZulkL.html"
+  },
+  "subject": {
+    "titleJa": "多聞院伊澤家住宅",
+    "sourceFields": {
+      "photoNo": "NO.00000006",
+      "h1Raw": "岩手県 多聞院伊澤家住宅",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "",
+      "photographerUrl": "",
+      "shootingProfile": {},
+      "views": 1701,
+      "downloads": 6071,
+      "latitude": 39.302372,
+      "longitude": 140.946178,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.302372,140.946178&ll=39.302372,140.946178&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 851 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/006/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1277 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/006/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_ZulkL.jpg",
+    "width": 1920,
+    "height": 1277,
+    "fileSizeBytes": 2442985,
+    "sha256": "c036cf852932a937478901ed752da551687d1bbd5de94fe4773b7c6e46ca2326"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "多聞院伊澤家住宅、©北上市、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "多聞院伊澤家住宅（©北上市、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/ZulkL.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/000/006/m.jpg",
+    "retrievedAt": "2026-11-30T06:50:22.538523+00:00"
+  }
+}

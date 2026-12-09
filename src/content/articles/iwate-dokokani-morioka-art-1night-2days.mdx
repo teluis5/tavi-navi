@@ -1,0 +1,59 @@
+---
+title: "どこかにビューーン！盛岡駅から岩手県立美術館を訪ねる1泊2日"
+description: "盛岡駅前に泊まり、岩手県立美術館へ。徒歩やバスでアートと盛岡の街を楽しむ旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "盛岡駅", "岩手県立美術館", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/iwate-dokokani-morioka-art-1night-2days/find47_p57dB.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+盛岡駅の西側に広がる中央公園へ。岩手県立美術館の展示を中心に、北上川周辺の風景と街の食事を楽しむ1泊2日です。
+
+<TourismPhoto src={regionalPhoto} alt="盛岡市の岩手銀行赤レンガ館" caption="盛岡市の岩手銀行赤レンガ館（12月撮影）。写真の場所はこの行程に含まれません。" credit="岩手銀行 赤レンガ館／Cygnus_morioka（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/p57dB.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="美術館は月曜休館（祝日・振替休日の場合は開館し直後の平日休館）、年末年始や展示替えにも注意。帰りの列車までに美術館の往復・観覧・食事ができるか確認してください。" />
+
+岩手県立美術館と宿の公式案内を基にした計画です（2026年12月5日確認）。展示と交通は旅行日に確認します。
+
+## 1日目：盛岡駅周辺に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 盛岡駅 → 駅周辺 → 駅直結ホテル', steps: [
+  { title: '東京駅から指定列車で盛岡駅へ', points: ['翌日の帰りの列車と美術館の開館を確認し、駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約1分', route: '盛岡駅 → ホテルメトロポリタン盛岡 本館' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://morioka.metropolitan.jp/access/' }] },
+  { title: 'ホテルメトロポリタン盛岡 本館に宿泊', image: rakutenHotels.hotel395.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel395, points: ['駅に近い宿を拠点に、翌日は美術館へ。宿泊費や朝食の有無は予約時に確認します。'], links: [{ label: 'ホテル公式', href: 'https://morioka.metropolitan.jp/' }] }
+]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel396, note: '盛岡駅から徒歩約3分。本館とは別のホテルです。' },
+  { ...rakutenHotels.hotel183248, note: '盛岡駅東口から徒歩約4分。プランと食事条件は予約時に確認しましょう。' }
+]} />
+
+## 2日目：岩手県立美術館で作品に触れる
+
+<TravelTimeline days={[{ dayNumber: 2, title: '盛岡駅 → 岩手県立美術館 → 盛岡駅 → 東京駅', steps: [
+  { title: '朝食後、美術館へ', points: ['駅から徒歩でもバスでも向かえます。歩く場合は天候や足元に余裕を取ります。'], transitDetail: { method: '徒歩約20分、または岩手県交通バス', route: '盛岡駅 → 岩手県立美術館', specs: ['バスは盛岡駅東口から盛南ループ200に乗り、県立美術館前で下車。'] }, links: [{ label: '美術館公式：交通案内', href: 'https://ima.or.jp/information/162-access.html' }, { label: '美術館公式：徒歩ルート', href: 'https://www.ima.or.jp/concept/from-staff/fs112_2.html' }] },
+  { title: '岩手県立美術館', duration: '鑑賞の目安 90分', points: ['企画展や常設展示を鑑賞。開館9時30分〜18時、最終入館17時30分。展示ごとの料金と展示替えを確認します。'], links: [{ label: '美術館公式：利用案内', href: 'https://ima.or.jp/information/162-access.html' }], transitDetail: { method: '徒歩またはバス', route: '岩手県立美術館 → 盛岡駅', specs: ['帰りのバス便と新幹線への乗り換えに余裕を取ります。'] } },
+  { title: '盛岡駅周辺で昼食と買い物、指定列車で帰路へ', points: ['駅近くで食事し、預けた荷物を受け取ります。早い列車の場合は食事時間を調整。'] }
+]}]} />
+
+## 費用と条件
+
+往復新幹線のJRE POINTのほか、美術館の観覧料、必要に応じたバス運賃、宿泊・食事代が必要です。観覧時間に往復の移動、バス待ち、食事と荷物受取を加えて復路に間に合うことを確認します。
+
+<TransitBookingHub destination="盛岡" station="盛岡駅" pref="iwate" ticketType="dokokani" />
+
+[盛岡駅ガイドへ戻る](/special/dokokanibyun/station/morioka/)

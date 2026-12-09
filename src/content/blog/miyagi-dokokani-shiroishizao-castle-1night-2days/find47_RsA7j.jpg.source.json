@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_RsA7j",
+  "provider": {
+    "nameJa": "Syuta",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/RsA7j.html"
+  },
+  "subject": {
+    "titleJa": "宮城 白石川堤一目千本桜",
+    "sourceFields": {
+      "photoNo": "NO.00003436",
+      "h1Raw": "宮城県 宮城　白石川堤一目千本桜",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "",
+      "photographerUrl": "https://app.find47.jp/ja/u/J8eQI",
+      "shootingProfile": {},
+      "views": 185,
+      "downloads": 1836,
+      "latitude": 38.0379586,
+      "longitude": 140.7013809,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.0379586,140.7013809&ll=38.0379586,140.7013809&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 960 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/436/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1440 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/436/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "宮城県"
+  },
+  "specs": {
+    "filename": "find47_RsA7j.jpg",
+    "width": 1920,
+    "height": 1440,
+    "fileSizeBytes": 1744898,
+    "sha256": "6165a56797d2ad8f5e2cb3f62f2c80a20901b0bb98a8d3f4e5e5bce261450b50"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "宮城 白石川堤一目千本桜、©Syuta、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "宮城 白石川堤一目千本桜（©Syuta、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/RsA7j.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=13.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/003/436/m.jpg",
+    "retrievedAt": "2026-11-30T06:58:13.692444+00:00"
+  }
+}

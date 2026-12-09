@@ -13,12 +13,21 @@ cities: ["senboku"]
 heroImage: "/thumbnails/akita-course-shintamagawa-v1.png"
 tags: ["どこかにビューーン！", "新幹線", "レンタカー", "田沢湖", "秋田", "秋田新幹線", "乳頭温泉郷", "鶴の湯温泉", "車なし", "モデルコース", "温泉"]
 ---
-import ConclusionBox from '../../components/ConclusionBox.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
+import storeCatalog from '../../data/stores.json';
+import LodgingChoiceController from '../../components/LodgingChoiceController.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import CourseBudget from '../../components/CourseBudget.astro';
+import TravelNotices from '../../components/TravelNotices.astro';
+import facilityCatalog from '../../data/facilities.json';
+import routeCatalog from '../../data/transit-routes.json';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import transportFares from '../../data/transport-fares.json';
+import hotels from '../../data/rakuten-hotels.json';
+import hotelPrices from '../../../public/data/hotel-prices/rakuten.json';
+import courseBudgets from '../../data/course-budget-estimates.json';
+import { findTransportFare } from '../../utils/transportFares';
 import photoHanazen from '../blog/tazawako-shared/hanazen-torimeshi.jpg';
 import photoSoba from '../blog/tazawako-shared/akita-soba.jpg';
 import photoOyakodon from '../blog/tazawako-shared/hinai-oyakodon.jpg';
@@ -37,19 +46,42 @@ import photoShinBedrock from '../blog/tazawako-shared/shintamagawa-bedrock.jpg';
 
 import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
 
+export const route = routeCatalog.routes.find((item) => item.id === 'ugokotsu-tazawako-tamagawa');
+export const natureTrail = facilityCatalog.facilities.find((item) => item.id === 'tamagawa-nature-trail');
+export const indoorBedrock = facilityCatalog.facilities.find((item) => item.id === 'shintamagawa-indoor-bedrock');
+export const busFareId = 'ugokotsu-tazawako-shintamagawa-winter-2026';
+export const busFareRecord = transportFares.fares.find((fare) => fare.id === busFareId);
+export const activeBusFare = findTransportFare(busFareId);
+export const shinTamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '15408');
+export const tamagawaHotel = hotels.find((hotel) => hotel.hotelNo === '14338');
+export const storeById = (id) => { const store = storeCatalog.stores.find((item) => item.id === id); if (!store) throw new Error(`店舗データが見つかりません: ${id}`); return store; };
+export const momoya = storeById('tazawako-momoya');
+export const ekimae = storeById('tazawako-ekimae-shokudo');
+export const sobagoro = storeById('tazawako-sobagoro');
+export const newdays = storeById('newdays-tazawako');
+export const tazawakoIchi = storeById('tazawako-ichi');
+export const hotelEstimate = hotelPrices.hotels['15408']?.twoMeals?.weekday;
+export const tamagawaHotelEstimate = hotelPrices.hotels['14338']?.twoMeals?.weekday;
+export const courseEstimate = courseBudgets['akita-dokokanibyun-shintamagawa-onsen'];
+
+<TravelNotices subjects={[`hotel:${shinTamagawaHotel.hotelNo}`, `route:${route.id}`]} />
+
 田沢湖駅から山間へ、バスで約1時間。新玉川温泉に泊まり、強酸性の湯と館内の岩盤浴を楽しむ1泊2日です。
 
-<TrainCondition text={"どこかにビューーン！は列車を選べません。田沢湖駅からの往復バスとの接続と、宿の営業・空室を予約前に確認してください。\n2026年11月30日〜12月11日は新玉川温泉が休館します。"} />
+<TrainCondition text="どこかにビューーン！は列車を選べません。田沢湖駅からの往復バスとの接続と、宿の営業・空室を予約前に確認してください。" />
 
 ## 新玉川温泉を楽しむ1泊2日の旅程
+
+<LodgingChoiceController />
 
 <TravelTimeline
   days={[
     {
       dayNumber: 1,
-      title: "こまち ➔ 田沢湖駅 ➔ 新玉川温泉に宿泊",
+      title: "こまち ➔ 田沢湖駅 ➔ 温泉宿に宿泊",
       steps: [
         {
+          id: "lodging-outbound",
           leadHeading: "こまちに乗って、秋田へ",
           areaLabel: "東京駅 ➔ 田沢湖駅",
           title: "秋田新幹線こまち",
@@ -61,16 +93,16 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
             "列車は指定できず、臨時列車の運転日や対象列車は申込画面で確認"
           ],
           connectionGuide: "tokyo-tazawako",
-          timetable: { destination: "新玉川温泉", finalStop: "玉川温泉", direction: "outbound" },
+          timetable: { destination: route.destinations[0], finalStop: route.destinations[1], direction: "outbound", temporaryNoticeAtTop: true },
           transitDetail: {
-            method: "田沢湖駅前から新玉川温泉行きバス",
-            route: "田沢湖駅前 → 新玉川温泉または玉川温泉",
+            method: "田沢湖駅前 → 新玉川温泉（バス）",
             specs: [
-              "冬は一般車両の通行不可。最終バスに注意。"
+              route.seasonNote
             ]
           }
         },
         {
+          id: "lodging-choice",
           leadHeading: "山あいの温泉宿で、湯につかる",
           areaLabel: "玉川温泉・新玉川温泉",
           title: "宿泊先を選ぶ",
@@ -78,12 +110,8 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
             {
               alternativeLabel: "新玉川温泉",
               title: "新玉川温泉に宿泊",
-              categoryLabel: "温泉旅館",
-              hotelData: {
-                hotelNo: "15408",
-                yahooUrl: "https://travel.yahoo.co.jp/00900409/",
-                jalanUrl: "https://www.jalan.net/yad354300/"
-              },
+              categoryLabel: shinTamagawaHotel?.categories[0],
+              hotelData: shinTamagawaHotel,
               imageLayout: "pip",
               images: [
                 { image: photoShinBath, caption: "新玉川温泉の浴場" },
@@ -92,39 +120,39 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
               imageCredit: "Akita Prefecture",
               points: [
                 "玉川温泉の源泉を引く宿。強酸性の湯や宿泊者限定の屋内岩盤浴を楽しむ",
-                "2026年11月30日〜12月11日はメンテナンス休業。12月12日営業再開と公式発表。予約前に最新情報を確認",
                 "夏の営業期間は姉妹館の玉川温泉にも入浴可能。フロントで入浴券と無料送迎便を確認"
-              ]
+              ],
+              transitDetail: {
+                method: "湯めぐり号または路線バス",
+                route: "新玉川温泉 → 玉川温泉園地",
+                specs: ["宿泊者向け湯めぐり号は冬季運休。運行期間と時刻を確認", "園地への立ち寄りは季節や現地の通行状況による"],
+                links: [{ label: "湯めぐり号のダイヤはこちら", href: "https://www.shintamagawa.jp/access/" }]
+              }
             },
             {
               alternativeLabel: "玉川温泉（夏）",
               title: "玉川温泉に宿泊",
-              categoryLabel: "温泉旅館",
-              hotelData: {
-                hotelNo: "14338",
-                yahooUrl: "https://travel.yahoo.co.jp/00900408/",
-                jalanUrl: "https://www.jalan.net/yad353360/"
-              },
+              categoryLabel: tamagawaHotel?.categories[0],
+              hotelData: tamagawaHotel,
               image: photoTamagawaRyokan,
               imageCredit: "Akita Prefecture",
               points: [
                 "自然研究路・大噴や天然岩盤浴に近い、昔ながらの湯治宿",
                 "夏の営業期間は宿泊可能。冬期は休館のため営業日と空室を事前確認",
                 "宿泊先を玉川温泉にする場合、玉川温泉行きのバスと帰りの便を確認"
-              ]
+              ],
+              transitDetail: {
+                method: "徒歩",
+                route: "玉川温泉 → 自然研究路",
+                specs: ["宿舎から自然研究路へ歩いて散策できます", "冬季の休館・通行状況を確認"]
+              }
             }
-          ],
-          transitDetail: {
-            method: "湯めぐり便・路線バス（運行期間を確認）",
-            route: "宿泊先 → 玉川温泉園地",
-            specs: ["新玉川温泉からは宿泊者向け湯めぐり号（冬季運休）の運行を確認。玉川温泉からは園地へ徒歩", "園地への立ち寄りは季節や現地の通行状況による"],
-            links: [{ label: "湯めぐり号のダイヤはこちら", href: "https://www.shintamagawa.jp/access/" }]
-          }
+          ]
         },
         {
           leadHeading: "湯けむりの向こうに、源泉を訪ねる〈冬季閉鎖〉",
           areaLabel: "玉川温泉園地（新玉川温泉とは別の場所）",
-          title: "大噴・自然研究路と天然岩盤浴", links: [{ label: "天然岩盤浴・大噴の案内", href: "https://www.shintamagawa.jp/hot_stoned_bath/" }],
+          title: natureTrail.name, links: [{ label: "天然岩盤浴・大噴の案内", href: natureTrail.sourceUrl }],
           categoryLabel: "季節限定の立ち寄り",
           imageLayout: "grid-2",
           images: [
@@ -133,29 +161,27 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
           ],
           imageCredit: "Akita Prefecture",
           points: [
-            "大噴は約98℃の源泉が湧き出す場所。施設公式はpH1.2で日本一の強酸性と案内",
-            "自然研究路は一周約30分。地熱を利用した天然岩盤浴も楽しめる",
-            "宿泊者はフロントで湯めぐり入浴券を受け取り、玉川温泉の大浴場も無料で利用できる",
+            ...natureTrail.highlights,
+            "姉妹館の入浴や湯めぐりの利用方法は、宿のフロントで確認",
             "両館の間は宿泊者向け無料の湯めぐり号（冬季運休）で約7分。出発時刻と運行状況を確認",
-            "冬期は玉川温泉が休館し、園地へ行けない場合がある。積雪・通行規制や施設案内を確認"
+            natureTrail.seasonNote
           ],
-          transitDetail: {
-            method: "湯めぐり号（宿泊者無料）または路線バス（有料）〈いずれも冬季運休〉",
-            route: "新玉川温泉 ⇔ 玉川温泉（園地）",
-            specs: ["新玉川温泉に宿泊する場合はフロントで入浴券と送迎便の往復時刻を確認", "玉川温泉に宿泊する場合は園地へ直接向かう", "夕食や翌日の帰路に余裕がある場合に利用"],
-            links: [{ label: "湯めぐり号のダイヤはこちら", href: "https://www.shintamagawa.jp/access/" }]
-          }
+          lodgingTransits: [
+            { lodging: "shin", detail: { method: "湯めぐり号または路線バス", route: "玉川温泉園地 → 新玉川温泉", specs: ["湯めぐり号は冬季運休。運行期間と時刻を確認"], links: [{ label: "湯めぐり号の案内", href: "https://www.shintamagawa.jp/access/" }] } },
+            { lodging: "tama", detail: { method: "徒歩", route: "自然研究路 → 玉川温泉", specs: ["宿に戻って湯を楽しむ"] } }
+          ]
         },
         {
+          lodgingOnly: "shin",
           leadHeading: "館内の岩盤浴で、じんわり温まる",
           areaLabel: "新玉川温泉館内",
-          title: "新玉川温泉の屋内岩盤浴", links: [{ label: "屋内岩盤浴の案内", href: "https://www.shintamagawa.jp/care/" }],
+          title: indoorBedrock.name, links: [{ label: "屋内岩盤浴の案内", href: indoorBedrock.sourceUrl }],
           categoryLabel: "岩盤浴",
           image: photoShinBedrock,
           imageCredit: "田沢湖・角館観光協会",
           points: [
-            "新玉川温泉の宿泊者限定。到着後にフロントで予約",
-            "7:00〜20:50、利用料800円。作務衣・タオルは別料金"
+            indoorBedrock.eligibility,
+            indoorBedrock.hoursAndFeesNote
           ]
         }
       ]
@@ -165,6 +191,7 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
       title: "宿泊先 ➔ 田沢湖市 ➔ こまちで帰路",
       steps: [
         {
+          id: "lodging-return",
           leadHeading: "朝の温泉を楽しんだら、バスで駅へ",
           areaLabel: "宿泊先 ➔ 田沢湖駅前",
           title: "宿泊先を出発",
@@ -172,8 +199,9 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
           image: photoShinExterior,
           imageCredit: "Akita Prefecture",
           isImageSample: true,
-          points: ["写真は新玉川温泉の外観", "新玉川温泉から駅前へのバスを旅行日で確認", "玉川温泉から帰る場合は夏季の運行日を確認", "帰りの指定列車に余裕を持てる便を選び、運行日と宿のチェックアウト時刻を確認"],
-          timetable: { destination: "新玉川温泉", finalStop: "玉川温泉", direction: "return" },
+          points: ["写真は新玉川温泉の外観", "選んだ宿から駅前へのバスを旅行日で確認", "玉川温泉から帰る場合は夏季の運行日を確認", "帰りの指定列車に余裕を持てる便を選び、運行日と宿のチェックアウト時刻を確認"],
+          connectionGuide: "tazawako-tokyo",
+          timetable: { destination: route.destinations[0], finalStop: route.destinations[1], direction: "return", temporaryNoticeAtTop: true },
           transitDetail: {
             method: "路線バス",
             route: "新玉川温泉または玉川温泉 → 田沢湖駅前"
@@ -186,45 +214,45 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
           alternatives: [
             {
               alternativeLabel: "比内地鶏の親子丼",
-              title: "割烹 桃屋", linksInList: true,
+              title: momoya.name, linksInList: true,
               categoryLabel: "駅前ランチ",
               image: photoOyakodon,
               imageCredit: "Akita Prefecture",
               isImageSample: true,
               points: [
                 "比内地鶏の親子丼が候補。写真は親子丼のイメージ",
-                "田沢湖駅から徒歩約2分。定休日は水曜・木曜、貸切などによる臨時休業もあるため事前確認"
+                `田沢湖駅から徒歩約2分。定休日は${momoya.closed}、貸切などによる臨時休業もあるため事前確認`
               ],
-              links: [{ label: "電話 0187-43-0031", href: "tel:0187430031" }, { label: "店舗情報", href: "https://tazawako-kakunodate.com/spots/6196/" }]
+              links: [{ label: `電話 ${momoya.phone}`, href: `tel:${momoya.phone.replaceAll("-", "")}` }, { label: "店舗情報", href: momoya.sourceUrl }]
             },
             {
               alternativeLabel: "駅前食堂",
-              title: "駅前食堂", linksInList: true,
+              title: ekimae.name, linksInList: true,
               categoryLabel: "駅前ランチ",
               image: photoEkimaeUdon,
               imageCredit: "Akita Prefecture",
               isImageSample: true,
               points: [
                 "稲庭うどんやもつ煮が楽しめる。写真は稲庭うどんのイメージ",
-                "田沢湖駅の目の前。10:00〜19:00、金曜定休。営業時間は来店前に確認"
+                `田沢湖駅の目の前。${ekimae.regularHours}、${ekimae.closed}定休。営業時間は来店前に確認`
               ],
-              links: [{ label: "電話 0187-43-0483", href: "tel:0187430483" }, { label: "店舗情報", href: "https://tazawako-kakunodate.com/spots/6192/" }]
+              links: [{ label: `電話 ${ekimae.phone}`, href: `tel:${ekimae.phone.replaceAll("-", "")}` }, { label: "店舗情報", href: ekimae.sourceUrl }]
             },
             {
               alternativeLabel: "駅前でそば",
-              title: "そば五郎", links: [{ label: "そば五郎の案内", href: "https://www.akita-nairiku.com/others/gourmet-route.php" }],
+              title: sobagoro.name, links: [{ label: "そば五郎の案内", href: sobagoro.sourceUrl }],
               categoryLabel: "駅前ランチ",
               image: photoSoba,
               imageCredit: "Akita Prefecture",
               isImageSample: true,
               points: [
                 "十割そばや比内地鶏のつけそばを楽しむ。写真は秋田のそばのイメージ",
-                "11:00〜17:30ラストオーダー、不定休。帰りの列車までの時間を確認"
+                `${sobagoro.regularHours}、${sobagoro.closed}。帰りの列車までの時間を確認`
               ]
             },
             {
               alternativeLabel: "鶏めし駅弁",
-              title: "NewDays KIOSK 田沢湖駅店", businessHoursId: "newdays-tazawako", links: [{ label: "電話 0187-58-0081", href: "tel:0187580081" }, { label: "参照元", href: "https://common3.pref.akita.lg.jp/akitamai/wp-content/uploads/2022/12/1a9efa3e1273344980c6834b22bd9191-2.pdf" }],
+              title: newdays.name, businessHoursId: newdays.hoursDataId, links: [{ label: `電話 ${newdays.phone}`, href: `tel:${newdays.phone.replaceAll("-", "")}` }, { label: "参照元", href: "https://common3.pref.akita.lg.jp/akitamai/wp-content/uploads/2022/12/1a9efa3e1273344980c6834b22bd9191-2.pdf" }],
               categoryLabel: "駅弁テイクアウト",
               image: photoHanazen,
               imageCredit: "Akita Prefecture",
@@ -242,7 +270,7 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
         {
           leadHeading: "旅の余韻を、おみやげに",
           areaLabel: "田沢湖駅前",
-          title: "駅前物産館 田沢湖市（いち）",
+          title: tazawakoIchi.name,
           categoryLabel: "お土産",
           imageLayout: "grid-2",
           images: [photoSouvenirPot, photoSouvenirPickles],
@@ -266,55 +294,56 @@ import photoKomachi from '../../assets/photos/akita_compressed/komachi-e6.webp';
 />
 
 
-## 予約前に必ず確認
+## このコースの楽しみ方
 
-新玉川温泉は、**2026年11月30日〜12月11日がメンテナンス休業**です。公式案内では12月12日に営業を再開します。姉妹館の玉川温泉は冬季休館します。旅行日を決める前に、[新玉川温泉の休業案内](https://www.shintamagawa.jp/information/page.php?id=97)と[玉川温泉の営業情報](https://www.tamagawa-onsen.jp/information/)を確認してください。
+<strong>宿でゆっくり過ごすなら新玉川温泉。</strong> 源泉を引いた湯に浸かり、宿泊者向けの屋内岩盤浴で過ごせます。利用時間や料金は宿に確認しましょう。
 
-冬季は一般車両が通れない区間があり、新玉川温泉へは田沢湖駅前からの路線バスを使います。最終便に乗り遅れると移動手段がなくなります。[宿のアクセス案内](https://www.shintamagawa.jp/access/)と[羽後交通の時刻表](https://ugokotsu.co.jp/rosen/timetable/index)で往復の便を確認しましょう。
+<strong>園地の散策を楽しむなら玉川温泉。</strong> 営業期間中は宿から自然研究路へ歩いて向かえます。新玉川温泉に泊まる場合は、湯めぐり号などの運行を確認して訪ねましょう。
 
-どこかにビューーン！は列車を指定できません。早い時間帯を選んでも接続は保証されないため、申込画面の条件と、決定した列車の田沢湖駅着時刻・バスの発車時刻を必ず照合します。決定後の列車は利用者の都合で変更できません。バスに間に合わない場合は、この行程をそのまま実行できません。[JR東日本の案内](https://jreastfaq.jreast.co.jp/faq/show/3154?category_id=19&site_domain=default)
+<strong>帰りは駅前で秋田の味を。</strong> 親子丼やそばを選び、列車までの時間に合わせてお土産を探します。時間が限られる場合は、駅弁の取扱いも事前に確認できます。
 
-### 田沢湖駅が候補に出たら、何を確認する？
+## 予約前に、この３つを確認
 
-1. **申込前**：旅行日の宿の営業・空室と、田沢湖駅から新玉川温泉へ向かうバスの最終便を調べます。候補の時間帯に含まれる列車がバスに間に合うか確認し、接続できない列車が決まる可能性も考えて申し込みます。
-2. **行き先と列車が決まったら**：田沢湖駅の到着時刻とバス発車時刻、帰りのバス到着時刻と列車の発車時刻を照合します。行き先と列車は申込完了から3日以内に案内されます。[JR東日本の案内](https://jreastfaq.jreast.co.jp/faq/show/3627?category_id=19&site_domain=default)
-3. **接続できると確認できたら**：宿の予約条件とチェックイン時刻を確認し、往復のバスと列車の間に余裕を持たせます。列車やバスの運休・遅延時の扱いは、それぞれの事業者と宿に確認してください。
+1. **宿の営業日と空室**：旅行日に泊まれるか、新玉川温泉と玉川温泉それぞれの営業日・予約条件を確認します。玉川温泉は冬季休館します。[宿の営業情報](https://www.shintamagawa.jp/information/)
+2. **申込前に最終バス**：どこかにビューーン！は列車を選べません。候補の列車がバスに間に合わない可能性も考え、[羽後交通の時刻表](https://ugokotsu.co.jp/rosen/timetable/index)を確認します。
+3. **列車が決まったら往復の接続**：行きは田沢湖駅の到着時刻とバス発車時刻、帰りはバス到着時刻と列車発車時刻を照合します。[JR東日本の時刻表](https://timetables.jreast.co.jp/timetable/list0955.html)
 
-列車決定後に最終バスに間に合わないとわかった場合、冬の規制区間は一般車両では通れません。宿へ到着方法を相談し、成立する移動手段を確認できなければ、このコースへの宿泊を前提に予定を組まないようにしましょう。[新玉川温泉の冬季アクセス](https://www.shintamagawa.jp/access/)
+冬は一般車両が通れない区間があります。最終バスに間に合わない場合は宿に到着方法を相談し、移動手段を確認してから宿泊を検討しましょう。[宿のアクセス案内](https://www.shintamagawa.jp/access/)
 
-### 田沢湖駅の新幹線時刻表
-
-- <strong>行き（東京 → 田沢湖）</strong>：[JR東日本・田沢湖駅の時刻表](https://timetables.jreast.co.jp/timetable/list0955.html)から「秋田新幹線 角館・大曲方面（下り）」を選び、利用する「こまち」の田沢湖駅発車時刻を確認できます。バス接続には到着時刻が必要なため、列車詳細やえきねっとでも確認します。
-- <strong>帰り（田沢湖 → 東京）</strong>：[JR東日本・田沢湖駅の時刻表](https://timetables.jreast.co.jp/timetable/list0955.html)から「秋田新幹線 盛岡方面（上り）」を選び、発車時刻を確認します。
-
-時刻表には臨時列車や当日の変更が反映されない場合があります。旅行日の列車は[えきねっと](https://www.eki-net.com/)でも確認し、往復ともバスとの乗り継ぎ時間を確保してください。
-
-2026年12月1日〜11日は宿の休館に伴い新玉川線が減便されます。田沢湖駅前発は9:40・12:35、新玉川温泉発は11:10・13:55の各2便です。詳細は[羽後交通の減便時刻表（PDF）](https://tazawako-kakunodate.com/wp-content/uploads/2026/11/shintamagawa_info202612.pdf)を確認してください。（2026年12月1日確認）
-
-営業期間中は姉妹館の玉川温泉も宿泊先の候補です。宿泊者の相互入浴と湯めぐり便の利用条件・時刻は[宿の公式案内](https://www.shintamagawa.jp/access/)で確認してください。
-
-<ConclusionBox>
-- 指定列車と夏・冬のバスの接続を確認します。
-- 2026年11月30日〜12月11日は新玉川温泉が休館。12月12日再開予定と公式発表。予約前に最新情報を確認してください。
-</ConclusionBox>
-
+<div data-lodging-only="shin">
 <CourseBudget
-  shinkansen="6,000 pt"
-  hotel={14500}
-  localTransit={3400}
-  localTransitNote="田沢湖駅〜新玉川温泉の往復。冬季は片道1,700円（2026年12月1日確認）"
-  hotelNote="1泊の予算例。食事条件・利用日・人数で変動"
-  meals={4000}
-  totalNote="宿泊費と食事代は予約前の予算例です。往復バス3,400円を含む現金の目安に、新幹線の利用ポイントが別途必要です。実際の料金とポイント数は申込画面で確認してください。"
+  variant="ticket"
+  shinkansen={`${courseEstimate.shinkansenPoints.toLocaleString('ja-JP')} pt`}
+  hotel={hotelEstimate ?? '要確認'}
+  localTransit={activeBusFare ? activeBusFare.amountYen * 2 : '要確認'}
+  fareValidFrom={busFareRecord?.validFrom}
+  fareValidUntil={busFareRecord?.validUntil}
+  localTransitNote={activeBusFare ? `田沢湖駅前〜新玉川温泉の往復。冬季片道${activeBusFare.amountYen.toLocaleString('ja-JP')}円（${activeBusFare.checkedAt}確認）` : "対象期間外のため最新運賃を確認してください。"}
+  hotelNote="1泊2食付き・平日2名1室の1人あたり目安"
+  meals={courseEstimate.mealsAndExperiencesYen}
+  showTotalNote={false}
 />
-
-冬季バスの運賃は、新玉川温泉の[2026年12月〜2027年4月の案内](https://www.shintamagawa.jp/access/pdf/2026.12.1_bus_timetable.pdf)を参照しています。
+</div>
+<div data-lodging-only="tama" hidden>
+<CourseBudget
+  id="course-budget-tama"
+  variant="ticket"
+  shinkansen={`${courseEstimate.shinkansenPoints.toLocaleString('ja-JP')} pt`}
+  hotel={tamagawaHotelEstimate ?? '要確認'}
+  localTransit="要確認"
+  localTransitNote="田沢湖駅前〜玉川温泉の往復運賃は運行会社にご確認ください。"
+  hotelNote="1泊2食付き・平日2名1室の1人あたり目安"
+  meals={courseEstimate.mealsAndExperiencesYen}
+  showTotalNote={false}
+/>
+</div>
 
 <TransitBookingHub
   destination="新玉川温泉・田沢湖"
   station="田沢湖駅"
   pref="akita"
-  asoviewAreaId="are0050300"
+  transportType="shinkansen"
+  showExperience={false}
 />
 
 <RelatedCourseCards

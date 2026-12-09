@@ -1,0 +1,51 @@
+---
+title: "どこかにビューーン！いわて沼宮内駅から奥中山高原に泊まる1泊2日"
+description: "いわて沼宮内駅からIGRで奥中山高原へ。温泉のある宿で過ごす旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "いわて沼宮内駅", "奥中山高原", "温泉", "IGR"]
+draft: false
+---
+import rakutenHotels from '../../data/hotel-catalog';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/find47_mMKai.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+いわて沼宮内駅からIGRに乗り継ぎ、奥中山高原へ。温泉のあるホテルに泊まり、自然に囲まれた時間を過ごします。
+
+<TourismPhoto src={regionalPhoto} alt="盛岡市玉山から望む岩手山" caption="盛岡市玉山から9月に撮影した岩手山。撮影地は奥中山の行程に含まれません。" credit="岩手山／intiraymi7（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/mMKai.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="東京〜いわて沼宮内は指定された直通新幹線。奥中山高原駅までのIGRは別運賃です。ホテルの最寄り駅からの送迎は条件付きのため、事前予約と時刻の確認が必要。帰りは同じ経路でいわて沼宮内駅に戻ります。" />
+
+奥中山高原の公式案内と宿泊施設の交通案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：高原のホテルへ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → いわて沼宮内駅 → 奥中山高原駅 → ホテル', steps: [
+  { title: 'いわて沼宮内駅でIGRに乗り換え', points: ['新幹線到着後、別運賃のIGRで奥中山高原駅へ向かいます。'], transitDetail: { method: 'IGRいわて銀河鉄道・送迎またはバス', route: 'いわて沼宮内駅 → 奥中山高原駅 → ホテル奥中山高原', specs: ['駅からホテルまでは車約10分。送迎は条件を確認し要予約。'] }, links: [{ label: '奥中山高原公式：アクセス', href: 'https://www.okunakayamakogen.jp/access/' }, { label: '宿のアクセス・送迎', href: 'https://travel.yahoo.co.jp/00924158/access/' }] },
+  { title: 'ホテル奥中山高原に宿泊', image: rakutenHotels.hotel164673.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel164673, points: ['温泉と食事を楽しみます。到着・夕食時刻、宿泊料金を予約時に確認。'], links: [{ label: '奥中山高原公式：宿泊', href: 'https://www.okunakayamakogen.jp/stay/' }] }
+]}]} />
+
+## 2日目：高原から駅へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: 'ホテル → 奥中山高原駅 → いわて沼宮内駅 → 東京駅', steps: [
+  { title: '朝の高原で過ごす', points: ['温泉や周辺の景色を楽しみ、送迎やバスの出発時刻を確認。季節営業の施設は事前に調べます。'], transitDetail: { method: '送迎またはバス・IGR', route: 'ホテル → 奥中山高原駅 → いわて沼宮内駅', specs: ['帰りの送迎は事前に宿へ相談。IGRと新幹線の接続を確認。'] }, links: [{ label: '奥中山高原公式：交通', href: 'https://www.okunakayamakogen.jp/access/' }] },
+  { title: 'いわて沼宮内駅から指定列車で帰る', points: ['天候や道路事情による遅れを見込んで余裕を取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、IGR往復、宿泊・食事、送迎以外の移動があればその交通費が必要です。スキーなどの利用料は別途確認します。
+
+<TransitBookingHub destination="奥中山" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" />
+
+[いわて沼宮内駅ガイドへ戻る](/special/dokokanibyun/station/iwatenumakunai/)

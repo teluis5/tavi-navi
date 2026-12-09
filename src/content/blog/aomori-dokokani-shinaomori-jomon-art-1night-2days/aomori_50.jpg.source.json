@@ -1,0 +1,153 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_50",
+  "asset_id": "aomori_50",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_50.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_50.html",
+    "raw_id": "50",
+    "photoId": "50"
+  },
+  "subject": {
+    "photoId": "50",
+    "titleJa": "三内丸山遺跡",
+    "titleEn": "Sannai-Maruyama Site in Aomori",
+    "title_ja": "国特別史跡 三内丸山遺跡",
+    "title_en": "国特別史跡 三内丸山遺跡",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "cityEn": "青森 City",
+    "region": "津軽",
+    "area": "津軽",
+    "categories": [
+      "歴史・文化"
+    ],
+    "category": "歴史・文化",
+    "description": "三内丸山遺跡は、多くの竪穴住居跡・盛土・掘立柱建物跡・大人や子どもの墓などのほか、多量の土器や石器・貴重な木製品・骨角器などが出土し、当時の自然環境や生活・ムラの様子などが具体的にわかる日本最大級の縄文集落跡。平成12年11月には国特別史跡に指定されている。ボランティアガイドの案内や体験コーナーも充実。",
+    "orientation": "横",
+    "rawTitleJa": "国特別史跡 三内丸山遺跡",
+    "season": "summer",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "大型木柱建物",
+      "竪穴建物",
+      "青空",
+      "史跡"
+    ],
+    "tags": [
+      "三内丸山遺跡",
+      "青森",
+      "縄文時代",
+      "世界遺産",
+      "史跡",
+      "歴史観光",
+      "青空",
+      "観光スポット"
+    ],
+    "tagsEn": [
+      "Sannai-Maruyama",
+      "Aomori",
+      "Jomon period",
+      "World Heritage",
+      "historic site",
+      "ruins"
+    ]
+  },
+  "specs": {
+    "width": 4823,
+    "height": 3219,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 4836342,
+    "sha256": "13a0d23abd4565fd75004d5b70ce2ec7ea909d61f7e862f59fc4c70efb881a9d",
+    "filename": "aomori_50.jpg",
+    "originalFilename": "50_国特別史跡 三内丸山遺跡.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "三内丸山遺跡（青森県）- 青い空と白い雲の下に広がる、世界遺産・三内丸山遺跡の大型木柱建物と竪穴建物群。縄文のロマンを感じる絶景です。",
+      "caption": "青い空と白い雲の下に広がる、世界遺産・三内丸山遺跡の大型木柱建物と竪穴建物群。縄文のロマンを感じる絶景です。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Sannai-Maruyama Site in Aomori - The large wooden pillar building and pit dwellings of the Sannai-Maruyama archaeological site under a bright blue sky with fluffy clouds.",
+      "caption": "The large wooden pillar building and pit dwellings of the Sannai-Maruyama archaeological site under a bright blue sky with fluffy clouds."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_50.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 37706,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青い空と白い雲の下に広がる、世界遺産・三内丸山遺跡の大型木柱建物と竪穴建物群。縄文のロマンを感じる絶景です。",
+    "descriptionEn": "The large wooden pillar building and pit dwellings of the Sannai-Maruyama archaeological site under a bright blue sky with fluffy clouds.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "left",
+    "textSafeArea": [
+      "top",
+      "right"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "majestic",
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "family",
+      "senior",
+      "inbound",
+      "couple",
+      "solo"
+    ],
+    "bestFor": [
+      "青森県の観光スポット紹介",
+      "世界遺産・史跡巡りモデルコース",
+      "縄文時代の歴史・文化解説"
+    ]
+  }
+}

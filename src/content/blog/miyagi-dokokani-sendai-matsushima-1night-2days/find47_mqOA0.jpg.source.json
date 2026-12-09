@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_mqOA0",
+  "provider": {
+    "nameJa": "Makoto_Lab",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/mqOA0.html"
+  },
+  "subject": {
+    "titleJa": "桜と松島湾",
+    "sourceFields": {
+      "photoNo": "NO.00003460",
+      "h1Raw": "宮城県 桜と松島湾",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "宮城県松島にある「西行戻しの松公園」からの桜と松島湾の景観です。桜や朝日のスポットとして有名です。\nすぐ側にカフェもあるのでそこで寛ぐのもいいかもしれません。",
+      "photographerUrl": "https://app.find47.jp/ja/u/GEfec",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS 9000D",
+        "レンズ": "EF-S55-250mm f/4-5.6 IS STM",
+        "撮影日時": "2021-04-06 15:14:05 +0900",
+        "ISO感度": "200",
+        "露出時間": "1/320",
+        "露光補正値": "0",
+        "絞り": "11.0",
+        "ホワイトバランス": "Manual"
+      },
+      "views": 285,
+      "downloads": 4456,
+      "latitude": 38.365944701094,
+      "longitude": 141.053050130794,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.365944701094,141.053050130794&ll=38.365944701094,141.053050130794&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 719 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/460/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1078 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/460/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 1969 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/460/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "6000 x 3368 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/460/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "宮城県"
+  },
+  "specs": {
+    "filename": "find47_mqOA0.jpg",
+    "width": 6000,
+    "height": 3368,
+    "fileSizeBytes": 25317966,
+    "sha256": "aba2ff57ba3f379b4a2b0e6357d7cc01163aece86abfa16be042b70a6c3d06eb"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "桜と松島湾、©Makoto_Lab、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "桜と松島湾（©Makoto_Lab、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/mqOA0.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=13.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/003/460/xl.jpg",
+    "retrievedAt": "2026-11-30T07:00:09.012043+00:00"
+  }
+}

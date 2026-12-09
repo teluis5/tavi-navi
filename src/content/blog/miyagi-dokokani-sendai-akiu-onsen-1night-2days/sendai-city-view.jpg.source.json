@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "photock_view-of-sendai-city-from-the-ruins-of-sendai-castle-2",
+  "provider": {
+    "nameJa": "Photock",
+    "libraryName": "フリー写真素材フォトック",
+    "official_url": "https://photock.jp/photo/view-of-sendai-city-from-the-ruins-of-sendai-castle-2"
+  },
+  "subject": {
+    "titleJa": "仙台城跡から見た仙台市内",
+    "prefecture": "宮城県",
+    "city": "仙台市",
+    "shootingDate": "2012-11-17",
+    "description": "宮城県仙台市で撮影。仙台城跡から見た仙台市内のフリー写真素材。 商用OK・会員登録やクレジット表記不要で利用可能です。",
+    "detailText": "仙台城跡から見た仙台市内\n撮影地：宮城県仙台市\n撮影日：2012-11-17\nカテゴリ：都市・地域風景 > 郊外の風景\nタグ：仙台, 仙台城, 観光, 仙台城跡, 公園, 自然, 宮城県, 仙台城跡から見た仙台市内",
+    "postId": "8816"
+  },
+  "specs": {
+    "filename": "view-of-sendai-city-from-the-ruins-of-sendai-castle-2_original.jpg",
+    "width": 4672,
+    "height": 3104,
+    "fileSizeBytes": 8771453,
+    "sha256": "8abd5c796b634cb13979afa7860e9ffc94dcb9fc6ad816851cf635f09c1f797d"
+  },
+  "rights": {
+    "termsUrl": "https://photock.jp/terms",
+    "purposeRestriction": "なし（個人・法人問わず商用利用可）",
+    "creditRequired": false,
+    "creditNotice": "© Photock（クレジット表記不要）",
+    "editingRequiresReview": false,
+    "repeatedUseRequiresRedownload": false,
+    "individualNotice": "個人・法人問わず会員登録不要。商用利用可・加工OK・クレジット表記不要。利用規約に同意の上で利用すること。"
+  },
+  "source": {
+    "detailUrl": "https://photock.jp/photo/view-of-sendai-city-from-the-ruins-of-sendai-castle-2",
+    "downloadUrl": "https://cdn.photock.jp/photos/a0741/original.jpg",
+    "retrievedAt": "2026-11-29T01:58:53.480001+00:00"
+  }
+}

@@ -1,0 +1,63 @@
+---
+import { getDokokaniWindows } from '../data/dokokani-windows';
+
+interface Props { stationName: string; lineId: string; direction?: 'outbound' | 'return'; headingLevel?: 2 | 4 }
+const { stationName, lineId, direction = 'outbound', headingLevel = 2 } = Astro.props;
+const Heading = headingLevel === 4 ? 'h4' : 'h2';
+const GroupHeading = headingLevel === 4 ? 'h5' : 'h3';
+const isReturn = direction === 'return';
+const headingId = `arrival-windows-heading-${direction}`;
+const departureGroups = getDokokaniWindows(stationName, lineId, direction);
+---
+
+<section class="arrival-windows" aria-labelledby={headingId}>
+  <Heading id={headingId}>{isReturn ? `東京の到着時間帯と${stationName}駅の出発目安` : `東京の出発時間帯と${stationName}駅の到着目安`}</Heading>
+  <p class="intro">{isReturn ? '東京着' : '東京発'}の時間帯別・列車別の目安です。臨時列車・時刻変更を含む幅で、運転日は判定していません。</p>
+  <div class="departure-list">
+    {departureGroups.map((window) => <section class="departure-group" aria-label={`東京${isReturn ? '着' : '発'} ${window.label}`}>
+      <div class="departure-header">
+        <GroupHeading><span>東京{isReturn ? '着' : '発'}</span> {window.label}</GroupHeading>
+      </div>
+      {window.groups.map((group) => <div class="day-group">
+        <p class="day-label">{group.day}</p>
+        {group.rows[0]?.category ? <dl class="train-list">
+          {group.rows.map((row) => <div class="train-row">
+            <dt>{row.category}</dt>
+            <dd>{row.first}{row.first !== row.last && <> <span class="range-mark">〜</span> {row.last}</>}{row.includesDeparture && <span class="proxy-mark"> ※</span>}</dd>
+          </div>)}
+        </dl> : <p class="no-data">対象データなし</p>}
+      </div>)}
+    </section>)}
+  </div>
+  <p class="note">{!isReturn && '※ 一部は発車時刻を使用。'}臨時列車は特定日のみ運転し、掲載した幅の列車が毎日走るとは限りません。</p>
+  <details class="arrival-details">
+    <summary>集計条件と時刻の確認先</summary>
+    {!isReturn && <p>※ 着時刻の記載がない途中駅では、発車時刻を到着の目安として使っています。実際の到着はその時刻より前です。</p>}
+    <p>こまちは秋田新幹線の駅、つばさは山形新幹線の駅に表示しています。</p>
+    <p>2026年12月2日基準の時刻データから、{isReturn ? '当駅発で東京に到着する' : '東京発で当駅に停車する'}定期列車・臨時列車と、データに記載された時刻変更を集計。各列車の運転日や、データにない変更は判定できません。データなしは運行がないことを意味しません。列車や停車駅、時刻は旅行日によって変わります。「どこかにビューーン！」の候補列車や空席を示すものではありません。<a href={`https://timetables.jreast.co.jp/2612/timetable-v/003${isReturn ? 'u' : 'd'}1.html`}>JR東日本の2026年12月時刻表</a>も参照し、確定した列車と最新時刻は<a href="https://www.eki-net.com/top/product/shinkansen/e-dokokani.html">えきねっと</a>でご確認ください。</p>
+  </details>
+</section>
+
+<style>
+  .arrival-windows { margin-top: 40px; }
+  h2, h4 { font-size: 20px; line-height: 1.4; }
+  .intro { margin: 6px 0 12px; font-size: 15px; line-height: 1.6; }
+  .departure-list { border-top: 1px solid #cddcdd; }
+  .departure-group { padding: 10px 0; border-bottom: 1px solid #cddcdd; }
+  .departure-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
+  .departure-header h3, .departure-header h5 { margin: 0; color: #123d50; font-size: 17px; line-height: 1.4; font-variant-numeric: tabular-nums; }
+  .departure-header h3 span, .departure-header h5 span { color: #41646b; font-size: 13px; }
+  .day-group { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); align-items: baseline; column-gap: 8px; margin-top: 3px; }
+  .day-label { margin: 0; color: #526676; font-size: 13px; font-weight: 700; }
+  .train-list { margin: 0; }
+  .train-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 2px 0; font-variant-numeric: tabular-nums; }
+  .train-row dt { color: #174c54; font-size: 15px; font-weight: 700; }
+  .train-row dd { margin: 0; color: #182e38; font-size: 16px; font-weight: 700; white-space: nowrap; }
+  .range-mark, .proxy-mark { color: #526676; font-size: 14px; font-weight: 400; }
+  .no-data { margin: 4px 0 0; color: #526676; font-size: 15px; }
+  .note { margin: 12px 0 0; color: #526676; font-size: 13px; line-height: 1.7; }
+  .arrival-details { margin-top: 6px; color: #526676; font-size: 13px; line-height: 1.7; }
+  .arrival-details summary { color: #075a68; cursor: pointer; padding: 6px 0; font-weight: 700; }
+  .arrival-details p { margin: 8px 0 0; }
+  a { color: #075a68; }
+</style>

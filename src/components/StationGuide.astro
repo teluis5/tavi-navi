@@ -1,0 +1,66 @@
+---
+import { tazawakoGuide } from '../data/tazawako-guide';
+import { stationAccess } from '../data/dokokani-station-extras';
+import StationCourseSection from './StationCourseSection.astro';
+import StationMap from './StationMap.astro';
+import DokokaniArrivalWindows from './DokokaniArrivalWindows.astro';
+import SpotCarousel from './SpotCarousel.astro';
+import HotelPortalHub from './HotelPortalHub.astro';
+import TaviArticleCard from './TaviArticleCard.astro';
+import { getStationSections } from '../data/station-layout';
+import { hasStationMapSpots } from '../data/station-map-config';
+import { getCollection } from 'astro:content';
+import { getArticleSlug } from '../utils/slug';
+
+const { station, line, stationHotels = [] } = Astro.props;
+const isTazawako = station.id === 'tazawako';
+const hasArrival = ['tohoku', 'akita', 'yamagata'].includes(line.id);
+const accessExamples = stationAccess[station.id] ?? [];
+const sectionOrder = getStationSections(station.id);
+const [triviaEntries, publishedArticles] = await Promise.all([
+  getCollection('stationTrivia', ({ data }) => data.stationId === station.id),
+  getCollection('articles', ({ data }) => data.lang === 'ja' && !data.draft),
+]);
+const publishedUrls = new Set(publishedArticles.map((article) => `/${article.data.pref}/${getArticleSlug(article.id, article.data.pref)}/`));
+const trivia = triviaEntries.filter(({ data }) => publishedUrls.has(data.url)).sort((a, b) => a.data.order - b.data.order);
+const hotelOptions = isTazawako ? tazawakoGuide.hotels.map((hotel) => ({
+  title: hotel.title, alternativeLabel: hotel.shortLabel, categoryLabel: hotel.category,
+  areaLabel: hotel.area, image: hotel.image, imageCredit: '楽天トラベル', hotelData: hotel.hotelData,
+})) : stationHotels.map((hotel) => ({ title: hotel.name, image: hotel.imageUrl, imageCredit: '楽天トラベル', hotelData: hotel }));
+---
+<span id="station-courses" class="anchor-alias" aria-hidden="true"></span>
+<StationCourseSection stationId={station.id} stationName={station.name} nights={1} id="course-1night" intro={isTazawako ? '確定した列車とバスの接続を確認して、行き先を選びましょう。' : '確定した列車と交通の接続を確認して、行き先を選びましょう。'} />
+<StationCourseSection stationId={station.id} stationName={station.name} nights={2} id="course-2nights" />
+<StationCourseSection stationId={station.id} stationName={station.name} nights={0} id="course-daytrip" />
+<section class="guide-section useful" id="travel-information"><h2>お役立ち情報</h2>
+  {sectionOrder.map((kind) => <>
+  {kind === 'arrival' && hasArrival && <section id="station-arrival"><h3>東京からの到着目安</h3>
+    <p>臨時列車・時刻変更を含む目安です。運転日や実際に指定される列車は旅行前に確認してください。</p>
+    <details><summary>東京発の時間帯から{station.name}着の目安を見る</summary><DokokaniArrivalWindows stationName={station.name} lineId={line.id} headingLevel={4} /></details>
+    <details><summary>東京着の時間帯から{station.name}発の目安を見る</summary><DokokaniArrivalWindows stationName={station.name} lineId={line.id} direction="return" headingLevel={4} /></details>
+    <p><a href="/special/dokokanibyun/compare/">候補駅の発着時間を比較する →</a></p>
+  </section>}
+  {kind === 'local-map' && <section><h3>{station.name}駅周辺マップ</h3>{!hasStationMapSpots(station.id, 'local') && <p>駅周辺のスポットは準備中です。駅の位置は路線データを基にした目安で、出入口とは異なります。</p>}<StationMap stationId={station.id} stationName={station.name} /></section>}
+  {kind === 'sightseeing-map' && <section><h3>{station.name}駅からの観光マップ</h3><p>{isTazawako ? '田沢湖や温泉地の位置関係を確認できます。交通や営業状況は出発前に確認してください。' : hasStationMapSpots(station.id, 'sightseeing') ? '交通や営業状況は出発前に確認してください。' : '駅を中心とした周辺の地図です。観光スポットは準備中です。'}</p><StationMap stationId={station.id} stationName={station.name} mode="sightseeing" /></section>}
+  {kind === 'hotels' && <section id="station-hotels"><h3>{station.name}駅周辺の宿泊先</h3>
+    <p>{isTazawako ? '駅前ではなく、湖畔・高原エリアの宿です。バスや送迎、宿の営業を確認してください。' : hotelOptions.length ? 'コースで紹介している宿の例です。駅や観光先からの移動、料金、食事条件をご確認ください。' : '目的地からの距離や移動手段をご確認ください。'}</p>
+    {hotelOptions.length ? <><p class="disclosure">※ 宿泊予約リンクには広告を含みます。</p><SpotCarousel options={hotelOptions} /></> : <HotelPortalHub title={`${station.name}駅周辺の宿を探す`} showPrice={false} />}
+  </section>}
+  {kind === 'highlights' && !isTazawako && <section id="station-highlights"><h3>{station.name}駅からの見どころ</h3>
+    <p>{station.bestSpot}</p><p>観光地によって駅からの距離や交通手段は異なります。営業時間や移動方法を事前にご確認ください。</p>
+    {station.id === 'akita' && <p>秋田駅周辺には千秋公園や秋田県立美術館、秋田犬ステーションがあります。駅ビル「トピコ」や秋田市民市場で食事やお土産も探せます。</p>}
+    {station.id === 'akita' && <><TaviArticleCard title="秋田犬ステーション" url="/akita/akitainu-station/" /><TaviArticleCard title="秋田市民市場" url="/akita/shimin-ichiba/" /></>}
+    {station.id === 'kakunodate' && <TaviArticleCard title="角館 武家屋敷通り" url="/akita/kakunodate-bukeyashiki/" />}
+  </section>}
+  {kind === 'access' && !isTazawako && accessExamples.length > 0 && <section><h3>コース内の移動例</h3><p>行き先や便によって移動時間・運賃が変わります。各コースで運行日や予約条件をご確認ください。</p><ul>{accessExamples.map((item) => <li><a href={item.href}>{item.route}：{item.method}</a></li>)}</ul></section>}
+  {kind === 'tips' && !isTazawako && <section id="station-tips"><h3>車なしで旅するなら</h3><p>{station.noCarRating.startsWith('◎') ? '駅周辺の散策を中心に、行きたい場所への交通手段も合わせて確認しましょう。' : station.noCarRating.startsWith('◯') ? '駅から先はバスや鉄道などへの乗り継ぎを確認しましょう。行き先や季節によって運行日・本数が異なります。' : '見どころが広い範囲に点在する場合があります。公共交通の便と、必要に応じてレンタカーも含めて検討しましょう。'}</p></section>}
+  {kind === 'trivia' && trivia.length > 0 && <section><h3>{station.name}駅周辺の旅の小ネタ</h3>{trivia.map(({ data }) => <TaviArticleCard {...data} />)}</section>}
+  {kind === 'related' && (station.courseUrl || station.targetClusterId) && !isTazawako && <section><h3>旅の計画に役立つ記事</h3>{station.courseUrl && <TaviArticleCard title="観光情報を見る" url={station.courseUrl} />}{station.targetClusterId && <TaviArticleCard title="関連する宿を探す" url={`/cluster/${station.targetClusterId}/`} />}</section>}
+  </>)}
+</section>
+<style>
+  .guide-section { margin-top: 40px; } h2 { font-size: 20px; line-height: 1.4; margin: 0 0 14px; } h3 { font-size: 18px; line-height: 1.4; margin: 0 0 12px; }
+  p, li { font-size: 15px; line-height: 1.8; } a { color: #075a68; }
+  .useful > section { padding-top: 24px; margin-top: 24px; border-top: 1px solid #dce5e9; }.useful details { margin: 8px 0; padding: 12px; background: #f2f6f7; border-radius: 8px; }.useful summary { color: #075a68; cursor: pointer; font-weight: 700; }.disclosure { font-size: 13px; color: #526676; }
+  .anchor-alias { display: block; scroll-margin-top: 96px; }
+</style>

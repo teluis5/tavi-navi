@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_j0xeh",
+  "provider": {
+    "nameJa": "T-KIMURA",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/j0xeh.html"
+  },
+  "subject": {
+    "titleJa": "岩手県一関市 厳美渓",
+    "sourceFields": {
+      "photoNo": "NO.00004268",
+      "h1Raw": "岩手県 岩手県一関市　厳美渓",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "2キロ程の長さで団子が食べれます。",
+      "photographerUrl": "https://app.find47.jp/ja/u/ugvpk",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS 7D",
+        "レンズ": "EF-S17-85mm f/4-5.6 IS USM",
+        "撮影日時": "2017-08-06 13:15:15 +0900",
+        "ISO感度": "200",
+        "露出時間": "1/200",
+        "露光補正値": "0",
+        "絞り": "10.0",
+        "ホワイトバランス": "Manual Temperature (Kelvin)"
+      },
+      "views": 202,
+      "downloads": 1507,
+      "latitude": 38.944319,
+      "longitude": 141.0480316,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.944319,141.0480316&ll=38.944319,141.0480316&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 844 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/268/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1266 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/268/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_j0xeh.jpg",
+    "width": 1920,
+    "height": 1266,
+    "fileSizeBytes": 2304414,
+    "sha256": "49f2247a8a0dd61d09672bed2d898755d20aaf75940cf5165f0c5ce83c913d64"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "岩手県一関市 厳美渓、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "岩手県一関市 厳美渓（©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/j0xeh.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=14.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/004/268/m.jpg",
+    "retrievedAt": "2026-11-30T07:00:47.007124+00:00"
+  }
+}

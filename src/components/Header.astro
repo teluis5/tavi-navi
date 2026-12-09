@@ -196,4 +196,26 @@ const homeUrl = isEn ? '/en/' : '/';
       font-size: 0.75rem;
     }
   }
+
+  @media (max-width: 480px) {
+    .header-inner {
+      height: auto;
+      min-height: 56px;
+      flex-wrap: wrap;
+      row-gap: 8px;
+      padding: 8px 12px;
+    }
+    .header-actions {
+      width: 100%;
+      min-width: 0;
+      flex-shrink: 1;
+    }
+    .nav-season-link {
+      flex: 1 1 0;
+      justify-content: center;
+      min-width: 0;
+      padding: 0.35rem 0.1rem;
+      font-size: 0.68rem;
+    }
+  }
 </style>

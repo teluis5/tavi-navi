@@ -1,0 +1,113 @@
+---
+title: "どこかにビューーン！八戸の美術館と是川縄文館を巡る1泊2日"
+description: "八戸駅を起点に是川縄文館の国宝・合掌土偶と八戸市美術館、はっちを巡る車なし1泊2日。曜日別のバスや休館日を確認。"
+heroImageAsset: "aomori-dokokani-hachinohe-art-city-1night-2days/hachinohe-art-museum.webp"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "aomori"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "八戸駅", "本八戸駅", "八戸市美術館", "はっち", "車なし"]
+draft: false
+---
+import museumPhoto from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/hachinohe-art-museum.webp';
+import senbeiPhoto from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/aomori_5061.webp';
+import senbeiMetadata from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/aomori_5061.webp.source.json';
+import sushiPhoto from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/aomori_8608.webp';
+import sushiMetadata from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/aomori_8608.webp.source.json';
+import youtreePhoto from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/youtree-exterior.webp';
+import youtreePhotoMetadata from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/youtree-exterior.webp.source.json';
+import museumPhotoMetadata from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/hachinohe-art-museum.webp.source.json';
+import jomonExterior from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/korekawa-exterior.webp';
+import jomonDogu from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/korekawa-dogu.webp';
+import aomoriPhoto5075 from '../blog/aomori-dokokani-hachinohe-art-city-1night-2days/aomori_5075.jpg';
+import rakutenHotels from '../../data/hotel-catalog';
+import hotelCatalog from '../../data/rakuten-hotels.json';
+import facilityCatalog from '../../data/facilities.json';
+import storeCatalog from '../../data/stores.json';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import LodgingSelectionBar from '../../components/LodgingSelectionBar.astro';
+
+export const hotelByNo = (number) => hotelCatalog.find((hotel) => hotel.hotelNo === number);
+export const youtree = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-youtree');
+export const jomon = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-korekawa-jomon');
+export const museum = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-art-museum');
+export const hacchi = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-hacchi');
+export const kiraku = storeCatalog.stores.find((store) => store.id === 'hachinohe-kiraku');
+export const jizakeCafe = storeCatalog.stores.find((store) => store.id === 'hachinohe-jizake-cafe');
+export const matsuzen = storeCatalog.stores.find((store) => store.id === 'hachinohe-matsuzen');
+export const botejuu = storeCatalog.stores.find((store) => store.id === 'hachinohe-botejuu');
+export const marche = storeCatalog.stores.find((store) => store.id === 'hachinohe-noen-marche');
+export const ekiben = storeCatalog.stores.find((store) => store.id === 'hachinohe-ekiben');
+export const kaneiri = storeCatalog.stores.find((store) => store.id === 'hachinohe-kaneiri-hacchi');
+export const youtreeShop = storeCatalog.stores.find((store) => store.id === 'hachinohe-youtree-souvenir');
+export const gurutto = storeCatalog.stores.find((store) => store.id === 'hachinohe-gurutto');
+
+１日目は国宝「合掌土偶」に出会い、２日目ははっちと八戸市美術館へ。縄文の造形と現代の表現、八戸の海の幸や郷土料理を楽しむ車なしの１泊２日です。
+
+<TrainCondition text="是川縄文館は月曜を基本に休館、八戸市美術館とはっちは原則火曜休館。旅行日の開館・往復バスと帰りの列車を先に確認。どこかにビューーン！は列車を選べず、八戸線は別運賃です。" />
+
+## 八戸のアートとまちを巡る旅程
+
+<LodgingSelectionBar targetId="hachinohe-lodging-choice" />
+
+<TravelTimeline days={[
+  { dayNumber: 1, title: '東京駅 → 是川縄文館 → 八戸駅前で夕食・宿泊', steps: [
+    { leadHeading: '新幹線で八戸へ', title: '八戸駅に到着', points: ['指定列車の到着後、是川縄文館の入館と帰りの交通に間に合うか確認。', '荷物は宿や駅で預けられるか事前に確認し、身軽に出発。'], transitDetail: { method: '路線バス（平日は乗換）', route: '八戸駅 → 是川縄文館', specs: ['土日祝は八戸駅東口４番から直通便あり。平日は本八戸駅または中心街で乗り換え。', '往復の便・運行日を縄文館の交通案内から確認。'] , links: [{ label: '縄文館の交通案内・時刻表', href: jomon.sourceUrl }] } },
+    { leadHeading: '縄文の造形に出会う', title: jomon.name, imageLayout: 'grid-2', images: [{ image: jomonExterior, caption: '是川縄文館の外観' }, { image: jomonDogu, caption: '国宝・合掌土偶' }], imageCredit: '青森県観光国際交流機構', points: ['国宝「合掌土偶」や是川遺跡などの出土品を鑑賞。縄文の人々が形にした祈りや暮らしに目を向けます。', `${jomon.hours}。${jomon.closed}。${jomon.feeNote}。`, '展示を鑑賞する時間と、帰りのバスまでの余裕を確保します。'], links: [{ label: '利用案内・交通', href: jomon.sourceUrl }, { label: '縄文館の展示', href: 'https://www.korekawa-jomon.jp/permanent/' }], transitDetail: { method: '路線バス等', route: '是川縄文館 → 八戸駅方面', specs: ['曜日により運行経路・便が異なります。帰りの便を先に確認。'], links: [{ label: '縄文館の交通案内・時刻表', href: jomon.sourceUrl }] } },
+    { id: 'hachinohe-lodging-choice', leadHeading: '駅前に泊まり、翌朝の移動を軽やかに', title: '八戸駅前の宿を選ぶ', alternatives: [
+      { alternativeLabel: 'ホテルメッツ', title: 'JR東日本ホテルメッツ 八戸', image: rakutenHotels.hotel16115.imageUrl, imageCredit: '楽天トラベル', categoryLabel: hotelByNo('16115').categories[0], hotelData: { ...rakutenHotels.hotel16115, ...hotelByNo('16115') }, points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線へ。', '朝食や荷物の預かり、チェックアウト時刻は予約時に確認。'], incomingTransitDetail: { method: '路線バス等・徒歩', route: '是川縄文館 → 八戸駅方面 → ホテルメッツ 八戸', specs: ['八戸駅東口から徒歩約1分。'] }, links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] },
+      { alternativeLabel: 'コンフォートホテル', title: 'コンフォートホテル八戸', image: rakutenHotels.hotel78159.imageUrl, imageCredit: '楽天トラベル', categoryLabel: hotelByNo('78159').categories[0], hotelData: { ...rakutenHotels.hotel78159, ...hotelByNo('78159') }, points: ['八戸駅東口から徒歩約2分。朝の八戸線に向かいやすい駅前の宿。', '朝食やプランの条件は予約時に確認。'], incomingTransitDetail: { method: '路線バス等・徒歩', route: '是川縄文館 → 八戸駅方面 → コンフォートホテル八戸', specs: ['八戸駅東口から徒歩約2分。'] } },
+      { alternativeLabel: 'ユートリー', title: 'ユートリー', image: rakutenHotels.hotel142671.imageUrl, imageCredit: '楽天トラベル', categoryLabel: hotelByNo('142671').categories[0], hotelData: { ...rakutenHotels.hotel142671, ...hotelByNo('142671') }, points: ['八戸駅から連絡通路でアクセス。駅に近い宿を探すときの候補です。', '食事や荷物の預かりは予約前に確認。'], incomingTransitDetail: { method: '路線バス等・連絡通路', route: '是川縄文館 → 八戸駅方面 → ユートリー', specs: ['八戸駅から連絡通路で宿へ。'] } }
+    ] },
+    { leadHeading: '八戸の夜は、駅前で食を楽しむ', title: '夕食を選ぶ', alternatives: [
+      { alternativeLabel: '海鮮と寿司', title: kiraku.name, image: sushiPhoto, imageCredit: sushiMetadata.i18n.ja.creditShort, isImageSample: true, points: ['八戸駅東口から徒歩約1分。旬の魚を使った海鮮料理や寿司を楽しみます。', '営業時間・定休日・メニューは予約前に確認。'], links: [{ label: '店舗公式・営業時間', href: kiraku.sourceUrl }, { label: kiraku.phone, href: `tel:${kiraku.phone}` }], incomingTransitDetail: { method: '徒歩', route: '八戸駅前の宿 → 八戸駅東口周辺', specs: ['宿と店の場所を確認して歩きます。'] } },
+      { alternativeLabel: '郷土料理と地酒', title: matsuzen.name, image: senbeiPhoto, imageCredit: senbeiMetadata.i18n.ja.creditShort, isImageSample: true, points: ['八戸駅から徒歩約3分。せんべい汁や地酒を楽しめる居酒屋です。', '紹介記事は過去の取材に基づきます。現在の営業日・時間や料理は店舗へ確認。'], links: [{ label: '店舗紹介', href: matsuzen.sourceUrl }, { label: matsuzen.phone, href: `tel:${matsuzen.phone}` }], incomingTransitDetail: { method: '徒歩', route: '八戸駅前の宿 → 八戸駅東口周辺', specs: ['宿と店の場所を確認して歩きます。'] } }
+    ] }
+
+  ] },
+  { dayNumber: 2, title: '八戸駅 → はっち → 美術館 → 昼食 → 八戸駅', steps: [
+    { leadHeading: 'ローカル線で中心街へ', title: '八戸線で本八戸駅へ', points: ['八戸駅から本八戸駅まで八戸線で約10分。帰りの列車も出発前に調べておくと、鑑賞時間を決めやすくなります。', '八戸線は新幹線と別運賃。'], transitDetail: { method: 'JR八戸線・徒歩', route: '八戸駅 → 本八戸駅 → はっち', specs: ['本八戸駅から中心街へ徒歩で向かいます。待ち時間は列車の時刻により異なります。'] }, links: [{ label: 'はっち：交通案内', href: 'https://hacchi.jp/access/' }] },
+    { leadHeading: 'まちの文化に触れ、中心街を歩く', title: hacchi.name, image: aomoriPhoto5075, imageCredit: '青森県観光国際交流機構（八戸ポータルミュージアム はっち）', points: ['見学の目安は45〜60分。9時から開館しているので、美術館が開く前にも立ち寄れます。', 'はっち１階のカネイリミュージアムショップでは、南部裂織や八戸焼などの工芸品も探せます。10時開店のため、開館直後は時間に注意。', `${hacchi.hours}。${hacchi.closed}。展示・店舗の時間は別途確認。`], links: [{ label: 'はっち：開館・休館案内', href: hacchi.sourceUrl }, { label: 'ショップの案内', href: kaneiri.sourceUrl }], transitDetail: { method: '徒歩', route: 'はっち → 八戸市美術館', specs: ['同じ中心街にある２施設を歩いて巡ります。'] } },
+    { leadHeading: '展示を入り口に、八戸の表現に出会う', title: museum.name, image: museumPhoto, imageMetadata: museumPhotoMetadata, points: ['鑑賞の目安は約90分。企画展のテーマを先に調べ、気になる展示からゆっくり巡ります。', '入口を入ると、展示や交流の場となる大きな「ジャイアントルーム」。作品だけでなく建物の空間にも目を向けてみましょう。', `${museum.hours}。${museum.closed}。観覧料は展示ごとに異なるため事前確認。`], links: [{ label: '来館案内・観覧料', href: museum.sourceUrl }, { label: '2026年度の開館予定', href: museum.calendarUrl }], transitDetail: { method: '徒歩', route: '八戸市美術館 → 昼食の店', specs: ['中心街で昼食を楽しみます。'] } },
+    { leadHeading: '昼食で、八戸の味を選ぶ', title: '昼食を選ぶ', alternatives: [
+      { alternativeLabel: 'せんべい汁', title: jizakeCafe.name, image: senbeiPhoto, imageCredit: senbeiMetadata.i18n.ja.creditShort, isImageSample: true, points: ['はっち２階。せんべい汁やひっつみ、地元食材のランチを楽しめます。料理は当日の内容を確認。', `${jizakeCafe.regularHours}、${jizakeCafe.closed}定休。営業時間・メニューは事前に確認。`], links: [{ label: '店舗案内', href: jizakeCafe.sourceUrl }, { label: jizakeCafe.phone, href: `tel:${jizakeCafe.phone}` }], incomingTransitDetail: { method: '徒歩', route: '八戸市美術館 → はっち２階', specs: ['昼食に合わせてはっちへ戻ります。'] }, transitDetail: { method: '徒歩・JR八戸線', route: 'はっち → 本八戸駅 → 八戸駅', specs: ['駅までの徒歩、列車待ち、新幹線の乗換に余裕を確保。'] } },
+      { alternativeLabel: '寿司・日本料理', title: botejuu.name, image: sushiPhoto, imageCredit: sushiMetadata.i18n.ja.creditShort, isImageSample: true, points: ['八戸の旬の魚介を使った寿司や日本料理を味わいます。', `${botejuu.regularHours}、${botejuu.closed}。営業日とメニューは事前に確認。`], links: [{ label: '店舗公式', href: botejuu.sourceUrl }, { label: botejuu.phone, href: `tel:${botejuu.phone}` }], incomingTransitDetail: { method: '徒歩', route: '八戸市美術館 → ぼてじゅう', specs: ['中心街の鷹匠小路へ歩いて向かいます。'] }, transitDetail: { method: '徒歩・JR八戸線', route: 'ぼてじゅう → 本八戸駅 → 八戸駅', specs: ['駅までの徒歩、列車待ち、新幹線の乗換に余裕を確保。'] } },
+      { alternativeLabel: '駅弁', title: '新幹線で駅弁を楽しむ', image: sushiPhoto, imageCredit: sushiMetadata.i18n.ja.creditShort, isImageSample: true, points: ['昼食は八戸駅の新幹線改札内で駅弁を購入し、車内で味わいます。写真は八戸の寿司のイメージです。', '売店の営業時間・売り切れ、購入と乗り換えに必要な時間を確認。'], incomingTransitDetail: { method: '徒歩・JR八戸線', route: '八戸市美術館 → 本八戸駅 → 八戸駅', specs: ['本八戸駅から八戸線で八戸駅へ。'] }, transitDetail: { method: '徒歩', route: '八戸駅 → 八戸駅東口', specs: ['改札に入る前に、時間が合えば駅前のマルシェへ。'] } }
+    ] },
+    { leadHeading: '駅前でひと休み、ご当地ソフトを楽しむ', title: marche.name, video: { youtubeId: 'HEES1eod2cQ', title: 'はちのへ農園ソフトクリーム（VISITはちのへ）' }, points: ['八戸駅東口の駅前で、はちのへ農園ソフトクリームや地元のりんごジュースをテイクアウト。旬の果物や野菜も並びます。', `${marche.regularHours}、${marche.closed}休。列車の発車時刻と営業時間を確認。`], links: [{ label: 'マルシェ案内', href: marche.sourceUrl }, { label: marche.phone, href: `tel:${marche.phone}` }], transitDetail: { method: '徒歩', route: 'はちのへ農園マルシェ → 八戸駅周辺のお土産店', specs: ['列車の時刻に合わせて店を選びます。'] } },
+    { leadHeading: '八戸のお土産を選ぶ', title: 'お土産店を選ぶ', alternatives: [
+      { alternativeLabel: 'ユートリー', title: youtreeShop.name, image: youtreePhoto, imageMetadata: youtreePhotoMetadata, points: ['八戸駅に隣接するユートリー１階。八戸周辺の食品や特産品をまとめて探せます。', `${youtreeShop.regularHours}、${youtreeShop.closed}休。お盆・年末年始など営業時間変更に注意。`], links: [{ label: 'おみやげショップの案内', href: youtreeShop.sourceUrl }], incomingTransitDetail: { method: '徒歩', route: 'はちのへ農園マルシェ → ユートリー１階', specs: ['駅前のユートリーへ歩いて向かいます。'] }, transitDetail: { method: '徒歩', route: 'ユートリー → 八戸駅・新幹線改札', specs: ['連絡通路を使い、改札まで余裕を確保。'] } },
+      { alternativeLabel: '八戸駅の売店', title: gurutto.name, image: senbeiPhoto, imageCredit: senbeiMetadata.i18n.ja.creditShort, isImageSample: true, points: ['八戸駅２階。サバ缶やせんべい汁セットなど、八戸の味を探せます。写真はせんべい汁のイメージです。', `${gurutto.regularHours}。改装などによる休業は公式案内を確認。`], links: [{ label: '駅のお土産店', href: gurutto.sourceUrl }], incomingTransitDetail: { method: '徒歩', route: 'はちのへ農園マルシェ → 八戸駅２階', specs: ['駅へ戻り、２階の売店へ向かいます。'] }, transitDetail: { method: '徒歩', route: '八戸駅２階 → 新幹線改札', specs: ['改札への移動と乗車に余裕を確保。'] } }
+    ] },
+    { leadHeading: '旅の余韻と一緒に帰路へ', title: '八戸駅から新幹線で帰路へ', points: [`駅弁を選ぶ場合は、駅３階の新幹線改札内にある${ekiben.name}へ。${ekiben.regularHours}営業、売り切れや営業時間の変更に注意。`, '預けた荷物を受け取り、購入時間も考えて指定列車の発車前に改札へ向かいます。'], links: [{ label: '駅弁売店の案内', href: ekiben.sourceUrl }] }
+  ] }
+]} />
+
+
+
+## このコースの楽しみ方
+
+<strong>美術館では「展示」と「空間」の両方を。</strong> 八戸市美術館は、大きなジャイアントルームの周囲に、それぞれ役割の異なる部屋を配置しています。開催中の展覧会を見るだけでなく、人が集い活動する空間にも注目すると、このまちのアートの楽しみ方が見えてきます。[美術館について](https://hachinohe-art-museum.jp/about/)
+
+<strong>はっちでは、その日だけの出会いを。</strong> 地域の文化を紹介する展示や企画を手がかりに、中心街を歩く前に気になるものを探してみましょう。見たい展示や体験がある場合は、開催日・予約の要否を先に確認します。[はっちのイベント案内](https://hacchi.jp/)
+
+<strong>食事と買い物は帰りの列車に合わせて。</strong> 美術館の後は、せんべい汁や寿司などを選べます。時間が限られるときは、八戸駅の新幹線改札内で駅弁を買い、車内で食べる方法も。売店の営業時間と列車の時刻を先に確認しましょう。駅周辺でお土産を探す時間も、帰りの列車の前に確保しておくと安心です。
+
+## 予約前に確認
+
+1. **初日の寄り道に間に合うか**：是川縄文館の開館日、入館時刻と往復バスを確認。土日祝は八戸駅から直通便があり、平日は乗り換えが必要です。見学と帰りのバスに間に合う到着便が必要です。列車は選べないため、決定後に成立を確認します。
+2. **２日目に両施設へ入れるか**：美術館とはっちは原則火曜が休館。祝日・年末年始・展示替え等の例外もあるため、旅行日の[美術館の予定](https://hachinohe-art-museum.jp/news/1614/)と[はっちの案内](https://hacchi.jp/about_hacchi/overview.html)を確認します。
+3. **帰りの時間に余裕があるか**：２日目の施設見学の目安は合計約２時間15分〜２時間30分。これに昼食、施設間・駅までの徒歩、八戸線の待ち時間と新幹線への乗換を加え、指定列車に間に合うか確認します。
+4. **必要な費用は何か**：新幹線のJRE POINTに加え、八戸線・縄文館へのバス運賃、縄文館の観覧料、展示の観覧料、宿泊・食事代が必要です。展示料金や宿泊費は日程によって異なります。
+
+<TransitBookingHub destination="八戸" station="八戸駅" pref="aomori" ticketType="dokokani" />
+
+<RelatedCourseCards pref="aomori" currentSlug="dokokani-hachinohe-art-city-1night-2days" />
+
+[八戸駅ガイドへ戻る](/special/dokokanibyun/station/hachinohe/)

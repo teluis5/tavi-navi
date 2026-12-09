@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1529",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_1529.html"
+  },
+  "subject": {
+    "titleJa": "小野川温泉",
+    "titleEn": "Onogawa Hot Springs(Onogawa Onsen)",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "1529",
+      "カテゴリ": [
+        "温泉 / Hot Springs",
+        "街並み / Streets"
+      ],
+      "エリア": [
+        "米沢市 / Yonezawa"
+      ],
+      "向き": [
+        "縦 / Vertical"
+      ],
+      "季節": [
+        "夏 / Summer"
+      ],
+      "写真サイズ": "3456px×5184px (12MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_1529.jpg",
+    "width": 3456,
+    "height": 5184,
+    "fileSizeBytes": 12268450,
+    "sha256": "25c8aeed3851ec8fbecc84db3127fed4a6e26edaa3d23e505c6c60eda7dee26b"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1529.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": null
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_1529.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=1529&type=5",
+    "retrievedAt": "2026-11-25T02:39:07.498264+00:00"
+  }
+}

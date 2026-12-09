@@ -1,0 +1,50 @@
+---
+title: "どこかにビューーン！高畠駅から浜田広介記念館へ1泊2日"
+description: "高畠駅隣接のホテルに泊まり、童話作家・浜田広介の記念館を訪ねる旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "高畠駅", "浜田広介記念館", "車なし"]
+draft: false
+---
+import rakutenHotels from '../../data/hotel-catalog';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/yamagata-dokokani-takahata-hirosuke-1night-2days/yamagata_1802.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+「泣いた赤おに」などの童話で親しまれる、高畠町出身の浜田広介。その作品と生涯に触れる、駅前泊の旅です。
+
+<TourismPhoto src={regionalPhoto} alt="高畠町の安久津八幡神社" caption="高畠町の安久津八幡神社。写真の場所はこの行程に含まれません。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_1802.html" />
+
+<TrainCondition text="東京〜高畠は指定された直通新幹線です。記念館は原則月曜・祝日の翌日と12月28日〜1月4日が休館。冬は積雪で駅からの徒歩が難しい場合があるため、館に確認しタクシーを検討してください。" />
+
+浜田広介記念館とホテルの公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：駅前でひと休み
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 高畠駅 → 駅隣接のホテル', steps: [
+  { title: '指定された新幹線で高畠駅へ', points: ['翌日の開館と、帰りの新幹線を確認します。'], transitDetail: { method: '徒歩', route: '高畠駅 → ホテルフォルクローロ高畠', specs: ['駅に隣接。'] } },
+  { title: 'ホテルフォルクローロ高畠に宿泊', image: rakutenHotels.folkloroTakahata.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.folkloroTakahata, points: ['駅隣接の太陽館で温泉も楽しめます。食事と入浴の条件は予約時に確認。'], links: [{ label: 'ホテル公式サイト', href: 'https://familio-folkloro.com/takahata/' }] }
+]}]} />
+
+## 2日目：童話の世界を訪ねる
+
+<TravelTimeline days={[{ dayNumber: 2, title: '高畠駅 → 浜田広介記念館 → 高畠駅', steps: [
+  { title: '浜田広介記念館へ', points: ['駅から約2km。ゆっくり歩くかタクシーで向かいます。'], transitDetail: { method: '徒歩またはタクシー', route: '高畠駅 → 浜田広介記念館', specs: ['徒歩約25分、タクシー約5分。積雪時は要確認。'] }, links: [{ label: '記念館公式：利用案内とアクセス', href: 'https://hirosuke-kinenkan.jp/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/' }] },
+  { title: '浜田広介記念館を見学', duration: '見学の目安 90分', points: ['直筆原稿などの資料や作品に触れます。大人500円。原則9〜17時、12〜3月は9時30分開館、受付は16時30分まで。'], transitDetail: { method: '徒歩またはタクシー', route: '浜田広介記念館 → 高畠駅', specs: ['帰りの列車時刻から逆算し、タクシー利用時は手配を確認。'] }, links: [{ label: '記念館公式：休館日と料金', href: 'https://hirosuke-kinenkan.jp/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/' }] },
+  { title: '高畠駅から指定列車で帰路へ', points: ['宿に荷物を預けた場合は受け取る時間を確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事・入館料と、利用する場合はタクシー代が必要です。展示替え等の臨時休館もあるため、出発前に記念館へ確認してください。
+
+<TransitBookingHub destination="高畠" station="高畠駅" pref="yamagata" ticketType="dokokani" />
+
+[高畠駅ガイドへ戻る](/special/dokokanibyun/station/takahata/)

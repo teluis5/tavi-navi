@@ -1,0 +1,58 @@
+---
+title: "どこかにビューーン！新花巻駅から宮沢賢治記念館へ1泊2日"
+description: "新花巻駅から花巻駅前に泊まり、宮沢賢治記念館とイーハトーブ館を訪ねる文学の旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "新花巻駅", "宮沢賢治記念館", "イーハトーブ館", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/iwate-dokokani-shinhanamaki-kenji-1night-2days/find47_0Rz6d.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+宮沢賢治の故郷・花巻へ。新花巻駅から花巻駅前に泊まり、翌日は作品と生涯を伝える記念館とイーハトーブ館を訪ねます。
+
+<TourismPhoto src={regionalPhoto} alt="遠野市の宮守川橋梁を走っていたSL銀河" caption="遠野市の宮守川橋梁を走るSL銀河（2014年撮影）。この場所は行程外で、列車は2023年に運行を終了しました。" credit="めがね橋を走るSL銀河／SQUAREZERO（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/0Rz6d.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。[JR東日本：SL銀河の運行終了について](https://www.jreast.co.jp/press/2022/morioka/20230120_mr02.pdf)
+
+<TrainCondition text="新花巻〜花巻の釜石線や現地バスは別運賃です。記念館・イーハトーブ館は原則火曜休館（祝日の場合は次の平日）と年末年始休館。バス停から記念館までは上り坂を約15分歩きます。復路新幹線と接続を確認してください。" />
+
+花巻市と宿の公式案内に基づく計画です（2026年12月5日確認）。交通・開館は旅行日に再確認します。
+
+## 1日目：花巻駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新花巻駅 → 花巻駅 → 駅前泊', steps: [
+  { title: '東京駅から指定された新幹線で新花巻駅へ', points: ['在来線の釜石線に乗り換え、花巻駅へ。翌日のバスと帰りの新幹線を確認します。'], transitDetail: { method: 'JR釜石線', route: '新花巻駅 → 花巻駅', specs: ['新幹線とは別運賃。運行時刻を確認。'] } },
+  { title: 'ホテルグランシェール花巻に宿泊', image: rakutenHotels.hotel8533.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel8533, points: ['花巻駅東口から徒歩約2分。駅周辺で夕食を選び、翌日の文学散策に備えます。宿泊費と朝食は予約時に確認。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.rio-hotels.co.jp/hanamaki/details.html' }] }
+]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel167781, note: '花巻駅前の宿。チェックイン・食事条件を予約時に確認しましょう。' }
+]} />
+
+## 2日目：賢治の生涯と作品を知る
+
+<TravelTimeline days={[{ dayNumber: 2, title: '花巻駅 → 記念館口 → 宮沢賢治記念館 → イーハトーブ館 → 新花巻駅', steps: [
+  { title: '花巻駅から土沢線のバスへ', points: ['新花巻駅へ戻る便と指定列車も先に確認します。'], transitDetail: { method: '花巻市コミュニティバス・徒歩', route: '花巻駅 → 宮沢賢治記念館口 → 宮沢賢治記念館', specs: ['土沢行きに乗り、バス停から上り坂を徒歩約15分。'] }, links: [{ label: '花巻市：記念館への交通', href: 'https://www.city.hanamaki.iwate.jp/miyazawakenji/kinenkan/1003991.html' }] },
+  { title: '宮沢賢治記念館', duration: '見学の目安 90分', points: ['賢治の作品や活動に関する展示を見学。9〜16時30分、一般350円。展示と休館を確認します。'], links: [{ label: '花巻市：開館・料金', href: 'https://www.city.hanamaki.iwate.jp/miyazawakenji/kinenkan/1003991.html' }], transitDetail: { method: '徒歩', route: '宮沢賢治記念館 → 宮沢賢治イーハトーブ館', specs: ['隣接エリアを移動。坂道や雪に注意。'] } },
+  { title: '宮沢賢治イーハトーブ館', duration: '見学の目安 60分', points: ['賢治に関する資料や作品世界に触れます。無料施設ですが、企画と休館を確認。'], links: [{ label: '花巻市：施設の開館・休館', href: 'https://www.city.hanamaki.iwate.jp/shisetsu/1024804.html' }], transitDetail: { method: '徒歩・コミュニティバスなど', route: 'イーハトーブ館 → 記念館口 → 新花巻駅', specs: ['戻りのバスの行き先・時刻を確認し、新幹線への余裕を取ります。'] } },
+  { title: '新花巻駅で荷物を確認し指定列車で帰路へ', points: ['荷物を花巻駅前の宿に預ける場合、受け取りに戻る時間と交通を別途確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、釜石線・バス運賃、記念館入館料、宿泊・食事代が必要です。2館の見学に約2時間半、徒歩・バス待ち・食事・新幹線乗り換えの時間を加えます。便が合わない場合はタクシーを含めて確認します。
+
+<TransitBookingHub destination="花巻" station="新花巻駅" pref="iwate" ticketType="dokokani" />
+
+[新花巻駅ガイドへ戻る](/special/dokokanibyun/station/shinhanamaki/)

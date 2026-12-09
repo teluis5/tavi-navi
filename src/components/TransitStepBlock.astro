@@ -12,7 +12,7 @@ export interface Props {
   transitBadge?: string;
   transitRoute?: string;
   transitSpecs?: string[];
-  connectionGuide?: 'tokyo-tazawako';
+  connectionGuide?: 'tokyo-tazawako' | 'tazawako-tokyo';
   timetable?: {
     destination?: string;
     finalStop?: string;
@@ -20,6 +20,7 @@ export interface Props {
     stationId?: string;
     trainFilter?: string;
     busFilter?: string;
+    temporaryNoticeAtTop?: boolean;
   };
 }
 

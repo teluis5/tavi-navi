@@ -1,0 +1,57 @@
+---
+title: "どこかにビューーン！那須塩原駅から那須どうぶつ王国へ1泊2日"
+description: "那須塩原駅前に泊まり、予約制シャトルで那須どうぶつ王国へ向かいます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "tochigi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "那須塩原駅", "那須どうぶつ王国", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/tochigi-dokokani-nasushiobara-animal-1night-2days/find47_G9zmJ.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+那須塩原駅前に泊まり、翌日は高原の那須どうぶつ王国へ。駅発着の無料シャトルを予約して動物たちに会いに行きます。
+
+<TourismPhoto src={regionalPhoto} alt="秋の紅葉に包まれた那須岳" caption="秋の那須岳。この山の写真は那須どうぶつ王国内で撮影されたものではありません。" credit="秋燃ゆる那須岳／9689tatsuya（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/G9zmJ.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="東京〜那須塩原は指定された直通新幹線。無料シャトルは往復各1便で、行き・帰りそれぞれ前日17時までの予約が必要です。通常は駅9時15分発、駅17時40分着。復路新幹線に十分な余裕がある日を選び、営業日・時刻を予約時に確認してください。" />
+
+那須どうぶつ王国と宿の公式案内をもとにしています（2026年12月5日確認）。季節や臨時便により運行・営業条件が変わる場合があります。
+
+## 1日目：那須塩原駅前へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 那須塩原駅 → 駅前泊', steps: [
+  { title: '指定新幹線で那須塩原駅に到着', points: ['施設の営業日と、翌日の往復シャトルを予約済みか確認します。'], transitDetail: { method: '徒歩', route: '那須塩原駅西口 → 東横INN那須塩原駅西口', specs: ['徒歩約1分。'] }, links: [{ label: '東横イン公式：ホテル案内', href: 'https://www.toyoko-inn.com/lp/new_open/00372/' }] },
+  { title: '東横INN那須塩原駅西口に宿泊', image: rakutenHotels.hotel198329.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel198329, points: ['翌朝の出発に備えます。料金や食事は予約時に確認。'] }
+]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel78180, note: '那須塩原駅西口から徒歩約3分。駅前で宿を選ぶ際の候補です。' }
+]} />
+
+## 2日目：那須どうぶつ王国へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '那須塩原駅 → 那須どうぶつ王国 → 那須塩原駅', steps: [
+  { title: '駅西口から予約した無料シャトルに乗る', points: ['通常は9時15分発。定刻に出発するため、乗り場へ早めに向かいます。'], transitDetail: { method: '無料シャトルバス', route: '那須塩原駅 → 那須どうぶつ王国', specs: ['完全予約制。往路・復路をそれぞれ前日17時までに予約。'] }, links: [{ label: '那須どうぶつ王国：シャトル案内', href: 'https://nasu-oukoku.com/?p=1607' }] },
+  { title: '那須どうぶつ王国を楽しむ', duration: '滞在の目安 約6時間', points: ['屋内外の展示や動物たちを見学。入園料、営業日、パフォーマンスや冬季の公開エリアを確認します。'], transitDetail: { method: '無料シャトルバス', route: '那須どうぶつ王国 → 那須塩原駅', specs: ['通常16時30分発・駅17時40分着。道路状況で遅れる可能性あり。'] }, links: [{ label: '那須どうぶつ王国公式：営業カレンダー', href: 'https://nasu-oukoku.com/' }] },
+  { title: '那須塩原駅から指定新幹線で帰る', points: ['遅延を見込んで十分な接続時間を確保。ホテルに荷物を預けた場合は受け取る時間も必要です。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事・入園料が必要です。シャトルは無料ですが席に限りがあり、運休や満席、早い帰りの新幹線には対応できない場合があります。
+
+<TransitBookingHub destination="那須" station="那須塩原駅" pref="tochigi" ticketType="dokokani" />
+
+[那須塩原駅ガイドへ戻る](/special/dokokanibyun/station/nasushiobara/)

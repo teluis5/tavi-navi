@@ -1,0 +1,32 @@
+---
+import SpotUnit from './SpotUnit.astro';
+
+interface HotelChoice {
+  name: string;
+  imageUrl: string;
+  rakutenUrl: string;
+  yahooUrl?: string;
+  jalanUrl?: string;
+  note: string;
+}
+
+interface Props {
+  hotels: HotelChoice[];
+}
+
+const { hotels } = Astro.props;
+---
+
+<section class="dokokani-hotel-choices" aria-label="ほかの宿泊候補">
+  <h3>ほかの宿泊候補</h3>
+  <p>行程は上記の宿を例にしています。別の宿に泊まる場合は、駅や観光先への移動時間をご確認ください。</p>
+  {hotels.map((hotel) => (
+    <SpotUnit
+      title={hotel.name}
+      image={hotel.imageUrl}
+      imageCredit="楽天トラベル"
+      hotelData={hotel}
+      points={[hotel.note]}
+    />
+  ))}
+</section>

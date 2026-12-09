@@ -15,6 +15,22 @@ export interface DokokaniStation {
 }
 
 export const DOKOKANI_STATIONS: DokokaniStation[] = [
+  // 首都圏発の候補駅（JR東日本 2025年10月公表資料）
+  { id: 'nasushiobara', name: '那須塩原', line: '東北', prefId: 'tochigi', prefName: '栃木県', noCarRating: '◯ バスで名所', highlight: '那須・塩原方面への玄関口。温泉や自然、黒磯の街歩きを楽しめます。', travelTimeFromTokyo: '列車により異なります', bestSpot: '那須高原・塩原温泉・黒磯' },
+  { id: 'shinshirakawa', name: '新白河', line: '東北', prefId: 'fukushima', prefName: '福島県', noCarRating: '◯ バスで名所', highlight: '白河の城下町や関跡を訪ねる旅の玄関口です。', travelTimeFromTokyo: '列車により異なります', bestSpot: '小峰城・南湖公園・白河の関' },
+  { id: 'shiroishizao', name: '白石蔵王', line: '東北', prefId: 'miyagi', prefName: '宮城県', noCarRating: '◯ バスで名所', highlight: '白石城の城下町や蔵王方面へ向かう駅です。', travelTimeFromTokyo: '列車により異なります', bestSpot: '白石城・武家屋敷・遠刈田温泉' },
+  { id: 'furukawa', name: '古川', line: '東北', prefId: 'miyagi', prefName: '宮城県', noCarRating: '◯ バスで名所', highlight: '大崎市の中心駅。陸羽東線に乗り換えて鳴子温泉方面へ。', travelTimeFromTokyo: '列車により異なります', bestSpot: '鳴子温泉・鳴子峡' },
+  { id: 'kurikomakogen', name: 'くりこま高原', line: '東北', prefId: 'miyagi', prefName: '宮城県', noCarRating: '△ レンタカー推奨', highlight: '栗原市にある、栗駒山や伊豆沼方面への玄関口です。', travelTimeFromTokyo: '列車により異なります', bestSpot: '栗駒山・伊豆沼' },
+  { id: 'mizusawaesashi', name: '水沢江刺', line: '東北', prefId: 'iwate', prefName: '岩手県', noCarRating: '△ レンタカー推奨', highlight: '岩手県奥州市の駅。水沢と江刺の歴史や文化を訪ねる拠点です。', travelTimeFromTokyo: '列車により異なります', bestSpot: 'えさし藤原の郷・奥州市の街歩き' },
+  { id: 'kitakami', name: '北上', line: '東北', prefId: 'iwate', prefName: '岩手県', noCarRating: '◯ バスで名所', highlight: '北上川沿いの展勝地や、郷土芸能に出会う旅の拠点です。', travelTimeFromTokyo: '列車により異なります', bestSpot: '北上展勝地・みちのく民俗村' },
+  { id: 'iwatenumakunai', name: 'いわて沼宮内', line: '東北', prefId: 'iwate', prefName: '岩手県', noCarRating: '△ レンタカー推奨', highlight: '岩手町の駅。北上川源流や彫刻のある風景を訪ねます。', travelTimeFromTokyo: '列車により異なります', bestSpot: '石神の丘美術館・北上川源流' },
+  { id: 'ninohe', name: '二戸', line: '東北', prefId: 'iwate', prefName: '岩手県', noCarRating: '◯ バスで名所', highlight: '岩手県北の玄関口。漆の文化や馬仙峡の景観を訪ねます。', travelTimeFromTokyo: '列車により異なります', bestSpot: '馬仙峡・浄法寺' },
+  { id: 'shichinohe-towada', name: '七戸十和田', line: '東北', prefId: 'aomori', prefName: '青森県', noCarRating: '◯ バスで名所', highlight: '七戸町にある、十和田市や下北方面への玄関口です。', travelTimeFromTokyo: '列車により異なります', bestSpot: '十和田市現代美術館・官庁街通り' },
+  { id: 'takahata', name: '高畠', line: '山形', prefId: 'yamagata', prefName: '山形県', noCarRating: '◯ バスで名所', highlight: 'ぶどうの産地として知られる高畠町の駅です。', travelTimeFromTokyo: '列車により異なります', bestSpot: '高畠ワイナリー・高畠町の街歩き' },
+  { id: 'akayu', name: '赤湯', line: '山形', prefId: 'yamagata', prefName: '山形県', noCarRating: '◯ バスで名所', highlight: '南陽市の赤湯温泉やワイナリーを訪ねる拠点です。', travelTimeFromTokyo: '列車により異なります', bestSpot: '赤湯温泉・烏帽子山公園' },
+  { id: 'tendo', name: '天童', line: '山形', prefId: 'yamagata', prefName: '山形県', noCarRating: '◎ 駅前完結', highlight: '将棋駒の産地として知られる天童。駅周辺の文化施設や温泉街を訪ねます。', travelTimeFromTokyo: '列車により異なります', bestSpot: '天童市将棋資料館・天童温泉' },
+  { id: 'sakuranbo-higashine', name: 'さくらんぼ東根', line: '山形', prefId: 'yamagata', prefName: '山形県', noCarRating: '△ レンタカー推奨', highlight: '果樹栽培が盛んな東根市の玄関口。果物の季節や東根温泉を楽しめます。', travelTimeFromTokyo: '列車により異なります', bestSpot: '東根温泉・果樹園' },
+  { id: 'murayama', name: '村山', line: '山形', prefId: 'yamagata', prefName: '山形県', noCarRating: '△ レンタカー推奨', highlight: '最上川が流れる村山市の駅。バラ園やそばを楽しめます。', travelTimeFromTokyo: '列車により異なります', bestSpot: '東沢バラ公園・最上川' },
   // 秋田新幹線
   {
     id: 'tazawako',

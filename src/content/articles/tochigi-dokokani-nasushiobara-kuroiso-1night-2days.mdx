@@ -1,0 +1,58 @@
+---
+title: "どこかにビューーン！那須塩原駅から黒磯のまちを歩く1泊2日"
+description: "那須塩原駅前に泊まり、黒磯駅前の図書館と公園を訪ねる旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "tochigi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "那須塩原駅", "黒磯", "黒磯公園", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/tochigi-dokokani-nasushiobara-kuroiso-1night-2days/find47_jUW0J.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+那須塩原駅の近くに泊まり、翌日は東北本線で黒磯へ。駅前の図書館と公園を巡り、地域の景色を楽しみます。
+
+<TourismPhoto src={regionalPhoto} alt="秋の那須連山・朝日岳" caption="秋の那須連山・朝日岳。写真の場所はこの行程に含まれません。" credit="朝日岳／Akiko_Toshinai（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/jUW0J.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="東京〜那須塩原の往復は指定された直通新幹線です。那須塩原〜黒磯の東北本線は別運賃。図書館「みるる」は月曜などに休館し、臨時休館もあります。開館と復路の列車を確認してください。" />
+
+那須塩原市観光局、市、ホテルの公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：那須塩原駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 那須塩原駅 → 駅前泊', steps: [
+  { title: '指定新幹線で那須塩原駅へ', points: ['翌日の黒磯行きと帰りの新幹線を確認。'], transitDetail: { method: '徒歩', route: '那須塩原駅西口 → 東横INN那須塩原駅西口', specs: ['徒歩約1分。'] }, links: [{ label: '東横イン公式：施設情報', href: 'https://www.toyoko-inn.com/lp/new_open/00372/' }] },
+  { title: '東横INN那須塩原駅西口に宿泊', image: rakutenHotels.hotel198329.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel198329, points: ['駅近くを拠点に翌日の散策に備えます。料金や食事は予約時に確認。'] }
+]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel78180, note: '那須塩原駅西口から徒歩約3分。駅前で宿を選ぶ際の候補です。' }
+]} />
+
+## 2日目：黒磯の駅前から公園へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '那須塩原駅 → 黒磯駅 → みるる → 黒磯公園 → 那須塩原駅', steps: [
+  { title: '東北本線で黒磯駅へ', points: ['新幹線とは別の在来線に乗ります。'], transitDetail: { method: 'JR東北本線', route: '那須塩原駅 → 黒磯駅', specs: ['別運賃。往復の時刻を確認。'] } },
+  { title: '那須塩原市図書館「みるる」', duration: '滞在の目安 45分', points: ['駅に隣接する図書館で本を手に取り、建物の雰囲気を楽しみます。開館日と利用案内を確認。'], transitDetail: { method: '徒歩', route: '黒磯駅前 → 黒磯公園', specs: ['駅西口から公園まで徒歩約15分。'] }, links: [{ label: '那須塩原市観光局：黒磯駅周辺', href: 'https://nasushiobara-kanko.jp/spots/395/' }, { label: '図書館公式', href: 'https://www.nasushiobara-library.jp/' }] },
+  { title: '黒磯公園と那珂川河畔', duration: '散策の目安 60分', points: ['公園を歩き、天気がよければ橋の周辺から那珂川と那須連山を眺めます。'], transitDetail: { method: '徒歩・JR東北本線', route: '黒磯公園 → 黒磯駅 → 那須塩原駅', specs: ['戻りの在来線と指定新幹線に余裕を取る。'] }, links: [{ label: '那須塩原市：黒磯公園', href: 'https://www.city.nasushiobara.tochigi.jp/shisetsuannai_shisetsuyoyaku/koen/8060.html' }, { label: '観光局：公園へのアクセス', href: 'https://nasushiobara-kanko.jp/spots/11741/' }] },
+  { title: '那須塩原駅から指定新幹線で帰る', points: ['宿に荷物を預けた場合は受け取る時間を確保します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、在来線往復と宿泊・食事代が必要です。散策は雪や雨の状況に応じて短くします。
+
+<TransitBookingHub destination="那須塩原" station="那須塩原駅" pref="tochigi" ticketType="dokokani" />
+
+[那須塩原駅ガイドへ戻る](/special/dokokanibyun/station/nasushiobara/)

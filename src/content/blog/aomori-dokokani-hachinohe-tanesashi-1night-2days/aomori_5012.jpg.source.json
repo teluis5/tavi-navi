@@ -1,0 +1,149 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_5012",
+  "asset_id": "aomori_5012",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_5012.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_5012.html",
+    "raw_id": "5012",
+    "photoId": "5012"
+  },
+  "subject": {
+    "photoId": "5012",
+    "titleJa": "種差海岸の天然芝生地",
+    "titleEn": "Tanesashi Natural Lawns along the Coast",
+    "title_ja": "種差天然芝生地",
+    "title_en": "種差天然芝生地",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "cityEn": "八戸 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "自然・景観"
+    ],
+    "category": "自然・景観",
+    "description": "天然芝の草原が広がる種差海岸は、日本でも稀有な場所として知られている。雄大な太平洋の眺望と広大な芝が広がる開放的な風景は、多くの文人や画家などを魅了した。夏の晴れた日には、青空と青々したみどり色に彩られ、多くの家族連れなどがピクニックを楽しんでいる。",
+    "orientation": "横",
+    "rawTitleJa": "種差天然芝生地",
+    "season": "summer",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "天然芝生地",
+      "太平洋",
+      "ウミネコ",
+      "家族連れ"
+    ],
+    "tags": [
+      "種差海岸",
+      "天然芝生地",
+      "八戸市",
+      "青森県",
+      "海沿いの公園",
+      "ウミネコ",
+      "絶景スポット",
+      "夏旅"
+    ],
+    "tagsEn": [
+      "Tanesashi Coast",
+      "natural lawn",
+      "Hachinohe",
+      "Aomori",
+      "ocean view",
+      "seagulls"
+    ]
+  },
+  "specs": {
+    "width": 4823,
+    "height": 3219,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 6996324,
+    "sha256": "5342daaddb06f47dd542f06b78e8fa2865008d73bc2952491b8b8088af96a3d8",
+    "filename": "aomori_5012.jpg",
+    "originalFilename": "5012_種差天然芝生地.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "種差海岸の天然芝生地（青森県）- 青い海とどこまでも広がる緑の天然芝が美しい種差海岸。ウミネコが飛び交う開放的な景観の中で、家族がのんびりと過ごす爽やかな初夏のひとコマ。",
+      "caption": "青い海とどこまでも広がる緑の天然芝が美しい種差海岸。ウミネコが飛び交う開放的な景観の中で、家族がのんびりと過ごす爽やかな初夏のひとコマ。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Tanesashi Natural Lawns along the Coast - A refreshing early summer scene at Tanesashi Coast, where endless green natural lawns meet the deep blue ocean, with families relaxing and seagulls flying freely.",
+      "caption": "A refreshing early summer scene at Tanesashi Coast, where endless green natural lawns meet the deep blue ocean, with families relaxing and seagulls flying freely."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_5012.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 33574,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青い海とどこまでも広がる緑の天然芝が美しい種差海岸。ウミネコが飛び交う開放的な景観の中で、家族がのんびりと過ごす爽やかな初夏のひとコマ。",
+    "descriptionEn": "A refreshing early summer scene at Tanesashi Coast, where endless green natural lawns meet the deep blue ocean, with families relaxing and seagulls flying freely.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "travel_model_course",
+    "hasPeople": true,
+    "peopleStyle": "crowd_lively",
+    "dominantColor": "green",
+    "mood": [
+      "serene",
+      "vibrant"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "family",
+      "couple",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森県の絶景スポット紹介",
+      "種差海岸の観光モデルコース",
+      "子連れ旅におすすめの自然公園"
+    ]
+  }
+}

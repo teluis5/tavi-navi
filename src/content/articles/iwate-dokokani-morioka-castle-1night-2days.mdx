@@ -1,0 +1,60 @@
+---
+title: "どこかにビューーン！盛岡駅から城下町の歴史を歩く1泊2日"
+description: "盛岡駅前に泊まり、盛岡城跡公園ともりおか歴史文化館を巡る徒歩中心の旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "盛岡駅", "盛岡城跡公園", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import find47PhotoCvlhe from '../blog/iwate-dokokani-morioka-castle-1night-2days/find47_Cvlhe.jpg';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+北上川と中津川が流れる城下町・盛岡。駅前に泊まり、翌日は盛岡城跡の石垣と、隣接する歴史文化館の展示を訪ねます。
+
+<TourismPhoto src={find47PhotoCvlhe} alt="春の盛岡城跡公園" caption="春の盛岡城跡公園" credit="盛岡城跡公園／Cygnus_morioka（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/Cvlhe.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="2日目の歴史文化館の開館日・入場締切と、散策後に盛岡駅へ戻れる復路新幹線を確認してください。雪や雨の日は徒歩時間を長めに取ります。" />
+
+盛岡市と宿の公式案内に基づく計画です（2026年12月5日確認）。展示と交通は旅行日に再確認してください。
+
+## 1日目：盛岡駅周辺で夕食
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 盛岡駅 → 駅周辺 → 駅直結ホテル', steps: [
+  { title: '東京駅から指定された新幹線で盛岡駅へ', points: ['到着後は翌日の帰りの列車時刻を確認。駅周辺で夕食を選び、盛岡の食文化を楽しみます。'], transitDetail: { method: '徒歩約1分', route: '盛岡駅 → ホテルメトロポリタン盛岡 本館' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://morioka.metropolitan.jp/access/' }] },
+  { title: 'ホテルメトロポリタン盛岡 本館に宿泊', image: rakutenHotels.hotel395.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel395, points: ['盛岡駅に近く、翌日の街歩きと新幹線への移動に便利です。宿泊費、チェックイン時刻、朝食は予約時に確認します。'], links: [{ label: 'ホテル公式', href: 'https://morioka.metropolitan.jp/' }] }
+]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel396, note: '盛岡駅から徒歩約3分。本館とは別のホテルです。' },
+  { ...rakutenHotels.hotel183248, note: '盛岡駅東口から徒歩約4分。プランと食事条件は予約時に確認しましょう。' }
+]} />
+
+## 2日目：盛岡城跡と歴史文化館へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '盛岡駅 → 盛岡城跡公園 → もりおか歴史文化館 → 盛岡駅', steps: [
+  { title: '朝食後、盛岡城跡公園へ', points: ['北上川を渡って街の中心部へ。歩道や石垣を眺めながら公園に向かいます。'], transitDetail: { method: '徒歩または路線バス', route: '盛岡駅 → 盛岡城跡公園', specs: ['歴史文化館までは駅から徒歩20分程度。バス利用時は当日の便を確認。'] }, links: [{ label: '盛岡市：歴史文化館へのアクセス', href: 'https://www.city.morioka.iwate.jp/shisetsu/bunka/kinenkan/1006829.html' }] },
+  { title: '盛岡城跡公園', duration: '散策の目安 60分', points: ['石垣が残る城跡を歩きます。足元の凍結や雨に注意。'], transitDetail: { method: '徒歩', route: '盛岡城跡公園 → もりおか歴史文化館', specs: ['文化館は公園の一角にあります。'] }, links: [{ label: '岩手県観光：歴史文化館', href: 'https://iwatetabi.jp/spots/5869/' }] },
+  { title: 'もりおか歴史文化館', duration: '見学の目安 60分', points: ['城下町の歴史や祭りの文化に触れます。展示室ごとの料金、休館日と最終入場は事前に確認します。'], links: [{ label: '歴史文化館公式：利用案内', href: 'https://www.morireki.jp/infor/' }], transitDetail: { method: '徒歩または路線バス', route: '歴史文化館 → 盛岡駅', specs: ['駅への徒歩は約20分を目安に、交通と天候に余裕を取ります。'] } },
+  { title: '盛岡駅周辺で昼食・買い物をして帰路へ', points: ['宿などから荷物を受け取り、指定列車の発車前に改札へ。列車が早いときは散策を短縮します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTとは別に、宿泊・食事代、利用する展示室の観覧料とバス代が必要です。2日目は公園と文化館で約2時間を見込み、徒歩・待ち時間・食事・荷物受取を加え、帰りの列車に間に合うことを確認します。
+
+<TransitBookingHub destination="盛岡" station="盛岡駅" pref="iwate" ticketType="dokokani" />
+
+[盛岡駅ガイドへ戻る](/special/dokokanibyun/station/morioka/)

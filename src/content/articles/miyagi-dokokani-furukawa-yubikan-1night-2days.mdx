@@ -1,0 +1,51 @@
+---
+title: "どこかにビューーン！古川駅から旧有備館と庭園へ1泊2日"
+description: "古川駅前に泊まり、陸羽東線で岩出山の旧有備館および庭園を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "古川駅", "旧有備館", "岩出山", "陸羽東線"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+古川から陸羽東線に乗って岩出山へ。旧有備館の建物と池を配した庭園で、地域の歴史をゆっくり味わいます。
+
+<TrainCondition text="東京〜古川は指定された直通新幹線。古川〜有備館の陸羽東線は別運賃です。旧有備館は原則月曜（祝日は翌日）と12月29日〜1月3日が休館。列車の往復と復路新幹線を先に確認します。" />
+
+旧有備館、JR東日本、ホテルの公式情報をもとにしています（2026年12月5日確認）。
+
+## 1日目：古川駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 古川駅 → 駅前泊', steps: [
+  { title: '指定新幹線で古川駅へ', points: ['翌日の列車と施設の開館を確認。'], transitDetail: { method: '徒歩', route: '古川駅 → スマイルホテル古川', specs: ['駅正面口から徒歩約5分。'] }, links: [{ label: 'スマイルホテル古川公式', href: 'https://smile-hotels.com/hotels/furukawa/' }] },
+  { title: 'スマイルホテル古川に宿泊', image: rakutenHotels.hotel7163.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel7163, points: ['宿泊料金と食事条件は予約時に確認します。'] }
+]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel67980, note: '古川駅正面口から徒歩約2分。駅近くで宿を選ぶときの候補です。' }
+]} />
+
+## 2日目：岩出山の歴史と庭園
+
+<TravelTimeline days={[{ dayNumber: 2, title: '古川駅 → 有備館駅 → 旧有備館および庭園 → 古川駅', steps: [
+  { title: '古川駅から陸羽東線へ', points: ['指定新幹線とは別に在来線を利用。有備館駅に停まる列車を確認します。'], transitDetail: { method: 'JR陸羽東線', route: '古川駅 → 有備館駅', specs: ['往復運賃は別途必要。'] }, links: [{ label: 'JR東日本：古川駅時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1388/1388040.html' }] },
+  { title: '旧有備館および庭園', duration: '見学の目安 90分', points: ['有備館駅から徒歩約1分。学問所として用いられた建物と庭園を見学します。9〜17時、最終入館16時30分。大人400円。'], transitDetail: { method: '徒歩・JR陸羽東線', route: '旧有備館 → 有備館駅 → 古川駅', specs: ['列車本数を確認し、新幹線乗り継ぎに余裕を取る。'] }, links: [{ label: '旧有備館公式：観覧・交通', href: 'https://yubikan.jp/admission/index.html' }] },
+  { title: '古川駅から指定列車で帰路へ', points: ['荷物を宿に預けた場合は駅へ戻った後に受け取る時間を確保。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、陸羽東線往復、入館、宿泊・食事代が必要です。天候や列車運行、施設の臨時休館は旅行日に確認します。
+
+<TransitBookingHub destination="岩出山" station="古川駅" pref="miyagi" ticketType="dokokani" />
+
+[古川駅ガイドへ戻る](/special/dokokanibyun/station/furukawa/)

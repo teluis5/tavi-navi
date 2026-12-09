@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_Xvpfi",
+  "provider": {
+    "nameJa": "北上市",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/Xvpfi.html"
+  },
+  "subject": {
+    "titleJa": "北上・みちのく芸能まつり",
+    "sourceFields": {
+      "photoNo": "NO.00000007",
+      "h1Raw": "岩手県 北上・みちのく芸能まつり",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "",
+      "photographerUrl": "",
+      "shootingProfile": {},
+      "views": 1829,
+      "downloads": 3547,
+      "latitude": 39.297868,
+      "longitude": 141.109732,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.297868,141.109732&ll=39.297868,141.109732&z=14",
+      "selectedSize": "S",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 851 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/007/s.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_Xvpfi.jpg",
+    "width": 1280,
+    "height": 851,
+    "fileSizeBytes": 473230,
+    "sha256": "370f2280ba50c70d42910fba5d0382a310e3e7b5df12c5a1d2b0bb3777bf3d19"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "北上・みちのく芸能まつり、©北上市、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "北上・みちのく芸能まつり（©北上市、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/Xvpfi.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/000/007/s.jpg",
+    "retrievedAt": "2026-11-30T06:50:24.725508+00:00"
+  }
+}

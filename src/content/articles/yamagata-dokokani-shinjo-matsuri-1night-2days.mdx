@@ -1,0 +1,56 @@
+---
+title: "新庄駅から新庄まつりと城跡へ｜歴史を歩く1泊2日"
+description: "新庄駅を起点に山車を展示する歴史センターと最上公園を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "新庄駅", "新庄まつり"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import SpotUnit from '../../components/SpotUnit.astro';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import festivalPhoto from '../blog/yamagata-dokokani-shinjo-matsuri-1night-2days/yamagata_28.jpg';
+import photoShinjoCastle from '../blog/dokokani-shinjo-matsuri-1night-2days/yamagata_6.jpg';
+
+新庄まつりの山車を間近に見て、かつての城跡を歩く旅。市街地に泊まって、祭りと城下町の歴史をたどります。
+
+<TourismPhoto src={photoShinjoCastle} alt="春の新庄城跡・最上公園" caption="春の新庄城跡。桜の見頃は年によって変わります。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_6.html" />
+
+<TrainCondition text="東京〜新庄は指定された直通の山形新幹線です。宿泊・食事・入館や市内移動は別料金です。" />
+
+施設・交通の公式案内を2026年12月5日に確認しています。営業時間や運行は旅行前に再確認してください。
+
+## 1日目：新庄に到着
+
+1. 東京駅から指定列車で新庄駅へ。駅に併設された「ゆめりあ」で最上地方の情報や土産を探します。
+2. 新庄駅東口から徒歩約1分のホテルルートイン新庄駅前にチェックイン。駅に近く、翌朝の出発や帰りの荷物の受け取りに便利です。夕食は市街地の飲食店へ。店の営業日は事前に確認しましょう。
+
+<SpotUnit title="ホテルルートイン新庄駅前" image={rakutenHotels.hotel44176.imageUrl} imageCredit="楽天トラベル" hotelData={rakutenHotels.hotel44176} />
+
+<TourismPhoto src={festivalPhoto} alt="新庄まつりの山車" caption="夏の新庄まつり開催時の風景。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_28.html" />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel17757, note: '新庄駅西口から徒歩圏内。駅周辺で宿を選ぶ際のもう一つの候補です。' }
+]} />
+
+## 2日目：山車と城跡
+
+1. 新庄駅から徒歩約15分の新庄ふるさと歴史センターへ。展示された山車や歴史・民俗資料を見学します。
+2. 隣接する最上公園へ。新庄城跡に残る堀や石垣を眺め、園内を散策します。春は桜、冬は積雪によって歩ける範囲が変わります。
+3. 徒歩またはタクシーで駅へ戻り、指定列車で東京へ。
+
+歴史センターは9時〜16時30分、入場は16時まで。原則火曜と祝日の翌日、年末年始に休館します。大人300円。詳しい例外日や臨時休館は出発前に公式案内を確認してください。
+
+[新庄市：ふるさと歴史センター](https://www.city.shinjo.yamagata.jp/li/030/020/040/index.html)／[最上地域観光協議会：最上公園](https://kanko-mogami.jp/spot/mogamikouenshinjoujoushi/)／[ゆめりあ](https://kanko-mogami.jp/spot/yumelia/)／[ホテル公式](https://www.route-inn.co.jp/hotel_list/yamagata/index_hotel_id_512/parking/)
+
+<TransitBookingHub destination="新庄" station="新庄駅" pref="yamagata" ticketType="dokokani" />
+
+[新庄駅ガイドへ戻る](/special/dokokanibyun/station/shinjo/)

@@ -1,0 +1,60 @@
+---
+title: "どこかにビューーン！一ノ関駅から平泉の中尊寺と毛越寺へ1泊2日"
+description: "一ノ関駅前に泊まり、東北本線で平泉へ。中尊寺と毛越寺を訪ね、奥州藤原氏の歴史に触れる旅です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "一ノ関駅", "平泉", "中尊寺", "毛越寺", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/iwate-dokokani-ichinoseki-hiraizumi-1night-2days/find47_j0xeh.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+岩手県南の一ノ関駅から、奥州藤原氏ゆかりの平泉へ。中尊寺と毛越寺の境内を歩き、浄土の庭園や金色堂を訪ねる1泊2日です。
+
+<TourismPhoto src={regionalPhoto} alt="夏の一関市・厳美渓" caption="一関市にある厳美渓の夏。写真の場所はこの平泉の行程には含まれません。" credit="岩手県一関市 厳美渓／T-KIMURA（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/j0xeh.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="平泉への東北本線や町内のバスは新幹線とは別運賃です。各寺の拝観時間と町内の移動、平泉から一ノ関への列車を確認し、復路新幹線に間に合うことが必要です。中尊寺の参道には坂があります。" />
+
+中尊寺・毛越寺と交通事業者、宿の公式案内を基に作成しました（2026年12月5日確認）。運行・拝観条件は旅行日に再確認してください。
+
+## 1日目：一ノ関駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 一ノ関駅 → 駅周辺 → 駅前泊', steps: [
+  { title: '東京駅から指定された新幹線で一ノ関駅へ', points: ['翌日の東北本線と復路新幹線を確認。駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約1分', route: '一ノ関駅 → ホテル松の薫一関' }, links: [{ label: 'ホテル公式', href: 'https://matsunoka.jp/' }] },
+  { title: 'ホテル松の薫一関に宿泊', image: rakutenHotels.matsunokaIchinoseki.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.matsunokaIchinoseki, points: ['JR一ノ関駅から徒歩1分。翌日の平泉への出発に便利です。料金、朝食、荷物の扱いは予約時に確認します。'], links: [{ label: 'ホテル公式：よくある質問', href: 'https://matsunoka.jp/faq/' }] }
+]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel70882, note: '一ノ関駅西口から徒歩約2分。駅周辺で宿を選びたいときの候補です。' },
+  { ...rakutenHotels.hotel54959, note: '一ノ関駅西口から徒歩約1分。プランや食事条件は予約時に確認しましょう。' }
+]} />
+
+## 2日目：東北本線で平泉へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '一ノ関駅 → 平泉駅 → 毛越寺 → 中尊寺 → 一ノ関駅', steps: [
+  { title: '一ノ関駅から東北本線に乗車', points: ['帰りの列車と中尊寺から平泉駅への移動をあらかじめ確認。'], transitDetail: { method: 'JR東北本線・徒歩', route: '一ノ関駅 → 平泉駅 → 毛越寺', specs: ['東北本線は約9分で別運賃。平泉駅から毛越寺へは徒歩約7分。'] }, links: [{ label: '毛越寺：拝観と交通', href: 'https://www.motsuji.or.jp/seeing/' }] },
+  { title: '毛越寺', duration: '見学の目安 60分', points: ['浄土庭園の池の周りを歩きます。拝観料と時間を公式案内で確認。'], transitDetail: { method: '巡回バスなど', route: '毛越寺 → 中尊寺', specs: ['平泉巡回バスの停留所と便を旅行日に確認します。'] }, links: [{ label: '毛越寺公式：拝観案内', href: 'https://www.motsuji.or.jp/seeing/' }] },
+  { title: '中尊寺と金色堂', duration: '見学の目安 90〜120分', points: ['月見坂を上り、金色堂・讃衡蔵などを拝観します。', 'バスの運行日、拝観料、季節別の受付時間を確認。'], transitDetail: { method: '巡回バスなど', route: '中尊寺 → 平泉駅', specs: ['駅へ戻る便と乗り場を確認します。'] }, links: [{ label: '中尊寺：アクセス', href: 'https://www.chusonji.or.jp/worship/access.html' }, { label: '岩手県交通：平泉巡回バス', href: 'https://www.iwatekenkotsu.co.jp/runrun_0419.html' }] },
+  { title: '一ノ関駅へ戻り指定列車で帰路へ', points: ['平泉駅から東北本線で一ノ関へ。食事、荷物受取、乗り換えの時間を確保します。'], transitDetail: { method: 'JR東北本線', route: '平泉駅 → 一ノ関駅', specs: ['運行時刻は旅行日に確認。'] } }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTとは別に、東北本線・バス運賃、各寺の拝観料、宿泊と食事代が必要です。2寺の見学だけで約2時間半以上を見込み、移動・待ち時間・食事・乗り換えを加えます。早い復路なら寺を一つに絞るなど調整してください。
+
+<TransitBookingHub destination="平泉" station="一ノ関駅" pref="iwate" ticketType="dokokani" />
+
+[一ノ関駅ガイドへ戻る](/special/dokokanibyun/station/ichinoseki/)

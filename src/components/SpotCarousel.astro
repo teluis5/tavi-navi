@@ -1,17 +1,46 @@
 ---
 import SpotUnit from './SpotUnit.astro';
+import TransitStepBlock from './TransitStepBlock.astro';
+import type { TimelineStep } from './TravelTimeline.astro';
 
 export interface Props {
-  options: any[];
+  options: TimelineStep[];
   leadHeading?: string;
   trackId?: string;
+  incomingStep?: TimelineStep;
+  outgoingStep?: TimelineStep;
 }
 
 const {
   options = [],
   leadHeading,
+  incomingStep,
+  outgoingStep,
   trackId = `carousel-track-${Math.random().toString(36).slice(2, 9)}`,
 } = Astro.props;
+
+const incomingTransit = (option: TimelineStep) => incomingStep && ({
+  transitDetail: option.incomingTransitDetail ?? incomingStep.transitDetail,
+  transit: incomingStep.transit,
+  transitBadge: incomingStep.transitBadge,
+  transitRoute: incomingStep.transitRoute,
+  transitSpecs: incomingStep.transitSpecs,
+  timetable: incomingStep.timetable,
+  connectionGuide: incomingStep.connectionGuide,
+});
+const outgoingTransit = (option: TimelineStep) => outgoingStep && ({
+  transitDetail: option.transitDetail ?? outgoingStep.transitDetail,
+  transit: option.transit ?? outgoingStep.transit,
+  transitBadge: option.transitBadge ?? outgoingStep.transitBadge,
+  transitRoute: option.transitRoute ?? outgoingStep.transitRoute,
+  transitSpecs: option.transitSpecs ?? outgoingStep.transitSpecs,
+  timetable: option.timetable ?? outgoingStep.timetable,
+  connectionGuide: option.connectionGuide ?? outgoingStep.connectionGuide,
+});
+const differsByOption = (resolve: (option: TimelineStep) => unknown) =>
+  new Set(options.map((option) => JSON.stringify(resolve(option)))).size > 1;
+const incomingVaries = !!incomingStep && differsByOption(incomingTransit);
+const outgoingVaries = !!outgoingStep && differsByOption(outgoingTransit);
 
 function cleanText(text?: string): string {
   if (!text) return '';
@@ -20,6 +49,10 @@ function cleanText(text?: string): string {
 ---
 
 <div class="spot-carousel-container" data-track-id={trackId}>
+  {incomingStep && !incomingVaries && options[0] && <TransitStepBlock {...incomingTransit(options[0])} />}
+  {incomingVaries && <div class="carousel-transit-panels">{options.map((option, index) => (
+    <div data-carousel-incoming aria-hidden={index !== 0 ? 'true' : 'false'} inert={index !== 0}><TransitStepBlock {...incomingTransit(option)} /></div>
+  ))}</div>}
   {leadHeading && (
     <div class="spot-lead-heading carousel-lead-heading">
       <h3 class="lead-text">{leadHeading}</h3>
@@ -59,6 +92,8 @@ function cleanText(text?: string): string {
             images={opt.images}
             imageLayout={opt.imageLayout}
             imageCredit={opt.imageCredit}
+            imageMetadata={opt.imageMetadata}
+            video={opt.video}
             isImageSample={opt.isImageSample}
             points={opt.points}
             links={opt.links}
@@ -83,6 +118,10 @@ function cleanText(text?: string): string {
       </div>
     )}
   </div>
+  {outgoingVaries && <div class="carousel-transit-panels">{options.map((option, index) => (
+    <div data-carousel-outgoing aria-hidden={index !== 0 ? 'true' : 'false'} inert={index !== 0}><TransitStepBlock {...outgoingTransit(option)} /></div>
+  ))}</div>}
+  {outgoingStep && !outgoingVaries && options[0] && <TransitStepBlock {...outgoingTransit(options[0])} />}
 </div>
 
 <script>
@@ -95,8 +134,12 @@ function cleanText(text?: string): string {
       const tabScroll = container.querySelector<HTMLElement>('.swipe-tab-scroll');
       const dots = container.querySelectorAll<HTMLElement>('.indicator-dot');
       const slides = container.querySelectorAll<HTMLElement>('.carousel-slide-item');
+      const incomingPanels = container.querySelectorAll<HTMLElement>('[data-carousel-incoming]');
+      const outgoingPanels = container.querySelectorAll<HTMLElement>('[data-carousel-outgoing]');
 
       if (!track || slides.length === 0) return;
+      if (track.dataset.carouselReady) return;
+      track.dataset.carouselReady = 'true';
 
       const updateActive = (idx: number, scrollTab = false) => {
         tabs.forEach((tab, i) => {
@@ -114,9 +157,21 @@ function cleanText(text?: string): string {
         });
 
         slides.forEach((slide, i) => {
-          slide.classList.toggle('is-active-slide', i === idx);
+          const active = i === idx;
+          if (!active && slide.contains(document.activeElement)) track.focus({ preventScroll: true });
+          slide.classList.toggle('is-active-slide', active);
+          slide.inert = !active;
+          slide.setAttribute('aria-hidden', String(!active));
+        });
+        [...incomingPanels, ...outgoingPanels].forEach((panel) => {
+          const panels = panel.hasAttribute('data-carousel-incoming') ? incomingPanels : outgoingPanels;
+          const inactive = panels[idx] !== panel;
+          panel.setAttribute('aria-hidden', String(inactive));
+          panel.inert = inactive;
         });
       };
+
+      updateActive(0);
 
       // タブクリック：画面全体の縦スクロールを一切巻き込まず、トラック内のみ横スクロール
       tabs.forEach((tab) => {
@@ -137,8 +192,6 @@ function cleanText(text?: string): string {
       track.addEventListener('mousedown', () => { isUserInteracting = true; }, { passive: true });
 
       track.addEventListener('scroll', () => {
-        if (!isUserInteracting) return;
-
         clearTimeout(scrollTimer);
         scrollTimer = setTimeout(() => {
           const trackRect = track.getBoundingClientRect();
@@ -157,7 +210,7 @@ function cleanText(text?: string): string {
             }
           });
 
-          updateActive(closestIdx, true);
+          updateActive(closestIdx, isUserInteracting);
         }, 50);
       }, { passive: true });
     });
@@ -173,6 +226,10 @@ function cleanText(text?: string): string {
     width: 100%;
     margin: 0;
   }
+  .carousel-transit-panels { display: grid; }
+  .carousel-transit-panels > * { grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; }
+  .carousel-transit-panels > * > :global(.transit-vector-block) { flex: 1; }
+  .carousel-transit-panels > [aria-hidden="true"] { visibility: hidden; }
   .spot-lead-heading,
   .carousel-lead-heading {
     margin-bottom: 0.85rem;

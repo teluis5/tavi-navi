@@ -1,0 +1,55 @@
+---
+title: "どこかにビューーン！かみのやま温泉と上山城を巡る1泊2日"
+description: "かみのやま温泉に泊まり、上山城と武家屋敷三輪家を訪ねる旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "かみのやま温泉駅", "上山城", "武家屋敷"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import yamagataPhoto1559 from '../blog/yamagata-dokokani-kaminoyama-castle-1night-2days/yamagata_1559.jpg';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+山形新幹線で城下町と温泉のまちへ。旅館で一夜を過ごし、上山城と武家屋敷に残る歴史をたどります。
+
+<TrainCondition text="東京〜かみのやま温泉は指定された直通新幹線。宿の送迎は事前予約制で、迎え14時30分〜18時、送り8〜12時です。上山城は原則木曜、武家屋敷三輪家は水曜休館。年末年始や臨時休館にも注意してください。" />
+
+上山城、上山市、宿の公式情報をもとにしています（2026年12月5日確認）。
+
+## 1日目：葉山の温泉宿へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → かみのやま温泉駅 → 葉山舘', steps: [
+  { title: '指定新幹線でかみのやま温泉駅に到着', points: ['旅館へは事前予約した送迎、またはタクシーを利用。夕食時刻に間に合うか宿に確認します。'], transitDetail: { method: '要予約の送迎またはタクシー', route: 'かみのやま温泉駅 → 葉山舘', specs: ['送迎は事前に電話予約。タクシーは別料金。'] }, links: [{ label: '葉山舘公式：送迎', href: 'https://www.hayamakan.com/access/' }] },
+  { title: '葉山舘に宿泊', image: rakutenHotels.hayamakan.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hayamakan, points: ['温泉と食事を楽しみます。料金・食事条件は予約時に確認。'], links: [{ label: '葉山舘公式', href: 'https://www.hayamakan.com/' }] }
+]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel27923, note: 'かみのやま温泉駅から車で約6分。送迎の利用条件を宿に確認しましょう。' },
+  { ...rakutenHotels.hotel5323, note: 'かみのやま温泉駅から徒歩約13分。宿の送迎を使う場合は事前に確認しましょう。' }
+]} />
+
+## 2日目：城と武家屋敷
+
+<TravelTimeline days={[{ dayNumber: 2, title: '葉山舘 → 駅 → 上山城 → 武家屋敷 → 駅', steps: [
+  { title: '宿から駅へ', points: ['事前予約の送り、またはタクシーで駅に戻ります。荷物を預ける場合は受け取り時間も確保。'], transitDetail: { method: '送迎またはタクシー・徒歩', route: '葉山舘 → かみのやま温泉駅 → 上山城', specs: ['駅から上山城まで徒歩約12分。'] }, links: [{ label: '山形県観光情報：上山城', href: 'https://yamagatakanko.com/attractions/detail_2533.html' }] },
+  { title: '上山城郷土資料館', image: yamagataPhoto1559, imageCredit: '山形県（春の様子）', duration: '見学の目安 60分', points: ['城下町の歴史や資料を見学。開館日と展示を確認します。'], transitDetail: { method: '徒歩', route: '上山城 → 武家屋敷三輪家', specs: ['城周辺の道を散策。'] }, links: [{ label: '上山城公式：利用案内', href: 'https://kaminoyama-castle.info/openclose.html' }] },
+  { title: '武家屋敷三輪家', duration: '見学の目安 40分', points: ['城下町に残る屋敷を見学。9〜16時45分、大人220円。水曜と12月28日〜1月3日は休館。'], transitDetail: { method: '徒歩またはタクシー', route: '武家屋敷 → かみのやま温泉駅', specs: ['坂道と復路新幹線までの時間を確認。'] }, links: [{ label: '上山市：武家屋敷の公開情報', href: 'https://www.city.kaminoyama.yamagata.jp/soshiki/25/bunka-shisetsu.html' }] },
+  { title: '駅から指定列車で帰る', points: ['新幹線に乗る前に荷物を確認します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、宿泊・食事・各施設の入館料、必要に応じてタクシー代がかかります。休館日が重ならない日を選び、最新の開館情報をご確認ください。
+
+<TransitBookingHub destination="上山" station="かみのやま温泉駅" pref="yamagata" ticketType="dokokani" />
+
+[かみのやま温泉駅ガイドへ戻る](/special/dokokanibyun/station/kaminoyama-onsen/)

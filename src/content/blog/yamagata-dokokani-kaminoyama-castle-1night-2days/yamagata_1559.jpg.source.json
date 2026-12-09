@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1559",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_1559.html"
+  },
+  "subject": {
+    "titleJa": "上山城",
+    "titleEn": "Kaminoyama castle",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "1559",
+      "カテゴリ": [
+        "自然 / Nature",
+        "文化・歴史 / History and Culture"
+      ],
+      "エリア": [
+        "上山市 / Kaminoyama"
+      ],
+      "向き": [
+        "横 / Horizontal"
+      ],
+      "季節": [
+        "春 / Spring"
+      ],
+      "写真サイズ": "5184px×3456px (14MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_1559.jpg",
+    "width": 5184,
+    "height": 3456,
+    "fileSizeBytes": 14245557,
+    "sha256": "d43a02e9425cbd8cf1baffddadf05cf419d5e5a9f661850b6d5f4f862ad0ab1e"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1559.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": null
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_1559.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=1559&type=5",
+    "retrievedAt": "2026-11-25T02:37:12.760682+00:00"
+  }
+}

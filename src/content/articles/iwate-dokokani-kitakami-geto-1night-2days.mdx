@@ -1,0 +1,50 @@
+---
+title: "どこかにビューーン！北上駅から元湯夏油に泊まる1泊2日"
+description: "北上駅から予約制送迎で元湯夏油へ。春から秋に楽しむ山あいの温泉旅。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "春・夏・秋"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "北上駅", "元湯夏油", "温泉", "季節限定"]
+draft: false
+---
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/find47_ZulkL.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+北上の山あいにある元湯夏油へ。川沿いの露天風呂と自然の中で、春から秋だけの温泉滞在を楽しみます。
+
+<TourismPhoto src={regionalPhoto} alt="北上市の多聞院伊澤家住宅" caption="北上市の多聞院伊澤家住宅。写真の場所はこの夏油の行程には含まれません。" credit="多聞院伊澤家住宅／北上市（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/ZulkL.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="東京〜北上は指定された直通新幹線。元湯夏油は冬季休業中で、2027年5月中旬ごろ再開予定です。宿泊者の駅送迎は前日までの予約制。迎え13時45分発、送り宿8時50分発を目安に、指定列車・営業日・最新時刻が合うか宿に確認してください。" />
+
+JR東日本と日本秘湯を守る会の案内をもとにしています（2026年12月5日確認）。再開日や送迎時刻は変更される場合があります。
+
+## 1日目：山あいの湯宿へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 北上駅 → 元湯夏油', steps: [
+  { title: '北上駅から送迎で宿へ', points: ['前日までに宿へ電話で予約。指定列車が迎えに間に合わない場合は別の交通手段を相談します。'], transitDetail: { method: '宿泊者送迎（要予約）', route: '北上駅東口 → 元湯夏油', specs: ['北上駅発13時45分が目安。天候・道路状況に注意。'] }, links: [{ label: 'JR東日本：元湯夏油の営業・送迎', href: 'https://www.jreast.co.jp/the-onsen/geto.html' }] },
+  { title: '元湯夏油に宿泊', points: ['山の自然の中で温泉と食事を楽しみます。露天風呂の利用条件や食事時刻、料金は予約時に確認。'], links: [{ label: '日本秘湯を守る会：宿のアクセス', href: 'https://www.hitou.or.jp/provider/map?providerId=650' }] }
+]}]} />
+
+## 2日目：湯上がりに北上へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '元湯夏油 → 北上駅 → 東京駅', steps: [
+  { title: '朝の温泉を楽しみ出発', points: ['送迎の出発時刻と荷物を確認し、宿から北上駅へ戻ります。'], transitDetail: { method: '宿泊者送迎（要予約）', route: '元湯夏油 → 北上駅', specs: ['宿8時50分発が目安。実際の駅到着を宿に確認。'] }, links: [{ label: 'JR東日本：送迎の案内', href: 'https://www.jreast.co.jp/the-onsen/geto.html' }] },
+  { title: '北上駅から指定列車で帰る', points: ['道路状況による遅れも見込み、余裕を持って接続できる日を選びます。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事代と、送迎以外の交通を利用する場合はその料金が必要です。冬季は休業するため、予約前に営業再開を確認します。
+
+<TransitBookingHub destination="北上" station="北上駅" pref="iwate" ticketType="dokokani" />
+
+[北上駅ガイドへ戻る](/special/dokokanibyun/station/kitakami/)

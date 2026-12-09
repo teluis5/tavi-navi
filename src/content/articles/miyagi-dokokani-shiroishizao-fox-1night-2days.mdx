@@ -1,0 +1,52 @@
+---
+title: "どこかにビューーン！白石蔵王駅から宮城蔵王キツネ村へ1泊2日"
+description: "白石蔵王駅前に泊まり、山麓循環線またはタクシーでキツネ村を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "白石蔵王駅", "宮城蔵王キツネ村", "動物"]
+draft: false
+---
+import rakutenHotels from '../../data/hotel-catalog';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/miyagi-dokokani-shiroishizao-fox-1night-2days/find47_XXMcc.jpg';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+白石蔵王駅前を拠点に、宮城蔵王キツネ村へ。動物たちの暮らす姿を観察し、山麓の一日を楽しみます。
+
+<TourismPhoto src={regionalPhoto} alt="秋の蔵王の御釜" caption="秋の蔵王の御釜。写真は蔵王キツネ村ではなく、この行程には含まれません。" credit="蔵王の御釡／K_W_（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/XXMcc.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="東京〜白石蔵王は指定された直通新幹線。山麓循環線は別運賃で原則水曜運休、運行曜日は月により変動します。帰りのバスと新幹線の接続を確認し、合わない場合はタクシーを手配してください。施設の営業と入場条件も要確認。" />
+
+宮城蔵王キツネ村、タケヤ交通、ホテルの公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 白石蔵王駅 → 駅前泊', steps: [
+  { title: '指定列車で白石蔵王駅へ', points: ['翌日のバス運行と施設の営業を確認します。'], transitDetail: { method: '徒歩', route: '白石蔵王駅 → ベネシアンホテル白石蔵王', specs: ['駅前のホテルへ。'] }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.venezian.jp/access/' }] },
+  { title: 'ベネシアンホテル白石蔵王に宿泊', image: rakutenHotels.hotel20502.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel20502, points: ['駅前を拠点に翌日の観光に備えます。宿泊料金・食事条件は予約時に確認。'] }
+]}]} />
+
+## 2日目：蔵王山麓のキツネ村へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '白石蔵王駅 → 宮城蔵王キツネ村 → 白石蔵王駅', steps: [
+  { title: '駅からキツネ村へ出発', points: ['山麓循環線の運行日に利用するか、タクシーで向かいます。'], transitDetail: { method: '路線バスまたはタクシー', route: '白石蔵王駅 → 宮城蔵王キツネ村', specs: ['バスは先着順。運行日・時刻を事前確認。'] }, links: [{ label: 'タケヤ交通：山麓循環線', href: 'https://takeyakotsu.jp/zao-access/' }, { label: 'キツネ村公式：交通', href: 'https://zao-fox-village.com/access' }] },
+  { title: '宮城蔵王キツネ村を見学', duration: '見学の目安 90分', points: ['施設の注意事項を守り、動物との適切な距離を保って観察。営業時間・入場料を確認します。'], transitDetail: { method: '路線バスまたはタクシー', route: '宮城蔵王キツネ村 → 白石蔵王駅', specs: ['帰りの便が合わない場合、施設スタッフにタクシー手配を相談できます。'] }, links: [{ label: 'キツネ村公式：営業と注意事項', href: 'https://zao-fox-village.com/' }] },
+  { title: '白石蔵王駅から指定列車で帰る', points: ['天候や道路状況による遅れ、ホテルからの荷物受け取りも考えて余裕を取ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事、入場料、バスまたはタクシー代が必要です。バスが満席の場合や荒天時の代替手段も検討します。
+
+<TransitBookingHub destination="白石" station="白石蔵王駅" pref="miyagi" ticketType="dokokani" />
+
+[白石蔵王駅ガイドへ戻る](/special/dokokanibyun/station/shiroishizao/)

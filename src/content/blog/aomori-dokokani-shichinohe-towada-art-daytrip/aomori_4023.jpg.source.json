@@ -1,0 +1,149 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_4023",
+  "asset_id": "aomori_4023",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_4023.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_4023.html",
+    "raw_id": "4023",
+    "photoId": "4023"
+  },
+  "subject": {
+    "photoId": "4023",
+    "titleJa": "十和田市官庁街通りの桜並木",
+    "titleEn": "Cherry Blossom Tunnel at Government Office Street in Towada",
+    "title_ja": "官庁街通りの桜",
+    "title_en": "官庁街通りの桜",
+    "prefecture": "青森県",
+    "city": "十和田市",
+    "cityEn": "十和田 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "自然・景観"
+    ],
+    "category": "自然・景観",
+    "description": "「日本の道100選」に選ばれた官庁街通りは、十和田市のシンボルロード。碁盤の目状に整然と区画された街並みの中でひときわ美しい。長さ約1.1km、幅約36mの道には、ソメイヨシノが4列の並木を作り、春に一斉に咲き誇る。街中がやわらかなピンク色に染まり、松のグリーンがより一層桜の美しさを引き立てる。桜並木を上からも眺められるようにと開放された市役所5階の展望ロビーは、人気の観光スポットとなっている。",
+    "orientation": "横",
+    "rawTitleJa": "官庁街通りの桜",
+    "season": "spring",
+    "months": [
+      4,
+      5
+    ],
+    "seasonalHighlight": "cherry_blossom",
+    "sceneType": "nature",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "桜並木",
+      "官庁街通り",
+      "歩道"
+    ],
+    "tags": [
+      "十和田市",
+      "官庁街通り",
+      "桜",
+      "桜並木",
+      "春",
+      "青森県",
+      "絶景",
+      "日本の道100選"
+    ],
+    "tagsEn": [
+      "Towada",
+      "cherry blossoms",
+      "sakura",
+      "spring",
+      "Aomori",
+      "scenic road"
+    ]
+  },
+  "specs": {
+    "width": 7455,
+    "height": 5512,
+    "orientation": "landscape",
+    "aspectRatio": "1.35:1",
+    "fileSizeBytes": 28366845,
+    "sha256": "cf27c856bc93a104322de4899e597ef5cef4f60ad3702771c6318cbb16fd7ae4",
+    "filename": "aomori_4023.jpg",
+    "originalFilename": "4023_官庁街通りの桜.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "十和田市官庁街通りの桜並木（青森県）- 青森県十和田市の官庁街通りに美しく咲き誇る満開の桜並木。淡いピンク色のトンネルが続く春の絶景風景です。",
+      "caption": "青森県十和田市の官庁街通りに美しく咲き誇る満開の桜並木。淡いピンク色のトンネルが続く春の絶景風景です。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Cherry Blossom Tunnel at Government Office Street in Towada - A breathtaking tunnel of fully bloomed cherry blossoms lining the Government Office Street in Towada, Aomori Prefecture during spring.",
+      "caption": "A breathtaking tunnel of fully bloomed cherry blossoms lining the Government Office Street in Towada, Aomori Prefecture during spring."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_4023.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 567,
+    "fileSizeBytes": 105024,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青森県十和田市の官庁街通りに美しく咲き誇る満開の桜並木。淡いピンク色のトンネルが続く春の絶景風景です。",
+    "descriptionEn": "A breathtaking tunnel of fully bloomed cherry blossoms lining the Government Office Street in Towada, Aomori Prefecture during spring.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "travel_model_course",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "nostalgic",
+      "majestic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "春の東北旅行特集",
+      "日本の美しい桜名所紹介",
+      "十和田市の観光スポット案内"
+    ]
+  }
+}

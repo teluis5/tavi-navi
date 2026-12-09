@@ -1,0 +1,40 @@
+---
+// tavi-naviの記事URLをそのまま使う、記事・コース共通カード。
+interface Props { title: string; url: string; description?: string; image?: string }
+const { title, url, description, image } = Astro.props;
+---
+<a class:list={['article-card', { 'has-image': image }]} href={url}>
+  {image && <img src={image} alt="" loading="lazy" />}
+  <strong>{title}</strong>
+  {description && <span>{description}</span>}
+</a>
+<style>
+  .article-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 16px;
+    row-gap: 5px;
+    margin: 0;
+    padding: 18px 0;
+    border: 0;
+    border-bottom: 1px solid #e2e8e8;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #183b45;
+    text-decoration: none;
+    transition: color .15s ease;
+  }
+  .article-card.has-image { grid-template-columns: 120px minmax(0, 1fr); }
+  img { grid-row: span 2; width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+  strong { align-self: end; font-size: 15px; line-height: 1.5; letter-spacing: .01em; }
+  span { color: #4b626a; font-size: 14px; line-height: 1.6; }
+  .article-card:hover { color: var(--line-color, #075a68); box-shadow: none; transform: none; }
+  .article-card:focus-visible { outline: 3px solid #087887; outline-offset: 3px; }
+  @media (max-width: 380px) {
+    .article-card { column-gap: 12px; padding: 16px 0; }
+    .article-card.has-image { grid-template-columns: 96px minmax(0, 1fr); }
+    img { width: 96px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .article-card { transition: none; } }
+</style>

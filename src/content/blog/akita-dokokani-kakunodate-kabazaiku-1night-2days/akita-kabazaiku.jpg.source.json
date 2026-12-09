@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1424",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1424",
+    "titleJa": "角館樺細工伝承館の外観",
+    "titleEn": "Kakunodate Denshokan Museum",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "all_year",
+    "genre": "観光施設",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "sceneType": "facility",
+    "primaryEntities": [
+      "角館樺細工伝承館",
+      "赤レンガ建築",
+      "エントランス",
+      "大屋根"
+    ],
+    "tags": [
+      "秋田",
+      "仙北市",
+      "角館",
+      "角館樺細工伝承館",
+      "伝統工芸",
+      "樺細工",
+      "文化施設",
+      "武家屋敷通り"
+    ],
+    "rawTitleJa": "01角館樺細工伝承館",
+    "seasonalHighlight": "none",
+    "environment": "outdoor",
+    "tagsEn": [
+      "Akita",
+      "Kakunodate",
+      "Denshokan Museum",
+      "Traditional Crafts",
+      "Architecture"
+    ]
+  },
+  "specs": {
+    "width": 2592,
+    "height": 1944,
+    "orientation": "landscape",
+    "aspectRatio": "4:3",
+    "fileSizeBytes": 1221338,
+    "sha256": "39e9cf264fca12d46cdffe9c2f8daf1c597cd72be3d2b7b31195eebb9d720653",
+    "filename": "01角館樺細工伝承館.jpg",
+    "originalFilename": "01角館樺細工伝承館.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "角館樺細工伝承館の外観（秋田県）- 青空のもと凛とした佇まいを見せる角館樺細工伝承館。武家屋敷通りに位置し、伝統工芸である樺細工の歴史や名品の展示を伝える文化拠点です。",
+      "caption": "青空のもと凛とした佇まいを見せる角館樺細工伝承館。武家屋敷通りに位置し、伝統工芸である樺細工の歴史や名品の展示を伝える文化拠点です。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」"
+    },
+    "en": {
+      "alt": "Kakunodate Denshokan Museum - The distinctive brick exterior of Kakunodate Denshokan Museum under a clear blue sky, dedicated to preserving Akita's traditional cherry bark woodworking craft.",
+      "caption": "The distinctive brick exterior of Kakunodate Denshokan Museum under a clear blue sky, dedicated to preserving Akita's traditional cherry bark woodworking craft. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun)"
+    }
+  },
+  "downloadedAt": "2026-11-09T18:32:54+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/01角館樺細工伝承館.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 576,
+    "fileSizeBytes": 48594,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青空のもと凛とした佇まいを見せる角館樺細工伝承館。武家屋敷通りに位置し、伝統工芸である樺細工の歴史や名品の展示を伝える文化拠点です。",
+    "descriptionEn": "The distinctive brick exterior of Kakunodate Denshokan Museum under a clear blue sky, dedicated to preserving Akita's traditional cherry bark woodworking craft.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "left"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 3,
+    "bestRole": "timeline_step",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "角館散策モデルコースの立ち寄りスポット",
+      "樺細工の工芸体験・展示紹介",
+      "武家屋敷通りの文化・歴史巡り"
+    ]
+  }
+}

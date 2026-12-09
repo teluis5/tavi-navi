@@ -8,6 +8,10 @@ import { getArticleSlug } from '../../utils/slug';
 import SeasonalTabs from '../../components/SeasonalTabs.astro';
 import PrefectureMonthPage from '../../components/PrefectureMonthPage.astro';
 import CityHubPage from '../../components/CityHubPage.astro';
+import PhotoCredit, { type PhotoMetadata } from '../../components/PhotoCredit.astro';
+
+const heroMetadata = import.meta.glob<PhotoMetadata>('../../content/blog/**/*.source.json', { eager: true, import: 'default' });
+const heroAssets = import.meta.glob('../../content/blog/**/*.{webp,jpg,jpeg,png}', { query: '?url', import: 'default' });
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles', ({ data }) => {
@@ -124,6 +128,8 @@ const props = Astro.props as Props;
 // 記事ページ用の変数（pageType === 'article' の場合のみ解決）
 let article: CollectionEntry<'articles'> | undefined;
 let ContentComponent: any;
+let heroImage: string | undefined;
+let heroPhotoMetadata: PhotoMetadata | undefined;
 let tocHeadings: { depth: number; slug: string; text: string }[] = [];
 let prefName = '';
 let prefSlug = '';
@@ -138,6 +144,11 @@ const featuredPrefs = PREFECTURES.filter((p) =>
 
 if (props.pageType === 'article') {
   article = props.article;
+  const heroAssetKey = article.data.heroImageAsset && `../../content/blog/${article.data.heroImageAsset}`;
+  heroPhotoMetadata = heroAssetKey ? heroMetadata[`${heroAssetKey}.source.json`] : undefined;
+  heroImage = heroAssetKey && heroAssets[heroAssetKey]
+    ? await heroAssets[heroAssetKey]() as string
+    : article.data.heroImage;
   const rendered = await render(article);
   ContentComponent = rendered.Content;
   tocHeadings = (rendered.headings || []).filter((h) => h.depth === 2);
@@ -179,28 +190,28 @@ if (props.pageType === 'article') {
   <Layout
     title={`${article.data.title} - tavi-navi`}
     description={article.data.description}
-    image={article.data.heroImage}
+    image={heroImage}
     lang="ja"
     currentPref={prefSlug}
     fullWidth={true}
   >
     <!-- 1段目：全幅ヒーロー画像（背景のみブラー） ➔ タイトル・副題・メタ -->
     <section class="e-hero-section">
-      {article.data.heroImage && (
+      {heroImage && (
         <figure class="e-hero-figure">
           <div
             class="e-hero-blur-bg"
-            style={`background-image: url('${article.data.heroImage}')`}
+            style={`background-image: url('${heroImage}')`}
             aria-hidden="true"
           ></div>
           <div class="e-hero-img-wrap">
             <img
-              src={article.data.heroImage}
+              src={heroImage}
               alt={article.data.title}
               width="1200"
               height="630"
             />
-            <figcaption class="e-hero-credit">写真提供：一般社団法人 秋田県観光連盟</figcaption>
+            <figcaption class="e-hero-credit">{heroPhotoMetadata ? <PhotoCredit metadata={heroPhotoMetadata} /> : '写真提供：一般社団法人 秋田県観光連盟'}</figcaption>
           </div>
         </figure>
       )}

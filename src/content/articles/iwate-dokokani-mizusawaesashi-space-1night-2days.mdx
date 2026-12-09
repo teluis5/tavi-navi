@@ -1,0 +1,52 @@
+---
+title: "どこかにビューーン！水沢江刺駅から奥州宇宙遊学館へ1泊2日"
+description: "水沢に泊まり、旧緯度観測所の建物を使う奥州宇宙遊学館を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "水沢江刺駅", "奥州宇宙遊学館", "天文"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+天文観測の歴史が息づく水沢へ。水沢のホテルに泊まり、旧緯度観測所本館を使った奥州宇宙遊学館を訪ねます。
+
+<TrainCondition text="東京〜水沢江刺は指定された直通新幹線。水沢へのバス・タクシーは別料金です。宇宙遊学館は火曜・年末年始の休館に注意し、シアター上映時間や施設の公開状況を確認してください。" />
+
+奥州宇宙遊学館、国立天文台、宿の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：水沢に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 水沢江刺駅 → 水沢', steps: [
+  { title: '水沢江刺駅から水沢へ', points: ['水沢駅方面行きのバス時刻を確認。合わなければタクシーを利用します。'], transitDetail: { method: '路線バスまたはタクシー', route: '水沢江刺駅 → 水沢駅周辺', specs: ['別運賃。'] }, links: [{ label: '岩手県交通：奥州地区の路線', href: 'https://www.iwatekenkotsu.co.jp/oshuu.html' }] },
+  { title: 'ホテルルートイン奥州に宿泊', image: rakutenHotels.routeInnOshu.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.routeInnOshu, points: ['料金・食事を予約時に確認し、翌日の開館状況を調べます。'], links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/' }] }
+]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel5574, note: '水沢駅から徒歩約1分。客室の浴室設備は予約時に確認しましょう。' },
+  { ...rakutenHotels.hotel5363, note: '水沢駅から徒歩約3分。駅周辺で宿を探すときの候補です。' }
+]} />
+
+## 2日目：天文学と観測の歴史
+
+<TravelTimeline days={[{ dayNumber: 2, title: '水沢 → 奥州宇宙遊学館 → 水沢江刺駅', steps: [
+  { title: '奥州宇宙遊学館へ', points: ['水沢駅から約1.5km。徒歩またはタクシーで向かいます。'], transitDetail: { method: '徒歩またはタクシー', route: '水沢駅周辺 → 奥州宇宙遊学館', specs: ['帰りの移動も事前に検討。'] }, links: [{ label: '遊学館公式：利用案内', href: 'https://uchuyugakukan.com/reservation/' }] },
+  { title: '奥州宇宙遊学館', duration: '見学の目安 90分', points: ['観測所の歴史や宇宙に関する展示を見学。デジタル宇宙シアターは上映日・時刻と別料金を確認します。'], transitDetail: { method: 'タクシーまたは路線バス', route: '奥州宇宙遊学館 → 水沢江刺駅', specs: ['バスを使う場合は水沢駅周辺まで移動して乗車。列車に余裕を取る。'] }, links: [{ label: '国立天文台：水沢キャンパス見学案内', href: 'https://www.miz.nao.ac.jp/content/tour_guide_mizusawa_campus.html' }] },
+  { title: '水沢江刺駅から指定新幹線で帰る', points: ['宿に預けた荷物は観光前に受け取るか、戻る時間を確保。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事、入館料、交通費が必要です。観測所の見学範囲やシアターの上映は変更される場合があるため、出発前に施設へ確認します。
+
+<TransitBookingHub destination="奥州" station="水沢江刺駅" pref="iwate" ticketType="dokokani" />
+
+[水沢江刺駅ガイドへ戻る](/special/dokokanibyun/station/mizusawaesashi/)

@@ -1,5 +1,7 @@
 ---
 import ShinkansenBusConnections from './ShinkansenBusConnections.astro';
+import ReturnTrainConnections from './ReturnTrainConnections.astro';
+import shinkansenValidity from '../data/shinkansen-timetable-validity.json';
 interface Props {
   destination?: string;
   origin?: string;
@@ -7,18 +9,23 @@ interface Props {
   direction?: 'outbound' | 'return' | 'both';
   destinations?: string[];
   finalStop?: string;
-  connectionGuide?: 'tokyo-tazawako';
+  connectionGuide?: 'tokyo-tazawako' | 'tazawako-tokyo';
+  temporaryNoticeAtTop?: boolean;
 }
-const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop, connectionGuide } = Astro.props;
+const { destination = '乳頭蟹場温泉', origin = '田沢湖駅前', feed = 'ugokotsu-tazawako', direction = 'both', destinations = [], finalStop, connectionGuide, temporaryNoticeAtTop = false } = Astro.props;
 const stationName = origin.replace(/前$/, '');
+const todayAtBuild = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const trainsExpired = todayAtBuild > shinkansenValidity.validUntil;
 ---
-<section class="timetable" data-timetable data-feed={feed} data-origin-name={origin} data-station-name={stationName} data-destination={destination} data-direction={direction} data-final-stop={finalStop}>
+<section class="timetable" data-compact={connectionGuide === 'tokyo-tazawako' ? 'true' : undefined} data-notice-at-top={temporaryNoticeAtTop ? 'true' : undefined} data-timetable data-feed={feed} data-origin-name={origin} data-station-name={stationName} data-destination={destination} data-direction={direction} data-final-stop={finalStop}>
   {destinations.length > 1 && <label class="stop-selector">利用する温泉のバス停 <select data-stop>{destinations.map((stop) => <option value={stop} selected={stop === destination}>{stop}</option>)}</select></label>}
   <div data-periods class="periods" aria-label="ダイヤの期間"></div>
   <p class="status" data-status role="status">バスの時刻表を読み込んでいます。</p>
   <div data-results></div>
-  {connectionGuide === 'tokyo-tazawako' && <div data-connection-guide><ShinkansenBusConnections /></div>}
-  <p class="credit">出典：<span data-publisher>羽後交通株式会社</span>（<a href="https://creativecommons.org/licenses/by/4.0/" data-license>CC BY 4.0</a>）・<a href="https://gtfs-data.jp/search?agencyId=ugokotsu" data-source>GTFS</a> <span data-updated></span></p>
+  {connectionGuide && <p data-train-expired hidden={!trainsExpired}>新幹線の参考時刻は更新を確認中です。旅行日の列車とバスは<a href="https://timetables.jreast.co.jp/timetable/list0955.html">JR東日本</a>・<a href="https://ugokotsu.co.jp/rosen/timetable/index">羽後交通</a>でご確認ください。</p>}
+  {connectionGuide === 'tokyo-tazawako' && <div data-connection-guide data-train-contents data-valid-until={shinkansenValidity.validUntil} hidden={trainsExpired}><details class="connection-disclosure"><summary>新幹線・バスの接続表を見る</summary><ShinkansenBusConnections /></details></div>}
+  {connectionGuide === 'tazawako-tokyo' && <div data-return-connection-guide data-train-contents data-valid-until={shinkansenValidity.validUntil} hidden={trainsExpired}><details class="connection-disclosure"><summary>バス・新幹線の接続表を見る</summary><ReturnTrainConnections /></details></div>}
+  <p class="credit">バス時刻出典：<span data-publisher>羽後交通株式会社</span>（<a href="https://creativecommons.org/licenses/by/4.0/" data-license>CC BY 4.0</a>）・<a href="https://gtfs-data.jp/search?agencyId=ugokotsu" data-source>GTFS</a> <span data-updated></span></p>
 </section>
 
 <script>
@@ -41,9 +48,26 @@ const stationName = origin.replace(/前$/, '');
     const status = widget.querySelector<HTMLElement>('[data-status]')!;
     const results = widget.querySelector<HTMLElement>('[data-results]')!;
     const connectionGuide = widget.querySelector<HTMLElement>('[data-connection-guide]');
+    const returnGuide = widget.querySelector<HTMLElement>('[data-return-connection-guide]');
+    const returnSection = returnGuide?.querySelector<HTMLElement>('[data-return-guide]');
+    type ReturnTrain = { day: string; name: string; station: string; tokyo: string; changed: string[]; tokyoChanged: string[]; limited: boolean };
+    const returnTrains: ReturnTrain[] = returnSection ? JSON.parse(returnSection.dataset.trains || '[]') : [];
+    returnSection?.querySelectorAll<HTMLButtonElement>('[data-return-day]').forEach((button) => {
+      button.addEventListener('click', () => {
+        returnSection.querySelectorAll<HTMLButtonElement>('[data-return-day]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+        returnSection.querySelectorAll<HTMLElement>('[data-return-panel]').forEach((panel) => { panel.hidden = panel.dataset.returnPanel !== button.dataset.returnDay; });
+      });
+    });
     const station = widget.dataset.originName || '田沢湖駅前';
     const stopSelector = widget.querySelector<HTMLSelectElement>('[data-stop]');
     const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    const trainContents = widget.querySelector<HTMLElement>('[data-train-contents]');
+    const trainWarning = widget.querySelector<HTMLElement>('[data-train-expired]');
+    if (trainContents && trainWarning) {
+      const expired = !trainContents.dataset.validUntil || today > trainContents.dataset.validUntil;
+      trainContents.hidden = expired;
+      trainWarning.hidden = !expired;
+    }
     let selectedDate = today;
 
     fetch(`/data/transit/${encodeURIComponent(widget.dataset.feed || '')}.json`)
@@ -67,6 +91,7 @@ const stationName = origin.replace(/前$/, '');
         const render = () => {
           const destination = stopSelector?.value || widget.dataset.destination || '乳頭蟹場温泉';
           if (connectionGuide) widget.insertBefore(connectionGuide, results.nextSibling);
+          if (returnGuide) widget.insertBefore(returnGuide, results.nextSibling);
           results.replaceChildren();
           const key = selectedDate.replaceAll('-', '');
           const version = versions.find((v) => v.start <= key && key <= v.end);
@@ -98,12 +123,12 @@ const stationName = origin.replace(/前$/, '');
           }
           const checkDate = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', dateStyle: 'medium' }).format(checked);
           status.textContent = '';
-          if (destination === '新玉川温泉' && key >= '20261201' && key <= '20261211') {
-            status.append('12月1日〜11日は臨時減便です。以下は通常ダイヤのため、実際の運行は');
+          if (destination === '新玉川温泉' && widget.dataset.noticeAtTop !== 'true' && key >= '20261201' && key <= '20261211') {
+            status.append('12/1〜11は臨時減便。表示は通常ダイヤです。');
             const notice = document.createElement('a');
             notice.href = 'https://tazawako-kakunodate.com/wp-content/uploads/2026/11/shintamagawa_info202612.pdf';
-            notice.textContent = '臨時減便の時刻表';
-            status.append(notice, 'をご確認ください。');
+            notice.textContent = '減便時刻表を確認';
+            status.append(notice, '。');
           }
           widget.querySelector<HTMLElement>('[data-updated]')!.textContent = `${checkDate}更新`;
           for (const [from, to, heading] of [[station, destination, '行き'], [destination, station, '帰り']]) {
@@ -116,8 +141,9 @@ const stationName = origin.replace(/前$/, '');
             title.textContent = heading === '帰り' && finalStop
               ? `${heading}　${finalStop} → ${from} → ${to}`
               : `${heading}　${from} → ${to}${finalStop ? ` → ${finalStop}` : ''}`;
-            section.append(title);
+            if (!(heading === '行き' && connectionGuide) && !(heading === '帰り' && returnGuide)) section.append(title);
             if (heading === '行き' && connectionGuide) section.append(connectionGuide);
+            if (heading === '帰り' && returnGuide) section.append(returnGuide);
             const fromIds = new Set(version.stops.filter((s) => s.name === from).map((s) => s.id));
             const toIds = new Set(version.stops.filter((s) => s.name === to).map((s) => s.id));
             const finalIds = new Set(version.stops.filter((s) => s.name === finalStop).map((s) => s.id));
@@ -134,21 +160,79 @@ const stationName = origin.replace(/前$/, '');
               }
             }
             rows.sort((a, b) => a.departure - b.departure);
+            if (heading === '帰り' && returnSection) {
+              for (const panel of returnSection.querySelectorAll<HTMLElement>('[data-return-panel]')) {
+                const body = panel.querySelector<HTMLTableSectionElement>('[data-return-body]')!;
+                body.replaceChildren();
+                const uniqueTrains = new Map<string, ReturnTrain>();
+                for (const train of returnTrains.filter((item) => item.day === panel.dataset.returnPanel)) {
+                  const key = `${train.name}|${train.station}|${train.tokyo}`;
+                  const previous = uniqueTrains.get(key);
+                  uniqueTrains.set(key, previous ? { ...train, changed: [...new Set([...previous.changed, ...train.changed])], tokyoChanged: [...new Set([...previous.tokyoChanged, ...train.tokyoChanged])] } : train);
+                }
+                const trains = [...uniqueTrains.values()].sort((a, b) => minutes(a.station) - minutes(b.station));
+                const earliestDeparture = (train: ReturnTrain) => Math.min(...[train.station, ...train.changed].map(minutes));
+                const firstBusArrival = rows[0]?.arrival;
+                const firstPossible = firstBusArrival === undefined ? -1 : trains.findIndex((train) => earliestDeparture(train) >= firstBusArrival + 10);
+                let start = firstPossible;
+                while (start > 0 && trains[start - 1].limited) start--;
+                if (start > 0) start--; // 接続できない直前の定期列車を１本表示する。
+                const lastBusArrival = rows.at(-1)?.arrival;
+                const anchor = trains.find((train) => train.name === 'こまち32号');
+                const finalConnectingTrain = lastBusArrival === undefined ? undefined : trains.find((train) => !train.limited && earliestDeparture(train) >= lastBusArrival + 10);
+                const end = anchor ? minutes(anchor.station) : finalConnectingTrain ? minutes(finalConnectingTrain.station) : 0;
+                let lastShownBus = -1;
+                for (const train of firstPossible < 0 ? [] : trains.slice(start).filter((item) => minutes(item.station) <= end)) {
+                  const bus = [...rows].reverse().find((item) => earliestDeparture(train) >= item.arrival + 10);
+                  const showBus = !!bus && bus.arrival !== lastShownBus;
+                  if (showBus && bus) lastShownBus = bus.arrival;
+                  const row = document.createElement('tr');
+                  const values = [showBus && bus?.firstDeparture !== undefined ? formatMinutes(bus.firstDeparture) : '', showBus && bus ? formatMinutes(bus.departure) : !bus ? '接続なし' : '', showBus && bus ? formatMinutes(bus.arrival) : '', `${train.name}${train.limited ? '(臨時)' : ''}`, train.station, train.tokyo];
+                  values.forEach((value, index) => {
+                    const cell = document.createElement('td');
+                    cell.textContent = value;
+                    const changes = index === 4 ? train.changed.filter((time) => time !== train.station) : index === 5 ? train.tokyoChanged.filter((time) => time !== train.tokyo) : undefined;
+                    if (changes?.length) {
+                      const note = document.createElement('small');
+                      note.textContent = `変更時 ${[...new Set(changes)].join('・')}`;
+                      note.style.display = 'block';
+                      cell.append(note);
+                    }
+                    row.append(cell);
+                  });
+                  body.append(row);
+                }
+                if (!rows.length) {
+                  const row = document.createElement('tr');
+                  const cell = document.createElement('td');
+                  cell.colSpan = 6;
+                  cell.textContent = 'この日の直通便は確認できません。';
+                  row.append(cell);
+                  body.append(row);
+                }
+              }
+            }
             if (heading === '行き' && connectionGuide) {
-              const caption = connectionGuide.querySelector<HTMLElement>('[data-bus-caption]');
-              if (caption) caption.textContent = `バスは${selectedDate}の通常ダイヤです。`;
               for (const body of connectionGuide.querySelectorAll<HTMLTableSectionElement>('tbody')) {
                 body.querySelectorAll('[data-bus-only]').forEach((row) => row.remove());
                 const used = new Set<number>();
-                for (const cell of body.querySelectorAll<HTMLElement>('[data-train-cutoff]')) {
+                for (const cell of [...body.querySelectorAll<HTMLElement>('[data-train-cutoff]')].reverse()) {
                   const cutoff = cell.dataset.trainCutoff;
                   const bus = cutoff ? rows.find((row) => row.departure >= minutes(cutoff) + 10) : undefined;
-                  cell.textContent = bus ? formatMinutes(bus.departure) : '要確認';
+                  const duplicate = !!bus && used.has(bus.departure);
+                  const noLaterConnection = !bus && rows.length > 0 && cell.dataset.lastTrain === 'true';
+                  cell.textContent = duplicate ? '' : bus ? formatMinutes(bus.departure) : rows.length ? (noLaterConnection ? '—' : '接続なし') : '要確認';
                   const trainRow = cell.parentElement;
-                  const arrivalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="arrival"]');
-                  const finalCell = trainRow?.querySelector<HTMLElement>('[data-bus-part="final"]');
-                  if (arrivalCell) arrivalCell.textContent = bus ? formatMinutes(bus.arrival) : '—';
-                  if (finalCell) finalCell.textContent = bus?.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival);
+                  const arrivalCell = trainRow?.querySelector<HTMLTableCellElement>('[data-bus-part="arrival"]');
+                  const finalCell = trainRow?.querySelector<HTMLTableCellElement>('[data-bus-part="final"]');
+                  if (arrivalCell) {
+                    arrivalCell.colSpan = noLaterConnection ? 2 : 1;
+                    arrivalCell.textContent = noLaterConnection ? '13号以降接続なし' : duplicate ? '' : bus ? formatMinutes(bus.arrival) : '—';
+                  }
+                  if (finalCell) {
+                    finalCell.hidden = noLaterConnection;
+                    finalCell.textContent = duplicate ? '' : bus?.finalArrival === undefined ? '—' : formatMinutes(bus.finalArrival);
+                  }
                   if (bus) used.add(bus.departure);
                 }
                 for (const bus of [...rows].reverse()) {
@@ -180,7 +264,7 @@ const stationName = origin.replace(/前$/, '');
               const empty = document.createElement('p');
               empty.textContent = 'この日の直通便は確認できません。';
               section.append(empty);
-            } else if (!(heading === '行き' && connectionGuide)) {
+            } else if (!(heading === '行き' && connectionGuide) && !(heading === '帰り' && returnGuide)) {
               const list = document.createElement('ul');
               list.className = 'departures';
               for (const row of rows) {
@@ -224,6 +308,12 @@ const stationName = origin.replace(/前$/, '');
 </script>
 <style>
   .timetable { margin: 24px 0; padding: 16px 0; border-top: 1px solid #d6e5e6; border-bottom: 1px solid #d6e5e6; }
+  .timetable[data-compact="true"] { margin: 8px 0; padding: 8px 0; }
+  .timetable[data-compact="true"] .status { margin: 4px 0; }
+  .connection-disclosure { margin: .5rem 0; }
+  .connection-disclosure summary { padding: .55rem .75rem; border-radius: 8px; background: #f1f7f8; color: #123d50; font-size: .875rem; font-weight: 700; cursor: pointer; }
+  .connection-disclosure summary:focus-visible { outline: 2px solid #12627c; outline-offset: 2px; }
+  .connection-disclosure :global(.connections h4), .connection-disclosure :global(.return-connections h4) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
   .periods { display: flex; flex-wrap: nowrap; gap: 6px; overflow-x: auto; }
   .periods :global(button) { flex: 0 0 auto; white-space: nowrap; padding: 7px 9px; border: 1px solid #aac3c3; border-radius: 20px; background: white; color: #24545b; font: inherit; font-size: .8rem; cursor: pointer; }
   .periods :global(button[aria-pressed="true"]) { background: #24545b; color: white; }

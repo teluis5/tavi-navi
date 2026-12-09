@@ -1,0 +1,5 @@
+{
+  "source": "shinkansen-timetables.json",
+  "validUntil": "2027-03-13",
+  "validityNote": "暫定の管理期限。運行日の保証ではありません。"
+}

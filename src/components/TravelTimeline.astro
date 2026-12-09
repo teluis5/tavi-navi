@@ -1,5 +1,6 @@
 ---
 import type { ImageMetadata } from 'astro';
+import type { PhotoMetadata } from './PhotoCredit.astro';
 import SpotCard, { type SpotData, type SpotAmenity } from './SpotCard.astro';
 import SpotUnit from './SpotUnit.astro';
 import SpotCarousel from './SpotCarousel.astro';
@@ -42,6 +43,8 @@ export type HotelCategory =
 
 export interface TimelineStep {
   id?: string;
+  lodgingOnly?: 'shin' | 'tama';
+  lodgingTransits?: { lodging: 'shin' | 'tama'; detail: TimelineTransitDetail }[];
   leadHeading?: string;   // e.g. "サザンビーチで海を見ながら散歩"（体験アクション見出し）
   areaLabel?: string;     // e.g. "海沿いエリア", "熱海銀座商店街"（場所イメージ補強用）
   duration?: string;      // e.g. "目安 75分", "ランチ 60分", "宿泊"
@@ -51,6 +54,8 @@ export interface TimelineStep {
   categoryLabel?: HotelCategory | string; // 宿の場合は8大カテゴリ（温泉旅館/天然温泉ホテル/大浴場付きホテル/ラグジュアリー/シティホテル/ビジネスホテル/リゾートホテル/ゲストハウス）
   isImageSample?: boolean; // 食事等で実際の店舗メニューでない場合の「※写真はイメージです」表記
   image?: string | ImageMetadata; // サムネイル・ワイド画像URLまたはインポート画像
+  imageMetadata?: PhotoMetadata;
+  video?: { youtubeId: string; title: string };
   imageCredit?: string;   // 写真クレジット提供元（例: "秋田県観光連盟"）
   images?: (string | ImageMetadata | TimelinePhotoItem)[]; // 単一箇所での複数写真
   imageLayout?: 'carousel' | 'grid-2' | 'grid-3' | 'pip'; // 写真のレイアウト形式（pip: ピクチャーインピクチャ、メイン大＋右上に子写真小）
@@ -64,9 +69,10 @@ export interface TimelineStep {
   transitRoute?: string;  // 移動区間・道のりイメージ（e.g. "サンビーチ海沿いデッキ → 熱海銀座アーケード"）
   transitSpecs?: string[];// 運行本数・高低差・運賃などの実用ディテール
   transitDetail?: TimelineTransitDetail;
+  incomingTransitDetail?: TimelineTransitDetail; // 候補ごとに異なる前の地点からの移動
   transitBadge?: string;
-  timetable?: { destination: string; destinations?: string[]; finalStop?: string; direction: 'outbound' | 'return' | 'both' };
-  connectionGuide?: 'tokyo-tazawako';
+  timetable?: { destination: string; destinations?: string[]; finalStop?: string; direction: 'outbound' | 'return' | 'both'; temporaryNoticeAtTop?: boolean };
+  connectionGuide?: 'tokyo-tazawako' | 'tazawako-tokyo';
 
   // 横スワイプ候補（カルーセル）機能
   alternativeLabel?: string; // 短縮ラベル推奨（例: "海鮮丼", "静岡牛", "イタリアン"）
@@ -130,18 +136,24 @@ timelineDays.forEach(day => {
         {day.steps && day.steps.map((step, index) => {
           const isLast = index === day.steps.length - 1;
           const hasAlternatives = step.alternatives && step.alternatives.length > 0;
+          const previousStep = index > 0 ? day.steps[index - 1] : undefined;
+          const previousHasAlternatives = !!previousStep?.alternatives?.length;
+          const nextHasAlternatives = !!day.steps[index + 1]?.alternatives?.length;
           // 親ステップにalternativeLabelがある場合は親自身も第1候補とし、ない場合はalternatives自体を全候補とする
           const allOptions = hasAlternatives
             ? (step.alternativeLabel ? [step, ...step.alternatives!] : step.alternatives!)
             : [step];
+          const hasIncomingOptions = allOptions.some((option) => !!option.incomingTransitDetail);
           return (
-            <div class={`flow-step-item ${isLast ? 'is-last-step' : ''}`}>
+            <div id={step.id} data-lodging-only={step.lodgingOnly} hidden={step.lodgingOnly === 'tama'} class={`flow-step-item ${isLast ? 'is-last-step' : ''}`}>
               <div class="step-place-surface">
                 {hasAlternatives ? (
                   <SpotCarousel
                     options={allOptions}
                     leadHeading={step.leadHeading}
                     trackId={`wide-track-${index}`}
+                    incomingStep={!previousHasAlternatives && !previousStep?.connectionGuide ? previousStep : hasIncomingOptions && previousStep ? { title: previousStep.title } : undefined}
+                    outgoingStep={!isLast ? step : undefined}
                   />
                 ) : (
                   <div class="single-spot-container">
@@ -159,6 +171,8 @@ timelineDays.forEach(day => {
                       images={step.images}
                       imageLayout={step.imageLayout}
                       imageCredit={step.imageCredit}
+                      imageMetadata={step.imageMetadata}
+                      video={step.video}
                       isImageSample={step.isImageSample}
                       points={step.points}
                       links={step.links}
@@ -172,7 +186,10 @@ timelineDays.forEach(day => {
                 )}
               </div>
 
-              {!isLast && (
+              {!isLast && !hasAlternatives && (!nextHasAlternatives || !!step.connectionGuide) && step.lodgingTransits?.map((option) => (
+                <div data-lodging-only={option.lodging} hidden={option.lodging === 'tama'}><TransitStepBlock transitDetail={option.detail} /></div>
+              ))}
+              {!isLast && !hasAlternatives && !step.lodgingTransits && (!nextHasAlternatives || !!step.connectionGuide) && (
                 <TransitStepBlock
                   transitDetail={step.transitDetail}
                   transit={step.transit}
@@ -213,7 +230,8 @@ timelineDays.forEach(day => {
     });
     // 1. スポット全画面ダイアログの開閉
     document.querySelectorAll('[data-open-spot]').forEach((card) => {
-      card.addEventListener('click', () => {
+      card.addEventListener('click', (event) => {
+        if ((event.target as Element).closest('a, button')) return;
         const spotId = card.getAttribute('data-open-spot');
         if (!spotId) return;
         const dialog = document.getElementById(`dialog-${spotId}`) as HTMLDialogElement | null;
@@ -223,6 +241,7 @@ timelineDays.forEach(day => {
         }
       });
       card.addEventListener('keydown', (e: any) => {
+        if ((e.target as Element).closest('a, button')) return;
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
           (card as HTMLElement).click();
@@ -568,6 +587,10 @@ timelineDays.forEach(day => {
 
   .flow-step-item {
     position: relative;
+  }
+
+  .flow-step-item + .flow-step-item {
+    margin-top: 1.5rem;
   }
 
   /* 場所（スポット）セクション：SpotUnit側で淡色カード化 */

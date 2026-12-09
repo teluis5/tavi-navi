@@ -1,0 +1,148 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_7345",
+  "asset_id": "aomori_7345",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_7345.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_7345.html",
+    "raw_id": "7345",
+    "photoId": "7345"
+  },
+  "subject": {
+    "photoId": "7345",
+    "titleJa": "ねぶたの家 ワ・ラッセの建物外観",
+    "titleEn": "Nebuta Museum Wa-Rasse Building Exterior in Aomori",
+    "title_ja": "ねぶたの家ワ・ラッセ",
+    "title_en": "ねぶたの家ワ・ラッセ",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "cityEn": "青森 City",
+    "region": "津軽",
+    "area": "津軽",
+    "categories": [],
+    "category": "",
+    "description": "",
+    "orientation": "横",
+    "rawTitleJa": "ねぶたの家ワ・ラッセ",
+    "season": "all_year",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "facility",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "ねぶたの家 ワ・ラッセ",
+      "現代建築",
+      "青森港"
+    ],
+    "tags": [
+      "ねぶたの家ワ・ラッセ",
+      "青森",
+      "青森観光",
+      "近代建築",
+      "ミュージアム",
+      "観光スポット",
+      "青森市"
+    ],
+    "tagsEn": [
+      "Nebuta Wa-Rasse",
+      "Aomori",
+      "modern architecture",
+      "museum",
+      "sightseeing"
+    ]
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 3497332,
+    "sha256": "a6d654ffaa78631ad991f5580b86679a4f3d2dcc8e415547f7295a181cfcb7cd",
+    "filename": "aomori_7345.jpg",
+    "originalFilename": "7345_ねぶたの家ワ・ラッセ.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ねぶたの家 ワ・ラッセの建物外観（青森県）- 青森市のランドマーク「ねぶたの家 ワ・ラッセ」の独特な赤いリボン状の外観が青空に映える美しい建築写真。",
+      "caption": "青森市のランドマーク「ねぶたの家 ワ・ラッセ」の独特な赤いリボン状の外観が青空に映える美しい建築写真。（写真提供：公益社団法人 青森県観光国際交流機構）"
+    },
+    "en": {
+      "alt": "Nebuta Museum Wa-Rasse Building Exterior in Aomori - The striking red ribbon-like exterior of the Nebuta Museum Wa-Rasse in Aomori City under a bright blue sky.",
+      "caption": "The striking red ribbon-like exterior of the Nebuta Museum Wa-Rasse in Aomori City under a bright blue sky."
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_7345.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 41126,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青森市のランドマーク「ねぶたの家 ワ・ラッセ」の独特な赤いリボン状の外観が青空に映える美しい建築写真。",
+    "descriptionEn": "The striking red ribbon-like exterior of the Nebuta Museum Wa-Rasse in Aomori City under a bright blue sky.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "majestic",
+      "vibrant"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森の観光スポット紹介",
+      "近代建築巡り",
+      "ねぶた祭関連施設ガイド"
+    ]
+  }
+}

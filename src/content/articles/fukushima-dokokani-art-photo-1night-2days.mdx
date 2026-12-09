@@ -1,0 +1,58 @@
+---
+title: "どこかにビューーン！福島駅から写真と美術に出会う1泊2日"
+description: "花の写真館と福島県立美術館へ。徒歩と飯坂線を使い、福島駅前に泊まる1泊2日のアート散歩です。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "福島駅", "福島県立美術館", "写真美術館", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import TourismPhoto from '../../components/TourismPhoto.astro';
+import regionalPhoto from '../blog/fukushima-dokokani-art-photo-1night-2days/find47_GQ7X0.jpg';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+福島盆地の街を歩き、写真と絵画をゆっくり鑑賞する1泊2日。福島駅前に泊まり、翌日は飯坂線で信夫山の麓にある福島県立美術館へ向かいます。
+
+<TourismPhoto src={regionalPhoto} alt="春の福島市・花見山公園" caption="福島市の花見山公園の春。写真の場所はこの行程に含まれません。" credit="福島 福島市渡利 花見山公園の春色に染まる桃源郷／T-KIMURA（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/GQ7X0.html" />
+
+写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+
+<TrainCondition text="1日目の写真美術館は16時が最終入館です。間に合わない列車なら写真美術館も翌日に回せる帰りの列車を選んでください。県立美術館の休館日・展示替えと飯坂線の運行時刻を訪問前に確認します。" />
+
+福島市の施設案内、福島県の美術館案内と宿の公式情報に基づく計画です（2026年12月5日確認）。展示や交通は旅行日について確認してください。
+
+## 1日目：花の写真館を訪ね、福島駅前に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 福島駅 → 福島市写真美術館 → 福島駅前泊', steps: [
+  { title: '東京駅から指定列車で福島駅へ', points: ['駅東口の宿に荷物を預け、写真美術館へ向かいます。'], transitDetail: { method: '徒歩約15分', route: '福島駅東口 → 福島市写真美術館', specs: ['福島市の案内を基にした目安。'] }, links: [{ label: '福島市：写真美術館へのアクセス', href: 'https://www.city.fukushima.fukushima.jp/kanko-bunka-sports/bunka-geijutsu/5/11437.html' }] },
+  { title: '花の写真館（福島市写真美術館）', duration: '鑑賞の目安 60分', points: ['写真の企画展などを楽しみます。開館は9時〜16時30分、最終入館16時。年末年始は休館です。展示の有無と料金は訪問前に確認します。'], links: [{ label: '福島市：利用案内', href: 'https://www.city.fukushima.fukushima.jp/kanko-bunka-sports/bunka-geijutsu/5/11437.html' }], transitDetail: { method: '徒歩約15分', route: '写真美術館 → 福島駅東口' } },
+  { title: '駅周辺で夕食、JR東日本ホテルメッツ 福島に宿泊', image: rakutenHotels.hotel42001.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel42001, points: ['福島駅東口から徒歩1分の宿。チェックイン15時、チェックアウト11時。翌日は駅から飯坂線に乗れます。', '宿泊費や朝食の有無は予約時に確認。チェックイン前・後の荷物預かりはホテル公式案内をご覧ください。'], links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/fukushima/' }, { label: '荷物預かり', href: 'https://www.hotelmets.jp/fukushima/stay.html' }] }
+]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel67908, note: '福島駅西口から徒歩約1分。駅周辺で宿を選ぶときの候補です。' }
+]} />
+
+## 2日目：飯坂線で福島県立美術館へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '福島駅前の宿 → 福島県立美術館 → 福島駅 → 東京駅', steps: [
+  { title: '朝食後、福島駅から飯坂線に乗車', points: ['帰りの新幹線の時刻に合わせ、往復の電車と鑑賞時間を確認します。'], transitDetail: { method: '福島交通飯坂線・徒歩', route: '福島駅 → 美術館図書館前駅 → 福島県立美術館', specs: ['美術館図書館前駅から徒歩約2〜3分。飯坂線は別運賃です。'] }, links: [{ label: '文化庁：美術館への交通', href: 'https://online.bunka.go.jp/museums/detail/85' }] },
+  { title: '福島県立美術館', duration: '鑑賞の目安 90分', points: ['開催中の展覧会を見学。休館日、展示替え、入館締切と料金を訪問前に確認します。企画展の期間・料金は展示ごとに異なります。'], links: [{ label: '福島県立美術館', href: 'https://art-museum.fcs.ed.jp/' }], transitDetail: { method: '徒歩・飯坂線', route: '美術館 → 美術館図書館前駅 → 福島駅', specs: ['列車の待ち時間と新幹線への乗り換えを確保。'] } },
+  { title: '福島駅周辺で昼食と買い物、指定列車で帰路へ', duration: '食事・買い物の目安 60分', points: ['宿に荷物を預けた場合は回収時間も取ります。復路が早い場合は食事時間を調整します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、飯坂線の往復運賃、展覧会の料金、宿泊費、食事代が必要です。2日目は美術館で約90分を見込み、往復の電車・徒歩・待ち時間と駅での食事を加えて、帰りの列車に間に合うことを確認します。写真美術館を翌日に回す場合はさらに時間が必要です。
+
+<TransitBookingHub destination="福島" station="福島駅" pref="fukushima" ticketType="dokokani" />
+
+[福島駅ガイドへ戻る](/special/dokokanibyun/station/fukushima/)

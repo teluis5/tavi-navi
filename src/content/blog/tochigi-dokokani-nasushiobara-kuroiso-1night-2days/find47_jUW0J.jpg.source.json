@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_jUW0J",
+  "provider": {
+    "nameJa": "Akiko_Toshinai",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/jUW0J.html"
+  },
+  "subject": {
+    "titleJa": "朝日岳",
+    "sourceFields": {
+      "photoNo": "NO.00001176",
+      "h1Raw": "栃木県 朝日岳",
+      "area": "kanto-koshinetsu",
+      "areaNameJa": "関東甲信越",
+      "description": "",
+      "photographerUrl": "https://app.find47.jp/ja/u/XAMIa",
+      "shootingProfile": {
+        "カメラ": "RICOH IMAGING COMPANY, LTD. PENTAX KP",
+        "撮影日時": "2017-10-08 09:46:19 +0900",
+        "ISO感度": "200",
+        "露出時間": "1/250",
+        "露光補正値": "0",
+        "絞り": "10.0",
+        "焦点距離": "30 mm",
+        "ホワイトバランス": "Multi Auto"
+      },
+      "views": 131,
+      "downloads": 6179,
+      "latitude": 37.1367483,
+      "longitude": 139.9683244,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=37.1367483,139.9683244&ll=37.1367483,139.9683244&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 1925 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/176/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 2888 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/176/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 5276 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/176/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "4000 x 6016 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/176/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "栃木県"
+  },
+  "specs": {
+    "filename": "find47_jUW0J.jpg",
+    "width": 4000,
+    "height": 6016,
+    "fileSizeBytes": 12419249,
+    "sha256": "1a79eb42bafcf5be4aaa13f9921428bd2b8d74a6d9a7a5192101b947c12783fb"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "朝日岳、©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "朝日岳（©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/jUW0J.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=kanto-koshinetsu%26page=11.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/001/176/xl.jpg",
+    "retrievedAt": "2026-11-30T07:08:08.306795+00:00"
+  }
+}

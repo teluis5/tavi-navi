@@ -1,0 +1,52 @@
+---
+title: "どこかにビューーン！二戸駅からデザインと科学に触れる1泊2日"
+description: "二戸に泊まり、福田繁雄デザイン館と田中舘愛橘記念科学館を訪ねます。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "二戸駅", "福田繁雄デザイン館", "田中舘愛橘"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+二戸ゆかりのデザインと科学に出会う旅。同じ建物の2つの展示を巡り、発想の面白さと地域の先人の足跡を楽しみます。
+
+<TrainCondition text="東京〜二戸は指定された直通新幹線です。シビックセンターへのタクシーは別料金。デザイン館・科学館は原則月曜、祝日の翌日、年末年始などに休館します。企画展や展示替えの日程も確認してください。" />
+
+二戸市、シビックセンター、宿の公式案内をもとにしています（2026年12月5日確認）。
+
+## 1日目：二戸に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 二戸駅 → 二戸パークホテル', steps: [
+  { title: '指定列車で二戸駅に到着', points: ['翌日の開館と帰りの新幹線を確認。'], transitDetail: { method: '徒歩またはタクシー', route: '二戸駅 → 二戸パークホテル', specs: ['徒歩約12分。'] }, links: [{ label: '二戸パークホテル公式', href: 'https://www.ninohe-parkhotel.jp/' }] },
+  { title: '二戸パークホテルに宿泊', image: rakutenHotels.ninohePark.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.ninohePark, points: ['宿泊料金・食事条件を予約時に確認します。'] }
+]}]} />
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel8656, note: '二戸駅からタクシー約5分。路線バス利用時は旅行日の便を確認しましょう。' }
+]} />
+
+## 2日目：2つの展示を楽しむ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '宿 → 二戸市シビックセンター → 二戸駅', steps: [
+  { title: 'シビックセンターへ', points: ['宿からの道順と帰りの移動を確認し、徒歩またはタクシーで向かいます。'], transitDetail: { method: '徒歩またはタクシー', route: '二戸パークホテル → 二戸市シビックセンター', specs: ['天候に応じて選択。'] }, links: [{ label: '二戸市：シビックセンター案内', href: 'https://www.city.ninohe.lg.jp/Info/2322' }] },
+  { title: '福田繁雄デザイン館', duration: '見学の目安 60分', points: ['ポスターや立体作品を鑑賞。9〜17時、入館16時30分まで。'], transitDetail: { method: '館内移動', route: '2階デザイン館 → 3階科学館', specs: ['同じ建物内。'] }, links: [{ label: 'デザイン館公式', href: 'https://www.nbsk.or.jp/fukuda/' }] },
+  { title: '田中舘愛橘記念科学館', duration: '見学の目安 60分', points: ['二戸出身の物理学者の業績と科学に関する展示を見学。2館共通券は一般・高校生360円。'], transitDetail: { method: '徒歩またはタクシー', route: '二戸市シビックセンター → 二戸駅', specs: ['新幹線に余裕を持って戻ります。'] }, links: [{ label: 'シビックセンター：入館料', href: 'https://www.nbsk.or.jp/civic/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/%E5%85%A5%E9%A4%A8%E6%96%99/' }] },
+  { title: '二戸駅から指定新幹線で帰る', points: ['宿に荷物を預ける場合は受け取りの時間を考慮します。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTのほか、宿泊・食事・入館料と必要に応じたタクシー代が必要です。特別展では料金が変わる場合があります。
+
+<TransitBookingHub destination="二戸" station="二戸駅" pref="iwate" ticketType="dokokani" />
+
+[二戸駅ガイドへ戻る](/special/dokokanibyun/station/ninohe/)

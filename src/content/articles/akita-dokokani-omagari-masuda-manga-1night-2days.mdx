@@ -1,0 +1,54 @@
+---
+title: "どこかにビューーン！大曲駅から増田の内蔵とまんが美術館へ1泊2日"
+description: "大曲駅から横手に泊まり、十文字駅経由で増田の町並みとまんが美術館を巡ります。"
+pubDate: 2026-12-05
+lang: "ja"
+pref: "akita"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "大曲駅", "増田", "まんが美術館", "車なし"]
+draft: false
+---
+import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
+import akitaStockPhoto from '../blog/akita-dokokani-omagari-masuda-manga-1night-2days/akita-photo.jpg';
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+
+大曲駅から横手に泊まり、翌日は奥羽本線で十文字駅へ。増田に残る商家の内蔵と、漫画の原画に触れる旅です。
+
+<TrainCondition text="東京〜大曲は指定された新幹線を利用します。大曲〜横手〜十文字の在来線と増田方面のバス・タクシーは別料金。美術館は第3火曜日休館（祝日は翌日）、蔵の駅は年末年始休業です。往復の接続と各施設の営業を旅行日に確認してください。" />
+
+横手市、JR東日本、宿の公式案内をもとにした計画です（2026年12月5日確認）。
+
+## 1日目：大曲から横手へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 大曲駅 → 横手駅 → 駅前泊', steps: [
+  { title: '東京から指定された列車で大曲駅へ', points: ['駅で奥羽本線の横手方面に乗り継ぎます。増田観光後に大曲へ戻る列車も確認。'], transitDetail: { method: 'JR奥羽本線', route: '大曲駅 → 横手駅', specs: ['在来線は別運賃です。'] }, links: [{ label: 'JR東日本：大曲駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0346.html' }] },
+  { title: '横手プラザホテルに宿泊', image: rakutenHotels.hotel8538.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel8538, points: ['横手駅前に泊まり、翌朝の十文字行きに備えます。宿の料金・食事は予約時に確認。'], links: [{ label: '横手プラザホテル公式', href: 'https://yokote.co.jp/plaza-h/' }] }
+]}]} />
+
+
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel55778, note: '横手駅東口から徒歩約2分。温泉を楽しみたいときの候補です。' }
+]} />
+
+## 2日目：増田の内蔵と漫画の原画へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '横手駅 → 十文字駅 → 蔵の駅 → まんが美術館 → 十文字駅 → 大曲駅', steps: [
+  { title: '横手駅から十文字駅へ', points: ['奥羽本線で移動。大曲行きの戻りも出発前に確認します。'], transitDetail: { method: 'JR奥羽本線・路線バス', route: '横手駅 → 十文字駅 → 増田蔵の駅', specs: ['十文字駅から増田方面の岩井川線または横手・小安線。バスの便が合わない場合はタクシーも検討。'] }, links: [{ label: '横手市：まんが美術館へのアクセス', href: 'https://www.city.yokote.lg.jp/kanko/1004048/1005229.html' }] },
+  { title: '増田観光物産センター 蔵の駅', image: akitaStockPhoto, imageCredit: '秋田県観光連盟（蔵の駅）', duration: '見学の目安 45分', points: ['明治中期の内蔵が残る旧商家を見学し、地域の特産品を探します。9〜17時、12月29日〜1月3日休業。'], transitDetail: { method: '徒歩', route: '蔵の駅 → 横手市増田まんが美術館', specs: ['バス停「増田蔵の駅」から美術館までは徒歩約10分。'] }, links: [{ label: '横手市：蔵の駅', href: 'https://www.city.yokote.lg.jp/shisetsu/1001528/1004614.html' }] },
+  { title: '横手市増田まんが美術館', duration: '見学の目安 90分', points: ['漫画の原画や展示を鑑賞。10〜18時、入館は17時30分まで。通常入場無料、特別企画展は有料です。'], transitDetail: { method: '徒歩・路線バス・JR奥羽本線', route: 'まんが美術館 → 増田蔵の駅 → 十文字駅 → 大曲駅', specs: ['復路のバスと在来線の乗り継ぎを確認。便が合わない場合はタクシーを検討。'] }, links: [{ label: '横手市：まんが美術館', href: 'https://www.city.yokote.lg.jp/kanko/1004048/1005229.html' }] },
+  { title: '大曲駅から指定新幹線で帰路へ', points: ['荷物を横手駅前の宿に預けた場合は横手で受け取り、後続列車で大曲に戻ります。'] }
+]}]} />
+
+## 費用と条件
+
+新幹線のJRE POINTに加え、在来線・バスの往復運賃、宿泊・食事代、特別展を鑑賞する場合の料金が必要です。各交通機関の本数と接続によっては、見学時間を調整するかタクシー代を見込んでください。
+
+<TransitBookingHub destination="増田" station="大曲駅" pref="akita" ticketType="dokokani" />
+
+[大曲駅ガイドへ戻る](/special/dokokanibyun/station/omagari/)

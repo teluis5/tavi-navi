@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_06GqI",
+  "provider": {
+    "nameJa": "furuken3",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/06GqI.html"
+  },
+  "subject": {
+    "titleJa": "夜桜も名所",
+    "sourceFields": {
+      "photoNo": "NO.00005086",
+      "h1Raw": "宮城県 夜桜も名所",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "日本桜名所100選の一つでもある宮城県は船岡城址公園\n山頂からの桜まみれの景色もまた格別です。",
+      "photographerUrl": "https://app.find47.jp/ja/u/EiN3u",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS R6",
+        "レンズ": "RF14-35mm F4 L IS USM",
+        "撮影日時": "2024-04-12 18:44:27 +0900",
+        "ISO感度": "1600",
+        "露出時間": "1/25",
+        "露光補正値": "-5/3",
+        "絞り": "4.0",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 0,
+      "downloads": 1533,
+      "latitude": 38.052976548304,
+      "longitude": 140.755996248883,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.052976548304,140.755996248883&ll=38.052976548304,140.755996248883&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/005/086/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/005/086/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2339 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/005/086/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "5472 x 3648 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/005/086/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "宮城県"
+  },
+  "specs": {
+    "filename": "find47_06GqI.jpg",
+    "width": 5472,
+    "height": 3648,
+    "fileSizeBytes": 18909156,
+    "sha256": "141f9def72c652640194269a609aa3366af6af3da23162585aecaa17231ab7a8"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "夜桜も名所、©furuken3、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "夜桜も名所（©furuken3、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/06GqI.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=17.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/005/086/xl.jpg",
+    "retrievedAt": "2026-11-30T07:01:55.930366+00:00"
+  }
+}
