@@ -1222,5 +1222,18 @@
     "sourceArticles": [
       "src/content/articles/aomori-dokokani-hachinohe-sake-market-2nights.mdx"
     ]
+  },
+  {
+    "hotelNo": "76800",
+    "name": "ダイワロイネットホテル八戸",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00080043/",
+    "jalanUrl": "https://www.jalan.net/yad369785/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/aomori-dokokani-hachinohe-sake-market-2nights.mdx"
+    ]
   }
 ]
