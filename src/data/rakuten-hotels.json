@@ -1209,5 +1209,18 @@
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15409/15409.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15409",
     "yahooUrl": "https://travel.yahoo.co.jp/00903943/"
+  },
+  {
+    "hotelNo": "196698",
+    "name": "michill TANESASHI（ミチル種差）",
+    "categories": [
+      "ヴィラ"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00003570/",
+    "jalanUrl": "https://www.jalan.net/yad327695/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/aomori-dokokani-hachinohe-sake-market-2nights.mdx"
+    ]
   }
 ]

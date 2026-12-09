@@ -1,0 +1,169 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_5064",
+  "asset_id": "aomori_5064",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_5064.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_5064.html",
+    "raw_id": "5064",
+    "photoId": "5064"
+  },
+  "subject": {
+    "photoId": "5064",
+    "titleJa": "館鼻岸壁朝市",
+    "titleEn": "Tatehana Wharf Asaichi Morning Market in Hachinohe",
+    "title_ja": "館鼻岸壁朝市",
+    "title_en": "館鼻岸壁朝市",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "cityEn": "八戸 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "食"
+    ],
+    "category": "食",
+    "description": "日の出から続々と人が集まりだす、館鼻岸壁朝市。3月中旬から12月までの毎週日曜日に行われる、八戸市内最大規模の朝市。約300軒を超える出店と人で漁港が埋め尽くされ、お祭り騒ぎのよう。水産のまち・八戸らしく、新鮮な魚介や焼き魚はもちろん、格安の野菜、炊き込み御飯やうどんといった食事物から、靴や車などありとあらゆる物が揃う。",
+    "orientation": "横",
+    "rawTitleJa": "館鼻岸壁朝市",
+    "season": "all_year",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "event",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "朝市",
+      "テント",
+      "人混み",
+      "港"
+    ],
+    "tags": [
+      "館鼻岸壁朝市",
+      "朝市",
+      "八戸",
+      "青森県",
+      "港",
+      "ご当地グルメ",
+      "日本の朝市",
+      "観光名所"
+    ],
+    "tagsEn": [
+      "Tatehana Wharf Asaichi",
+      "morning market",
+      "Hachinohe",
+      "Aomori",
+      "port",
+      "local food",
+      "market"
+    ]
+  },
+  "specs": {
+    "width": 4823,
+    "height": 3219,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 5383514,
+    "sha256": "a831d2810973fea22fc655c92eaaea16ed18dd06a08c6ea843e8dd4c5793edda",
+    "filename": "aomori_5064.jpg",
+    "originalFilename": "5064_館鼻岸壁朝市.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "館鼻岸壁朝市（青森県）- 早朝から活気にあふれる日本最大級の朝市「館鼻岸壁朝市」。新鮮なグルメや多くの人々で賑わう光景が広がります。",
+      "caption": "早朝から活気にあふれる日本最大級の朝市「館鼻岸壁朝市」。新鮮なグルメや多くの人々で賑わう光景が広がります。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "Tatehana Wharf Asaichi Morning Market in Hachinohe - One of Japan's largest morning markets, Tatehana Wharf Asaichi, bustling with crowds, local foods, and great energy early in the morning.",
+      "caption": "One of Japan's largest morning markets, Tatehana Wharf Asaichi, bustling with crowds, local foods, and great energy early in the morning.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_5064.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 73786,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "早朝から活気にあふれる日本最大級の朝市「館鼻岸壁朝市」。新鮮なグルメや多くの人々で賑わう光景が広がります。",
+    "descriptionEn": "One of Japan's largest morning markets, Tatehana Wharf Asaichi, bustling with crowds, local foods, and great energy early in the morning.",
+    "timeOfDay": "morning",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": true,
+    "peopleStyle": "crowd_lively",
+    "dominantColor": "warm",
+    "mood": [
+      "vibrant",
+      "nostalgic",
+      "dynamic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "八戸の観光スポット紹介",
+      "日本のローカル朝市特集",
+      "グルメ旅モデルコース",
+      "青森の朝の過ごし方"
+    ]
+  }
+}

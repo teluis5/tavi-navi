@@ -73,6 +73,19 @@
         "weekday": null,
         "weekend": null
       }
+    },
+    "196698": {
+      "twoMeals": {
+        "weekday": 38500,
+        "weekend": 33440
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "checkedAt": "2026-12-10T08:01:48.612973+09:00",
+      "sampleStart": "2026-12-12",
+      "sampleEnd": "2027-03-03"
     }
   },
   "period": {

@@ -31,5 +31,16 @@
     "storeIds": [],
     "hotelIds": ["30801"],
     "routeIds": []
+  },
+  {
+    "id": "aomori-dokokani-hachinohe-sake-market-2nights",
+    "stationId": "hachinohe",
+    "nights": 2,
+    "transportModes": ["shinkansen", "train", "bus", "walk"],
+    "themes": ["朝市", "酒蔵", "海岸", "地酒"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["196698"],
+    "routeIds": []
   }
 ]

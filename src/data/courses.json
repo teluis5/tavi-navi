@@ -905,5 +905,14 @@
     "url": "/akita/dokokani-akita-oga-2nights-3days/",
     "image": "/thumbnails/akita-course-hub-v1.webp",
     "order": 4
+  },
+  {
+    "id": "station-course-hachinohe-4",
+    "stationId": "hachinohe",
+    "nights": 2,
+    "title": "朝市と酒蔵、種差海岸の宿へ",
+    "description": "2泊3日・八戸線と徒歩",
+    "url": "/aomori/dokokani-hachinohe-sake-market-2nights/",
+    "order": 4
   }
 ]
