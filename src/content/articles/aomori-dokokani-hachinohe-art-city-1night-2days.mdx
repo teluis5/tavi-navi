@@ -31,6 +31,7 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import LodgingSelectionBar from '../../components/LodgingSelectionBar.astro';
 
 export const hotelByNo = (number) => hotelCatalog.find((hotel) => hotel.hotelNo === number);
 export const youtree = facilityCatalog.facilities.find((facility) => facility.id === 'hachinohe-youtree');
@@ -53,11 +54,13 @@ export const gurutto = storeCatalog.stores.find((store) => store.id === 'hachino
 
 ## 八戸のアートとまちを巡る旅程
 
+<LodgingSelectionBar targetId="hachinohe-lodging-choice" />
+
 <TravelTimeline days={[
   { dayNumber: 1, title: '東京駅 → 是川縄文館 → 八戸駅前で夕食・宿泊', steps: [
-    { leadHeading: '新幹線で八戸へ', title: '八戸駅に到着', points: ['指定列車の到着後、是川縄文館の入館と帰りの交通に間に合うか確認。', '荷物は宿や駅で預けられるか事前に確認し、身軽に出発。'], transitDetail: { method: '路線バス（平日は乗換）', route: '八戸駅 → 是川縄文館', specs: ['土日祝は八戸駅東口４番から直通便あり。平日は本八戸駅または中心街で乗り換え。', '便数・運行日を公式時刻表で確認。'] , links: [{ label: '縄文館の交通案内', href: jomon.sourceUrl }] } },
-    { leadHeading: '早めに着いたら、縄文の造形に出会う', title: jomon.name, imageLayout: 'grid-2', images: [{ image: jomonExterior, caption: '是川縄文館の外観' }, { image: jomonDogu, caption: '国宝・合掌土偶' }], imageCredit: '青森県観光国際交流機構', points: ['国宝「合掌土偶」や是川遺跡などの出土品を鑑賞。縄文の人々が形にした祈りや暮らしに目を向けます。', `${jomon.hours}。${jomon.closed}。${jomon.feeNote}。`, '展示を鑑賞する時間と、帰りのバスまでの余裕を確保します。'], links: [{ label: '利用案内・交通', href: jomon.sourceUrl }, { label: '縄文館の展示', href: 'https://www.korekawa-jomon.jp/permanent/' }], transitDetail: { method: '路線バス等', route: '是川縄文館 → 八戸駅方面', specs: ['曜日により運行経路・便が異なります。帰りの便を先に確認。'] } },
-    { leadHeading: '駅前に泊まり、翌朝の移動を軽やかに', title: '八戸駅前の宿を選ぶ', alternatives: [
+    { leadHeading: '新幹線で八戸へ', title: '八戸駅に到着', points: ['指定列車の到着後、是川縄文館の入館と帰りの交通に間に合うか確認。', '荷物は宿や駅で預けられるか事前に確認し、身軽に出発。'], transitDetail: { method: '路線バス（平日は乗換）', route: '八戸駅 → 是川縄文館', specs: ['土日祝は八戸駅東口４番から直通便あり。平日は本八戸駅または中心街で乗り換え。', '往復の便・運行日を縄文館の交通案内から確認。'] , links: [{ label: '縄文館の交通案内・時刻表', href: jomon.sourceUrl }] } },
+    { leadHeading: '縄文の造形に出会う', title: jomon.name, imageLayout: 'grid-2', images: [{ image: jomonExterior, caption: '是川縄文館の外観' }, { image: jomonDogu, caption: '国宝・合掌土偶' }], imageCredit: '青森県観光国際交流機構', points: ['国宝「合掌土偶」や是川遺跡などの出土品を鑑賞。縄文の人々が形にした祈りや暮らしに目を向けます。', `${jomon.hours}。${jomon.closed}。${jomon.feeNote}。`, '展示を鑑賞する時間と、帰りのバスまでの余裕を確保します。'], links: [{ label: '利用案内・交通', href: jomon.sourceUrl }, { label: '縄文館の展示', href: 'https://www.korekawa-jomon.jp/permanent/' }], transitDetail: { method: '路線バス等', route: '是川縄文館 → 八戸駅方面', specs: ['曜日により運行経路・便が異なります。帰りの便を先に確認。'], links: [{ label: '縄文館の交通案内・時刻表', href: jomon.sourceUrl }] } },
+    { id: 'hachinohe-lodging-choice', leadHeading: '駅前に泊まり、翌朝の移動を軽やかに', title: '八戸駅前の宿を選ぶ', alternatives: [
       { alternativeLabel: 'ホテルメッツ', title: 'JR東日本ホテルメッツ 八戸', image: rakutenHotels.hotel16115.imageUrl, imageCredit: '楽天トラベル', categoryLabel: hotelByNo('16115').categories[0], hotelData: { ...rakutenHotels.hotel16115, ...hotelByNo('16115') }, points: ['八戸駅東口から徒歩1分。翌朝は駅から八戸線へ。', '朝食や荷物の預かり、チェックアウト時刻は予約時に確認。'], incomingTransitDetail: { method: '路線バス等・徒歩', route: '是川縄文館 → 八戸駅方面 → ホテルメッツ 八戸', specs: ['八戸駅東口から徒歩約1分。'] }, links: [{ label: 'ホテル公式', href: 'https://www.hotelmets.jp/hachinohe/' }] },
       { alternativeLabel: 'コンフォートホテル', title: 'コンフォートホテル八戸', image: rakutenHotels.hotel78159.imageUrl, imageCredit: '楽天トラベル', categoryLabel: hotelByNo('78159').categories[0], hotelData: { ...rakutenHotels.hotel78159, ...hotelByNo('78159') }, points: ['八戸駅東口から徒歩約2分。朝の八戸線に向かいやすい駅前の宿。', '朝食やプランの条件は予約時に確認。'], incomingTransitDetail: { method: '路線バス等・徒歩', route: '是川縄文館 → 八戸駅方面 → コンフォートホテル八戸', specs: ['八戸駅東口から徒歩約2分。'] } },
       { alternativeLabel: 'ユートリー', title: 'ユートリー', image: rakutenHotels.hotel142671.imageUrl, imageCredit: '楽天トラベル', categoryLabel: hotelByNo('142671').categories[0], hotelData: { ...rakutenHotels.hotel142671, ...hotelByNo('142671') }, points: ['八戸駅から連絡通路でアクセス。駅に近い宿を探すときの候補です。', '食事や荷物の預かりは予約前に確認。'], incomingTransitDetail: { method: '路線バス等・連絡通路', route: '是川縄文館 → 八戸駅方面 → ユートリー', specs: ['八戸駅から連絡通路で宿へ。'] } }

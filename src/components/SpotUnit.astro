@@ -86,6 +86,7 @@ const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
 
 <div
   class={`wide-spot-unit ${spotData ? 'clickable-unit' : ''}`}
+  data-spot-title={title}
   data-open-spot={spotData?.id}
   role={spotData ? 'button' : undefined}
   tabindex={spotData ? '0' : undefined}
