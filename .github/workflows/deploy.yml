@@ -181,7 +181,7 @@ jobs:
 
 
           def useful_credit(text):
-              text = re.sub(r'（表示用に加工）|\s|写真提供|写真|出典|[：:／/（）()]', '', text)
+              text = re.sub(r'（表示用に加工）|利用条件|ライセンス|\s|写真提供|写真|出典|[：:／/（）()]', '', text)
               return bool(text)
 
 
