@@ -24,13 +24,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Check changed article hero images
+      - name: Check changed articles and new hotel prices
         env:
           BEFORE: ${{ github.event.before }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
           python3 - <<'PY'
-          import os, re, subprocess
+          import json, os, re, subprocess
+          from datetime import datetime, timedelta, timezone
           from pathlib import Path
 
           before = os.environ.get('BEFORE', '')
@@ -62,6 +63,28 @@ jobs:
               if kind == 'heroImageAsset':
                   asset = Path('src/content/blog') / value
                   if not asset.is_file(): errors.append(f'{name}: hero asset not found: {asset}')
+          # Only enforce fresh prices for newly catalogued hotels; the shared
+          # timestamp describes the entire file and must never be forged.
+          catalog = 'src/data/rakuten-hotels.json'
+          price_file = Path('public/data/hotel-prices/rakuten.json')
+          try:
+              old_text = subprocess.run(['git', 'show', f'{before}:{catalog}'], text=True, capture_output=True, check=True).stdout
+              old_ids = {str(h['hotelNo']) for h in json.loads(old_text)}
+              current = json.loads(Path(catalog).read_text(encoding='utf-8'))
+              new_hotels = [h for h in current if str(h['hotelNo']) not in old_ids]
+              if new_hotels:
+                  prices = json.loads(price_file.read_text(encoding='utf-8'))
+                  checked_at = datetime.fromisoformat(prices['checkedAt'].replace('Z', '+00:00'))
+                  if checked_at.tzinfo is None or datetime.now(timezone.utc) - checked_at > timedelta(days=35) or checked_at > datetime.now(timezone.utc) + timedelta(minutes=10):
+                      errors.append('new hotels: shared price data is stale or has an invalid timestamp')
+                  for hotel in new_hotels:
+                      hotel_id = str(hotel['hotelNo'])
+                      entry = prices.get('hotels', {}).get(hotel_id, {})
+                      values = [entry.get(meal, {}).get(day) for meal in ('twoMeals', 'noMeals') for day in ('weekday', 'weekend')]
+                      if not any(isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0 for v in values):
+                          errors.append(f'new hotel {hotel_id}: no usable sampled price; verify availability and update shared prices')
+          except (subprocess.CalledProcessError, OSError, ValueError, KeyError, TypeError) as exc:
+              errors.append(f'cannot verify hotel catalog and price data: {type(exc).__name__}')
           for error in errors:
               print('::error::' + error)
           print(f'Checked {checked} changed published articles. Image suitability, rights and content still require review.')

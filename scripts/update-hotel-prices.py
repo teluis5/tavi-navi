@@ -80,38 +80,30 @@ for hotel_id in sorted(hotel_ids):
 
         for hotel_entry in data.get('hotels', []):
             for section in hotel_entry:
-                for part in section.get('roomInfo', []):
-                    basic_info = part.get('roomBasicInfo', {})
-                    dinner_flag = basic_info.get('withDinnerFlag')
-                    breakfast_flag = basic_info.get('withBreakfastFlag')
-
-                    daily = part.get('dailyCharge', {})
-                    rakuten_charge = daily.get('rakutenCharge')
-                    charge_flag = daily.get('chargeFlag')
-                    total = daily.get('total')
-
-                    # 1名あたり料金の算出
-                    charge_per_person = None
-                    if charge_flag == 0 and rakuten_charge is not None:
-                        charge_per_person = rakuten_charge
-                    elif total is not None:
-                        # adultNum=2 のため部屋合計を2人で等分（四捨五入）
-                        charge_per_person = round(total / 2)
-
-                    if charge_per_person is None:
-                        continue
-
-                    # 食事条件判定（1泊2食付 or 素泊まり）
-                    if dinner_flag == 1 and breakfast_flag == 1:
-                        if is_weekend:
-                            two_meals_weekend.append(charge_per_person)
-                        else:
-                            two_meals_weekday.append(charge_per_person)
-                    elif dinner_flag == 0 and breakfast_flag == 0:
-                        if is_weekend:
-                            no_meals_weekend.append(charge_per_person)
-                        else:
-                            no_meals_weekday.append(charge_per_person)
+                parts = section.get('roomInfo', [])
+                if not parts:
+                    continue
+                # formatVersion=2 returns roomBasicInfo and dailyCharge as
+                # separate objects within the same roomInfo array.
+                basic = next((p['roomBasicInfo'] for p in parts if 'roomBasicInfo' in p), None)
+                daily = next((p['dailyCharge'] for p in parts if 'dailyCharge' in p), None)
+                if basic is None or daily is None:
+                    raise RuntimeError(f'楽天APIの料金形式を確認できません: {hotel_id}')
+                dinner = basic.get('withDinnerFlag')
+                breakfast = basic.get('withBreakfastFlag')
+                if dinner not in (0, 1) or breakfast not in (0, 1):
+                    raise RuntimeError(f'楽天APIの食事条件を確認できません: {hotel_id}')
+                charge = daily.get('rakutenCharge')
+                if daily.get('chargeFlag') == 0 and isinstance(charge, (int, float)) and charge > 0:
+                    per_person = charge
+                elif isinstance(daily.get('total'), (int, float)) and daily['total'] > 0:
+                    per_person = round(daily['total'] / 2)
+                else:
+                    raise RuntimeError(f'楽天APIの宿泊料金を確認できません: {hotel_id}')
+                if dinner == 1 and breakfast == 1:
+                    (two_meals_weekend if is_weekend else two_meals_weekday).append(per_person)
+                elif dinner == 0 and breakfast == 0:
+                    (no_meals_weekend if is_weekend else no_meals_weekday).append(per_person)
 
         time.sleep(1.1)
 
