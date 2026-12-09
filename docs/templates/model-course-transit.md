@@ -34,3 +34,21 @@ timetable: { destination: '新玉川温泉', finalStop: '玉川温泉', directio
 - スマホとデスクトップで横スクロール・表の見出し・カルーセル・カードと移動の高さ・インジケーターを確認する。キーボード操作や非表示候補のフォーカスも点検する。
 - 接続表は旅程中の該当する移動箇所に置き、重複した見出しや長い注意書きを避ける。誤解を避ける条件と運行情報へのリンクは残す。
 
+
+## 公開前の自動表示チェック
+
+`tavi-navi` のデプロイでは、Astroビルド後・Pages配信前に、変更された公開中の `TravelTimeline` 型モデルコースをHTMLから確認する。本文の写真がゼロ、写真の提供元が空欄、写真の代替テキストや画像URLが空、宿カードの予約リンクが空、通常の連続地点間の移動表示がない場合は配信を停止する。変更した写真やメタデータを参照する記事も対象。ビルド成果物に対象ページがない場合も停止する。
+
+候補カルーセルを含む区間は誤判定を避けるため警告とし、各候補を切り替えて人が確認する。画像の被写体や利用権、実際の列車接続・営業時間・料金、宿泊や食事の成立、予約先、スマホ画面は自動判定できず、従来のレビュー基準を使って確認結果と出典を残す。未変更の既存記事は検査しない。
+
+正当な事情で例外にする場合は記事内に理由付きのMDXコメントを残す。日・地点は表示順の１始まりで、日を分けて書いた複数の `TravelTimeline` も上から通しで数える。例外はActionsに警告として記録される。例：
+
+```mdx
+{/* tavi-audit: no-photo reason="写真の使用許諾を得られない体験" */}
+{/* tavi-audit: no-transit day=1 step=2 reason="同じ施設内の連続した体験" */}
+{/* tavi-audit: no-credit day=1 step=3 reason="自社制作の図版で提供元表記は不要" */}
+```
+
+通常のpushでは変更記事と参照画像の差分を自動検査する。`workflow_dispatch` では差分がないため、自動的に全記事が検査されるわけではない。手動で検査するときは `audit_article` に `src/content/articles/<記事>.mdx` を指定する。空の場合は未実施とログに表示される。異なるブランチや権利なしの画像を確認済みとして扱わない。
+
+自動チェックの正本はワークスペースの `5_script/tavi_course_render_audit.py`。変更後は `python 5_script/tavi_course_render_audit.py --embed` で `6_shared_ui/workflows/tavi-navi-deploy.yml` 内の実行コードを更新し、`python 5_script/test_tavi_course_render_audit.py` と `python 5_script/tavi_course_render_audit.py --verify-embedded` を実行してから、`node 5_script/sync_ui.mjs --project=tavi-navi --workflow=tavi-navi-deploy.yml` で同期する。GitHub Actionsでは生成されたワークフロー内のコードを実行する。
