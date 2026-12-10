@@ -6,6 +6,7 @@ export interface PhotoItem {
   image: string | ImageMetadata;
   caption?: string;
   imageCredit?: string;
+  imageMetadata?: PhotoMetadata;
   isSample?: boolean;
 }
 
@@ -244,7 +245,7 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
       </div>
       <div class="overlay-bottom-bar">
         <div class="overlay-meta-right">
-          {creditText && <span class="photo-credit-tag tiny-credit">{creditText}</span>}
+          {photoItems.map((p, index) => <span class="photo-credit-tag tiny-credit structured-credit" data-photo-credit hidden={index !== 0}>{p.imageMetadata ? <PhotoCredit metadata={p.imageMetadata} /> : formatCredit(p.imageCredit || imageCredit, p.isSample)}</span>)}
         </div>
         {hotelData && (hotelData.rating || hotelData.priceText) && (
           <div class="overlay-hotel-rating">
@@ -306,9 +307,11 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
       let currentIdx = 0;
       let timer: number | null = null;
       const dots = container.querySelectorAll<HTMLElement>('[data-photo-indicator]');
+      const credits = container.querySelectorAll<HTMLElement>('[data-photo-credit]');
       const updateIndicator = () => {
         if (track.clientWidth > 0) currentIdx = Math.max(0, Math.min(total - 1, Math.round(track.scrollLeft / track.clientWidth)));
         dots.forEach((dot, index) => dot.classList.toggle('is-active', index === currentIdx));
+        credits.forEach((credit, index) => { credit.hidden = index !== currentIdx; });
       };
       const stopAuto = () => { if (timer !== null) { clearInterval(timer); timer = null; } };
       track.addEventListener('scroll', updateIndicator, { passive: true });
