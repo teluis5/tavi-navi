@@ -1,0 +1,175 @@
+name: Refresh Hachinohe isaba timetable
+on:
+  schedule:
+    - cron: '20 20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: transit-timetable-update
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download and validate isaba-go GTFS
+        run: |
+          python3 - <<'PY'
+          # BEGIN GENERATED ISABA UPDATER
+          #!/usr/bin/env python3
+          """Create the small isaba-go GTFS feed used by tavi-navi."""
+          import csv
+          import hashlib
+          import io
+          import json
+          import os
+          import sys
+          import tempfile
+          import urllib.error
+          import urllib.request
+          import zipfile
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          URL = 'https://api.gtfs-data.jp/v2/organizations/hachinohe/feeds/hachinohe-citybus/files/feed.zip'
+          ROUTE = '日曜朝市循環バス　いさば号'
+          START = '          # BEGIN GENERATED ISABA UPDATER\n'
+          END = '          # END GENERATED ISABA UPDATER\n'
+
+
+          def rows(archive, name, required=True):
+              try:
+                  with archive.open(name) as stream:
+                      return list(csv.DictReader(io.TextIOWrapper(stream, encoding='utf-8-sig', newline='')))
+              except KeyError:
+                  if required:
+                      raise ValueError(f'GTFS file missing: {name}')
+                  return []
+
+
+          def normalize(data):
+              with zipfile.ZipFile(io.BytesIO(data)) as archive:
+                  info = rows(archive, 'feed_info.txt')[0]
+                  start, end = info.get('feed_start_date', ''), info.get('feed_end_date', '')
+                  if not (len(start) == len(end) == 8 and start.isdigit() and end.isdigit() and start <= end):
+                      raise ValueError('Invalid GTFS service period')
+                  routes = [r for r in rows(archive, 'routes.txt') if r.get('route_id') == ROUTE]
+                  if len(routes) != 1:
+                      raise ValueError('isaba-go route missing or ambiguous')
+                  trips = [t for t in rows(archive, 'trips.txt') if t.get('route_id') == ROUTE]
+                  if not trips:
+                      raise ValueError('isaba-go trips missing')
+                  trip_ids = {x['trip_id'] for x in trips}
+                  services = {x['service_id'] for x in trips}
+                  times = [x for x in rows(archive, 'stop_times.txt') if x.get('trip_id') in trip_ids]
+                  stops_used = {x['stop_id'] for x in times}
+                  stops = [x for x in rows(archive, 'stops.txt') if x['stop_id'] in stops_used]
+                  calendar = [x for x in rows(archive, 'calendar.txt', False) if x.get('service_id') in services]
+                  exceptions = [x for x in rows(archive, 'calendar_dates.txt', False) if x.get('service_id') in services]
+                  if not times or not stops or not (calendar or exceptions):
+                      raise ValueError('Incomplete isaba-go timetable')
+                  names = {x['stop_name'] for x in stops}
+                  if not {'十三日町', '館鼻漁港前'}.issubset(names):
+                      raise ValueError('Required isaba-go stops not found')
+                  schedule_services = {x['service_id'] for x in calendar + exceptions}
+                  if not services.issubset(schedule_services):
+                      raise ValueError('Some isaba-go service calendars are missing')
+                  origin_ids = {x['stop_id'] for x in stops if x['stop_name'] == '十三日町'}
+                  destination_ids = {x['stop_id'] for x in stops if x['stop_name'] == '館鼻漁港前'}
+                  valid_pair = False
+                  for trip_id in trip_ids:
+                      trip_times = sorted((x for x in times if x['trip_id'] == trip_id), key=lambda x: int(x['stop_sequence']))
+                      for first in trip_times:
+                          if first['stop_id'] in origin_ids and first.get('pickup_type', '0') != '1' and first.get('departure_time'):
+                              valid_pair |= any(last['stop_id'] in destination_ids and int(last['stop_sequence']) > int(first['stop_sequence']) and last.get('drop_off_type', '0') != '1' and last.get('arrival_time') for last in trip_times)
+                  if not valid_pair:
+                      raise ValueError('No boardable isaba-go trip connects required stops')
+                  return {
+                      'start': start, 'end': end, 'sha256': hashlib.sha256(data).hexdigest(),
+                      'stops': [{'id': x['stop_id'], 'name': x['stop_name']} for x in stops],
+                      'routes': [{'id': x['route_id'], 'name': x.get('route_long_name') or x.get('route_short_name', '')} for x in routes],
+                      'trips': [{'id': x['trip_id'], 'route': x['route_id'], 'service': x['service_id'], 'headsign': x.get('trip_headsign', '')} for x in trips],
+                      'times': [{'trip': x['trip_id'], 'stop': x['stop_id'], 'sequence': int(x['stop_sequence']), 'arrival': x['arrival_time'], 'departure': x['departure_time'], 'pickup': x.get('pickup_type', '0') or '0', 'dropoff': x.get('drop_off_type', '0') or '0'} for x in times],
+                      'calendar': calendar, 'exceptions': exceptions,
+                  }
+
+
+          def download(selector):
+              request = urllib.request.Request(f'{URL}?rid={selector}', headers={'User-Agent': 'tavi-navi timetable updater/1.0'})
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      data = response.read(20_000_001)
+              except urllib.error.HTTPError as exc:
+                  if selector != 'current' and exc.code == 404:
+                      return None
+                  raise
+              if len(data) > 20_000_000:
+                  raise ValueError('GTFS download exceeds size limit')
+              return data
+
+
+          def embed(verify=False):
+              root = Path(__file__).resolve().parent.parent
+              path = root / '6_shared_ui/workflows/tavi-navi-refresh-isaba.yml'
+              workflow = path.read_text(encoding='utf-8')
+              source = Path(__file__).read_text(encoding='utf-8')
+              generated = START + ''.join('          ' + line if line.strip() else '\n' for line in source.splitlines(keepends=True)) + END
+              if START not in workflow or END not in workflow:
+                  raise SystemExit('Generated updater markers missing')
+              head, tail = workflow.split(START, 1)
+              _, tail = tail.split(END, 1)
+              updated = head + generated + tail
+              if verify:
+                  if updated != workflow:
+                      raise SystemExit('Updater differs from embedded workflow; run --embed')
+                  print('Embedded updater matches source')
+              else:
+                  path.write_text(updated, encoding='utf-8', newline='\n')
+                  print('Embedded updater updated')
+
+
+          def main():
+              if '--embed' in sys.argv or '--verify-embedded' in sys.argv:
+                  embed('--verify-embedded' in sys.argv)
+                  return
+              versions = []
+              for selector in ('current', 'next_1'):
+                  data = download(selector)
+                  if data is not None:
+                      versions.append(normalize(data))
+              if not versions:
+                  raise ValueError('No GTFS version available')
+              result = {'id': 'hachinohe-isaba', 'publisher': '八戸市交通部', 'license': 'CC BY 4.0', 'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/', 'sourceUrl': URL, 'checkedAt': datetime.now(timezone.utc).isoformat(), 'versions': versions}
+              destination = Path(os.environ.get('GITHUB_WORKSPACE', '.')) / 'public/data/transit/hachinohe-isaba.json'
+              destination.parent.mkdir(parents=True, exist_ok=True)
+              with tempfile.NamedTemporaryFile('w', encoding='utf-8', dir=destination.parent, delete=False) as out:
+                  json.dump(result, out, ensure_ascii=False, separators=(',', ':'))
+                  out.write('\n')
+                  temporary = out.name
+              os.replace(temporary, destination)
+              print('Updated isaba-go GTFS: ' + ', '.join(f"{v['start']}-{v['end']}" for v in versions))
+
+
+          if __name__ == '__main__':
+              main()
+          # END GENERATED ISABA UPDATER
+          PY
+      - name: Commit and publish updated timetable
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data/transit/hachinohe-isaba.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: refresh isaba-go timetable'
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main

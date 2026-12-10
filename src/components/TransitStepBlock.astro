@@ -14,6 +14,12 @@ export interface Props {
   transitSpecs?: string[];
   connectionGuide?: 'tokyo-tazawako' | 'tazawako-tokyo';
   timetable?: {
+    origin?: string;
+    feed?: string;
+    route?: string;
+    dateSelector?: boolean;
+    preferredWeekday?: number;
+    officialUrl?: string;
     destination?: string;
     finalStop?: string;
     direction?: 'outbound' | 'return';

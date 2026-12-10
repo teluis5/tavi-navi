@@ -14,6 +14,19 @@
       "seasonNote": "冬は一部区間で一般車通行不可。最終バスに注意。",
       "sourceUrl": "https://ugokotsu.co.jp/rosen/timetable/index",
       "checkedAt": null
+    },
+    {
+      "id": "hachinohe-isaba",
+      "mode": "bus",
+      "operator": "八戸市交通部",
+      "origin": "十三日町",
+      "destinations": [
+        "館鼻漁港前"
+      ],
+      "feedId": "hachinohe-isaba",
+      "seasonNote": "館鼻岸壁朝市開催日のみ。旅行日の運行と臨時休止を確認。",
+      "sourceUrl": "https://www.city.hachinohe.aomori.jp/section/bus/onecoin_isabagou.html",
+      "checkedAt": "2026-12-10"
     }
   ]
 }
