@@ -150,7 +150,8 @@ jobs:
               if not days:
                   errors.append('TravelTimeline の表示結果がありません')
                   return errors, warnings
-              photo_count = 0
+              total_steps = 0
+              photo_steps = 0
               for day_index, day in enumerate(days, 1):
                   flows = nodes(day, 'step-flow-list')
                   if len(flows) != 1:
@@ -160,8 +161,10 @@ jobs:
                   if not steps:
                       errors.append(f'{day_index}日目: 行程が空です')
                   for i, step in enumerate(steps, 1):
+                      total_steps += 1
                       photos = [n for n in nodes(step, 'wide-photo-container') if any(c.tag == 'img' for c in n.walk())]
-                      photo_count += len(photos)
+                      if photos:
+                          photo_steps += 1
                       for photo in photos:
                           credits = nodes(photo, 'photo-credit-tag')
                           if not credits or not any(useful_credit(c.text()) for c in credits):
@@ -180,8 +183,10 @@ jobs:
                               warnings.append(f'{day_index}日目 {i}→{i+1}: 候補ごとの移動・切替を実画面で確認')
                           elif not nodes(step, 'transit-vector-block'):
                               issue('no-transit', day_index, i, f'{day_index}日目 {i}→{i+1}: 地点間の移動表示がありません')
-              if photo_count == 0:
-                  issue('no-photo', None, None, '本文タイムラインに写真がありません（ヒーロー画像は除く）')
+              if total_steps:
+                  missing = total_steps - photo_steps
+                  if missing * 5 >= total_steps * 4:
+                      issue('no-photo', None, None, f'写真のないステップが８割以上です: {missing}/{total_steps} 件（ヒーロー画像は除く）')
               warnings.append('要人手確認: 写真の被写体・権利、時刻と営業日、料金、宿泊と食事、予約先、各候補、スマホ表示')
               return errors, warnings
 
