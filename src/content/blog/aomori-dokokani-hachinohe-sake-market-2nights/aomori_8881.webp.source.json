@@ -1,0 +1,182 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_8881",
+  "asset_id": "aomori_8881",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_8881.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_8881.html",
+    "raw_id": "8881",
+    "photoId": "8881"
+  },
+  "subject": {
+    "photoId": "8881",
+    "titleJa": "八戸酒造の日本酒ボトル群",
+    "titleEn": "Sake bottles at Hachinohe Shuzo Brewery",
+    "title_ja": "八戸酒造",
+    "title_en": "八戸酒造",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "cityEn": "八戸 City",
+    "region": "",
+    "area": "八戸市",
+    "categories": [
+      "歴史・文化",
+      "食"
+    ],
+    "category": "歴史・文化",
+    "description": "",
+    "orientation": "横",
+    "rawTitleJa": "八戸酒造",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "gourmet",
+    "environment": "indoor",
+    "primaryEntities": [
+      "日本酒",
+      "ボトル",
+      "八戸酒造",
+      "陸奥八仙"
+    ],
+    "tags": [
+      "日本酒",
+      "八戸酒造",
+      "陸奥八仙",
+      "青森県",
+      "酒蔵",
+      "地酒",
+      "グルメ",
+      "お土産"
+    ],
+    "tagsEn": [
+      "sake",
+      "hachinohe shuzo",
+      "mutsu hassen",
+      "aomori",
+      "brewery",
+      "japanese alcohol"
+    ]
+  },
+  "specs": {
+    "width": 8256,
+    "height": 5504,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 33481914,
+    "sha256": "3162d0a975cb27015800188343fba379f2dac34f02775dfafc6dae7483df3ecf",
+    "filename": "aomori_8881.jpg",
+    "originalFilename": "8881_八戸酒造.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "八戸酒造の日本酒ボトル群（青森県）- 青森県八戸市の酒蔵「八戸酒造」で綺麗に陳列された陸奥八仙などの日本酒ボトルが並ぶ美しい光景。",
+      "caption": "青森県八戸市の酒蔵「八戸酒造」で綺麗に陳列された陸奥八仙などの日本酒ボトルが並ぶ美しい光景。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "Sake bottles at Hachinohe Shuzo Brewery - A neat display of locally brewed sake bottles, including Mutsu Hassen, at Hachinohe Shuzo Brewery in Aomori Prefecture.",
+      "caption": "A neat display of locally brewed sake bottles, including Mutsu Hassen, at Hachinohe Shuzo Brewery in Aomori Prefecture.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_8881.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 67832,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青森県八戸市の酒蔵「八戸酒造」で綺麗に陳列された陸奥八仙などの日本酒ボトルが並ぶ美しい光景。",
+    "descriptionEn": "A neat display of locally brewed sake bottles, including Mutsu Hassen, at Hachinohe Shuzo Brewery in Aomori Prefecture.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "colorful",
+    "mood": [
+      "appetizing",
+      "luxury",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "酒蔵見学の紹介",
+      "青森の日本酒特集",
+      "お土産・グルメ情報の見出し"
+    ]
+  },
+  "creator": "公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_8881.html",
+  "license": "利用条件",
+  "licenseUrl": "https://aomori-tourism.com/photos/index.html",
+  "derivativeDetails": {
+    "filename": "aomori_8881.webp",
+    "width": 1600,
+    "height": 1067,
+    "sha256": "301d9b583a08e552318c111a4ae441736eb84d4bb9bcd40a19f3be98eb311b22",
+    "transformation": "Resized to fit within 1600 pixels and converted to WebP"
+  },
+  "derivative": "縮小・WebP変換"
+}
