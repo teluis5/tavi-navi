@@ -50,18 +50,7 @@ import youtreeMetadata from '../blog/aomori-dokokani-hachinohe-sake-market-2nigh
 export const michill = hotelCatalog.find((hotel) => hotel.hotelNo === '196698');
 export const daiwa = hotelCatalog.find((hotel) => hotel.hotelNo === '76800');
 
-**このコースの条件：土曜に八戸着、館鼻岸壁朝市が開かれる日曜を挟み、月曜の八戸酒造を予約できること。** 2026年の館鼻岸壁朝市は12月27日までの日曜に開催。翌年以降の開催日は公式発表を確認してください。
-
 日曜の朝は港いっぱいに広がる朝市へ。海辺の宿で一夜を過ごしたら、月曜は港町の酒蔵を訪ねます。どこかにビューーン！で八戸駅が行き先に決まった場合に、公共交通を使って巡る土日月の２泊３日です。行き先や列車は申し込み後に決まるため、確定した発着時刻と各施設の予約が合うか確認してください。
-
-<TrainCondition text="館鼻岸壁朝市は主に３月中旬〜12月の日曜早朝、八戸酒造の見学は原則平日の予約制です。開催日・休市日と予約状況を確認してから計画を。八戸線や路線バスは新幹線と別運賃です。" />
-
-## 出発前に確認したいこと
-
-- [館鼻岸壁朝市の開催日](https://minatonichiyouasaichikai.com/533/)と[いさば号の運行日](https://www.city.hachinohe.aomori.jp/section/bus/onecoin_isabagou.html)を確認。2026年のバスは12月27日までの日曜に運行し、12月30日の臨時朝市には運行しません。臨時休市や翌年の予定にも注意。
-- [八戸酒造の蔵見学](https://kurakengaku.mutsu8000.com/kurakengaku/)は原則月〜金曜、10〜16時。約40分・試飲付き500円で、予約して訪問します。冬季は土曜も営業する場合があります。祝日・臨時休業や見学枠は予約先に確認しましょう。
-- [陸奥湊駅前朝市](https://aomori-tourism.com/event/detail_2845.html)は月〜土曜が基本。中心の市営魚菜小売市場は第２土曜も休みで、臨時休業にも注意します。
-- ミチル種差は宿泊棟が３棟。空室、食事、チェックアウトと月曜の八戸線の接続を確認し、宿と蔵見学を早めに手配します。
 
 ## １日目・土曜：八戸の中心街で地酒と夕食
 
@@ -84,8 +73,6 @@ export const daiwa = hotelCatalog.find((hotel) => hotel.hotelNo === '76800');
 
 ## ３日目・月曜：陸奥湊の朝市と「陸奥八仙」の酒蔵
 
-八戸線は便数が限られます。**2026年12月の平日ダイヤの例**では、種差海岸8:20発・陸奥湊8:38着の列車があります。市場の食堂の営業時間に間に合う便を選びます。ダイヤ改正後や祝日は時刻が変わる場合があるため、朝食・市場の営業時間、酒蔵の予約とあわせて、旅行日の運行を[JR東日本の時刻表](https://timetables.jreast.co.jp/timetable/list0971.html)で再確認してください。
-
 <TravelTimeline days={[{ dayNumber: 3, title: 'ミチル種差 → 陸奥湊駅前朝市 → 八戸酒造 → 八戸駅で昼食', steps: [
   { title: 'ミチル種差を出発', transitDetail: { method: '徒歩・JR八戸線・徒歩', route: 'ミチル種差 → 種差海岸駅 → 陸奥湊駅（朝市は駅前）', specs: ['宿から種差海岸駅へ徒歩約２分。八戸方面の列車に乗り、陸奥湊駅前の市場へ向かいます。', '市場の朝食に間に合う出発列車と、市場・食堂の営業日と時間を確認。'], links: [{ label: '八戸線の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0971.html' }] }, points: ['朝食は市場でとるため、宿の食事条件を予約時に確認。チェックアウトを済ませ、市場の食堂に間に合う列車で出発します。'] },
   { title: '八戸市魚菜小売市場で朝ごはん', transitDetail: { method: '徒歩', route: '陸奥湊駅前朝市・陸奥湊駅 → 八戸酒造', specs: ['八戸酒造は陸奥湊駅から徒歩約10分。予約した見学開始時刻に合わせて向かいます。'] }, images: [{ image: marketExterior, imageMetadata: { ...marketExteriorMetadata, derivative: '表示用にWebP変換' } }, { image: photo5063, imageMetadata: photo5063Metadata }], imageLayout: 'carousel', imageCredit: 'くろふね（外観）／青森県観光国際交流機構（市場内）', points: ['陸奥湊駅前の市場で、刺身や惣菜を選び、場内の食堂でご飯やみそ汁と組み合わせて朝食を楽しみます。', '食堂は概ね10時頃まで。売り切れや店ごとの営業時間、臨時休業に注意し、酒蔵の見学予約にも余裕を持って向かいます。'], links: [{ label: '八戸市魚菜小売市場の案内', href: 'https://www.city.hachinohe.aomori.jp/shisetsuannai/sonota/16597.html' }] },
@@ -93,6 +80,19 @@ export const daiwa = hotelCatalog.find((hotel) => hotel.hotelNo === '76800');
   { title: '八戸駅で昼ごはん｜駅前ダイニング櫟', images: [{ image: youtreePhoto, imageMetadata: youtreeMetadata }, { image: photo5059, imageMetadata: photo5059Metadata, isSample: true }], imageLayout: 'carousel', transitDetail: { method: '徒歩', route: 'ユートリー２階 → 八戸駅', specs: ['連絡通路から駅へ戻ります。'] }, points: ['八戸駅直結のユートリー２階で、地元食材を使った御膳や丼物を楽しみます。写真はユートリーの外観と八戸前沖さばの串焼きのイメージです。', '酒蔵見学と列車の時刻に合わせ、昼食や新幹線の乗り換えに余裕を確保。通常は10:30〜18:00営業です。'], links: [{ label: '駅前ダイニング櫟の案内', href: 'https://www.youtree.com/kannai/' }] },
   { title: '八戸駅に戻って帰路へ', points: ['駅隣接のユートリーおみやげショップで、南部せんべいや地酒などを探します。通常９〜18時、12月30日〜１月１日休館。営業時間の変更に注意。', '列車待ちと新幹線への乗り換え、土産選びの時間を確保。復路が早い場合は、予約できる見学時間を先に確認。'], links: [{ label: 'ユートリー営業時間', href: 'https://www.youtree.com/' }] }
 ]}]} />
+
+**このコースの条件：土曜に八戸着、館鼻岸壁朝市が開かれる日曜を挟み、月曜の八戸酒造を予約できること。** 2026年の館鼻岸壁朝市は12月27日までの日曜に開催。翌年以降の開催日は公式発表を確認してください。
+
+<TrainCondition text="館鼻岸壁朝市は主に３月中旬〜12月の日曜早朝、八戸酒造の見学は原則平日の予約制です。開催日・休市日と予約状況を確認してから計画を。八戸線や路線バスは新幹線と別運賃です。" />
+
+## 出発前に確認したいこと
+
+- [館鼻岸壁朝市の開催日](https://minatonichiyouasaichikai.com/533/)と[いさば号の運行日](https://www.city.hachinohe.aomori.jp/section/bus/onecoin_isabagou.html)を確認。2026年のバスは12月27日までの日曜に運行し、12月30日の臨時朝市には運行しません。臨時休市や翌年の予定にも注意。
+- [八戸酒造の蔵見学](https://kurakengaku.mutsu8000.com/kurakengaku/)は原則月〜金曜、10〜16時。約40分・試飲付き500円で、予約して訪問します。冬季は土曜も営業する場合があります。祝日・臨時休業や見学枠は予約先に確認しましょう。
+- [陸奥湊駅前朝市](https://aomori-tourism.com/event/detail_2845.html)は月〜土曜が基本。中心の市営魚菜小売市場は第２土曜も休みで、臨時休業にも注意します。
+- ミチル種差は宿泊棟が３棟。空室、食事、チェックアウトと月曜の八戸線の接続を確認し、宿と蔵見学を早めに手配します。
+
+八戸線は便数が限られます。**2026年12月の平日ダイヤの例**では、種差海岸8:20発・陸奥湊8:38着の列車があります。市場の食堂の営業時間に間に合う便を選びます。ダイヤ改正後や祝日は時刻が変わる場合があるため、朝食・市場の営業時間、酒蔵の予約とあわせて、旅行日の運行を[JR東日本の時刻表](https://timetables.jreast.co.jp/timetable/list0971.html)で再確認してください。
 
 ## よくある質問
 
