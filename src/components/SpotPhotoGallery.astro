@@ -15,6 +15,7 @@ export interface Props {
   image?: string | ImageMetadata;
   images?: (string | ImageMetadata | PhotoItem)[];
   imageLayout?: 'single' | 'carousel' | 'grid-2' | 'grid-3' | 'pip';
+  autoRotatePhotos?: boolean;
   imageCredit?: string;
   imageMetadata?: PhotoMetadata;
   isImageSample?: boolean;
@@ -33,6 +34,7 @@ const {
   image,
   images,
   imageLayout: propLayout,
+  autoRotatePhotos = false,
   imageCredit,
   imageMetadata,
   isImageSample,
@@ -221,7 +223,7 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
   </div>
 ) : layout === 'carousel' && isMulti ? (
   /* 写真カルーセル */
-  <div class={`wide-photo-container spot-photo-slider-container ${standalone ? 'is-standalone' : ''}`}>
+  <div class={`wide-photo-container spot-photo-slider-container ${standalone ? 'is-standalone' : ''}`} data-auto-rotate={autoRotatePhotos ? 'true' : undefined}>
     <div class="spot-photo-only-track">
       {photoItems.map((p, idx) => (
         <div class="spot-photo-only-slide">
@@ -229,6 +231,7 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
         </div>
       ))}
     </div>
+    {autoRotatePhotos && <button class="photo-play-toggle" type="button" data-photo-play-toggle>写真の自動切替を停止</button>}
     <div class="wide-photo-overlay pointer-events-none">
       <div class="overlay-title-column align-left">
         {pillText && (
@@ -482,6 +485,7 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
   .spot-photo-slider-container {
     overflow: hidden;
   }
+  .photo-play-toggle { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 6px 9px; border: 1px solid #fff; border-radius: 4px; background: #17343c; color: #fff; font: inherit; font-size: .75rem; cursor: pointer; }
   .spot-photo-only-track {
     display: flex;
     overflow-x: auto;

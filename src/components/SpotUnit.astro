@@ -13,6 +13,7 @@ export interface Props {
   image?: string | ImageMetadata;
   images?: (string | ImageMetadata | PhotoItem)[];
   imageLayout?: 'single' | 'carousel' | 'grid-2' | 'grid-3' | 'pip';
+  autoRotatePhotos?: boolean;
   imageCredit?: string;
   imageMetadata?: PhotoMetadata;
   video?: { youtubeId: string; title: string };
@@ -36,6 +37,7 @@ const {
   image,
   images,
   imageLayout,
+  autoRotatePhotos,
   imageCredit,
   imageMetadata,
   video,
@@ -97,6 +99,7 @@ const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
     image={image}
     images={images}
     imageLayout={imageLayout}
+    autoRotatePhotos={autoRotatePhotos}
     imageCredit={imageCredit}
     imageMetadata={imageMetadata}
     isImageSample={isImageSample}

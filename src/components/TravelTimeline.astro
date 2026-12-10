@@ -59,6 +59,7 @@ export interface TimelineStep {
   imageCredit?: string;   // 写真クレジット提供元（例: "秋田県観光連盟"）
   images?: (string | ImageMetadata | TimelinePhotoItem)[]; // 単一箇所での複数写真
   imageLayout?: 'carousel' | 'grid-2' | 'grid-3' | 'pip'; // 写真のレイアウト形式（pip: ピクチャーインピクチャ、メイン大＋右上に子写真小）
+  autoRotatePhotos?: boolean;
   desc?: string;
   points?: string[];      // 箇条書きポイント（最大2〜3行）
   links?: { label: string; href: string }[];
@@ -170,6 +171,7 @@ timelineDays.forEach(day => {
                       image={step.image}
                       images={step.images}
                       imageLayout={step.imageLayout}
+                      autoRotatePhotos={step.autoRotatePhotos}
                       imageCredit={step.imageCredit}
                       imageMetadata={step.imageMetadata}
                       video={step.video}
@@ -406,7 +408,20 @@ timelineDays.forEach(day => {
 
       track.addEventListener('mousedown', pauseAuto, { passive: true });
 
-      // 自動再生を行わず、読者が操作するまで写真を固定する。
+      if (container.getAttribute('data-auto-rotate') === 'true') {
+        const toggle = container.querySelector<HTMLButtonElement>('[data-photo-play-toggle]');
+        const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let playing = !reducedMotion;
+        const updateToggle = () => { if (toggle) toggle.textContent = playing ? '写真の自動切替を停止' : '写真の自動切替を再開'; };
+        toggle?.addEventListener('click', () => {
+          playing = !playing;
+          if (playing) startAutoPlay();
+          else if (timer) { clearInterval(timer); timer = null; }
+          updateToggle();
+        });
+        updateToggle();
+        if (playing) startAutoPlay();
+      }
     });
     // 5. 並列場所カルーセル（横スワイプ操作 ＋ 10秒自動スクロール、ユーザー操作で自動スクロール完全無効化）
     document.querySelectorAll('.peeking-carousel-track').forEach((track) => {
