@@ -1,0 +1,212 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_5059",
+  "asset_id": "aomori_5059",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_5059.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_5059.html",
+    "raw_id": "5059",
+    "photoId": "5059"
+  },
+  "subject": {
+    "photoId": "5059",
+    "titleJa": "八戸前沖さば串焼き",
+    "titleEn": "Hachinohe Mackerel Skewer",
+    "title_ja": "八戸前沖さば串焼き",
+    "title_en": "八戸前沖さば串焼き",
+    "prefecture": "青森県",
+    "city": "八戸市",
+    "cityEn": "八戸 City",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "食"
+    ],
+    "category": "食",
+    "description": "国内のサバの主漁港としては最北端に位置している八戸市。サバのおいしさの決め手である粗脂肪分は海水温が18度以下で高くなるといわれ、この海域でのサバ漁は、品質、食味ともに市場から高い評価を受けている。「八戸前沖さば」とは八戸のブランド名。",
+    "orientation": "横",
+    "rawTitleJa": "八戸前沖さば串焼き",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "gourmet",
+    "environment": "indoor",
+    "primaryEntities": [
+      "さば串焼き",
+      "日本酒",
+      "レモン",
+      "お猪口"
+    ],
+    "tags": [
+      "八戸前沖さば",
+      "串焼き",
+      "郷土料理",
+      "居酒屋グルメ",
+      "日本酒",
+      "青森グルメ",
+      "海鮮料理",
+      "ご当地グルメ"
+    ],
+    "tagsEn": [
+      "Hachinohe mackerel",
+      "skewer",
+      "local cuisine",
+      "sake",
+      "Aomori gourmet",
+      "seafood"
+    ]
+  },
+  "specs": {
+    "width": 4272,
+    "height": 2852,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 3807909,
+    "sha256": "a8ab17de781a4749c63f64ebc884d26d631407f2fa1b5ea786e80af765781397",
+    "filename": "aomori_5059.jpg",
+    "originalFilename": "5059_八戸前沖さば串焼き.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "八戸前沖さば串焼き（青森県）- 香ばしく焼き上げられた脂の乗った八戸前沖さばの串焼き。日本酒との相性も抜群な青森の絶品ご当地グルメです。",
+      "caption": "香ばしく焼き上げられた脂の乗った八戸前沖さばの串焼き。日本酒との相性も抜群な青森の絶品ご当地グルメです。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "Hachinohe Mackerel Skewer - Savory grilled mackerel skewer from Hachinohe, perfectly paired with local sake for an authentic Aomori culinary experience.",
+      "caption": "Savory grilled mackerel skewer from Hachinohe, perfectly paired with local sake for an authentic Aomori culinary experience.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_5059.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 70614,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "香ばしく焼き上げられた脂の乗った八戸前沖さばの串焼き。日本酒との相性も抜群な青森の絶品ご当地グルメです。",
+    "descriptionEn": "Savory grilled mackerel skewer from Hachinohe, perfectly paired with local sake for an authentic Aomori culinary experience.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "right"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "appetizing",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "ご当地グルメ紹介",
+      "居酒屋・郷土料理",
+      "日本酒とのペアリング",
+      "青森の海の幸"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://aomori-tourism.com/photos/detail_5059.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://aomori-tourism.com/photos/detail_5059.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://aomori-tourism.com/terms/index.html",
+    "termsUrlEn": null,
+    "policyId": "aomori_amazing",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_required",
+    "policyNotes": "サイト規約上クレジットは不要。©による権利者の断定はしない。被写体・第三者の権利は別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "creator": "公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_5059.html",
+  "license": "利用条件",
+  "licenseUrl": "https://aomori-tourism.com/photos/index.html",
+  "derivativeDetails": {
+    "filename": "aomori_5059.webp",
+    "width": 1600,
+    "height": 1068,
+    "sha256": "c459ecbcc85305097bc4d9d8e98202423700432815fdbcd296081c0ea388b489",
+    "transformation": "Resized to fit within 1600 pixels and converted to WebP"
+  },
+  "derivative": "縮小・WebP変換"
+}
