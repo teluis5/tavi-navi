@@ -17,6 +17,8 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import hotelCatalog from '../../data/rakuten-hotels.json';
+import shiotebaPhoto from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/tatehana-shioteba.jpg';
+import shiotebaMetadata from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/tatehana-shioteba.jpg.source.json';
 import photo5011 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5011.webp';
 import metadata5011 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5011.webp.source.json';
 import photo5062 from '../blog/aomori-dokokani-hachinohe-sake-market-2nights/aomori_5062.webp';
@@ -54,7 +56,7 @@ export const daiwa = hotelCatalog.find((hotel) => hotel.hotelNo === '76800');
 
 <TravelTimeline days={[{ dayNumber: 2, title: '中心街 → 館鼻岸壁朝市 → 種差海岸 → ミチル種差', steps: [
   { title: '中心街の宿を出発', transitDetail: { method: '日曜朝市循環バス「いさば号」', route: '中心街 → 館鼻岸壁朝市', specs: ['2026年はいさば号が12月27日までの日曜に運行。大人150〜200円、十三日町から館鼻漁港前まで約16分です。乗り場と旅行日の運行を確認。'], links: [{ label: '運行案内', href: 'https://visithachinohe.com/stories/asaichi-junkan-bus/' }] }, points: ['日曜の朝市は早朝開催。バスに間に合うよう宿を出発します。'] },
-  { title: '館鼻岸壁朝市で朝ごはん', transitDetail: { method: '徒歩・JR八戸線・徒歩', route: '館鼻岸壁朝市 → 陸奥湊駅 → 種差海岸駅 → 天然芝生地', specs: ['朝市から陸奥湊駅へは徒歩約20分。種差海岸駅に止まる久慈方面の列車を選びます。鮫駅止まりの列車は種差海岸駅へ行かないため、乗換が必要です。', '2026年12月の日曜は陸奥湊9:44発の久慈行きが種差海岸に10:02着。朝市から歩く時間に余裕を取り、旅行日の時刻・運行を確認。'], links: [{ label: '朝市の交通案内', href: 'https://minatonichiyouasaichikai.com/' }] }, points: ['日曜早朝、岸壁に並ぶ店を歩いて朝食を探します。魚介だけでなく、惣菜や焼きたての食べ物も楽しみ。売り切れや閉店が早い店もあります。', '中心街からは運行日に限り「いさば号」が利用できます。朝は冷えやすいため、季節に合わせて羽織るものを用意。'], links: [{ label: 'いさば号の運行情報', href: 'https://visithachinohe.com/stories/asaichi-junkan-bus/' }] },
+  { title: '館鼻岸壁朝市で朝ごはん｜名物しおてば', image: shiotebaPhoto, imageMetadata: shiotebaMetadata, transitDetail: { method: '徒歩・JR八戸線・徒歩', route: '館鼻岸壁朝市 → 陸奥湊駅 → 種差海岸駅 → 天然芝生地', specs: ['朝市から陸奥湊駅へは徒歩約20分。種差海岸駅に止まる久慈方面の列車を選びます。鮫駅止まりの列車は種差海岸駅へ行かないため、乗換が必要です。', '2026年12月の日曜は陸奥湊9:44発の久慈行きが種差海岸に10:02着。朝市から歩く時間に余裕を取り、旅行日の時刻・運行を確認。'], links: [{ label: '朝市の交通案内', href: 'https://minatonichiyouasaichikai.com/' }] }, points: ['日曜早朝、岸壁に並ぶ店を歩いて朝食を探します。写真は朝市名物の「しおてば」。魚介のほか、惣菜や焼きたての食べ物も楽しみです。売り切れや閉店が早い店もあります。', '中心街からは運行日に限り「いさば号」が利用できます。朝は冷えやすいため、季節に合わせて羽織るものを用意。'], links: [{ label: 'いさば号の運行情報', href: 'https://visithachinohe.com/stories/asaichi-junkan-bus/' }] },
   { title: '種差海岸の天然芝生地を歩く', transitDetail: { method: '徒歩', route: '種差天然芝生地 → ミチル種差', specs: ['宿への入口とチェックイン時間を事前に確認。'] }, image: photo5011, imageMetadata: metadata5011, points: ['朝市後は八戸線などで種差海岸方面へ。列車の本数と接続を確認し、宿への荷物預けも相談します。', '海に向かって広がる天然芝生地を散策。情報収集には入館無料の種差海岸インフォメーションセンターが便利です。12〜３月は９〜16時、12月29日〜１月３日は休館。', '昼食は宿のレストランや、種差海岸休憩所の海カフェで。営業時間・定休日・当日のメニューを確認します。'], links: [{ label: '種差海岸インフォメーションセンター', href: 'https://www.tanesashi.info/' }] },
   { title: 'michill TANESASHI（ミチル種差）に宿泊', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/196698/196698.jpg', imageCredit: '楽天トラベル', hotelData: michill, points: ['種差海岸駅から徒歩約２分。リビングとベッドルーム、畳スペースを備えた戸建てタイプの宿で、海辺の時間を楽しみます。', 'チェックインは15時から、通常チェックアウトは10時。夕食・朝食の有無はプランにより異なります。満室時は翌朝の交通も含めて別の宿を検討。'], links: [{ label: 'ミチル種差 公式', href: 'https://michill-tanesashi.com/' }] }
 ]}]} />
