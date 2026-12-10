@@ -49,6 +49,6 @@ timetable: { destination: '新玉川温泉', finalStop: '玉川温泉', directio
 {/* tavi-audit: no-credit day=1 step=3 reason="自社制作の図版で提供元表記は不要" */}
 ```
 
-通常のpushでは変更記事と参照画像の差分を自動検査する。`workflow_dispatch` では差分がないため、自動的に全記事が検査されるわけではない。手動で検査するときは `audit_article` に `src/content/articles/<記事>.mdx` を指定する。空の場合は未実施とログに表示される。異なるブランチや権利なしの画像を確認済みとして扱わない。
+push・手動実行とも、直近で配信に成功したコミットと今回の差分を自動検査する。前回の配信が失敗した記事変更も、次回の配信で再検査される。成功済みの配信履歴を取得できない場合は、安全のため配信を停止する。手動実行の `audit_article` に `src/content/articles/<記事>.mdx` を指定すると、差分に加えてその記事も検査する。未変更の既存記事が全件検査されるわけではない。異なるブランチや権利なしの画像を確認済みとして扱わない。
 
 自動チェックの正本はワークスペースの `5_script/tavi_course_render_audit.py`。変更後は `python 5_script/tavi_course_render_audit.py --embed` で `6_shared_ui/workflows/tavi-navi-deploy.yml` 内の実行コードを更新し、`python 5_script/test_tavi_course_render_audit.py` と `python 5_script/tavi_course_render_audit.py --verify-embedded` を実行してから、`node 5_script/sync_ui.mjs --project=tavi-navi --workflow=tavi-navi-deploy.yml` で同期する。GitHub Actionsでは生成されたワークフロー内のコードを実行する。

@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: read
+  deployments: read
   pages: write
   id-token: write
 
@@ -29,86 +30,11 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Check changed articles and new hotel prices
+      - name: Resolve last successful Pages deployment
         env:
-          BEFORE: ${{ github.event.before }}
-          EVENT_NAME: ${{ github.event_name }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
-          python3 - <<'PY'
-          import json, os, re, subprocess
-          from datetime import datetime, timedelta, timezone
-          from pathlib import Path
-
-          before = os.environ.get('BEFORE', '')
-          if os.environ.get('EVENT_NAME') != 'push' or not re.fullmatch(r'[0-9a-f]{40}', before) or set(before) == {'0'}:
-              print('No push baseline; article gate skipped. Existing articles are not audited by this run.')
-              raise SystemExit(0)
-          try:
-              changed = subprocess.check_output(['git', 'diff', '--name-only', '--diff-filter=ACMR', before, 'HEAD', '--', 'src/content/articles', 'src/content/blog'], text=True).splitlines()
-          except subprocess.CalledProcessError:
-              raise SystemExit('Cannot determine changed articles; refusing to deploy.')
-          errors = []
-          checked = 0
-          for name in changed:
-              path = Path(name)
-              if path.suffix.lower() not in ('.md', '.mdx') or not path.is_file():
-                  continue
-              source = path.read_text(encoding='utf-8-sig')
-              front = re.match(r'^---\s*\n(.*?)\n---(?:\s*\n|$)', source, re.S)
-              if not front:
-                  errors.append(f'{name}: frontmatter missing'); continue
-              header = front.group(1)
-              if re.search(r'^draft:\s*true\s*$', header, re.M):
-                  continue
-              checked += 1
-              hero = re.search(r'^\s*(heroImageAsset|heroImage):\s*["\']?([^"\'\s#]+)', header, re.M)
-              if not hero:
-                  errors.append(f'{name}: heroImageAsset / heroImage missing'); continue
-              kind, value = hero.groups()
-              if kind == 'heroImageAsset':
-                  asset = Path('src/content/blog') / value
-                  if not asset.is_file(): errors.append(f'{name}: hero asset not found: {asset}')
-          # Only enforce fresh prices for newly catalogued hotels; the shared
-          # timestamp describes the entire file and must never be forged.
-          catalog = 'src/data/rakuten-hotels.json'
-          price_file = Path('public/data/hotel-prices/rakuten.json')
-          try:
-              old_text = subprocess.run(['git', 'show', f'{before}:{catalog}'], text=True, capture_output=True, check=True).stdout
-              old_ids = {str(h['hotelNo']) for h in json.loads(old_text)}
-              current = json.loads(Path(catalog).read_text(encoding='utf-8'))
-              new_hotels = [h for h in current if str(h['hotelNo']) not in old_ids]
-              if new_hotels:
-                  prices = json.loads(price_file.read_text(encoding='utf-8'))
-                  checked_at = datetime.fromisoformat(prices['checkedAt'].replace('Z', '+00:00'))
-                  if checked_at.tzinfo is None or datetime.now(timezone.utc) - checked_at > timedelta(days=35) or checked_at > datetime.now(timezone.utc) + timedelta(minutes=10):
-                      errors.append('new hotels: shared price data is stale or has an invalid timestamp')
-                  for hotel in new_hotels:
-                      hotel_id = str(hotel['hotelNo'])
-                      entry = prices.get('hotels', {}).get(hotel_id, {})
-                      values = [entry.get(meal, {}).get(day) for meal in ('twoMeals', 'noMeals') for day in ('weekday', 'weekend')]
-                      if not any(isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0 for v in values):
-                          errors.append(f'new hotel {hotel_id}: no usable sampled price; verify availability and update shared prices')
-          except (subprocess.CalledProcessError, OSError, ValueError, KeyError, TypeError) as exc:
-              errors.append(f'cannot verify hotel catalog and price data: {type(exc).__name__}')
-          for error in errors:
-              print('::error::' + error)
-          print(f'Checked {checked} changed published articles. Image suitability, rights and content still require review.')
-          if errors: raise SystemExit(1)
-          PY
-      - name: Install, build, and upload your site
-        uses: withastro/action@v3
-        with:
-          path: . 
-          package-manager: npm 
-          node-version: 24 
-      - name: Audit rendered model courses before publishing
-        env:
-          BEFORE: ${{ github.event.before }}
-          EVENT_NAME: ${{ github.event_name }}
-          AUDIT_ARTICLE: ${{ inputs.audit_article }}
-        run: |
-          if [ -n "$AUDIT_ARTICLE" ]; then set -- --article "$AUDIT_ARTICLE"; else set --; fi
-          python3 - "$@" <<'PY'
+          cat > "$RUNNER_TEMP/tavi_course_render_audit.py" <<'PY'
           # BEGIN GENERATED TAVI COURSE AUDIT
           #!/usr/bin/env python3
           """Audit rendered tavi-navi model courses. Standard-library only.
@@ -118,10 +44,12 @@ jobs:
           after Astro builds, before the Pages deployment job starts.
           """
           import argparse
+          import json
           import os
           import re
           import subprocess
           import sys
+          import urllib.request
           from html.parser import HTMLParser
           from pathlib import Path
 
@@ -290,6 +218,36 @@ jobs:
               return result
 
 
+          def find_published_baseline(get_json):
+              """Use the last successful Pages deployment, never merely the previous commit."""
+              deployments = get_json('/deployments?environment=github-pages&per_page=100')
+              if not isinstance(deployments, list):
+                  raise RuntimeError('GitHub Pages の配信履歴が不正です')
+              for deployment in deployments:
+                  deployment_id = deployment.get('id')
+                  sha = deployment.get('sha', '')
+                  if not isinstance(deployment_id, int) or not re.fullmatch(r'[0-9a-f]{40}', sha):
+                      raise RuntimeError('配信履歴のIDまたはコミットが不正です')
+                  statuses = get_json(f'/deployments/{deployment_id}/statuses?per_page=1')
+                  if statuses and statuses[0].get('state') == 'success':
+                      return sha
+              raise RuntimeError('直近100件に成功した GitHub Pages 配信がありません')
+
+
+          def github_baseline():
+              repository = os.environ.get('GITHUB_REPOSITORY', '')
+              token = os.environ.get('GITHUB_TOKEN', '')
+              api = os.environ.get('GITHUB_API_URL', 'https://api.github.com').rstrip('/')
+              if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repository) or not token:
+                  raise RuntimeError('GitHub リポジトリまたは認証情報がありません')
+              def get_json(path):
+                  url = f'{api}/repos/{repository}{path}'
+                  req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json', 'User-Agent': 'tavi-course-audit'})
+                  with urllib.request.urlopen(req, timeout=20) as response:
+                      return json.load(response)
+              return find_published_baseline(get_json)
+
+
           def embed(verify=False):
               root = Path(__file__).resolve().parent.parent
               workflow = root / '6_shared_ui/workflows/tavi-navi-deploy.yml'
@@ -314,6 +272,7 @@ jobs:
               parser = argparse.ArgumentParser()
               parser.add_argument('--embed', action='store_true')
               parser.add_argument('--verify-embedded', action='store_true')
+              parser.add_argument('--resolve-baseline', action='store_true')
               parser.add_argument('--article', action='append', default=[])
               parser.add_argument('--root', default='.')
               parser.add_argument('--dist', default='dist')
@@ -321,20 +280,33 @@ jobs:
               if args.embed or args.verify_embedded:
                   embed(args.verify_embedded)
                   return
+              if args.resolve_baseline:
+                  try:
+                      baseline = github_baseline()
+                  except Exception as exc:
+                      raise SystemExit('公開済みの比較元を特定できないため配信を中止します: ' + type(exc).__name__) from None
+                  env_file = os.environ.get('GITHUB_ENV')
+                  if not env_file:
+                      raise SystemExit('GITHUB_ENV がないため比較元を書き込めません')
+                  with open(env_file, 'a', encoding='utf-8') as env:
+                      env.write('AUDIT_BASE=' + baseline + '\n')
+                  print('直近の公開成功コミット: ' + baseline)
+                  return
               root = Path(args.root).resolve()
               os.chdir(root)
-              if args.article:
-                  changed = args.article
-              else:
-                  before = os.environ.get('BEFORE', '')
-                  if os.environ.get('EVENT_NAME') != 'push' or not re.fullmatch(r'[0-9a-f]{40}', before) or set(before) == {'0'}:
-                      print('明示的な記事またはpush差分がないためモデルコース検査は未実施。手動実行時は記事パスを指定してください。')
-                      return
+              before = os.environ.get('AUDIT_BASE', '')
+              changed = []
+              if before:
+                  if not re.fullmatch(r'[0-9a-f]{40}', before) or set(before) == {'0'}:
+                      raise SystemExit('公開済みの比較元が不正なため配信を中止します')
                   try:
-                      changed = subprocess.check_output(['git', 'diff', '-z', '--name-only', '--diff-filter=ACMR', before, 'HEAD', '--', 'src/content/articles', 'src/content/blog'], text=True, encoding='utf-8').split('\0')
+                      changed = subprocess.check_output(['git', 'diff', '-z', '--name-only', '--diff-filter=ACMRD', before, 'HEAD', '--', 'src/content/articles', 'src/content/blog'], text=True, encoding='utf-8').split('\0')
                       changed = [path for path in changed if path]
                   except subprocess.CalledProcessError as exc:
                       raise SystemExit('変更記事を特定できないため配信を中止します') from exc
+              elif not args.article:
+                  raise SystemExit('公開済みの比較元がないため配信を中止します')
+              changed.extend(args.article)
               selected = affected_articles(root, changed)
               if args.article:
                   selected_paths = {article.relative_to(root).as_posix() for article, _, _ in selected}
@@ -376,6 +348,84 @@ jobs:
               main()
           # END GENERATED TAVI COURSE AUDIT
           PY
+          python3 "$RUNNER_TEMP/tavi_course_render_audit.py" --resolve-baseline
+      - name: Check changed articles and new hotel prices
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          before = os.environ.get('AUDIT_BASE', '')
+          if not re.fullmatch(r'[0-9a-f]{40}', before) or set(before) == {'0'}:
+              raise SystemExit('No published baseline; refusing to deploy.')
+          try:
+              changed = subprocess.check_output(['git', 'diff', '--name-only', '--diff-filter=ACMR', before, 'HEAD', '--', 'src/content/articles', 'src/content/blog'], text=True).splitlines()
+          except subprocess.CalledProcessError:
+              raise SystemExit('Cannot determine changed articles; refusing to deploy.')
+          errors = []
+          checked = 0
+          for name in changed:
+              path = Path(name)
+              if path.suffix.lower() not in ('.md', '.mdx') or not path.is_file():
+                  continue
+              source = path.read_text(encoding='utf-8-sig')
+              front = re.match(r'^---\s*\n(.*?)\n---(?:\s*\n|$)', source, re.S)
+              if not front:
+                  errors.append(f'{name}: frontmatter missing'); continue
+              header = front.group(1)
+              if re.search(r'^draft:\s*true\s*$', header, re.M):
+                  continue
+              checked += 1
+              hero = re.search(r'^\s*(heroImageAsset|heroImage):\s*["\']?([^"\'\s#]+)', header, re.M)
+              if not hero:
+                  errors.append(f'{name}: heroImageAsset / heroImage missing'); continue
+              kind, value = hero.groups()
+              if kind == 'heroImageAsset':
+                  asset = Path('src/content/blog') / value
+                  if not asset.is_file(): errors.append(f'{name}: hero asset not found: {asset}')
+          # Only enforce fresh prices for newly catalogued hotels; the shared
+          # timestamp describes the entire file and must never be forged.
+          catalog = 'src/data/rakuten-hotels.json'
+          price_file = Path('public/data/hotel-prices/rakuten.json')
+          try:
+              old_text = subprocess.run(['git', 'show', f'{before}:{catalog}'], text=True, capture_output=True, check=True).stdout
+              old_ids = {str(h['hotelNo']) for h in json.loads(old_text)}
+              current = json.loads(Path(catalog).read_text(encoding='utf-8'))
+              new_hotels = [h for h in current if str(h['hotelNo']) not in old_ids]
+              if new_hotels:
+                  prices = json.loads(price_file.read_text(encoding='utf-8'))
+                  checked_at = datetime.fromisoformat(prices['checkedAt'].replace('Z', '+00:00'))
+                  if checked_at.tzinfo is None or datetime.now(timezone.utc) - checked_at > timedelta(days=35) or checked_at > datetime.now(timezone.utc) + timedelta(minutes=10):
+                      errors.append('new hotels: shared price data is stale or has an invalid timestamp')
+                  for hotel in new_hotels:
+                      hotel_id = str(hotel['hotelNo'])
+                      entry = prices.get('hotels', {}).get(hotel_id, {})
+                      values = [entry.get(meal, {}).get(day) for meal in ('twoMeals', 'noMeals') for day in ('weekday', 'weekend')]
+                      if not any(isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0 for v in values):
+                          errors.append(f'new hotel {hotel_id}: no usable sampled price; verify availability and update shared prices')
+          except (subprocess.CalledProcessError, OSError, ValueError, KeyError, TypeError) as exc:
+              errors.append(f'cannot verify hotel catalog and price data: {type(exc).__name__}')
+          for error in errors:
+              print('::error::' + error)
+          print(f'Checked {checked} changed published articles. Image suitability, rights and content still require review.')
+          if errors: raise SystemExit(1)
+          PY
+      - name: Install, build, and upload your site
+        uses: withastro/action@v3
+        with:
+          path: .
+          package-manager: npm
+          node-version: 24
+      - name: Audit rendered model courses before publishing
+        env:
+          AUDIT_ARTICLE: ${{ inputs.audit_article }}
+        run: |
+          if [ -n "$AUDIT_ARTICLE" ]; then set -- --article "$AUDIT_ARTICLE"; else set --; fi
+          python3 "$RUNNER_TEMP/tavi_course_render_audit.py" "$@"
 
   deploy:
     needs: build
