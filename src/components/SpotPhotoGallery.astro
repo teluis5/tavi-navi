@@ -15,7 +15,6 @@ export interface Props {
   image?: string | ImageMetadata;
   images?: (string | ImageMetadata | PhotoItem)[];
   imageLayout?: 'single' | 'carousel' | 'grid-2' | 'grid-3' | 'pip';
-  autoRotatePhotos?: boolean;
   imageCredit?: string;
   imageMetadata?: PhotoMetadata;
   isImageSample?: boolean;
@@ -34,7 +33,6 @@ const {
   image,
   images,
   imageLayout: propLayout,
-  autoRotatePhotos = false,
   imageCredit,
   imageMetadata,
   isImageSample,
@@ -223,15 +221,15 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
   </div>
 ) : layout === 'carousel' && isMulti ? (
   /* 写真カルーセル */
-  <div class={`wide-photo-container spot-photo-slider-container ${standalone ? 'is-standalone' : ''}`} data-auto-rotate={autoRotatePhotos ? 'true' : undefined}>
-    <div class="spot-photo-only-track">
+  <div class={`wide-photo-container spot-photo-slider-container ${standalone ? 'is-standalone' : ''}`}>
+    <div class="spot-photo-only-track" tabindex="0" aria-label={`${title}の写真`}>
       {photoItems.map((p, idx) => (
         <div class="spot-photo-only-slide">
           <img src={getImageUrl(p.image)} alt={`${title} (${idx + 1})`} class="wide-photo-img" loading="lazy" />
         </div>
       ))}
     </div>
-    {autoRotatePhotos && <button class="photo-play-toggle" type="button" data-photo-play-toggle>写真の自動切替を停止</button>}
+    <div class="photo-indicators" aria-hidden="true">{photoItems.map((_, index) => <span data-photo-indicator class:list={["photo-indicator", { "is-active": index === 0 }]} />)}</div>
     <div class="wide-photo-overlay pointer-events-none">
       <div class="overlay-title-column align-left">
         {pillText && (
@@ -291,6 +289,121 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
     </div>
   </div>
 )}
+
+<script>
+  function initPhotoCarousels() {
+    // 4. 写真のみカルーセル（画像だけ横スワイプ、文字は固定、5秒自動ローテーション）
+    document.querySelectorAll('.spot-photo-slider-container').forEach((container) => {
+      const track = container.querySelector('.spot-photo-only-track') as HTMLElement | null;
+      if (!track) return;
+
+      const slides = track.querySelectorAll('.spot-photo-only-slide');
+      const total = slides.length;
+      if (total <= 1) return;
+
+      if ((container as HTMLElement).dataset.photoReady) return;
+      (container as HTMLElement).dataset.photoReady = 'true';
+      let currentIdx = 0;
+      let timer: number | null = null;
+      const dots = container.querySelectorAll<HTMLElement>('[data-photo-indicator]');
+      const updateIndicator = () => {
+        if (track.clientWidth > 0) currentIdx = Math.max(0, Math.min(total - 1, Math.round(track.scrollLeft / track.clientWidth)));
+        dots.forEach((dot, index) => dot.classList.toggle('is-active', index === currentIdx));
+      };
+      const stopAuto = () => { if (timer !== null) { clearInterval(timer); timer = null; } };
+      track.addEventListener('scroll', updateIndicator, { passive: true });
+      track.addEventListener('pointerdown', stopAuto, { passive: true });
+      track.addEventListener('wheel', stopAuto, { passive: true });
+      track.addEventListener('keydown', (event) => {
+        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+        event.preventDefault();
+        stopAuto();
+        track.scrollBy({ left: (event.key === 'ArrowRight' ? 1 : -1) * track.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      });
+      updateIndicator();
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        timer = window.setInterval(() => {
+          if (document.hidden || track.clientWidth <= 0) return;
+          currentIdx = (Math.round(track.scrollLeft / track.clientWidth) + 1) % total;
+          track.scrollTo({ left: currentIdx * track.clientWidth, behavior: 'smooth' });
+        }, 5000);
+      }
+
+      // タッチ・ドラッグによる手動スワイプ実装（最後の写真からさらにスワイプで最初へループ）
+      let startX = 0;
+      let startScrollLeft = 0;
+      let isDragging = false;
+      let totalWalk = 0;
+
+      track.addEventListener('touchstart', (e: TouchEvent) => {
+        stopAuto();
+        isDragging = true;
+        startX = e.touches[0].pageX;
+        startScrollLeft = track.scrollLeft;
+        totalWalk = 0;
+      }, { passive: true });
+
+      track.addEventListener('touchmove', (e: TouchEvent) => {
+        if (!isDragging) return;
+        const x = e.touches[0].pageX;
+        totalWalk = x - startX;
+        track.scrollLeft = startScrollLeft - totalWalk;
+      }, { passive: true });
+
+      track.addEventListener('touchend', () => {
+        if (!isDragging) return;
+        isDragging = false;
+        const slideWidth = track.clientWidth;
+        if (slideWidth > 0) {
+          const maxScroll = (total - 1) * slideWidth;
+          const currentScroll = track.scrollLeft;
+
+          // 最後のスライドにいる状態でわずかでも左スワイプ（totalWalk < -10）した場合、最初（0）へループ
+          if (startScrollLeft >= maxScroll - 15 && totalWalk < -10) {
+            currentIdx = 0;
+            track.scrollTo({
+              left: 0,
+              behavior: 'smooth',
+            });
+          }
+          // 最初のスライドにいる状態でわずかでも右スワイプ（totalWalk > 10）した場合、最後へループ
+          else if (startScrollLeft <= 15 && totalWalk > 10) {
+            currentIdx = total - 1;
+            track.scrollTo({
+              left: (total - 1) * slideWidth,
+              behavior: 'smooth',
+            });
+          }
+          // 通常スワイプ時：少しのフリック（|totalWalk| > 20）でも確実に前後の写真へめくる
+          else if (totalWalk < -20 && currentIdx < total - 1) {
+            currentIdx++;
+            track.scrollTo({
+              left: currentIdx * slideWidth,
+              behavior: 'smooth',
+            });
+          } else if (totalWalk > 20 && currentIdx > 0) {
+            currentIdx--;
+            track.scrollTo({
+              left: currentIdx * slideWidth,
+              behavior: 'smooth',
+            });
+          }
+          // 通常の最寄りスライドスナップ
+          else {
+            currentIdx = Math.max(0, Math.min(total - 1, Math.round(currentScroll / slideWidth)));
+            track.scrollTo({
+              left: currentIdx * slideWidth,
+              behavior: 'smooth',
+            });
+          }
+        }
+      }, { passive: true });
+
+    });
+  }
+  initPhotoCarousels();
+  document.addEventListener('astro:page-load', initPhotoCarousels);
+</script>
 
 <style>
   /* ① 横幅100% 16:9 ワイド写真＋グラデーション文字オーバーレイ */
@@ -485,7 +598,9 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
   .spot-photo-slider-container {
     overflow: hidden;
   }
-  .photo-play-toggle { position: absolute; z-index: 3; right: 8px; top: 8px; padding: 6px 9px; border: 1px solid #fff; border-radius: 4px; background: #17343c; color: #fff; font: inherit; font-size: .75rem; cursor: pointer; }
+  .photo-indicators { position: absolute; z-index: 3; top: 10px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; padding: 5px 7px; border-radius: 12px; background: rgba(0, 0, 0, .6); pointer-events: none; }
+  .photo-indicator { width: 7px; height: 7px; border-radius: 50%; background: #aab0b1; }
+  .photo-indicator.is-active { background: #fff; }
   .spot-photo-only-track {
     display: flex;
     overflow-x: auto;

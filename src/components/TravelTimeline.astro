@@ -59,7 +59,6 @@ export interface TimelineStep {
   imageCredit?: string;   // 写真クレジット提供元（例: "秋田県観光連盟"）
   images?: (string | ImageMetadata | TimelinePhotoItem)[]; // 単一箇所での複数写真
   imageLayout?: 'carousel' | 'grid-2' | 'grid-3' | 'pip'; // 写真のレイアウト形式（pip: ピクチャーインピクチャ、メイン大＋右上に子写真小）
-  autoRotatePhotos?: boolean;
   desc?: string;
   points?: string[];      // 箇条書きポイント（最大2〜3行）
   links?: { label: string; href: string }[];
@@ -171,7 +170,6 @@ timelineDays.forEach(day => {
                       image={step.image}
                       images={step.images}
                       imageLayout={step.imageLayout}
-                      autoRotatePhotos={step.autoRotatePhotos}
                       imageCredit={step.imageCredit}
                       imageMetadata={step.imageMetadata}
                       video={step.video}
@@ -218,7 +216,7 @@ timelineDays.forEach(day => {
 
 <script>
   function initWideTimelineInteractions() {
-    document.querySelectorAll('.spot-photo-only-track, .peeking-carousel-track').forEach((element) => {
+    document.querySelectorAll('.peeking-carousel-track').forEach((element) => {
       const track = element as HTMLElement;
       if (track.dataset.keyboardReady) return;
       track.dataset.keyboardReady = 'true';
@@ -299,130 +297,6 @@ timelineDays.forEach(day => {
       });
     });
 
-    // 4. 写真のみカルーセル（画像だけ横スワイプ、文字は固定、5秒自動ローテーション）
-    document.querySelectorAll('.spot-photo-slider-container').forEach((container) => {
-      const track = container.querySelector('.spot-photo-only-track') as HTMLElement | null;
-      if (!track) return;
-
-      const slides = track.querySelectorAll('.spot-photo-only-slide');
-      const total = slides.length;
-      if (total <= 1) return;
-
-      let currentIdx = 0;
-      let timer: number | null = null;
-      let isInteracting = false;
-      let resumeTimer: number | null = null;
-
-      const pauseAuto = () => {
-        isInteracting = true;
-        if (resumeTimer) clearTimeout(resumeTimer);
-        resumeTimer = window.setTimeout(() => {
-          isInteracting = false;
-        }, 7000);
-      };
-
-      // 5秒ごとの自動スライド切り替え
-      const startAutoPlay = () => {
-        if (timer) clearInterval(timer);
-        timer = window.setInterval(() => {
-          if (isInteracting) return;
-          const slideWidth = track.clientWidth;
-          if (slideWidth <= 0) return;
-          currentIdx = (currentIdx + 1) % total;
-          track.scrollTo({
-            left: currentIdx * slideWidth,
-            behavior: 'smooth',
-          });
-        }, 5000);
-      };
-
-      // タッチ・ドラッグによる手動スワイプ実装（最後の写真からさらにスワイプで最初へループ）
-      let startX = 0;
-      let startScrollLeft = 0;
-      let isDragging = false;
-      let totalWalk = 0;
-
-      track.addEventListener('touchstart', (e: TouchEvent) => {
-        pauseAuto();
-        isDragging = true;
-        startX = e.touches[0].pageX;
-        startScrollLeft = track.scrollLeft;
-        totalWalk = 0;
-      }, { passive: true });
-
-      track.addEventListener('touchmove', (e: TouchEvent) => {
-        if (!isDragging) return;
-        const x = e.touches[0].pageX;
-        totalWalk = x - startX;
-        track.scrollLeft = startScrollLeft - totalWalk;
-      }, { passive: true });
-
-      track.addEventListener('touchend', () => {
-        if (!isDragging) return;
-        isDragging = false;
-        const slideWidth = track.clientWidth;
-        if (slideWidth > 0) {
-          const maxScroll = (total - 1) * slideWidth;
-          const currentScroll = track.scrollLeft;
-
-          // 最後のスライドにいる状態でわずかでも左スワイプ（totalWalk < -10）した場合、最初（0）へループ
-          if (startScrollLeft >= maxScroll - 15 && totalWalk < -10) {
-            currentIdx = 0;
-            track.scrollTo({
-              left: 0,
-              behavior: 'smooth',
-            });
-          }
-          // 最初のスライドにいる状態でわずかでも右スワイプ（totalWalk > 10）した場合、最後へループ
-          else if (startScrollLeft <= 15 && totalWalk > 10) {
-            currentIdx = total - 1;
-            track.scrollTo({
-              left: (total - 1) * slideWidth,
-              behavior: 'smooth',
-            });
-          }
-          // 通常スワイプ時：少しのフリック（|totalWalk| > 20）でも確実に前後の写真へめくる
-          else if (totalWalk < -20 && currentIdx < total - 1) {
-            currentIdx++;
-            track.scrollTo({
-              left: currentIdx * slideWidth,
-              behavior: 'smooth',
-            });
-          } else if (totalWalk > 20 && currentIdx > 0) {
-            currentIdx--;
-            track.scrollTo({
-              left: currentIdx * slideWidth,
-              behavior: 'smooth',
-            });
-          }
-          // 通常の最寄りスライドスナップ
-          else {
-            currentIdx = Math.max(0, Math.min(total - 1, Math.round(currentScroll / slideWidth)));
-            track.scrollTo({
-              left: currentIdx * slideWidth,
-              behavior: 'smooth',
-            });
-          }
-        }
-      }, { passive: true });
-
-      track.addEventListener('mousedown', pauseAuto, { passive: true });
-
-      if (container.getAttribute('data-auto-rotate') === 'true') {
-        const toggle = container.querySelector<HTMLButtonElement>('[data-photo-play-toggle]');
-        const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        let playing = !reducedMotion;
-        const updateToggle = () => { if (toggle) toggle.textContent = playing ? '写真の自動切替を停止' : '写真の自動切替を再開'; };
-        toggle?.addEventListener('click', () => {
-          playing = !playing;
-          if (playing) startAutoPlay();
-          else if (timer) { clearInterval(timer); timer = null; }
-          updateToggle();
-        });
-        updateToggle();
-        if (playing) startAutoPlay();
-      }
-    });
     // 5. 並列場所カルーセル（横スワイプ操作 ＋ 10秒自動スクロール、ユーザー操作で自動スクロール完全無効化）
     document.querySelectorAll('.peeking-carousel-track').forEach((track) => {
       const htmlTrack = track as HTMLElement;
