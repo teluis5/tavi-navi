@@ -4,6 +4,7 @@ import HotelPortalHub from './HotelPortalHub.astro';
 import BusinessHours from './BusinessHours.astro';
 import SpotPhotoGallery, { type PhotoItem } from './SpotPhotoGallery.astro';
 import type { PhotoMetadata } from './PhotoCredit.astro';
+import { getHotelByNo } from '../data/hotel-catalog';
 
 export interface Props {
   title: string;
@@ -51,6 +52,14 @@ const {
   isHotel: propIsHotel,
 } = Astro.props;
 
+const catalogHotel = getHotelByNo(hotelData?.hotelNo ?? hotelData?.sourceHotelNo);
+const resolvedHotelData = catalogHotel ? { ...hotelData, ...catalogHotel } : hotelData;
+const displayTitle = resolvedHotelData?.name?.trim() || title;
+const useCatalogImage = Boolean(resolvedHotelData?.imageUrl && (!images || images.length === 0));
+const displayImage = useCatalogImage ? resolvedHotelData.imageUrl : image;
+const displayImageCredit = useCatalogImage ? '楽天トラベル' : imageCredit;
+const displayImageMetadata = useCatalogImage ? undefined : imageMetadata;
+
 // 8大ホテルカテゴリ判定
 function isAllowedHotelCategory(cat?: string): string | null {
   const allowed = [
@@ -76,37 +85,37 @@ function cleanText(text?: string): string {
 }
 
 const isSearchMore = title.includes('他の宿') || title.includes('宿を探す') || title.includes('ホテル一覧');
-const isHotelStep = Boolean(propIsHotel || categoryLabel?.includes('ホテル') || categoryLabel?.includes('温泉旅館') || hotelData?.hotelNo || hotelData?.rakutenUrl || isSearchMore);
-const hotelCategoryFromData = Array.isArray(hotelData?.categories)
-  ? hotelData.categories.map((category: string) => isAllowedHotelCategory(category)).find(Boolean)
-  : isAllowedHotelCategory(hotelData?.categories);
+const isHotelStep = Boolean(propIsHotel || categoryLabel?.includes('ホテル') || categoryLabel?.includes('温泉旅館') || resolvedHotelData?.hotelNo || resolvedHotelData?.rakutenUrl || isSearchMore);
+const hotelCategoryFromData = Array.isArray(resolvedHotelData?.categories)
+  ? resolvedHotelData.categories.map((category: string) => isAllowedHotelCategory(category)).find(Boolean)
+  : isAllowedHotelCategory(resolvedHotelData?.categories);
 const hotelCatName = hotelCategoryFromData || isAllowedHotelCategory(categoryLabel);
 
 // 宿のチップは共通台帳のジャンルを表示し、未分類の宿に表示用ラベルを流用しない。
 const pillText = hotelCatName || (isHotelStep ? null : cleanText(alternativeLabel));
-const hasPhoto = Boolean(image || images?.some((item) => typeof item === 'string' ? item.trim() : item && ('image' in item ? item.image : item.src)));
+const hasPhoto = Boolean(displayImage || images?.some((item) => typeof item === 'string' ? item.trim() : item && ('image' in item ? item.image : item.src)));
 const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
 ---
 
 <div
   class={`wide-spot-unit ${spotData ? 'clickable-unit' : ''}`}
-  data-spot-title={title}
+  data-spot-title={displayTitle}
   data-open-spot={spotData?.id}
   role={spotData ? 'button' : undefined}
   tabindex={spotData ? '0' : undefined}
 >
   {hasPhoto ? <SpotPhotoGallery
-    title={title}
+    title={displayTitle}
     pillText={pillText}
-    image={image}
+    image={displayImage}
     images={images}
     imageLayout={imageLayout}
-    imageCredit={imageCredit}
-    imageMetadata={imageMetadata}
+    imageCredit={displayImageCredit}
+    imageMetadata={displayImageMetadata}
     isImageSample={isImageSample}
     spotData={spotData}
-    hotelData={hotelData}
-  /> : !hasVideo && <div class="spot-text-heading">{title}</div>}
+    hotelData={resolvedHotelData}
+  /> : !hasVideo && <div class="spot-text-heading">{displayTitle}</div>}
 
   {hasVideo && video && <div class={`spot-video ${hasPhoto ? 'has-photo' : 'video-hero'}`}>
     <div class="spot-video-frame">
@@ -114,7 +123,7 @@ const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
     </div>
     {!hasPhoto && <div class="spot-video-caption">
       {pillText && <span class="spot-video-pill">{pillText}</span>}
-      <span class="spot-video-title">{title}</span>
+      <span class="spot-video-title">{displayTitle}</span>
     </div>}
   </div>}
 
@@ -157,7 +166,7 @@ const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
 
     {isHotelStep && (
       <div class="spot-body-footer">
-        <HotelPortalHub hotelData={hotelData} title={title} />
+        <HotelPortalHub hotelData={resolvedHotelData} title={displayTitle} />
       </div>
     )}
   </div>
