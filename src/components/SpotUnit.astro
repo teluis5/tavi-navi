@@ -75,11 +75,15 @@ function cleanText(text?: string): string {
   return text.replace(/^[\p{Emoji_Presentation}\p{Extended_Pictographic}\s]+/u, '').trim() || text;
 }
 
-const hotelCatName = isAllowedHotelCategory(categoryLabel);
 const isSearchMore = title.includes('他の宿') || title.includes('宿を探す') || title.includes('ホテル一覧');
-const isHotelStep = Boolean(propIsHotel || hotelCatName || hotelData?.hotelNo || hotelData?.rakutenUrl || isSearchMore);
+const isHotelStep = Boolean(propIsHotel || categoryLabel?.includes('ホテル') || categoryLabel?.includes('温泉旅館') || hotelData?.hotelNo || hotelData?.rakutenUrl || isSearchMore);
+const hotelCategoryFromData = Array.isArray(hotelData?.categories)
+  ? hotelData.categories.map((category: string) => isAllowedHotelCategory(category)).find(Boolean)
+  : isAllowedHotelCategory(hotelData?.categories);
+const hotelCatName = hotelCategoryFromData || isAllowedHotelCategory(categoryLabel);
 
-const pillText = hotelCatName || cleanText(alternativeLabel);
+// 宿のチップは共通台帳のジャンルを表示し、未分類の宿に表示用ラベルを流用しない。
+const pillText = hotelCatName || (isHotelStep ? null : cleanText(alternativeLabel));
 const hasPhoto = Boolean(image || images?.some((item) => typeof item === 'string' ? item.trim() : item && ('image' in item ? item.image : item.src)));
 const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
 ---
