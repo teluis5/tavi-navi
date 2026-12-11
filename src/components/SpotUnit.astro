@@ -55,7 +55,8 @@ const {
 const catalogHotel = getHotelByNo(hotelData?.hotelNo ?? hotelData?.sourceHotelNo);
 const resolvedHotelData = catalogHotel ? { ...hotelData, ...catalogHotel } : hotelData;
 const displayTitle = resolvedHotelData?.name?.trim() || title;
-const useCatalogImage = Boolean(resolvedHotelData?.imageUrl && (!images || images.length === 0));
+const hasArticleImages = Boolean(image || (images && images.length > 0));
+const useCatalogImage = Boolean(resolvedHotelData?.imageUrl && !hasArticleImages);
 const displayImage = useCatalogImage ? resolvedHotelData.imageUrl : image;
 const displayImageCredit = useCatalogImage ? '楽天トラベル' : imageCredit;
 const displayImageMetadata = useCatalogImage ? undefined : imageMetadata;
