@@ -1,0 +1,196 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00001315",
+  "asset_id": "iwate_00001315",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00001315",
+    "photoId": "00001315"
+  },
+  "subject": {
+    "photoId": "00001315",
+    "titleJa": "緑風荘の亀麿神社",
+    "titleEn": "Kamemaro Shrine at Ryokufuso",
+    "title_ja": "緑風荘　亀麿神社１",
+    "title_en": "緑風荘　亀麿神社１",
+    "prefecture": "岩手県",
+    "city": "二戸市",
+    "cityEn": "二戸 City",
+    "region": "県北エリア",
+    "area": "県北エリア",
+    "categories": [
+      "観光スポット"
+    ],
+    "category": "観光スポット",
+    "declared_size": "jpg:454.79 KB",
+    "rawTitleJa": "緑風荘　亀麿神社１",
+    "season": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "朱色の鳥居",
+      "亀麿神社",
+      "豊かな緑",
+      "飛び石の参道"
+    ],
+    "tags": [
+      "緑風荘",
+      "亀麿神社",
+      "岩手県",
+      "二戸市",
+      "神社",
+      "朱色の鳥居",
+      "新緑",
+      "パワースポット"
+    ],
+    "tagsEn": [
+      "Ryokufuso",
+      "Kamemaro Shrine",
+      "Iwate",
+      "shrine",
+      "torii"
+    ]
+  },
+  "specs": {
+    "width": 1280,
+    "height": 853,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 465708,
+    "sha256": "ab65a68bf6a65723bb4c96da4cfc1a2fb5b0a66a982f7ee89cd51b28b78d0742",
+    "filename": "iwate_00001315.jpg",
+    "originalFilename": "00001315.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "緑風荘の亀麿神社（岩手県）- 緑豊かな木々に囲まれた岩手県二戸市の緑風荘にある亀麿神社。鮮やかな朱色の鳥居が静寂な境内に映える。",
+      "caption": "緑に包まれる、緑風荘敷地内の亀麿神社",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Kamemaro Shrine at Ryokufuso - Kamemaro Shrine at Ryokufuso in Ninohe City, Iwate Prefecture, surrounded by lush green trees with a striking vermilion torii gate.",
+      "caption": "Kamemaro Shrine at Ryokufuso in Ninohe City, Iwate Prefecture, surrounded by lush green trees with a striking vermilion torii gate.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00001315.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 141756,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "緑豊かな木々に囲まれた岩手県二戸市の緑風荘にある亀麿神社。鮮やかな朱色の鳥居が静寂な境内に映える。",
+    "descriptionEn": "Kamemaro Shrine at Ryokufuso in Ninohe City, Iwate Prefecture, surrounded by lush green trees with a striking vermilion torii gate.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "green",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 3,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "緑風荘の境内紹介",
+      "岩手のパワースポット巡り",
+      "歴史・文化散策"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-12",
+    "creditRequirement": "not_specified",
+    "policyNotes": "2026-12-12: ワークスペース責任者より共有写真素材は許諾取得済みのもののみ保管している旨を確認。岩手県観光協会の写真素材規約に沿い、観光PRを目的とするtavi-navi記事に利用。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "creator": "公益財団法人 岩手県観光協会",
+  "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+  "license": "写真素材ダウンロード利用規約（観光PR用途）",
+  "licenseUrl": "https://iwatetabi.jp/usage/",
+  "derivative": "原本をそのまま掲載",
+  "galleryCaption": "緑に包まれる、緑風荘敷地内の亀麿神社"
+}

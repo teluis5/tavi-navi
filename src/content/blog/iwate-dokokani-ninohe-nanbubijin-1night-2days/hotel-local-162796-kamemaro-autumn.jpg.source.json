@@ -1,0 +1,198 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00001329",
+  "asset_id": "iwate_00001329",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00001329",
+    "photoId": "00001329"
+  },
+  "subject": {
+    "photoId": "00001329",
+    "titleJa": "緑風荘 亀麿神社の紅葉と鳥居",
+    "titleEn": "Autumn Foliage and Torii Gate at Kamimaro Shrine in Ryokufuso, Iwate",
+    "title_ja": "緑風荘　亀麿神社２",
+    "title_en": "緑風荘　亀麿神社２",
+    "prefecture": "岩手県",
+    "city": "二戸市",
+    "cityEn": "二戸 City",
+    "region": "県北エリア",
+    "area": "県北エリア",
+    "categories": [
+      "観光スポット"
+    ],
+    "category": "観光スポット",
+    "declared_size": "jpg:434.27 KB",
+    "rawTitleJa": "緑風荘　亀麿神社２",
+    "season": "autumn",
+    "months": [
+      10,
+      11
+    ],
+    "seasonalHighlight": "autumn_leaves",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "神社",
+      "鳥居",
+      "紅葉",
+      "木々"
+    ],
+    "tags": [
+      "岩手県",
+      "二戸市",
+      "緑風荘",
+      "亀麿神社",
+      "神社",
+      "鳥居",
+      "紅葉",
+      "秋の風景",
+      "パワースポット"
+    ],
+    "tagsEn": [
+      "Iwate",
+      "Ninohe",
+      "Ryokufuso",
+      "Kamimaro Shrine",
+      "Shrine",
+      "Torii",
+      "Autumn Leaves"
+    ]
+  },
+  "specs": {
+    "width": 965,
+    "height": 723,
+    "orientation": "landscape",
+    "aspectRatio": "1.33:1",
+    "fileSizeBytes": 444691,
+    "sha256": "3867920e9adf00d997cfe13ecf46dd217c969ddb63328723ebb87610d14d5965",
+    "filename": "iwate_00001329.jpg",
+    "originalFilename": "00001329.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "緑風荘 亀麿神社の紅葉と鳥居（岩手県）- 岩手県二戸市の緑風荘内にある亀麿神社。秋色に染まった美しい黄葉と鮮やかな赤い鳥居が調和する神秘的な景観。",
+      "caption": "紅葉に彩られた、緑風荘敷地内の亀麿神社",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Autumn Foliage and Torii Gate at Kamimaro Shrine in Ryokufuso, Iwate - Kamimaro Shrine at Ryokufuso in Ninohe, Iwate, featuring vibrant autumn foliage blending harmoniously with a striking red torii gate.",
+      "caption": "Kamimaro Shrine at Ryokufuso in Ninohe, Iwate, featuring vibrant autumn foliage blending harmoniously with a striking red torii gate.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00001329.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 575,
+    "fileSizeBytes": 194532,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "岩手県二戸市の緑風荘内にある亀麿神社。秋色に染まった美しい黄葉と鮮やかな赤い鳥居が調和する神秘的な景観。",
+    "descriptionEn": "Kamimaro Shrine at Ryokufuso in Ninohe, Iwate, featuring vibrant autumn foliage blending harmoniously with a striking red torii gate.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "left"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "東北のパワースポット特集",
+      "秋の神社仏閣めぐり",
+      "岩手県の観光スポット紹介"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-12",
+    "creditRequirement": "not_specified",
+    "policyNotes": "2026-12-12: ワークスペース責任者より共有写真素材は許諾取得済みのもののみ保管している旨を確認。岩手県観光協会の写真素材規約に沿い、観光PRを目的とするtavi-navi記事に利用。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "creator": "公益財団法人 岩手県観光協会",
+  "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+  "license": "写真素材ダウンロード利用規約（観光PR用途）",
+  "licenseUrl": "https://iwatetabi.jp/usage/",
+  "derivative": "原本をそのまま掲載",
+  "galleryCaption": "紅葉に彩られた、緑風荘敷地内の亀麿神社"
+}

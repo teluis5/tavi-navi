@@ -1254,6 +1254,11 @@
     "hotelNo": "162796",
     "name": "座敷わらし伝説の宿 緑風荘",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/162796/162796.jpg",
+    "localImagePaths": [
+      "src/content/blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/hotel-local-162796-kamemaro-green.jpg",
+      "src/content/blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/hotel-local-162796-kamemaro-autumn.jpg"
+    ],
+    "imageLayout": "carousel",
     "categories": [
       "温泉旅館"
     ],

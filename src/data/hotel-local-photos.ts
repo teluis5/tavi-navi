@@ -1,6 +1,15 @@
 export interface HotelLocalPhoto {
   image: string;
   imageCredit?: string;
+  caption?: string;
+  alt?: string;
+  imageMetadata?: {
+    creator?: string;
+    sourceUrl?: string;
+    license?: string;
+    licenseUrl?: string;
+    derivative?: string;
+  };
   isSample?: boolean;
 }
 
@@ -32,7 +41,20 @@ export function getHotelLocalPhotos(paths?: string[]): HotelLocalPhoto[] {
     const imageCredit = metadata?.blogCredit?.requiredNotice
       || metadata?.rights?.creditNotice
       || metadata?.i18n?.ja?.credit;
+    const photoMetadata = {
+      creator: metadata?.creator,
+      sourceUrl: metadata?.sourceUrl,
+      license: metadata?.license,
+      licenseUrl: metadata?.licenseUrl,
+      derivative: metadata?.derivative,
+    };
 
-    return [{ image, imageCredit }];
+    return [{
+      image,
+      imageCredit,
+      caption: metadata?.galleryCaption || metadata?.i18n?.ja?.caption,
+      alt: metadata?.i18n?.ja?.alt,
+      imageMetadata: Object.values(photoMetadata).some(Boolean) ? photoMetadata : undefined,
+    }];
   });
 }
