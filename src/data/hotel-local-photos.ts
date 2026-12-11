@@ -41,7 +41,7 @@ export function getHotelLocalPhotos(paths?: string[]): HotelLocalPhoto[] {
     const imageCredit = metadata?.blogCredit?.requiredNotice
       || metadata?.rights?.creditNotice
       || metadata?.i18n?.ja?.credit;
-    const photoMetadata = {
+    const imageMetadata = {
       creator: metadata?.creator,
       sourceUrl: metadata?.sourceUrl,
       license: metadata?.license,
@@ -54,7 +54,7 @@ export function getHotelLocalPhotos(paths?: string[]): HotelLocalPhoto[] {
       imageCredit,
       caption: metadata?.galleryCaption || metadata?.i18n?.ja?.caption,
       alt: metadata?.i18n?.ja?.alt,
-      imageMetadata: Object.values(photoMetadata).some(Boolean) ? photoMetadata : undefined,
+      imageMetadata: Object.values(imageMetadata).some(Boolean) ? imageMetadata : undefined,
     }];
   });
 }
