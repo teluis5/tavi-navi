@@ -19,6 +19,10 @@ import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import dowamura from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/dowamura-commons.jpg';
+import hanamakiStation from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/hanamaki-station.jpg';
+import shinhanamakiStation from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/shinhanamaki-station.jpg';
+import marukanSoftcream from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/marukan-softcream.jpg';
+import marukanNaporikatsu from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/marukan-naporikatsu.jpg';
 
 宮沢賢治の生まれた花巻で、街の食堂と童話の世界を楽しむ1泊2日。花巻駅前に泊まり、翌朝はバスで宮沢賢治童話村へ。帰りは新花巻駅前で名物のわんこそばを味わいます。
 
@@ -27,9 +31,9 @@ import dowamura from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/
 ## 1日目：花巻の街で食堂を楽しみ、駅前に泊まる
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新花巻駅 → 花巻駅 → 駅前泊', steps: [
-  { title: '東京駅から新花巻駅へ', leadHeading: '指定された新幹線で花巻へ', points: ['「どこかにビューーン！」で決まった列車に乗車。新花巻駅でJR釜石線の花巻方面へ乗り換えます。待ち時間を含む接続を事前に確認しましょう。', '釜石線と翌日のバスは別途運賃が必要です。'], transitDetail: { method: 'JR釜石線', route: '新花巻駅 → 花巻駅', specs: ['列車の発車時刻と乗り換え時間を確認。'] } },
-  { title: '花巻駅に到着', points: ['駅前から街の中心部へ。荷物はホテルへの預け入れを相談できます。'], transitDetail: { method: '徒歩 約20分', route: '花巻駅 → マルカンビル' } },
-  { title: 'マルカンビル大食堂', leadHeading: '花巻のレトロな大食堂へ', duration: '食事の目安 60分', points: ['ナポリカツや、箸で食べる10段巻きのソフトクリームが名物。食事とデザートを楽しみながら、花巻の街にひと休み。', '水曜定休。平日は11:00〜15:30（食事のラストオーダー15:00）、土日祝は11:00〜18:30（同18:00）。混雑や季節による変更もあるため、余裕を持って到着を。'], links: [{ label: '花巻観光協会：マルカンビル大食堂', href: 'https://www.kanko-hanamaki.ne.jp/gourmet/article.php?p=384' }], transitDetail: { method: '徒歩 約20分', route: 'マルカンビル → 花巻駅前' } },
+  { title: '東京駅から新花巻駅へ', image: shinhanamakiStation, imageMetadata: { creator: 'Yasu', sourceUrl: 'https://commons.wikimedia.org/wiki/File:JR_East_Shin-Hanamaki_Station_east_side.jpg', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', derivative: '縮小・表示上の切り抜き' }, leadHeading: '指定された新幹線で花巻へ', points: ['「どこかにビューーン！」で決まった列車に乗車。新花巻駅でJR釜石線の花巻方面へ乗り換えます。待ち時間を含む接続を事前に確認しましょう。', '釜石線と翌日のバスは別途運賃が必要です。'], transitDetail: { method: 'JR釜石線', route: '新花巻駅 → 花巻駅', specs: ['列車の発車時刻と乗り換え時間を確認。'] } },
+  { title: '花巻駅に到着', image: hanamakiStation, imageMetadata: { creator: 'Mister0124', sourceUrl: 'https://commons.wikimedia.org/wiki/File:JR_East_Hanamaki_Station_Gate,_Iwate_Pref.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', derivative: '縮小・表示上の切り抜き' }, points: ['駅前から街の中心部へ。荷物はホテルへの預け入れを相談できます。'], transitDetail: { method: '徒歩 約20分', route: '花巻駅 → マルカンビル' } },
+  { title: 'マルカンビル大食堂', imageLayout: 'carousel', images: [{ image: marukanNaporikatsu, caption: 'マルカンビル大食堂のナポリかつ（2018年撮影）', imageMetadata: { creator: 'inunami', sourceUrl: 'https://commons.wikimedia.org/wiki/File:マルカンビル大食堂_ナポリかつ_(42988032354).jpg', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', derivative: '縮小・表示上の切り抜き' } }, { image: marukanSoftcream, caption: 'マルカンビル大食堂のソフトクリーム（2018年撮影）', imageMetadata: { creator: 'inunami', sourceUrl: 'https://commons.wikimedia.org/wiki/File:マルカンビル大食堂_(43704080111).jpg', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', derivative: '縮小・表示上の切り抜き' } }], leadHeading: '花巻のレトロな大食堂へ', duration: '食事の目安 60分', points: ['ナポリカツや、箸で食べる10段巻きのソフトクリームが名物。食事とデザートを楽しみながら、花巻の街にひと休み。', '水曜定休。平日は11:00〜15:30（食事のラストオーダー15:00）、土日祝は11:00〜18:30（同18:00）。混雑や季節による変更もあるため、余裕を持って到着を。'], links: [{ label: '花巻観光協会：マルカンビル大食堂', href: 'https://www.kanko-hanamaki.ne.jp/gourmet/article.php?p=384' }], transitDetail: { method: '徒歩 約20分', route: 'マルカンビル → 花巻駅前' } },
   { title: 'ホテルグランシェール花巻に宿泊', leadHeading: '翌朝のバスに便利な駅前へ', image: rakutenHotels.hotel8533.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel8533, points: ['花巻駅東口から徒歩約2分。翌朝は花巻駅前2番乗り場から土沢線に乗ります。', 'チェックイン時刻、朝食と夕食の有無は予約時に確認。荷物を先に預ける場合はホテルへ相談を。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.rio-hotels.co.jp/hanamaki/details.html' }] }
 ]}]} />
 
@@ -39,7 +43,7 @@ import dowamura from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/
   { title: '花巻駅前から土沢線へ', leadHeading: '朝食を済ませ、荷物と一緒に出発', points: ['ホテルをチェックアウトし、2番乗り場から道の駅とうわ方面のバスに乗車。「賢治記念館口」で降り、童話村まで徒歩約5分です。', '9:43発・10:00着の便は平日と土日祝の時刻表に掲載。旅行日の運行と変更を確認し、乗り場には余裕を持って向かいましょう。'], transitDetail: { method: '花巻市コミュニティバス土沢線 ＋ 徒歩', route: '花巻駅前 → 賢治記念館口 → 宮沢賢治童話村', specs: ['花巻駅前2番乗り場。バス約17分、下車後徒歩約5分。'], links: [{ label: '花巻市：土沢線の運行・時刻表', href: 'https://www.city.hanamaki.iwate.jp/kurashi/douro_kotsu/bus_parking_airport/1001114/1008653/1021000.html' }] } },
   { title: '宮沢賢治童話村', leadHeading: '賢治の物語の中へ', duration: '見学の目安 2時間', image: dowamura, imageCredit: 'Ocavis Leechroot / Wikimedia Commons / CC BY 3.0', points: ['「賢治の学校」の展示を巡り、童話に登場する世界に触れます。園内の「賢治の教室」もあわせて楽しめます。', '9:00〜16:30。原則月曜休村（祝日の場合は次の平日）と年末年始休村。臨時開村・休村もあるため事前に確認してください。賢治の学校は有料、園内と賢治の教室は無料です。', '屋外を歩くため、雨具や歩きやすい靴を用意。冬は積雪や足元の状態に合わせて移動します。'], links: [{ label: '花巻市：童話村の利用案内', href: 'https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004127/1004131.html' }], transitDetail: { method: '徒歩 約30分', route: '童話村 → 新花巻駅前', specs: ['花巻市の案内では約2km・徒歩20分。荷物や信号の余裕を見て約30分を確保。', '雨・積雪や歩行が難しい場合はタクシーを事前に手配し、料金と配車時間を確認。'], links: [{ label: '花巻市：童話村へのアクセス', href: 'https://www.city.hanamaki.iwate.jp/_res/projects/default_project/_page_/001/022/055/202407_01_.pdf' }] } },
   { title: '山猫軒 駅前店で昼食', leadHeading: '新花巻駅前で花巻名物を', duration: '食事の目安 60分', points: ['新花巻駅の向かいにある店。わんこそばセットのほか、ラーメンや定食も選べます。わんこそば体験は事前に店へ問い合わせを。', '営業時間10:00〜16:00、12月31日・1月1日休み。臨時変更や混雑を考え、帰りの列車まで時間を確保します。'], links: [{ label: '花巻観光協会：山猫軒 駅前店', href: 'https://www.kanko-hanamaki.ne.jp/gourmet/article.php?p=327' }], transitDetail: { method: '徒歩', route: '山猫軒 駅前店 → 新花巻駅' } },
-  { title: '新花巻駅から指定列車で帰路へ', leadHeading: '列車の時間まで駅でひと息', points: ['荷物を確認し、改札まで余裕を持って移動。食事や買い物を済ませ、指定された新幹線で帰ります。'] }
+  { title: '新花巻駅から指定列車で帰路へ', image: shinhanamakiStation, imageMetadata: { creator: 'Yasu', sourceUrl: 'https://commons.wikimedia.org/wiki/File:JR_East_Shin-Hanamaki_Station_east_side.jpg', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', derivative: '縮小・表示上の切り抜き' }, leadHeading: '列車の時間まで駅でひと息', points: ['荷物を確認し、改札まで余裕を持って移動。食事や買い物を済ませ、指定された新幹線で帰ります。'] }
 ]}]} />
 
 ## 予約前に確認したいこと
