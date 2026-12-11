@@ -398,9 +398,59 @@ jobs:
           price_file = Path('public/data/hotel-prices/rakuten.json')
           try:
               old_text = subprocess.run(['git', 'show', f'{before}:{catalog}'], text=True, capture_output=True, check=True).stdout
-              old_ids = {str(h['hotelNo']) for h in json.loads(old_text)}
+              old_hotels = json.loads(old_text)
+              old_by_id = {str(h['hotelNo']): h for h in old_hotels}
               current = json.loads(Path(catalog).read_text(encoding='utf-8'))
-              new_hotels = [h for h in current if str(h['hotelNo']) not in old_ids]
+              changed_hotels = [h for h in current if old_by_id.get(str(h['hotelNo'])) != h]
+              new_hotels = [h for h in current if str(h['hotelNo']) not in old_by_id]
+
+              # New or edited hotel records must carry both image sources and
+              # an explicit multi-photo layout. Existing records migrate
+              # incrementally so unrelated deployments remain available.
+              for hotel in changed_hotels:
+                  hotel_id = str(hotel['hotelNo'])
+                  image_url = hotel.get('imageUrl')
+                  if not isinstance(image_url, str) or not image_url.startswith(f'https://img.travel.rakuten.co.jp/share/HOTEL/{hotel_id}/'):
+                      errors.append(f'hotel {hotel_id}: Rakuten API imageUrl is required')
+                  local_paths = hotel.get('localImagePaths')
+                  if not isinstance(local_paths, list) or not local_paths:
+                      errors.append(f'hotel {hotel_id}: at least one localImagePaths entry is required')
+                      local_paths = []
+                  layout = hotel.get('imageLayout')
+                  valid_layouts = {'carousel', 'grid-2', 'pip', 'grid-3'}
+                  if layout not in valid_layouts:
+                      errors.append(f'hotel {hotel_id}: imageLayout must be carousel, grid-2, pip, or grid-3')
+                  elif layout == 'grid-3' and len(local_paths) < 2:
+                      errors.append(f'hotel {hotel_id}: grid-3 needs a Rakuten image and at least two local images')
+
+                  for local_path in local_paths:
+                      if not isinstance(local_path, str) or not local_path.startswith('src/content/blog/') or not Path(local_path).name.startswith('hotel-local-') or '\\' in local_path or '..' in Path(local_path).parts:
+                          errors.append(f'hotel {hotel_id}: local image path must be inside src/content/blog/: {local_path}')
+                          continue
+                      image_file = Path(local_path)
+                      metadata_file = Path(local_path + '.source.json')
+                      if not image_file.is_file():
+                          errors.append(f'hotel {hotel_id}: local image file not found: {local_path}')
+                          continue
+                      if not metadata_file.is_file():
+                          errors.append(f'hotel {hotel_id}: local image source metadata not found: {metadata_file.as_posix()}')
+                          continue
+                      try:
+                          metadata = json.loads(metadata_file.read_text(encoding='utf-8'))
+                          rights = metadata.get('rights', {})
+                          policy = metadata.get('policy', {})
+                          credit = metadata.get('blogCredit', {})
+                          has_credit = bool(credit.get('requiredNotice') or rights.get('creditNotice') or metadata.get('i18n', {}).get('ja', {}).get('credit'))
+                          policy_verified = credit.get('policyVerified', policy.get('policyVerified')) is True
+                          usage_verified = credit.get('usageAuthorizationVerified', policy.get('usageAuthorizationVerified')) is True
+                          if rights.get('commercialUse') is not True or credit.get('needsReview') is True or not policy_verified or not usage_verified or not has_credit:
+                              errors.append(f'hotel {hotel_id}: local photo rights, usage authorization, and credit must be verified: {metadata_file.as_posix()}')
+                      except (OSError, ValueError, TypeError):
+                          errors.append(f'hotel {hotel_id}: cannot read local photo metadata: {metadata_file.as_posix()}')
+
+              photo_legacy = [h for h in current if not h.get('localImagePaths') or not h.get('imageLayout')]
+              if photo_legacy:
+                  print(f'::warning::Hotel photo migration backlog: {len(photo_legacy)} existing catalog rows still need local photos and layout.')
               if new_hotels:
                   prices = json.loads(price_file.read_text(encoding='utf-8'))
                   checked_at = datetime.fromisoformat(prices['checkedAt'].replace('Z', '+00:00'))
