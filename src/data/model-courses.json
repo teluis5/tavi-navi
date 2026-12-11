@@ -33,6 +33,17 @@
     "routeIds": []
   },
   {
+    "id": "iwate-dokokani-shinhanamaki-dowamura-1night-2days",
+    "stationId": "shinhanamaki",
+    "nights": 1,
+    "transportModes": ["shinkansen", "train", "bus", "walk"],
+    "themes": ["宮沢賢治", "街歩き", "食事"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["8533"],
+    "routeIds": []
+  },
+  {
     "id": "aomori-dokokani-hachinohe-sake-market-2nights",
     "stationId": "hachinohe",
     "nights": 2,

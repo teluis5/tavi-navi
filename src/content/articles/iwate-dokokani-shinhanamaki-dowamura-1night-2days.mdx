@@ -1,57 +1,61 @@
 ---
-title: "どこかにビューーン！新花巻駅から宮沢賢治童話村へ1泊2日"
-description: "新花巻駅を起点に花巻駅前に泊まり、宮沢賢治童話村で物語の世界に触れる旅です。"
+title: "どこかにビューーン！新花巻駅から宮沢賢治童話村へ｜車なし1泊2日"
+description: "新花巻駅から花巻駅前に泊まり、宮沢賢治童話村へ。花巻の食事と土沢線バス、帰りの新幹線をつなぐ1泊2日の旅を紹介します。"
+heroImageAsset: "iwate-dokokani-shinhanamaki-dowamura-1night-2days/dowamura-commons.jpg"
 pubDate: 2026-12-05
+updatedDate: 2026-12-11
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
 season: "通年"
 departure: "tokyo"
 duration: "1泊2日"
-tags: ["どこかにビューーン！", "新花巻駅", "宮沢賢治童話村", "車なし"]
+tags: ["どこかにビューーン！", "新花巻駅", "宮沢賢治童話村", "花巻", "車なし"]
 draft: false
 ---
-import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/hotel-catalog';
-import TourismPhoto from '../../components/TourismPhoto.astro';
-import regionalPhoto from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/find47_2HOIJ.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import dowamura from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/dowamura-commons.jpg';
 
-宮沢賢治の童話に親しむ花巻の旅。新花巻駅から花巻駅前に泊まり、翌日は童話村の「賢治の学校」や園内を訪ねます。
+宮沢賢治の生まれた花巻で、街の食堂と童話の世界を楽しむ1泊2日。花巻駅前に泊まり、翌朝はバスで宮沢賢治童話村へ。帰りは新花巻駅前で名物のわんこそばを味わいます。
 
-<TourismPhoto src={regionalPhoto} alt="夜の宮守川橋梁を走っていたSL銀河" caption="遠野市の宮守川橋梁を走るSL銀河の特別運行（2014年撮影）。この場所は行程外で、列車は2023年に運行を終了しました。" credit="めがね橋を走るSL銀河ナイトクルーズ／SQUAREZERO（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/2HOIJ.html" />
+<TrainCondition text="初日はマルカンビル大食堂の営業時間に間に合う新花巻駅着、2日目は童話村の開村日と昼食・新幹線に間に合う帰りの交通が必要です。列車は希望どおりの時刻になるとは限らないため、決定した往復の指定列車を確認してから宿を予約しましょう。" />
 
-写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。[JR東日本：SL銀河の運行終了について](https://www.jreast.co.jp/press/2022/morioka/20230120_mr02.pdf)
-
-<TrainCondition text="童話村は原則月曜休村（祝日の場合は次の平日）と年末年始休村です。新花巻〜花巻の在来線・バスは別運賃。土沢線の便と、新花巻駅からの復路列車の接続を確認してください。" />
-
-花巻市と宿の公式情報を基に作成しました（2026年12月5日確認）。施設と交通は旅行日に再確認します。
-
-## 1日目：花巻駅前に泊まる
+## 1日目：花巻の街で食堂を楽しみ、駅前に泊まる
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新花巻駅 → 花巻駅 → 駅前泊', steps: [
-  { title: '東京駅から指定列車で新花巻駅へ', points: ['釜石線に乗り換えて花巻駅へ。翌日の土沢線バスと復路新幹線を確認します。'], transitDetail: { method: 'JR釜石線', route: '新花巻駅 → 花巻駅', specs: ['在来線は別運賃。'] } },
-  { title: 'ホテルグランシェール花巻に宿泊', image: rakutenHotels.hotel8533.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel8533, points: ['花巻駅東口から徒歩約2分。駅周辺で夕食を取り、翌日は童話村へ向かいます。宿泊費・朝食は予約時に確認。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.rio-hotels.co.jp/hanamaki/details.html' }] }
+  { title: '東京駅から新花巻駅へ', leadHeading: '指定された新幹線で花巻へ', points: ['「どこかにビューーン！」で決まった列車に乗車。新花巻駅でJR釜石線の花巻方面へ乗り換えます。待ち時間を含む接続を事前に確認しましょう。', '釜石線と翌日のバスは別途運賃が必要です。'], transitDetail: { method: 'JR釜石線', route: '新花巻駅 → 花巻駅', specs: ['列車の発車時刻と乗り換え時間を確認。'] } },
+  { title: '花巻駅に到着', points: ['駅前から街の中心部へ。荷物はホテルへの預け入れを相談できます。'], transitDetail: { method: '徒歩 約20分', route: '花巻駅 → マルカンビル' } },
+  { title: 'マルカンビル大食堂', leadHeading: '花巻のレトロな大食堂へ', duration: '食事の目安 60分', points: ['ナポリカツや、箸で食べる10段巻きのソフトクリームが名物。食事とデザートを楽しみながら、花巻の街にひと休み。', '水曜定休。平日は11:00〜15:30（食事のラストオーダー15:00）、土日祝は11:00〜18:30（同18:00）。混雑や季節による変更もあるため、余裕を持って到着を。'], links: [{ label: '花巻観光協会：マルカンビル大食堂', href: 'https://www.kanko-hanamaki.ne.jp/gourmet/article.php?p=384' }], transitDetail: { method: '徒歩 約20分', route: 'マルカンビル → 花巻駅前' } },
+  { title: 'ホテルグランシェール花巻に宿泊', leadHeading: '翌朝のバスに便利な駅前へ', image: rakutenHotels.hotel8533.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel8533, points: ['花巻駅東口から徒歩約2分。翌朝は花巻駅前2番乗り場から土沢線に乗ります。', 'チェックイン時刻、朝食と夕食の有無は予約時に確認。荷物を先に預ける場合はホテルへ相談を。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.rio-hotels.co.jp/hanamaki/details.html' }] }
 ]}]} />
 
-<DokokaniHotelChoices hotels={[
-  { ...rakutenHotels.hotel167781, note: '花巻駅前の宿。チェックイン・食事条件を予約時に確認しましょう。' }
-]} />
-
-## 2日目：童話村の世界へ
+## 2日目：童話村を歩き、新花巻駅へ
 
 <TravelTimeline days={[{ dayNumber: 2, title: '花巻駅 → 宮沢賢治童話村 → 新花巻駅 → 東京駅', steps: [
-  { title: '花巻駅から童話村へ', points: ['花巻市コミュニティバス土沢線の運行日・停留所と帰りの便を確認します。'], transitDetail: { method: '花巻市コミュニティバス土沢線', route: '花巻駅 → 宮沢賢治童話村', specs: ['施設の交通案内で訪問日の乗降場所・時刻を確認。'] }, links: [{ label: '花巻市：童話村の交通案内', href: 'https://www.city.hanamaki.iwate.jp/miyazawakenji/dowamura/1004001.html' }] },
-  { title: '宮沢賢治童話村', duration: '見学の目安 2時間', points: ['「賢治の学校」の展示や園内を巡ります。開館9〜16時30分。屋外は雪や天候に応じて歩ける範囲を選びます。', '有料施設の料金とイベントの実施日は旅行前に確認。'], links: [{ label: '花巻市：利用案内', href: 'https://www.city.hanamaki.iwate.jp/miyazawakenji/dowamura/1004001.html' }], transitDetail: { method: 'コミュニティバスなど', route: '童話村 → 新花巻駅', specs: ['新花巻駅へ戻る便・停留所を確認。合わない場合はタクシーも検討します。'] } },
-  { title: '新花巻駅から指定列車で帰路へ', points: ['昼食や荷物受取、駅での乗り換え時間を確保。荷物を花巻駅前に預ける場合は戻る交通も必要です。'] }
+  { title: '花巻駅前から土沢線へ', leadHeading: '朝食を済ませ、荷物と一緒に出発', points: ['ホテルをチェックアウトし、2番乗り場から道の駅とうわ方面のバスに乗車。「賢治記念館口」で降り、童話村まで徒歩約5分です。', '9:43発・10:00着の便は平日と土日祝の時刻表に掲載。旅行日の運行と変更を確認し、乗り場には余裕を持って向かいましょう。'], transitDetail: { method: '花巻市コミュニティバス土沢線 ＋ 徒歩', route: '花巻駅前 → 賢治記念館口 → 宮沢賢治童話村', specs: ['花巻駅前2番乗り場。バス約17分、下車後徒歩約5分。'], links: [{ label: '花巻市：土沢線の運行・時刻表', href: 'https://www.city.hanamaki.iwate.jp/kurashi/douro_kotsu/bus_parking_airport/1001114/1008653/1021000.html' }] } },
+  { title: '宮沢賢治童話村', leadHeading: '賢治の物語の中へ', duration: '見学の目安 2時間', image: dowamura, imageCredit: 'Ocavis Leechroot / Wikimedia Commons / CC BY 3.0', points: ['「賢治の学校」の展示を巡り、童話に登場する世界に触れます。園内の「賢治の教室」もあわせて楽しめます。', '9:00〜16:30。原則月曜休村（祝日の場合は次の平日）と年末年始休村。臨時開村・休村もあるため事前に確認してください。賢治の学校は有料、園内と賢治の教室は無料です。', '屋外を歩くため、雨具や歩きやすい靴を用意。冬は積雪や足元の状態に合わせて移動します。'], links: [{ label: '花巻市：童話村の利用案内', href: 'https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004127/1004131.html' }], transitDetail: { method: '徒歩 約30分', route: '童話村 → 新花巻駅前', specs: ['花巻市の案内では約2km・徒歩20分。荷物や信号の余裕を見て約30分を確保。', '雨・積雪や歩行が難しい場合はタクシーを事前に手配し、料金と配車時間を確認。'], links: [{ label: '花巻市：童話村へのアクセス', href: 'https://www.city.hanamaki.iwate.jp/_res/projects/default_project/_page_/001/022/055/202407_01_.pdf' }] } },
+  { title: '山猫軒 駅前店で昼食', leadHeading: '新花巻駅前で花巻名物を', duration: '食事の目安 60分', points: ['新花巻駅の向かいにある店。わんこそばセットのほか、ラーメンや定食も選べます。わんこそば体験は事前に店へ問い合わせを。', '営業時間10:00〜16:00、12月31日・1月1日休み。臨時変更や混雑を考え、帰りの列車まで時間を確保します。'], links: [{ label: '花巻観光協会：山猫軒 駅前店', href: 'https://www.kanko-hanamaki.ne.jp/gourmet/article.php?p=327' }], transitDetail: { method: '徒歩', route: '山猫軒 駅前店 → 新花巻駅' } },
+  { title: '新花巻駅から指定列車で帰路へ', leadHeading: '列車の時間まで駅でひと息', points: ['荷物を確認し、改札まで余裕を持って移動。食事や買い物を済ませ、指定された新幹線で帰ります。'] }
 ]}]} />
 
-## 費用と条件
+## 予約前に確認したいこと
 
-新幹線のJRE POINTのほか、釜石線・バス運賃、童話村の有料施設入館料、宿泊・食事代が必要です。2時間の見学に交通と待ち時間を加え、帰りの新幹線に間に合わない場合は見学を短縮します。
+- **この行程が成立する条件**：1日目の指定列車から釜石線に乗り継ぎ、大食堂のラストオーダー前に着けること。2日目は9:43のバスを使う例なら、10:05頃から約2時間見学し、12:05頃に徒歩で出発、12:35頃に駅前へ。昼食を12:45〜13:45に取り、少なくとも15分余裕を見て14:00以降に発車する指定列車が目安です。徒歩・混雑・遅延によってさらに余裕を取ってください。便が合わない場合は、予約前に行程を組み直してください。
+- **バス**：土沢線は平日6往復、土日祝4往復。朝9:43発に乗り遅れた場合、次は11:43発で2時間後です。年末年始の運行や時刻変更も含め、[花巻市の案内](https://www.city.hanamaki.iwate.jp/kurashi/douro_kotsu/bus_parking_airport/1001114/1008653/1021000.html)で往復を確認。乗り遅れた際は次の便までの待ち時間とタクシーを確認しましょう。
+- **休村日**：2026年12月28日〜2027年1月4日は休村です。通常の休村日も臨時変更があるため、[花巻観光協会のお知らせ](https://www.kanko-hanamaki.ne.jp/news/article.php?p=1013)と[童話村の案内](https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004127/1004131.html)を確認してください。
+- **荷物**：2日目に花巻駅まで戻らないため、荷物は持って出発します。新花巻駅で預ける場合は先に駅へ立ち寄る交通が別途必要です。預かり場所と空き状況は事前に確認しましょう。
+- **費用**：新幹線に必要なJRE POINTのほか、釜石線・バス・必要な場合のタクシー、入館料、宿泊・食事代が必要です。
+
+写真：宮沢賢治童話村（2005年撮影）／[Ocavis Leechroot, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Miyazawa_Kenji_Dowa-mura_%28Village_of_Fairy_Tales%29_-_panoramio.jpg)／[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ja)。表示枠に合わせて写真の一部をトリミングしています。
+
+施設・交通情報は2026年12月11日確認。営業時間、運行、料金は変更される場合があるため、旅行前に各公式情報を確認してください。
 
 <TransitBookingHub destination="花巻" station="新花巻駅" pref="iwate" ticketType="dokokani" />
+
+<RelatedCourseCards currentSlug="iwate-dokokani-shinhanamaki-dowamura-1night-2days" pref="iwate" />
 
 [新花巻駅ガイドへ戻る](/special/dokokanibyun/station/shinhanamaki/)
