@@ -1,0 +1,71 @@
+---
+title: "どこかにビューーン！二戸駅から南部美人へ｜酒蔵と九戸城を巡る1泊2日"
+description: "二戸駅からタクシーで九戸城跡と南部美人の酒蔵を訪ねる1泊2日。金田一温泉の宿、駅前の食事、お土産を楽しむ車なしモデルコースです。"
+heroImageAsset: "iwate-dokokani-ninohe-nanbubijin-1night-2days/nanbu-bijin.webp"
+pubDate: 2026-12-11
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "春〜秋"
+departure: "tokyo"
+duration: "1泊2日"
+tags: ["どこかにビューーン！", "二戸駅", "南部美人", "九戸城", "酒蔵", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import hotels from '../../data/rakuten-hotels.json';
+import kunoheCastle from '../blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/kunohe-castle-moat.jpg';
+import kunoheCredit from '../blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/kunohe-castle-moat.jpg.source.json';
+import breweryPhoto from '../blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/nanbu-bijin.webp';
+import breweryCredit from '../blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/nanbu-bijin.webp.source.json';
+import stationPhoto from '../blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/ninohe-station.webp';
+import stationCredit from '../blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/ninohe-station.webp.source.json';
+
+export const kadaruHotel = hotels.find((hotel) => hotel.hotelNo === '184477');
+export const ryokufusoHotel = hotels.find((hotel) => hotel.hotelNo === '162796');
+export const obonaiHotel = hotels.find((hotel) => hotel.hotelNo === '84786');
+
+どこかにビューーン！で二戸駅へ。初日は九戸城跡の歴史に触れ、金田一温泉で一泊。翌日は南部美人の酒蔵見学と、駅前での食事やお土産選びを楽しみます。車を運転せず、列車とタクシーで巡る春から秋の1泊2日です。
+
+<TrainCondition text="九戸城ガイドハウスは4月中旬〜11月の10〜15時が基本。初日は昼食と城跡散策に間に合う列車が条件です。翌日の酒蔵見学は事前予約し、復路の指定列車と食堂の営業を確認してください。" />
+
+## 1日目：二戸の昼食と九戸城跡を訪ね、金田一温泉に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '二戸駅 → 昼食 → 九戸城跡 → 二戸駅 → 金田一温泉 → 温泉宿を選ぶ', steps: [
+  { title: '二戸駅に到着', image: stationPhoto, imageMetadata: stationCredit, transit: '徒歩', transitRoute: '二戸駅 → なにゃーと', points: ['指定された新幹線で二戸駅へ。昼食と城跡を巡る時間を確保できる到着便が条件です。駅から隣接するなにゃーとへ向かいます。'] },
+  { title: 'エキチカ食堂 とりっぷ亭で昼食', transit: 'タクシー', transitRoute: 'なにゃーと → 九戸城ガイドハウス', points: ['二戸駅に隣接する「なにゃーと」2階の食堂へ。IGRの2024年の資料では11〜15時、火曜定休です。現在の営業、ラストオーダーとメニューは店舗へ確認してください。', '食後はタクシーで九戸城ガイドハウスへ。配車待ちを見込んで出発します。'], links: [{ label: '施設案内と店舗の連絡先', href: 'https://nanyato-sisetu.com/' }] },
+  { title: '九戸城跡を散策', image: kunoheCastle, imageMetadata: kunoheCredit, transit: 'タクシー', transitRoute: '九戸城跡 → 二戸駅', points: ['九戸政実ゆかりの城跡を歩き、残る土塁や堀から往時に思いをはせます。ガイドハウスは4月中旬〜11月、10〜15時が基本。', '一部に工事による立入制限があります。散策できる範囲と当日の開館を市の案内で確認し、荒天時は無理をしないでください。'], links: [{ label: '二戸市の九戸城案内', href: 'https://www.city.ninohe.lg.jp/Info/1184' }] },
+  { title: 'IGRで金田一温泉へ', points: ['城跡からタクシーで二戸駅に戻り、IGRいわて銀河鉄道で金田一温泉駅へ。列車は本数に注意し、旅行日の時刻と接続を確認します。', '2026年3月改正時刻表では二戸14:38発・金田一温泉14:45着、次は16:32発・16:39着の例があります。城の滞在時間と交通状況を踏まえて選びます。'], links: [{ label: 'IGR時刻表', href: 'https://igr.jp/wp-content/uploads/2026/02/20260314timetable.pdf' }] },
+  { title: '金田一温泉の宿を選ぶ', alternatives: [
+    { title: 'カダルテラス金田一', hotelData: kadaruHotel, incomingTransitDetail: { method: 'タクシー', route: '金田一温泉駅 → カダルテラス金田一', specs: ['約5分・事前に配車を確認'] }, alternativeLabel: 'カダルテラス', points: ['金田一温泉駅からタクシーで約5分。配車を事前に確認し、15時以降にチェックイン。', '源泉のぬる湯や炭酸泉を備える温泉が楽しみ。夕朝食付きプランを選び、食事時間と入浴可能時間を確認します。'], links: [{ label: '公式サイト', href: 'https://kadarterrace.net/' }, { label: '楽天でプランを確認', href: 'https://hotel.travel.rakuten.co.jp/hotelinfo/plan/184477' }] },
+    { title: '座敷わらし伝説の宿 緑風荘', hotelData: ryokufusoHotel, incomingTransitDetail: { method: '宿の送迎またはタクシー', route: '金田一温泉駅 → 緑風荘', specs: ['送迎は事前連絡'] }, alternativeLabel: '緑風荘', points: ['金田一温泉駅からタクシー約5分。駅への迎えは14〜17時台の到着列車に対応し、前日までに到着時刻を連絡します。二戸駅への送迎はありません。', '夕朝食付きプランを選んで郷土の料理と温泉を楽しみます。翌朝の駅への送りは8:30〜10:00の間で相談。10:00発の列車に間に合うよう早めに依頼しましょう。'], links: [{ label: '公式予約・休館日', href: 'https://www.zashiki-warashi.co.jp/' }, { label: '駅送迎の条件', href: 'https://www.zashiki-warashi.co.jp/map.html' }] },
+    { title: 'おもてなしの宿 おぼない', hotelData: obonaiHotel, incomingTransitDetail: { method: 'バスまたはタクシー', route: '金田一温泉駅 → おぼない', specs: ['運行・配車を事前確認'] }, alternativeLabel: 'おぼない', points: ['宿の公式案内では金田一温泉駅からバス約7分。旅行日の運行時刻と降車場所を確認し、合わない場合はタクシーを手配します。チェックインは16時から。', '夕朝食付きのプランを選び、郷土の食材を使った料理と温泉を楽しみます。翌朝は駅までのタクシーを事前予約し、朝食開始時刻と10:00発への接続を宿に確認。'], links: [{ label: '宿の公式・予約', href: 'https://obonairyokan.com/reservation/' }, { label: '施設・交通案内', href: 'https://obonairyokan.com/shisetsu/sisetsugaiyou/' }] }
+  ] }
+]}]} />
+
+## 2日目：南部美人の酒蔵見学と駅前の買い物
+
+<TravelTimeline days={[{ dayNumber: 2, title: '金田一温泉の宿 → 金田一温泉駅 → 二戸駅 → 南部美人 → 二戸駅', steps: [
+  { title: '宿で朝食、金田一温泉駅から二戸駅へ', transit: 'タクシー', transitRoute: '二戸駅 → 南部美人', points: ['予約した夕朝食付きプランの朝食を館内で。朝食時間やチェックアウト後の移動を宿に確認します。', '宿から金田一温泉駅へは、カダルテラス・おぼないならタクシーを事前手配。緑風荘は宿と相談した送迎またはタクシーを利用し、IGRで二戸駅へ。2026年3月改正時刻表では金田一温泉10:00発・二戸10:08着の例があります。二戸駅から蔵まではタクシーで約10分が目安。見学の予約時刻に余裕を持って到着します。'], links: [{ label: 'IGR時刻表', href: 'https://igr.jp/wp-content/uploads/2026/02/20260314timetable.pdf' }] },
+  { title: '南部美人「本蔵 hongura」で酒蔵見学', image: breweryPhoto, imageMetadata: breweryCredit, transit: 'タクシー', transitRoute: '南部美人 → 二戸駅・なにゃーと', points: ['半纏と手ぬぐいを身につけて木造土壁の蔵へ。シンプル見学は約70分、税込2,200円で蔵内案内・撮影・試飲を含みます。事前予約制です。', '約140分・税込8,800円のプレミアムコースもあり、720mlのオリジナルボトル付き。指定列車に合わせ、希望する内容を予約します。'], links: [{ label: '見学内容・予約', href: 'https://hongura-nanbubijin.com/brewery-tour' }] },
+  { title: 'なにゃーとで昼食とお土産', transit: '徒歩', transitRoute: 'なにゃーと → 二戸駅', points: ['蔵からタクシーで二戸駅へ戻り、なにゃーとの「エキチカ食堂 とりっぷ亭」で昼食。営業確認のうえ、初日とは別のメニューを選ぶのも楽しみです。', '物産センターは8:30〜19:00。北東北の特産品を選び、指定列車の時間までに駅へ向かいます。'], links: [{ label: 'なにゃーと公式', href: 'https://nanyato-sisetu.com/' }] },
+  { title: '二戸駅から帰路へ', points: ['二戸駅から指定された新幹線に乗車します。土産選びと改札への移動時間を見込み、余裕を持って戻りましょう。'] }
+]}]} />
+
+## 予約前に確かめること
+
+- [南部美人公式](https://hongura-nanbubijin.com/brewery-tour)は土日祝日の見学も案内しています。開始時刻・空き・当日の注意は電話またはフォームで確認を。本蔵の営業時間は9〜16時です。
+- [見学紹介](https://kokofuru-tohoku.com/tours/1073/)に冬季は午後のみとの案内があります。旅行日の受け入れ時刻と、納豆を避けるなど見学時の注意を予約時に確認してください。試飲後は車や自転車を運転できません。
+- とりっぷ亭の営業情報は[IGRの2024年資料](https://igr.jp/wp-content/uploads/2024/03/one_two_yutai1001.pdf)に基づきます。古い情報のため、旅行日に営業するか電話（0195-26-8898）で確認を。2日目の見学終了後に昼食が間に合わない場合、この順序では成立しません。
+- 往路新幹線の到着が遅い場合、九戸城のガイドハウス開館時間や昼食に間に合わないことがあります。宿・酒蔵の予約とあわせて、指定された列車との接続を確かめましょう。
+- 二戸駅から南部美人は[IGRの観光案内](https://www.tohokukanko.jp/lsc/upfile/spot/0100/1053/1001053_1_file.pdf)でタクシー約10分。金田一温泉駅からの交通は宿ごとに異なります。上の各候補の送迎・バス・タクシーの条件を確認し、旅行日の便に合わせて手配してください。
+- IGRは新幹線とは別運賃です。掲載した時刻は2026年3月改正の例で、旅行日までに変更や運休があり得ます。特に2日目の見学開始時刻と帰りの新幹線を確認してください。
+
+## 旅の費用
+
+指定新幹線に必要なポイントのほか、宿泊費、IGR運賃、タクシー代、食事代、酒蔵見学料と買い物代が必要です。宿泊料金は旅行日や人数、食事条件によって変わります。施設とプランの内容を確認してから予約してください。
+
+[二戸駅ガイドへ戻る](/special/dokokanibyun/station/ninohe/)
+
+情報は2026年12月11日確認。営業時間・料金・交通は変更されるため、旅行前に公式情報を再確認してください。

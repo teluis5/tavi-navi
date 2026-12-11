@@ -53,5 +53,31 @@
     "storeIds": [],
     "hotelIds": ["76800", "196698"],
     "routeIds": ["hachinohe-isaba"]
+  },
+  {
+    "id": "iwate-dokokani-ninohe-nanbubijin-1night-2days",
+    "stationId": "ninohe",
+    "nights": 1,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "taxi",
+      "walk"
+    ],
+    "themes": [
+      "酒蔵",
+      "地酒",
+      "城跡",
+      "温泉",
+      "食事"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [
+      "184477",
+      "162796",
+      "84786"
+    ],
+    "routeIds": []
   }
 ]

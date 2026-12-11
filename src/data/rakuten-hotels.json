@@ -1235,5 +1235,44 @@
     "sourceArticles": [
       "src/content/articles/aomori-dokokani-hachinohe-sake-market-2nights.mdx"
     ]
+  },
+  {
+    "hotelNo": "184477",
+    "name": "カダルテラス金田一",
+    "categories": [
+      "天然温泉ホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00913845/",
+    "jalanUrl": "https://www.jalan.net/yad369028/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/iwate-dokokani-ninohe-nanbubijin-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "162796",
+    "name": "座敷わらし伝説の宿 緑風荘",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00909346/",
+    "jalanUrl": "https://www.jalan.net/yad398604/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/iwate-dokokani-ninohe-nanbubijin-1night-2days.mdx"
+    ]
+  },
+  {
+    "hotelNo": "84786",
+    "name": "岩手の名湯 侍の湯 おぼない",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": "https://www.jalan.net/yad334145/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/iwate-dokokani-ninohe-nanbubijin-1night-2days.mdx"
+    ]
   }
 ]

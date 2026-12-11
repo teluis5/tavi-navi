@@ -1,23 +1,157 @@
 {
-  "checkedAt": "2026-11-14T10:54:35.900417+09:00",
+  "checkedAt": "2026-12-11T14:30:45.581755+09:00",
+  "period": {
+    "start": "2026-12-11",
+    "end": "2027-03-05"
+  },
   "adults": 2,
   "rooms": 1,
   "nights": 1,
   "hotels": {
-    "11222": {
+    "162796": {
       "twoMeals": {
-        "weekday": 11571,
-        "weekend": 12673
+        "weekday": 24200,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 18150,
+        "weekend": null
+      }
+    },
+    "184477": {
+      "twoMeals": {
+        "weekday": 11900,
+        "weekend": 12300
+      },
+      "noMeals": {
+        "weekday": 7100,
+        "weekend": 7800
+      }
+    },
+    "84786": {
+      "twoMeals": {
+        "weekday": 17800,
+        "weekend": 18800
       },
       "noMeals": {
         "weekday": null,
         "weekend": null
       }
     },
-    "129680": {
+    "10629": {
+      "twoMeals": {
+        "weekday": 12870,
+        "weekend": 19800
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "109154": {
       "twoMeals": {
         "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 9380,
+        "weekend": 10470
+      }
+    },
+    "11222": {
+      "twoMeals": {
+        "weekday": 10593,
+        "weekend": 14430
+      },
+      "noMeals": {
+        "weekday": 6531,
+        "weekend": null
+      }
+    },
+    "11339": {
+      "twoMeals": {
+        "weekday": 17600,
+        "weekend": 18700
+      },
+      "noMeals": {
+        "weekday": 13200,
+        "weekend": 14300
+      }
+    },
+    "11371": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5145,
+        "weekend": 5145
+      }
+    },
+    "12655": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4400,
+        "weekend": 4900
+      }
+    },
+    "129680": {
+      "twoMeals": {
+        "weekday": 14200,
+        "weekend": 18700
+      },
+      "noMeals": {
+        "weekday": 8000,
         "weekend": 11300
+      }
+    },
+    "13459": {
+      "twoMeals": {
+        "weekday": 53130,
+        "weekend": 61270
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "13483": {
+      "twoMeals": {
+        "weekday": 14500,
+        "weekend": 18000
+      },
+      "noMeals": {
+        "weekday": 7980,
+        "weekend": 12400
+      }
+    },
+    "13485": {
+      "twoMeals": {
+        "weekday": 14700,
+        "weekend": 18050
+      },
+      "noMeals": {
+        "weekday": 7980,
+        "weekend": 12400
+      }
+    },
+    "141267": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 7050,
+        "weekend": 7050
+      }
+    },
+    "142671": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
       },
       "noMeals": {
         "weekday": null,
@@ -26,52 +160,312 @@
     },
     "14338": {
       "twoMeals": {
-        "weekday": 13500,
-        "weekend": 16000
+        "weekday": null,
+        "weekend": null
       },
       "noMeals": {
         "weekday": null,
         "weekend": null
+      }
+    },
+    "1476": {
+      "twoMeals": {
+        "weekday": 14800,
+        "weekend": 18400
+      },
+      "noMeals": {
+        "weekday": 5400,
+        "weekend": 7350
+      }
+    },
+    "147636": {
+      "twoMeals": {
+        "weekday": 8400,
+        "weekend": 8850
+      },
+      "noMeals": {
+        "weekday": 6200,
+        "weekend": 8000
+      }
+    },
+    "1482": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 3920,
+        "weekend": 4400
       }
     },
     "15408": {
       "twoMeals": {
-        "weekday": 14500,
-        "weekend": 17000
+        "weekday": 14107,
+        "weekend": 15152
       },
       "noMeals": {
         "weekday": null,
         "weekend": null
+      }
+    },
+    "15409": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 7350,
+        "weekend": 7350
+      }
+    },
+    "158751": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 6412,
+        "weekend": 6650
+      }
+    },
+    "15988": {
+      "twoMeals": {
+        "weekday": 23100,
+        "weekend": 22000
+      },
+      "noMeals": {
+        "weekday": 13200,
+        "weekend": 13200
+      }
+    },
+    "160731": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 9737,
+        "weekend": 13000
+      }
+    },
+    "16115": {
+      "twoMeals": {
+        "weekday": 8350,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4400,
+        "weekend": 4400
+      }
+    },
+    "161208": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 8140,
+        "weekend": 9460
+      }
+    },
+    "16180": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": 7790
+      },
+      "noMeals": {
+        "weekday": 5700,
+        "weekend": 5700
       }
     },
     "162793": {
       "twoMeals": {
+        "weekday": 16200,
+        "weekend": 17600
+      },
+      "noMeals": {
         "weekday": 7700,
-        "weekend": 23100
-      },
-      "noMeals": {
-        "weekday": null,
-        "weekend": null
+        "weekend": 11000
       }
     },
-    "4624": {
+    "164673": {
       "twoMeals": {
-        "weekday": 11844,
-        "weekend": null
+        "weekday": 8800,
+        "weekend": 10800
       },
       "noMeals": {
-        "weekday": null,
-        "weekend": null
+        "weekday": 7100,
+        "weekend": 10300
       }
     },
-    "70672": {
+    "165978": {
       "twoMeals": {
         "weekday": null,
-        "weekend": 22500
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 7300,
+        "weekend": 7500
+      }
+    },
+    "1668": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 3515,
+        "weekend": 3515
+      }
+    },
+    "167461": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4100,
+        "weekend": 6150
+      }
+    },
+    "167605": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 7000,
+        "weekend": 7000
+      }
+    },
+    "167781": {
+      "twoMeals": {
+        "weekday": 9300,
+        "weekend": 9800
+      },
+      "noMeals": {
+        "weekday": 6900,
+        "weekend": 7400
+      }
+    },
+    "1701": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5950,
+        "weekend": 9300
+      }
+    },
+    "1720": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5130,
+        "weekend": 7030
+      }
+    },
+    "1721": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
       },
       "noMeals": {
         "weekday": null,
+        "weekend": 12000
+      }
+    },
+    "17757": {
+      "twoMeals": {
+        "weekday": null,
         "weekend": null
+      },
+      "noMeals": {
+        "weekday": 6600,
+        "weekend": 6600
+      }
+    },
+    "182177": {
+      "twoMeals": {
+        "weekday": 11550,
+        "weekend": 15015
+      },
+      "noMeals": {
+        "weekday": 8085,
+        "weekend": 11550
+      }
+    },
+    "182853": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 6450,
+        "weekend": 7000
+      }
+    },
+    "183248": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4488,
+        "weekend": 5282
+      }
+    },
+    "18448": {
+      "twoMeals": {
+        "weekday": 19332,
+        "weekend": 24557
+      },
+      "noMeals": {
+        "weekday": 15950,
+        "weekend": 21450
+      }
+    },
+    "192183": {
+      "twoMeals": {
+        "weekday": 55300,
+        "weekend": 34200
+      },
+      "noMeals": {
+        "weekday": 11000,
+        "weekend": 16300
+      }
+    },
+    "19279": {
+      "twoMeals": {
+        "weekday": 11500,
+        "weekend": 15900
+      },
+      "noMeals": {
+        "weekday": 8800,
+        "weekend": 9900
+      }
+    },
+    "19512": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 8500,
+        "weekend": 13900
+      }
+    },
+    "196217": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 39000,
+        "weekend": 39000
       }
     },
     "196698": {
@@ -82,10 +476,457 @@
       "noMeals": {
         "weekday": null,
         "weekend": null
+      }
+    },
+    "198329": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
       },
-      "checkedAt": "2026-12-10T08:01:48.612973+09:00",
-      "sampleStart": "2026-12-12",
-      "sampleEnd": "2027-03-03"
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "20502": {
+      "twoMeals": {
+        "weekday": 7828,
+        "weekend": 8303
+      },
+      "noMeals": {
+        "weekday": 4750,
+        "weekend": 5225
+      }
+    },
+    "20504": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": 22110
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "27923": {
+      "twoMeals": {
+        "weekday": 20900,
+        "weekend": 23100
+      },
+      "noMeals": {
+        "weekday": 29700,
+        "weekend": 36300
+      }
+    },
+    "27978": {
+      "twoMeals": {
+        "weekday": 32350,
+        "weekend": 31250
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "29475": {
+      "twoMeals": {
+        "weekday": 17600,
+        "weekend": 24200
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "29675": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5900,
+        "weekend": 5900
+      }
+    },
+    "30801": {
+      "twoMeals": {
+        "weekday": 17995,
+        "weekend": 17995
+      },
+      "noMeals": {
+        "weekday": 13167,
+        "weekend": 13167
+      }
+    },
+    "31208": {
+      "twoMeals": {
+        "weekday": 20350,
+        "weekend": 24750
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "31472": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5460,
+        "weekend": 5995
+      }
+    },
+    "32073": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 6800,
+        "weekend": 6800
+      }
+    },
+    "38446": {
+      "twoMeals": {
+        "weekday": 14450,
+        "weekend": 18850
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "389": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 7425,
+        "weekend": 11000
+      }
+    },
+    "395": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4560,
+        "weekend": 4510
+      }
+    },
+    "396": {
+      "twoMeals": {
+        "weekday": 20900,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4080,
+        "weekend": 6360
+      }
+    },
+    "42001": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 3780,
+        "weekend": 4050
+      }
+    },
+    "44176": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "4624": {
+      "twoMeals": {
+        "weekday": 12999,
+        "weekend": 18692
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "50775": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 6210,
+        "weekend": 6210
+      }
+    },
+    "51245": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "52102": {
+      "twoMeals": {
+        "weekday": 21879,
+        "weekend": 17721
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": 12870
+      }
+    },
+    "53094": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5000,
+        "weekend": 5000
+      }
+    },
+    "53174": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5050,
+        "weekend": 5550
+      }
+    },
+    "5323": {
+      "twoMeals": {
+        "weekday": 15609,
+        "weekend": 19481
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "5363": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4465,
+        "weekend": 5225
+      }
+    },
+    "53746": {
+      "twoMeals": {
+        "weekday": 22990,
+        "weekend": 26125
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "5431": {
+      "twoMeals": {
+        "weekday": 21000,
+        "weekend": 28000
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "54959": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 3500,
+        "weekend": 3750
+      }
+    },
+    "5574": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 3942,
+        "weekend": 3942
+      }
+    },
+    "55778": {
+      "twoMeals": {
+        "weekday": 12700,
+        "weekend": 13160
+      },
+      "noMeals": {
+        "weekday": 6770,
+        "weekend": 7230
+      }
+    },
+    "5722": {
+      "twoMeals": {
+        "weekday": 17600,
+        "weekend": 21945
+      },
+      "noMeals": {
+        "weekday": 10560,
+        "weekend": 13200
+      }
+    },
+    "5884": {
+      "twoMeals": {
+        "weekday": 9940,
+        "weekend": 13020
+      },
+      "noMeals": {
+        "weekday": 3850,
+        "weekend": 8730
+      }
+    },
+    "5954": {
+      "twoMeals": {
+        "weekday": 18392,
+        "weekend": 22990
+      },
+      "noMeals": {
+        "weekday": 12100,
+        "weekend": null
+      }
+    },
+    "67443": {
+      "twoMeals": {
+        "weekday": 11495,
+        "weekend": 14630
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "67908": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4300,
+        "weekend": 4750
+      }
+    },
+    "67980": {
+      "twoMeals": {
+        "weekday": 9875,
+        "weekend": 11025
+      },
+      "noMeals": {
+        "weekday": 8575,
+        "weekend": 9725
+      }
+    },
+    "70310": {
+      "twoMeals": {
+        "weekday": 15500,
+        "weekend": 16600
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "70337": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4797,
+        "weekend": 4797
+      }
+    },
+    "70672": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "70882": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5145,
+        "weekend": 5390
+      }
+    },
+    "7163": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 3700,
+        "weekend": 3700
+      }
+    },
+    "72754": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4700,
+        "weekend": 5000
+      }
+    },
+    "73983": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4005,
+        "weekend": 3950
+      }
+    },
+    "75264": {
+      "twoMeals": {
+        "weekday": 14300,
+        "weekend": 18700
+      },
+      "noMeals": {
+        "weekday": 9900,
+        "weekend": null
+      }
+    },
+    "76399": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
     },
     "76800": {
       "twoMeals": {
@@ -95,14 +936,97 @@
       "noMeals": {
         "weekday": 3990,
         "weekend": 4085
+      }
+    },
+    "78159": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
       },
-      "checkedAt": "2026-12-10T08:33:49.854802+09:00",
-      "sampleStart": "2026-12-12",
-      "sampleEnd": "2027-03-03"
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      }
+    },
+    "78180": {
+      "twoMeals": {
+        "weekday": 7950,
+        "weekend": 7950
+      },
+      "noMeals": {
+        "weekday": 6450,
+        "weekend": 6450
+      }
+    },
+    "78228": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 5513,
+        "weekend": 6325
+      }
+    },
+    "84591": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": 9130
+      },
+      "noMeals": {
+        "weekday": 4470,
+        "weekend": 5070
+      }
+    },
+    "8533": {
+      "twoMeals": {
+        "weekday": 8650,
+        "weekend": 8450
+      },
+      "noMeals": {
+        "weekday": 6000,
+        "weekend": 5800
+      }
+    },
+    "8538": {
+      "twoMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "noMeals": {
+        "weekday": 4700,
+        "weekend": 4700
+      }
+    },
+    "8656": {
+      "twoMeals": {
+        "weekday": 9000,
+        "weekend": 9000
+      },
+      "noMeals": {
+        "weekday": 8000,
+        "weekend": 7600
+      }
+    },
+    "9300": {
+      "twoMeals": {
+        "weekday": 17050,
+        "weekend": 20350
+      },
+      "noMeals": {
+        "weekday": 12650,
+        "weekend": null
+      }
+    },
+    "9676": {
+      "twoMeals": {
+        "weekday": 14830,
+        "weekend": 15580
+      },
+      "noMeals": {
+        "weekday": 12980,
+        "weekend": 11550
+      }
     }
-  },
-  "period": {
-    "start": "2026-11-01",
-    "end": "2027-01-31"
   }
 }

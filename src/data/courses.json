@@ -914,5 +914,14 @@
     "description": "2泊3日・八戸線と徒歩",
     "url": "/aomori/dokokani-hachinohe-sake-market-2nights/",
     "order": 4
+  },
+  {
+    "id": "station-course-ninohe-nanbubijin",
+    "stationId": "ninohe",
+    "nights": 1,
+    "title": "南部美人の酒蔵と金田一温泉",
+    "description": "1泊2日・酒蔵見学は要予約",
+    "url": "/iwate/dokokani-ninohe-nanbubijin-1night-2days/",
+    "order": 4
   }
 ]
