@@ -19,21 +19,24 @@ import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import dowamura from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/dowamura-commons.jpg';
+import kenjiBirthplace from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/kenji-birthplace.jpg';
 import hanamakiStation from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/hanamaki-station.jpg';
 import shinhanamakiStation from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/shinhanamaki-station.jpg';
 import marukanSoftcream from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/marukan-softcream.jpg';
 import marukanNaporikatsu from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/marukan-naporikatsu.jpg';
 
-宮沢賢治の生まれた花巻で、街の食堂と童話の世界を楽しむ1泊2日。花巻駅前に泊まり、翌朝はバスで宮沢賢治童話村へ。帰りは新花巻駅前で名物のわんこそばを味わいます。
+宮沢賢治の生まれた花巻で、街の食堂と童話の世界を楽しむ1泊2日。食後は賢治ゆかりの街を歩いて花巻駅前に泊まり、翌朝はバスで宮沢賢治童話村へ。帰りは新花巻駅前で名物のわんこそばを味わいます。
 
-<TrainCondition text="初日はマルカンビル大食堂の営業時間に間に合う新花巻駅着、2日目は童話村の開村日と昼食・新幹線に間に合う帰りの交通が必要です。列車は希望どおりの時刻になるとは限らないため、決定した往復の指定列車を確認してから宿を予約しましょう。" />
+<TrainCondition text="初日は大食堂の食事後、賢治の広場が閉まる17時30分までに見学できる新花巻駅着、2日目は童話村の開村日と昼食・新幹線に間に合う帰りの交通が必要です。列車は希望どおりの時刻になるとは限らないため、決定した往復の指定列車を確認してから宿を予約しましょう。" />
 
 ## 1日目：花巻の街で食堂を楽しみ、駅前に泊まる
 
 <TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 新花巻駅 → 花巻駅 → 駅前泊', steps: [
   { title: '東京駅から新花巻駅へ', image: shinhanamakiStation, imageMetadata: { creator: 'Yasu', sourceUrl: 'https://commons.wikimedia.org/wiki/File:JR_East_Shin-Hanamaki_Station_east_side.jpg', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', derivative: '縮小・表示上の切り抜き' }, leadHeading: '指定された新幹線で花巻へ', points: ['「どこかにビューーン！」で決まった列車に乗車。新花巻駅でJR釜石線の花巻方面へ乗り換えます。待ち時間を含む接続を事前に確認しましょう。', '釜石線と翌日のバスは別途運賃が必要です。'], transitDetail: { method: 'JR釜石線', route: '新花巻駅 → 花巻駅', specs: ['列車の発車時刻と乗り換え時間を確認。'] } },
   { title: '花巻駅に到着', image: hanamakiStation, imageMetadata: { creator: 'Mister0124', sourceUrl: 'https://commons.wikimedia.org/wiki/File:JR_East_Hanamaki_Station_Gate,_Iwate_Pref.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', derivative: '縮小・表示上の切り抜き' }, points: ['駅前から街の中心部へ。荷物はホテルへの預け入れを相談できます。'], transitDetail: { method: '徒歩 約20分', route: '花巻駅 → マルカンビル' } },
-  { title: 'マルカンビル大食堂', imageLayout: 'carousel', images: [{ image: marukanNaporikatsu, caption: 'マルカンビル大食堂のナポリかつ（2018年撮影）', imageMetadata: { creator: 'inunami', sourceUrl: 'https://commons.wikimedia.org/wiki/File:マルカンビル大食堂_ナポリかつ_(42988032354).jpg', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', derivative: '縮小・表示上の切り抜き' } }, { image: marukanSoftcream, caption: 'マルカンビル大食堂のソフトクリーム（2018年撮影）', imageMetadata: { creator: 'inunami', sourceUrl: 'https://commons.wikimedia.org/wiki/File:マルカンビル大食堂_(43704080111).jpg', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', derivative: '縮小・表示上の切り抜き' } }], leadHeading: '花巻のレトロな大食堂へ', duration: '食事の目安 60分', points: ['ナポリカツや、箸で食べる10段巻きのソフトクリームが名物。食事とデザートを楽しみながら、花巻の街にひと休み。', '水曜定休。平日は11:00〜15:30（食事のラストオーダー15:00）、土日祝は11:00〜18:30（同18:00）。混雑や季節による変更もあるため、余裕を持って到着を。'], links: [{ label: '花巻観光協会：マルカンビル大食堂', href: 'https://www.kanko-hanamaki.ne.jp/gourmet/article.php?p=384' }], transitDetail: { method: '徒歩 約20分', route: 'マルカンビル → 花巻駅前' } },
+  { title: 'マルカンビル大食堂', imageLayout: 'carousel', images: [{ image: marukanNaporikatsu, caption: 'マルカンビル大食堂のナポリかつ（2018年撮影）', imageMetadata: { creator: 'inunami', sourceUrl: 'https://commons.wikimedia.org/wiki/File:マルカンビル大食堂_ナポリかつ_(42988032354).jpg', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', derivative: '縮小・表示上の切り抜き' } }, { image: marukanSoftcream, caption: 'マルカンビル大食堂のソフトクリーム（2018年撮影）', imageMetadata: { creator: 'inunami', sourceUrl: 'https://commons.wikimedia.org/wiki/File:マルカンビル大食堂_(43704080111).jpg', license: 'CC BY-SA 2.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', derivative: '縮小・表示上の切り抜き' } }], leadHeading: '花巻のレトロな大食堂へ', duration: '食事の目安 60分', points: ['ナポリカツや、箸で食べる10段巻きのソフトクリームが名物。食事とデザートを楽しみながら、花巻の街にひと休み。', '水曜定休。平日は11:00〜15:30（食事のラストオーダー15:00）、土日祝は11:00〜18:30（同18:00）。混雑や季節による変更もあるため、余裕を持って到着を。'], links: [{ label: '花巻観光協会：マルカンビル大食堂', href: 'https://www.kanko-hanamaki.ne.jp/gourmet/article.php?p=384' }], transitDetail: { method: '徒歩 約2分', route: 'マルカンビル → 賢治の広場' } },
+  { title: '賢治の広場', leadHeading: '立体絵本と軽便鉄道から賢治の世界へ', duration: '見学の目安 40分', points: ['「どんぐりと山猫」などを朗読と音楽で紹介する立体絵本や、軽便鉄道の模型、賢治が暮らした大正時代の展示を見学。翌日の童話村が楽しみになる立ち寄り先です。', '入場無料。9:30〜17:30、原則水曜休館、12月29日〜1月3日休館。臨時開館・休館は花巻市の案内で確認してください。'], links: [{ label: '花巻市：賢治の広場', href: 'https://www.city.hanamaki.iwate.jp/kanko/midokoro/bunka/1003921.html' }], transitDetail: { method: '徒歩 約5分', route: '賢治の広場 → 宮沢賢治生家跡' } },
+  { title: '宮沢賢治生家跡', leadHeading: '賢治が生まれた町を歩く', duration: '見学の目安 15分', image: kenjiBirthplace, imageMetadata: { creator: '663highland', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Miyazawa_Kenji01s3200.jpg', license: 'CC BY 2.5', licenseUrl: 'https://creativecommons.org/licenses/by/2.5/', derivative: '縮小・表示上の切り抜き' }, points: ['賢治が生まれた場所を示す碑と案内を見て、作品のふるさとに思いを巡らせます。元の生家は戦災で焼失しており、建物は当時のものではありません。写真は2007年撮影です。', '周辺は生活の場です。見学は道路からとし、敷地内には入らず静かに歩きましょう。'], links: [{ label: '花巻観光協会：賢治の生まれ育った町', href: 'https://www.kanko-hanamaki.ne.jp/modelcourse/rentalcycle/kenji.html' }], transitDetail: { method: '徒歩 約20分', route: '宮沢賢治生家跡 → 花巻駅前' } },
   { title: 'ホテルグランシェール花巻に宿泊', leadHeading: '翌朝のバスに便利な駅前へ', image: rakutenHotels.hotel8533.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel8533, points: ['花巻駅東口から徒歩約2分。翌朝は花巻駅前2番乗り場から土沢線に乗ります。', 'チェックイン時刻、朝食と夕食の有無は予約時に確認。荷物を先に預ける場合はホテルへ相談を。'], links: [{ label: 'ホテル公式：アクセス', href: 'https://www.rio-hotels.co.jp/hanamaki/details.html' }] }
 ]}]} />
 
@@ -48,7 +51,7 @@ import marukanNaporikatsu from '../blog/iwate-dokokani-shinhanamaki-dowamura-1ni
 
 ## 予約前に確認したいこと
 
-- **この行程が成立する条件**：1日目の指定列車から釜石線に乗り継ぎ、大食堂のラストオーダー前に着けること。2日目は9:43のバスを使う例なら、10:05頃から約2時間見学し、12:05頃に徒歩で出発、12:35頃に駅前へ。昼食を12:45〜13:45に取り、少なくとも15分余裕を見て14:00以降に発車する指定列車が目安です。徒歩・混雑・遅延によってさらに余裕を取ってください。便が合わない場合は、予約前に行程を組み直してください。
+- **この行程が成立する条件**：1日目の指定列車から釜石線に乗り継ぎ、大食堂のラストオーダー前に着き、食後に賢治の広場を閉館時刻まで見学できること。例えば13:30に大食堂で食事を始めた場合、14:30頃に出発し、賢治の広場と生家跡を巡って16時頃に花巻駅前へ戻る流れです。2日目は9:43のバスを使う例なら、10:05頃から約2時間見学し、12:05頃に徒歩で出発、12:35頃に駅前へ。昼食を12:45〜13:45に取り、少なくとも15分余裕を見て14:00以降に発車する指定列車が目安です。徒歩・混雑・遅延によってさらに余裕を取ってください。便が合わない場合は、予約前に行程を組み直してください。
 - **バス**：土沢線は平日6往復、土日祝4往復。朝9:43発に乗り遅れた場合、次は11:43発で2時間後です。年末年始の運行や時刻変更も含め、[花巻市の案内](https://www.city.hanamaki.iwate.jp/kurashi/douro_kotsu/bus_parking_airport/1001114/1008653/1021000.html)で往復を確認。乗り遅れた際は次の便までの待ち時間とタクシーを確認しましょう。
 - **休村日**：2026年12月28日〜2027年1月4日は休村です。通常の休村日も臨時変更があるため、[花巻観光協会のお知らせ](https://www.kanko-hanamaki.ne.jp/news/article.php?p=1013)と[童話村の案内](https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004127/1004131.html)を確認してください。
 - **荷物**：2日目に花巻駅まで戻らないため、荷物は持って出発します。新花巻駅で預ける場合は先に駅へ立ち寄る交通が別途必要です。預かり場所と空き状況は事前に確認しましょう。
