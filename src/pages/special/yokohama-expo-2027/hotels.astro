@@ -1,11 +1,11 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
-import accessMap from '../../../content/blog/yokohama-expo-2027-hotels/green-expo-access.svg?raw';
 
 const title = '横浜花博（GREEN×EXPO 2027）沿線別ホテル・前泊拠点ガイド｜楽天トラベル予約';
 const description =
   '横浜花博（GREEN×EXPO 2027）に便利な周辺ホテルを沿線別に紹介。相鉄線・相鉄東急/埼京線直通・JR横浜線・東急田園都市線の4路線ごとに、シャトルバス発着駅とおすすめ宿泊エリア（楽天トラベル）をまとめました。';
 
+// 座標は楽天トラベルの駅検索キー用に「度×3600」で保持。地図表示では度に戻す。
 const STATIONS: Record<string, { code: string; lat: string; lon: string }> = {
   大手町: { code: '1709', lat: '128454.47', lon: '503163.65' },
   南町田: { code: '3120', lat: '127829.72', lon: '502105.46' },
@@ -35,67 +35,36 @@ const STATIONS: Record<string, { code: string; lat: string; lon: string }> = {
   羽田空港: { code: '9624', lat: '127950.59', lon: '503173.05' },
 };
 
-const MAP_LABELS = [
-  {
-    "text": "東京",
-    "x": 1140,
-    "y": 95,
-    "anchor": "start",
-    "kind": "station"
-  },
-  {
-    "text": "花博",
-    "x": 380.4,
-    "y": 391.0,
-    "anchor": "start",
-    "kind": "destination"
-  },
-  {
-    "text": "会場",
-    "x": 380.4,
-    "y": 409.0,
-    "anchor": "start",
-    "kind": "destination"
-  },
-  {
-    "text": "名古屋・新大阪方面",
-    "x": 408.4,
-    "y": 576.0,
-    "anchor": "start",
-    "kind": "minor"
-  }
-];
-
 const EXTRA_AREAS = new Set(['大崎', '目黒', '新橋', '五反田', '大井町', '汐留']);
 const mapGroup = (name: string) => EXTRA_AREAS.has(name) ? 'alternatives' : 'main';
 const DIRECT_BUS_AREAS = new Set(['新横浜', '横浜', 'みなとみらい', '関内', '桜木町', '羽田空港']);
 const MAP_AREAS = [
-  { name: '南町田', x: 279.6, y: 315, access: '南町田グランベリーパーク駅 → シャトルバス（約20分）', accessMinutes: 30, feature: 'シャトルバス発着駅に近く、朝の移動を抑えたい人に。駅周辺の宿は限られます。', target: 'denentoshi', hotel: 0 },
-  { name: '二俣川', x: 580, y: 500, access: '相鉄線（約7分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 30, feature: '会場に近い相鉄線沿線。駅周辺の宿は限られます。', target: 'sotetsu', hotel: 0 },
-  { name: '川崎', x: 1070, y: 380, access: 'JR東海道線（約8分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 60, feature: '駅周辺に複数のホテルがあり、羽田空港方面からも利用しやすい拠点。', target: 'sotetsu', hotel: 0 },
-  { name: '蒲田', x: 1100, y: 325, access: 'JR京浜東北線（約19分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 75, feature: 'JR蒲田・京急蒲田周辺に宿が集まり、羽田空港利用時にも便利。', target: 'sotetsu', hotel: 0 },
-  { name: '五反田', x: 1045, y: 270, access: 'JR山手線（約2分）→ 大崎駅 → 相鉄・JR直通線（約45分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 80, feature: '駅周辺のホテルを比較しやすく、都内観光にも便利な拠点。', target: 'direct', hotel: 0 },
-  { name: '大崎', x: 985, y: 270, access: '相鉄・JR直通線（約45分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 65, feature: '相鉄・JR直通線を使って会場方面へ向かえる宿泊拠点。', target: 'direct', hotel: 0 },
-  { name: '目黒', x: 1010, y: 200, access: '東急目黒線・相鉄線直通（約51分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 75, feature: '駅近くに複数のホテルがあり、都内観光と組み合わせやすい。直通は一部列車です。', target: 'direct', hotel: 0 },
-  { name: '大井町', x: 1135, y: 270, access: 'JR京浜東北線（約24分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 80, feature: '品川・羽田方面からの移動と、駅周辺の宿泊を組み合わせやすい。', target: 'sotetsu', hotel: 0 },
-  { name: '新橋', x: 1119.6, y: 155, access: 'JR東海道線（約25分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 80, feature: '新橋・銀座観光と花博を組み合わせたい人向け。', target: 'sotetsu', hotel: 0 },
-  { name: '汐留', x: 1200, y: 160, access: '新橋駅まで徒歩（約7分）→ JR東海道線（約25分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 85, feature: '汐留・新橋周辺のホテルを拠点に、都内観光も楽しみたい人に。', target: 'sotetsu', hotel: 0 },
-  { name: '大手町', x: 1073.68, y: 128, access: '都営三田線・東急線・相鉄線直通（約65分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 85, feature: '東京駅・丸の内周辺の宿も検討しやすいエリア。相鉄線への直通は一部列車です。', target: 'direct', hotel: 0 },
-  { name: '八王子', x: -0.4, y: 97.25, access: 'JR横浜線（約34分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 70, feature: '多摩エリアからの移動や八王子周辺の宿泊に便利な拠点。', target: 'yokohama-line', hotel: 0 },
-  { name: '橋本', x: 139.6, y: 153.5, access: 'JR横浜線（約22分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 60, feature: 'JR横浜線・相模線と京王相模原線が乗り入れる宿泊拠点。', target: 'yokohama-line', hotel: 0 },
-  { name: '大和', x: 139.6, y: 500, access: '相鉄線（約2分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 25, feature: '会場に近い相鉄線沿線の宿泊拠点。駅周辺でホテルを探せます。', target: 'sotetsu', hotel: 1 },
-  { name: '桜木町', x: 1136.4, y: 554, access: 'JR横浜線直通（約28分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 65, feature: 'みなとみらい観光と花博を組み合わせやすいエリア。', target: 'yokohama-line', hotel: 2 },
-  { name: 'みなとみらい', x: 1198, y: 590, access: '横浜都心臨海部から会場への直行バスを運行予定。乗り場は調整中です。', accessMinutes: 0, feature: 'みなとみらい観光と花博を組み合わせたい人に。', target: 'yokohama-line', hotel: 2 },
-  { name: '関内', x: 1086, y: 650, access: '横浜都心臨海部から会場への直行バスを運行予定。乗り場は調整中です。', accessMinutes: 0, feature: '関内や横浜中華街周辺の観光を楽しみたい人に。', target: 'yokohama-line', hotel: 2 },
-  { name: '羽田空港', x: 1175.6, y: 380, access: '羽田空港から会場への直行バスを運行予定。発着ターミナルは調整中です。', accessMinutes: 0, feature: '飛行機で到着する日や出発する日の前泊に便利な空港周辺。', target: 'direct', hotel: 0 },
-  { name: '新宿', x: 918, y: 100, access: '相鉄・JR直通線（約50分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 70, feature: '都内観光も楽しみたい人に便利な宿泊拠点。', target: 'direct', hotel: 0 },
-  { name: '品川', x: 1119.6, y: 220, access: '京急線（約17分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 70, feature: '新幹線や羽田空港からのアクセスを重視する人に便利な拠点。', target: 'direct', hotel: 0 },
-  { name: '横浜', x: 1002, y: 500, access: '相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 45, feature: 'ホテルや飲食店が多く、みなとみらい観光と組み合わせやすいエリア。', target: 'sotetsu', hotel: 0 },
-  { name: '新横浜', x: 766.8, y: 405.5, access: 'JR横浜線（約12分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 50, feature: '東海道新幹線の停車駅。遠方からの前泊に便利な拠点。', target: 'direct', hotel: 0 },
-  { name: '町田', x: 279.6, y: 209.75, access: 'JR横浜線（約8分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 45, feature: '駅周辺に宿泊施設や飲食店が集まるエリア。', target: 'yokohama-line', hotel: 0 },
-  { name: '渋谷', x: 918, y: 170, access: '東急田園都市線・急行（約36分）→ 南町田グランベリーパーク駅 → シャトルバス（約20分）', accessMinutes: 70, feature: '都内観光と花博を組み合わせたい人に便利な拠点。', target: 'denentoshi', hotel: 0 },
-  { name: '海老名', x: -6, y: 500, access: '相鉄線（約12分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 35, feature: '神奈川西部の宿泊拠点。横浜中心部以外で宿を探したい人に。', target: 'sotetsu', hotel: 1 },
-  { name: '武蔵小杉', x: 806, y: 290, access: '相鉄・JR直通線（約35分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 55, feature: '都心や羽田方面からの移動にも使いやすい拠点。', target: 'direct', hotel: 1 },
+  { name: '南町田', access: '南町田グランベリーパーク駅 → シャトルバス（約20分）', accessMinutes: 30, feature: 'シャトルバス発着駅に近く、朝の移動を抑えたい人に。駅周辺の宿は限られます。', target: 'denentoshi', hotel: 0 },
+  { name: '二俣川', access: '相鉄線（約7分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 30, feature: '会場に近い相鉄線沿線。駅周辺の宿は限られます。', target: 'sotetsu', hotel: 0 },
+  { name: '川崎', access: 'JR東海道線（約8分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 60, feature: '駅周辺に複数のホテルがあり、羽田空港方面からも利用しやすい拠点。', target: 'sotetsu', hotel: 0 },
+  { name: '蒲田', access: 'JR京浜東北線（約19分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 75, feature: 'JR蒲田・京急蒲田周辺に宿が集まり、羽田空港利用時にも便利。', target: 'sotetsu', hotel: 0 },
+  { name: '五反田', access: 'JR山手線（約2分）→ 大崎駅 → 相鉄・JR直通線（約45分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 80, feature: '駅周辺のホテルを比較しやすく、都内観光にも便利な拠点。', target: 'direct', hotel: 0 },
+  { name: '大崎', access: '相鉄・JR直通線（約45分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 65, feature: '相鉄・JR直通線を使って会場方面へ向かえる宿泊拠点。', target: 'direct', hotel: 0 },
+  { name: '目黒', access: '東急目黒線・相鉄線直通（約51分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 75, feature: '駅近くに複数のホテルがあり、都内観光と組み合わせやすい。直通は一部列車です。', target: 'direct', hotel: 0 },
+  { name: '大井町', access: 'JR京浜東北線（約24分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 80, feature: '品川・羽田方面からの移動と、駅周辺の宿泊を組み合わせやすい。', target: 'sotetsu', hotel: 0 },
+  { name: '新橋', access: 'JR東海道線（約25分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 80, feature: '新橋・銀座観光と花博を組み合わせたい人向け。', target: 'sotetsu', hotel: 0 },
+  { name: '汐留', access: '新橋駅まで徒歩（約7分）→ JR東海道線（約25分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 85, feature: '汐留・新橋周辺のホテルを拠点に、都内観光も楽しみたい人に。', target: 'sotetsu', hotel: 0 },
+  { name: '大手町', access: '都営三田線・東急線・相鉄線直通（約65分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 85, feature: '東京駅・丸の内周辺の宿も検討しやすいエリア。相鉄線への直通は一部列車です。', target: 'direct', hotel: 0 },
+  { name: '八王子', access: 'JR横浜線（約34分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 70, feature: '多摩エリアからの移動や八王子周辺の宿泊に便利な拠点。', target: 'yokohama-line', hotel: 0 },
+  { name: '橋本', access: 'JR横浜線（約22分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 60, feature: 'JR横浜線・相模線と京王相模原線が乗り入れる宿泊拠点。', target: 'yokohama-line', hotel: 0 },
+  { name: '大和', access: '相鉄線（約2分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 25, feature: '会場に近い相鉄線沿線の宿泊拠点。駅周辺でホテルを探せます。', target: 'sotetsu', hotel: 1 },
+  { name: '桜木町', access: 'JR横浜線直通（約28分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 65, feature: 'みなとみらい観光と花博を組み合わせやすいエリア。', target: 'yokohama-line', hotel: 2 },
+  { name: 'みなとみらい', access: '横浜都心臨海部から会場への直行バスを運行予定。乗り場は調整中です。', accessMinutes: 0, feature: 'みなとみらい観光と花博を組み合わせたい人に。', target: 'yokohama-line', hotel: 2 },
+  { name: '関内', access: '横浜都心臨海部から会場への直行バスを運行予定。乗り場は調整中です。', accessMinutes: 0, feature: '関内や横浜中華街周辺の観光を楽しみたい人に。', target: 'yokohama-line', hotel: 2 },
+  { name: '羽田空港', access: '羽田空港から会場への直行バスを運行予定。発着ターミナルは調整中です。', accessMinutes: 0, feature: '飛行機で到着する日や出発する日の前泊に便利な空港周辺。', target: 'direct', hotel: 0 },
+  { name: '新宿', access: '相鉄・JR直通線（約50分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 70, feature: '都内観光も楽しみたい人に便利な宿泊拠点。', target: 'direct', hotel: 0 },
+  { name: '品川', access: '京急線（約17分）→ 横浜駅 → 相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 70, feature: '新幹線や羽田空港からのアクセスを重視する人に便利な拠点。', target: 'direct', hotel: 0 },
+  { name: '横浜', access: '相鉄線（約22分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 45, feature: 'ホテルや飲食店が多く、みなとみらい観光と組み合わせやすいエリア。', target: 'sotetsu', hotel: 0 },
+  { name: '新横浜', access: 'JR横浜線（約12分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 50, feature: '東海道新幹線の停車駅。遠方からの前泊に便利な拠点。', target: 'direct', hotel: 0 },
+  { name: '町田', access: 'JR横浜線（約8分）→ 十日市場駅 → シャトルバス（約25分）', accessMinutes: 45, feature: '駅周辺に宿泊施設や飲食店が集まるエリア。', target: 'yokohama-line', hotel: 0 },
+  { name: '渋谷', access: '東急田園都市線・急行（約36分）→ 南町田グランベリーパーク駅 → シャトルバス（約20分）', accessMinutes: 70, feature: '都内観光と花博を組み合わせたい人に便利な拠点。', target: 'denentoshi', hotel: 0 },
+  { name: '海老名', access: '相鉄線（約12分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 35, feature: '神奈川西部の宿泊拠点。横浜中心部以外で宿を探したい人に。', target: 'sotetsu', hotel: 1 },
+  { name: '武蔵小杉', access: '相鉄・JR直通線（約35分）→ 瀬谷駅 → シャトルバス（約10分）', accessMinutes: 55, feature: '都心や羽田方面からの移動にも使いやすい拠点。', target: 'direct', hotel: 1 },
 ];
 
 // Yahoo!トラベルの日付指定なし・各駅から1kmの掲載施設数（2026年11月24日確認）。
@@ -149,10 +118,10 @@ const AREA_TAGS: Record<string, string[]> = {
     </section>
 
     <section class="map-section" aria-labelledby="access-map-title">
-      <h2 id="access-map-title">路線図から宿泊エリアを探す</h2>
-      <p>宿泊する駅から会場方面へのつながりを確認できます。オレンジ色は会場行きシャトルバスの発着駅です。</p>
+      <h2 id="access-map-title">地図から宿泊エリアを探す</h2>
+      <p>駅の位置と周辺の道路・鉄道を地図で確認できます。オレンジ色は会場への直行バスが運行予定のエリアです。</p>
       <p class="bus-notice">新横浜駅・横浜駅・みなとみらい／関内地区・羽田空港から会場への直行バスが運行予定です。乗り場、時刻、運賃、予約方法などは調整中です。</p>
-      <p class="map-instruction">Hマークにマウスを合わせるか、タップすると宿泊エリアの紹介を見られます。</p>
+      <p class="map-instruction">地図のピンまたはエリア一覧を選ぶと、アクセスや宿の情報を確認できます。</p>
       <div class="map-groups" role="group" aria-label="地図に表示する宿泊エリア">
         <button type="button" class="map-group" data-map-group="recommended" aria-pressed="false">おすすめ</button>
         <button type="button" class="map-group" data-map-group="main" aria-pressed="true">主なエリア</button>
@@ -160,22 +129,27 @@ const AREA_TAGS: Record<string, string[]> = {
         <button type="button" class="map-group" data-map-group="shinkansen" aria-pressed="false">東海道新幹線から</button>
         <button type="button" class="map-group" data-map-group="alternatives" aria-pressed="false">空室が見つからないときの追加候補</button>
       </div>
-      <div class="map-layout">
-        <div class="map-image">
-          <div class="map-canvas">
-          <div class="map-svg" set:html={accessMap.replace('<svg ', '<svg preserveAspectRatio="none" ')} />
-          <svg class="map-bus-overlay" viewBox="-40 0 1280 740" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-            <path id="map-bus-route" d="" hidden />
-          </svg>
-          <svg class="map-labels" viewBox="-40 0 1280 740" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-            {MAP_LABELS.map((label) => (
-              <text x={label.x} y={label.y} text-anchor={label.anchor} class:list={['map-label', `map-label--${label.kind}`]}>{label.text}</text>
-            ))}
-          </svg>
-          {MAP_AREAS.map((area) => (
-            <button class="map-point" type="button" style={`left:${(area.x + 40) / 12.8}%;top:${area.y / 7.4}%`} data-name={area.name} data-map-group={mapGroup(area.name)} hidden={mapGroup(area.name) !== 'main'} data-minutes={area.accessMinutes} data-label-side={['八王子', '海老名'].includes(area.name) ? 'right' : ['新宿', '渋谷', '品川', '羽田空港', 'みなとみらい', '大手町'].includes(area.name) ? 'left' : 'top'} data-direct-bus={DIRECT_BUS_AREAS.has(area.name) ? 'true' : 'false'} data-access={area.access} data-feature={area.feature} data-code={STATIONS[area.name].code} data-lat={STATIONS[area.name].lat} data-lon={STATIONS[area.name].lon} data-x={area.x} data-y={area.y} aria-label={`${area.name}の宿泊エリアを紹介`} aria-pressed="false"><span class="map-marker" aria-hidden="true">H</span><span class="map-point-label" aria-hidden="true">{area.name}</span></button>
-          ))}
+      <div class="map-layout" data-hotel-map>
+        <div class="map-column">
+          <div class="hotel-map" data-map role="region" aria-label="横浜花博周辺の宿泊エリア地図"></div>
+          <p class="map-status" data-map-status>地図を読み込んでいます。</p>
+          <p class="map-selection-hint">地図のピンをタップすると、宿泊エリアの一覧を表示します。</p>
+          <div class="map-legend" aria-label="地図の凡例">
+            <span><i class="map-legend-pin" aria-hidden="true">H</i> 宿泊エリア</span>
+            <span><i class="map-legend-pin map-legend-pin--bus" aria-hidden="true">H</i> 直行バス運行予定</span>
           </div>
+        </div>
+        <div class="map-list-column">
+          <ul class="hotel-area-list">
+            {MAP_AREAS.map((area) => (
+              <li class="hotel-area-item" data-area-name={area.name} data-map-group={mapGroup(area.name)} data-direct-bus={DIRECT_BUS_AREAS.has(area.name) ? 'true' : 'false'} hidden={mapGroup(area.name) !== 'main'}>
+                <button class="hotel-area-select" type="button" data-hotel-area data-name={area.name} data-map-group={mapGroup(area.name)} data-minutes={area.accessMinutes} data-direct-bus={DIRECT_BUS_AREAS.has(area.name) ? 'true' : 'false'} data-access={area.access} data-feature={area.feature} data-code={STATIONS[area.name].code} data-lat={STATIONS[area.name].lat} data-lon={STATIONS[area.name].lon} aria-label={`${area.name}の宿泊エリアを地図で確認`} aria-pressed="false">
+                  <span class="hotel-area-icon" aria-hidden="true">H</span>
+                  <span class="hotel-area-summary"><strong>{area.name}</strong><small>{area.accessMinutes > 0 ? `会場まで約${area.accessMinutes}分` : '会場への直行バス運行予定'}</small><small>掲載ホテル {AREA_HOTEL_COUNTS[area.name]}件</small></span>
+                </button>
+              </li>
+            ))}
+          </ul>
           <div class="map-detail" id="map-detail" hidden aria-live="polite">
             <button type="button" class="map-close" aria-label="エリア紹介を閉じる">×</button>
             <h3 id="map-area-name"></h3>
@@ -192,7 +166,7 @@ const AREA_TAGS: Record<string, string[]> = {
           </div>
         </div>
       </div>
-      <p class="map-caption">駅間距離や実際の経路とは異なる模式図です。直通運転は一部列車のみです。運行・予約の最新情報は各公式サイトをご確認ください。</p>
+      <p class="map-caption">地図：<a href="https://maps.gsi.go.jp/development/vt_expt.html" target="_blank" rel="noopener noreferrer">国土地理院「地理院地図Vector」</a>（加工）。路線や道路は概略表示です。所要時間・運行・予約の最新情報は各公式サイトをご確認ください。</p>
     </section>
 
     <section class="area-comparison" aria-labelledby="area-comparison-title">
@@ -244,34 +218,38 @@ const AREA_TAGS: Record<string, string[]> = {
   .map-section h2 { margin: 0 0 12px; font-size: 22px; line-height: 1.3; }
   .map-section p { line-height: 1.7; }
   .map-caption { color: #52665c; font-size: 13px; }
-  .map-layout { position: relative; }
-  .map-image { position: relative; min-width: 0; }
-  .map-canvas { position: relative; }
-  .map-svg :global(svg) { display: block; width: 100%; height: auto; }
-  .map-bus-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-  .map-bus-overlay path { fill: none; stroke: #c9955d; stroke-width: 3; stroke-dasharray: 4 9; stroke-linecap: round; }
-  .map-bus-overlay path[hidden] { display: none; }
-  .map-labels { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
-  .map-label { fill: #213841; font-size: 21px; font-weight: 700; paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
-  .map-label--station { font-size: 25px; stroke: #fff; stroke-width: 3px; }
-  .map-label--minor { font-size: 16px; }
-  .map-label--destination { fill: #fff; font-size: 19px; stroke: none; text-anchor: middle; }
+  .map-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(260px, 1fr); gap: 24px; align-items: start; }
+  .map-column, .map-list-column { min-width: 0; }
+  .hotel-map { height: 600px; width: 100%; border-radius: 8px; background: #f5f5f3; overflow: hidden; }
+  .map-status { color: #52665c; font-size: 13px; line-height: 1.7; }
+  .map-status[hidden] { display: none; }
+  .map-selection-hint { display: none; color: #52665c; font-size: 14px; line-height: 1.6; }
+  .map-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 10px 0; color: #52665c; font-size: 12px; }
+  .map-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .map-legend-pin { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #075e47; color: white; font-size: 11px; font-style: normal; font-weight: 700; }
+  .map-legend-pin--bus { background: #d97706; }
   .map-groups { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
   .map-group { padding: 9px 12px; border: 1px solid #b8d6c2; border-radius: 8px; background: #fff; color: #14532d; font: inherit; font-size: 14px; cursor: pointer; }
   .map-group[aria-pressed="true"] { background: #166534; border-color: #166534; color: #fff; }
-  .map-point[hidden] { display: none; }
-  .map-point { position: absolute; transform: translate(-50%, -50%); width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; }
-  .map-point .map-marker { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 24px; height: 24px; margin: auto; border: 2px solid #fff; border-radius: 50%; background: #075e47; box-shadow: 0 0 0 1px #075e47; color: #fff; font-size: 13px; font-weight: 700; line-height: 1; }
-  .map-point:hover .map-marker, .map-point[aria-pressed="true"] .map-marker { background: #123c30; box-shadow: 0 0 0 3px #a9d6ba; }
-  .map-point-label { position: absolute; left: 50%; bottom: calc(50% + 16px); transform: translateX(-50%); color: #213841; font-size: clamp(12px, 1.9vw, 20px); font-weight: 700; line-height: 1.2; white-space: nowrap; pointer-events: none; text-shadow: -1px -1px 0 #fff, 0 -1px 0 #fff, 1px -1px 0 #fff, -1px 0 0 #fff, 1px 0 0 #fff, -1px 1px 0 #fff, 0 1px 0 #fff, 1px 1px 0 #fff; }
-  .map-point[data-name="五反田"] .map-point-label { bottom: auto; top: calc(50% + 16px); }
-  .map-point[data-label-side="right"] .map-point-label { left: calc(50% + 16px); bottom: auto; top: 50%; transform: translateY(-50%); }
-  .map-point[data-label-side="left"] .map-point-label { left: auto; right: calc(50% + 16px); bottom: auto; top: 50%; transform: translateY(-50%); }
-  .map-point:focus-visible { outline: 3px solid #14532d; outline-offset: 2px; }
-  .map-detail { position: absolute; z-index: 3; left: var(--popup-x); top: var(--popup-y); width: min(320px, 90%); padding: 20px; background: #f1f8f1; border-radius: 12px; box-shadow: 0 8px 32px rgba(23, 43, 35, .24); }
-  .map-detail[data-side="left"] { transform: translateX(-100%); }
-  .map-detail[data-vertical="above"] { transform: translateY(-100%); }
-  .map-detail[data-side="left"][data-vertical="above"] { transform: translate(-100%, -100%); }
+  .hotel-area-list { list-style: none; margin: 0; padding: 0; max-height: 600px; overflow-y: auto; }
+  .hotel-area-item { padding: 10px 8px; border-bottom: 1px solid #dce5df; }
+  .hotel-area-item[hidden] { display: none; }
+  .hotel-area-item.is-selected { background: #f1f8f1; border-radius: 8px; }
+  .hotel-area-select { display: flex; align-items: center; gap: 10px; width: 100%; border: 0; padding: 3px; background: transparent; color: #173b30; text-align: left; font: inherit; cursor: pointer; }
+  .hotel-area-select:focus-visible { outline: 3px solid #158098; outline-offset: 2px; }
+  .hotel-area-icon { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; flex: none; border-radius: 50%; background: #e5f2e9; color: #075e47; font-size: 13px; font-weight: 700; }
+  .hotel-area-item[data-direct-bus="true"] .hotel-area-icon { background: #fff1d8; color: #a75b00; }
+  .hotel-area-select[aria-pressed="true"] .hotel-area-icon { box-shadow: 0 0 0 3px #a9d6ba; }
+  .hotel-area-summary { display: block; min-width: 0; }
+  .hotel-area-summary strong, .hotel-area-summary small { display: block; }
+  .hotel-area-summary small { margin-top: 2px; color: #52665c; font-size: 12px; line-height: 1.45; }
+  :global(.hotel-map-marker) { --pin-color: #075e47; position: relative; display: flex; align-items: flex-start; justify-content: center; box-sizing: border-box; width: 38px; height: 41px; padding: 7px 0 0; border: 0; border-radius: 0; background: transparent; color: #fff; cursor: pointer; font-size: 13px; font-weight: 700; }
+  :global(.hotel-map-marker::before) { position: absolute; top: 2px; left: 3px; width: 32px; height: 32px; box-sizing: border-box; border-radius: 50% 50% 50% 0; background: var(--pin-color); box-shadow: -1px 2px 5px #263b3f55; content: ''; transform: rotate(-45deg); }
+  :global(.hotel-map-marker span) { position: relative; z-index: 1; }
+  :global(.hotel-map-marker--bus) { --pin-color: #d97706; }
+  :global(.hotel-map-marker[aria-pressed="true"]::before) { box-shadow: 0 0 0 4px #a9d6ba, -1px 2px 5px #263b3f55; }
+  :global(.hotel-map-marker:focus-visible) { outline: 3px solid #158098; outline-offset: 3px; }
+  .map-detail { position: relative; margin-top: 10px; padding: 18px; border: 1px solid #cfe3d4; border-radius: 10px; background: #f1f8f1; }
   .map-detail[hidden] { display: none; }
   .map-close { position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #f0fdf4; color: #14532d; font-size: 24px; cursor: pointer; }
   .map-detail h3 { margin: 0 0 8px; font-size: 18px; }
@@ -286,22 +264,16 @@ const AREA_TAGS: Record<string, string[]> = {
   .map-detail .map-travel-links #map-area-jalan { background: #a93a00; }
   .map-detail .map-travel-links a[aria-disabled="true"] { background: #dedede; color: #555; cursor: not-allowed; }
   .map-travel-links img { position: absolute; width: 1px; height: 1px; }
-  .map-instruction { color: #52665c; font-size: 14px; }
-  @media (max-width: 800px) { .map-detail { position: relative; left: auto; top: auto; width: 100%; margin-top: 12px; } .map-detail[data-side][data-vertical] { transform: none; } .map-point { width: 36px; height: 36px; } .map-point .map-marker { width: 22px; height: 22px; font-size: 12px; } }
-  @media (max-width: 600px) {
-    .map-svg :global(svg) { height: clamp(260px, 72vw, 330px); }
-    .map-point { width: 26px; height: 26px; }
-    .map-point[data-name="桜木町"] .map-point-label { left: 50%; bottom: calc(50% + 16px); top: auto; transform: translateX(-50%); }
-    .map-point[data-name="みなとみらい"] .map-point-label { left: auto; right: calc(50% + 30px); top: calc(50% - 15px); bottom: auto; transform: none; }
-    .map-point[data-name="関内"] .map-point-label { left: 50%; top: calc(50% + 16px); bottom: auto; transform: translateX(-50%); }
-    .map-point[data-name="八王子"] .map-point-label, .map-point[data-name="海老名"] .map-point-label, .map-point[data-name="大手町"] .map-point-label { left: 50%; right: auto; top: auto; bottom: calc(50% + 16px); transform: translateX(-50%); }
-    .map-point[data-name="新横浜"] .map-point-label, .map-point[data-name="川崎"] .map-point-label, .map-point[data-name="大崎"] .map-point-label, .map-point[data-name="品川"] .map-point-label { left: 50%; right: auto; top: calc(50% + 16px); bottom: auto; transform: translateX(-50%); }
-    .map-point[data-name="目黒"] .map-point-label { left: auto; right: calc(50% + 16px); top: calc(50% - 5px); bottom: auto; transform: translateY(-50%); }
-    .map-point[data-name="八王子"] .map-point-label { transform: translateX(-65%); }
-    .map-point[data-name="羽田空港"] .map-point-label { left: auto; right: 0; top: auto; bottom: calc(50% + 16px); transform: none; }
-    .map-point[data-name="大井町"] .map-point-label { left: calc(50% + 16px); right: auto; top: 50%; bottom: auto; transform: translateY(-50%); }
+  @media (max-width: 1023px) {
+    .map-layout { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .hotel-map { height: min(62vh, 520px); min-height: 360px; }
+    .map-interactive:not(.has-selection) .map-selection-hint { display: block; margin: 10px 0; }
+    .map-interactive:not(.has-selection) .hotel-area-list { display: none; }
+    .map-interactive .hotel-area-item:not(.is-selected) { display: none; }
+    .hotel-area-list { max-height: 600px; }
   }
-  .map-caption { margin: 8px 0; }
+  .map-caption { margin: 8px 0; color: #52665c; font-size: 13px; }
+  .map-caption a { color: #166534; }
   .area-comparison { padding-top: 32px; }
   .area-comparison h2 { margin: 0 0 8px; font-size: 22px; }
   .area-comparison > p { margin: 0 0 16px; line-height: 1.7; }
@@ -332,6 +304,32 @@ const AREA_TAGS: Record<string, string[]> = {
 </style>
 
 <script>
+  import { gsiArchiveUrl, gsiTransportLayers, registerGsiProtocol } from '../../../lib/gsi-overview';
+
+  if (!window.taviMapLibraryPromise) {
+    window.taviMapLibraryPromise = () => {
+      if (window.taviMapLoading) return window.taviMapLoading;
+      if (window.maplibregl) return Promise.resolve();
+      window.taviMapLoading = new Promise((resolve, reject) => {
+        let cssReady = false;
+        let scriptReady = false;
+        const finish = () => { if (cssReady && scriptReady) resolve(); };
+        const css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = 'https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css';
+        css.onload = () => { cssReady = true; finish(); };
+        css.onerror = () => reject(new Error('Map styles could not be loaded'));
+        document.head.appendChild(css);
+        const script = document.createElement('script');
+        script.src = 'https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';
+        script.onload = () => { scriptReady = true; finish(); };
+        script.onerror = () => reject(new Error('Map library could not be loaded'));
+        document.head.appendChild(script);
+      });
+      return window.taviMapLoading;
+    };
+  }
+
   const checkin = document.querySelector<HTMLInputElement>('#hotel-checkin');
   const checkout = document.querySelector<HTMLInputElement>('#hotel-checkout');
   const formatDate = (date: Date) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
@@ -453,7 +451,7 @@ const AREA_TAGS: Record<string, string[]> = {
   };
   const updateLinks = () => {
     if (priceStatus && checkin?.value && checkout?.value && checkin.value >= checkin.min && checkout.value > checkin.value) priceStatus.textContent = '大人2名・1室で検索します。ツインなどの部屋タイプは検索先で選べます。料金は目安です。';
-    const selected = document.querySelector<HTMLButtonElement>('.map-point[aria-pressed="true"]');
+    const selected = document.querySelector<HTMLButtonElement>('[data-hotel-area][aria-pressed="true"]');
     if (selected) updateTravelLinks(selected);
     if (selected) void updateAreaPrice(selected);
     refreshComparison();
@@ -472,11 +470,14 @@ const AREA_TAGS: Record<string, string[]> = {
   const minutes = document.querySelector<HTMLElement>('#map-area-minutes');
   const feature = document.querySelector<HTMLElement>('#map-area-feature');
   const directBus = document.querySelector<HTMLElement>('#map-direct-bus');
-  const busRoute = document.querySelector<SVGPathElement>('#map-bus-route');
   const link = document.querySelector<HTMLAnchorElement>('#map-area-link');
   const card = document.querySelector<HTMLElement>('#map-detail');
-  const points = document.querySelectorAll<HTMLButtonElement>('.map-point');
-  function selectArea(point: HTMLButtonElement) {
+  const mapRoot = document.querySelector<HTMLElement>('[data-hotel-map]');
+  const listColumn = document.querySelector<HTMLElement>('.map-list-column');
+  const points = document.querySelectorAll<HTMLButtonElement>('[data-hotel-area]');
+  let hotelMap: any;
+  const hotelMarkers = new Map<string, any>();
+  function selectArea(point: HTMLButtonElement, fromList = false) {
     if (!name || !access || !feature || !link || !card) return;
     name.textContent = `${point.dataset.name}エリア`;
     access.textContent = point.dataset.access || '';
@@ -487,88 +488,47 @@ const AREA_TAGS: Record<string, string[]> = {
     }
     feature.textContent = point.dataset.feature || '';
     updateTravelLinks(point);
-    const x = Number(point.dataset.x);
-    const y = Number(point.dataset.y);
-    if (busRoute) {
-      const curveY = y > 370 ? Math.max(y, 395) + 100 : Math.min(y, 395) - 100;
-      busRoute.setAttribute('d', `M ${x} ${y} Q ${(x + 380.4) / 2} ${curveY} 380.4 395`);
-      busRoute.style.display = point.dataset.directBus === 'true' ? '' : 'none';
-      busRoute.removeAttribute('hidden');
-    }
-    card.style.setProperty('--popup-x', `${(x + 40) / 12.8}%`);
-    card.style.setProperty('--popup-y', `${y / 7.4}%`);
-    card.dataset.side = x > 600 ? 'left' : 'right';
-    card.dataset.vertical = y > 370 ? 'above' : 'below';
+    const item = point.closest<HTMLElement>('.hotel-area-item');
+    if (item && card.parentElement !== item) item.append(card);
     card.hidden = false;
-    points.forEach((item) => item.setAttribute('aria-pressed', String(item === point)));
+    points.forEach((item) => {
+      const selected = item === point;
+      item.setAttribute('aria-pressed', String(selected));
+      item.closest('.hotel-area-item')?.classList.toggle('is-selected', selected);
+    });
+    mapRoot?.classList.add('has-selection');
+    hotelMarkers.forEach((marker, markerName) => {
+      const selected = markerName === point.dataset.name;
+      marker.getElement().setAttribute('aria-pressed', String(selected));
+      if (!selected && marker.getPopup()?.isOpen()) marker.togglePopup();
+    });
+    if (fromList && hotelMap && point.dataset.name) {
+      const marker = hotelMarkers.get(point.dataset.name);
+      if (marker) {
+        hotelMap.easeTo({ center: marker.getLngLat(), zoom: Math.max(hotelMap.getZoom(), 10.5), duration: 450 });
+        if (marker.getPopup() && !marker.getPopup().isOpen()) marker.togglePopup();
+      }
+    }
     void updateAreaPrice(point);
   }
   function closeCard() {
     priceRequest++;
     if (priceUpdated) priceUpdated.textContent = '';
-    if (busRoute) busRoute.style.display = 'none';
     if (card) card.hidden = true;
-    points.forEach((item) => item.setAttribute('aria-pressed', 'false'));
+    if (card && listColumn && card.parentElement !== listColumn) listColumn.append(card);
+    points.forEach((item) => {
+      item.setAttribute('aria-pressed', 'false');
+      item.closest('.hotel-area-item')?.classList.remove('is-selected');
+    });
+    hotelMarkers.forEach((marker) => {
+      marker.getElement().setAttribute('aria-pressed', 'false');
+      if (marker.getPopup()?.isOpen()) marker.togglePopup();
+    });
+    mapRoot?.classList.remove('has-selection');
   }
   points.forEach((point) => {
-    point.addEventListener('pointerenter', (event) => { if (event.pointerType === 'mouse') selectArea(point); });
-    point.addEventListener('focus', () => selectArea(point));
-    point.addEventListener('click', () => {
-      selectArea(point);
-      if (!window.matchMedia('(max-width: 800px)').matches) return;
-      requestAnimationFrame(() => {
-        const canvas = document.querySelector<HTMLElement>('.map-canvas');
-        if (!card || card.hidden || !canvas) return;
-        const cardBottom = card.getBoundingClientRect().bottom;
-        const mapBottom = canvas.getBoundingClientRect().bottom;
-        const needed = Math.max(0, cardBottom - window.innerHeight + 16);
-        // Keep the bottom of the map visible even on a short screen.
-        const room = Math.max(0, mapBottom - 96);
-        const amount = Math.min(needed, room);
-        if (amount > 0) {
-          const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-          window.scrollBy({ top: amount, behavior: reduceMotion ? 'auto' : 'smooth' });
-        }
-      });
-    });
+    point.addEventListener('click', () => selectArea(point, true));
   });
-  const mobileMap = window.matchMedia('(max-width: 600px)');
-  function layoutMobileLabels() {
-    const canvas = document.querySelector<HTMLElement>('.map-canvas');
-    if (!canvas) return;
-    const active = Array.from(points).filter(point => !point.hidden);
-    const labels = active.map(point => point.querySelector<HTMLElement>('.map-point-label')).filter((label): label is HTMLElement => !!label);
-    labels.forEach(label => { label.style.left = ''; label.style.right = ''; label.style.top = ''; label.style.bottom = ''; label.style.transform = ''; });
-    if (!mobileMap.matches) return;
-    const bounds = canvas.getBoundingClientRect();
-    const obstacles = active.map(point => point.querySelector<HTMLElement>('.map-marker')!.getBoundingClientRect()).map(r => ({ left: r.left - 2, top: r.top - 2, right: r.right + 2, bottom: r.bottom + 2 }));
-    document.querySelectorAll<SVGTextElement>('.map-labels text').forEach(text => {
-      const r = text.getBoundingClientRect();
-      if (r.width && r.height) obstacles.push({ left: r.left - 3, top: r.top - 3, right: r.right + 3, bottom: r.bottom + 3 });
-    });
-    const overlap = (a: {left:number;top:number;right:number;bottom:number}, b: {left:number;top:number;right:number;bottom:number}) => Math.max(0, Math.min(a.right,b.right)-Math.max(a.left,b.left)) * Math.max(0, Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top));
-    active.forEach(point => {
-      const label = point.querySelector<HTMLElement>('.map-point-label');
-      const marker = point.querySelector<HTMLElement>('.map-marker');
-      if (!label || !marker) return;
-      const m = marker.getBoundingClientRect(), p = point.getBoundingClientRect(), r = label.getBoundingClientRect();
-      const cx = (m.left + m.right) / 2, cy = (m.top + m.bottom) / 2;
-      const candidates: {x:number;y:number;score:number}[] = [];
-      for (const gap of [4, 12, 20, 28, 36]) {
-        for (const [rawX,rawY] of [[cx-r.width/2,m.top-gap-r.height],[cx-r.width/2,m.bottom+gap],[m.left-gap-r.width,cy-r.height/2],[m.right+gap,cy-r.height/2],[m.left-gap-r.width,m.top-gap-r.height],[m.right+gap,m.top-gap-r.height],[m.left-gap-r.width,m.bottom+gap],[m.right+gap,m.bottom+gap]]) {
-          const x = Math.min(Math.max(rawX, bounds.left), bounds.right-r.width);
-          const y = Math.min(Math.max(rawY, bounds.top), bounds.bottom-r.height);
-          const box = {left:x,top:y,right:x+r.width,bottom:y+r.height};
-          const outside = Math.max(0,bounds.left-x)+Math.max(0,x+r.width-bounds.right)+Math.max(0,bounds.top-y)+Math.max(0,y+r.height-bounds.bottom);
-          candidates.push({x,y,score:outside*1000+obstacles.reduce((sum, obstacle)=>sum+overlap(box,obstacle)*100,0)+gap});
-        }
-      }
-      const best = candidates.sort((a,b)=>a.score-b.score)[0];
-      label.style.left = `${best.x-p.left}px`; label.style.top = `${best.y-p.top}px`;
-      label.style.right = 'auto'; label.style.bottom = 'auto'; label.style.transform = 'none';
-      obstacles.push({left:best.x-2,top:best.y-2,right:best.x+r.width+2,bottom:best.y+r.height+2});
-    });
-  }
   function showMapGroup(selected: string) {
     closeCard();
     const recommended: Record<string, string[]> = {
@@ -576,9 +536,15 @@ const AREA_TAGS: Record<string, string[]> = {
       haneda: ['羽田空港', '蒲田', '川崎', '品川', '横浜'],
       shinkansen: ['大手町', '品川', '新横浜'],
     };
-    points.forEach((point) => { point.hidden = recommended[selected] ? !recommended[selected].includes(point.dataset.name || '') : point.dataset.mapGroup !== selected; });
+    points.forEach((point) => {
+      const visible = recommended[selected] ? recommended[selected].includes(point.dataset.name || '') : point.dataset.mapGroup === selected;
+      const item = point.closest<HTMLElement>('.hotel-area-item');
+      if (item) item.hidden = !visible;
+      const marker = hotelMarkers.get(point.dataset.name || '');
+      if (marker) marker.getElement().hidden = !visible;
+    });
     document.querySelectorAll<HTMLButtonElement>('.map-group').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.mapGroup === selected)));
-    requestAnimationFrame(layoutMobileLabels);
+    fitVisibleAreas();
   }
   document.querySelectorAll<HTMLButtonElement>('.map-group').forEach((group) => {
     group.addEventListener('click', () => {
@@ -630,11 +596,116 @@ const AREA_TAGS: Record<string, string[]> = {
     const point = Array.from(points).find(item => item.dataset.name === button.dataset.area);
     if (!point) return;
     showMapGroup(point.dataset.mapGroup || 'main');
-    selectArea(point);
+    selectArea(point, true);
     card?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }));
+
+  function fitVisibleAreas() {
+    if (!hotelMap || !window.maplibregl) return;
+    const visible = Array.from(points).filter((point) => !point.closest<HTMLElement>('.hotel-area-item')?.hidden);
+    if (!visible.length) return;
+    const bounds = new window.maplibregl.LngLatBounds();
+    visible.forEach((point) => {
+      const lon = Number(point.dataset.lon) / 3600;
+      const lat = Number(point.dataset.lat) / 3600;
+      if (Number.isFinite(lon) && Number.isFinite(lat)) bounds.extend([lon, lat]);
+    });
+    if (!bounds.isEmpty()) hotelMap.fitBounds(bounds, { padding: 48, maxZoom: 11.5, duration: 400 });
+  }
+
+  async function initializeHotelMap() {
+    const container = mapRoot?.querySelector<HTMLElement>('[data-map]');
+    const status = mapRoot?.querySelector<HTMLElement>('[data-map-status]');
+    if (!container || !mapRoot) return;
+    try {
+      await window.taviMapLibraryPromise();
+      registerGsiProtocol(window.maplibregl);
+      hotelMap = new window.maplibregl.Map({
+        container,
+        center: [139.62, 35.54],
+        zoom: 8.8,
+        minZoom: 7.5,
+        maxZoom: 18,
+        maxBounds: [[139.15, 35.15], [140.05, 35.9]],
+        dragRotate: false,
+        style: {
+          version: 8,
+          glyphs: 'https://gsi-cyberjapan.github.io/optimal_bvmap/glyphs/{fontstack}/{range}.pbf',
+          sources: {
+            gsi: { type: 'vector', url: `pmtiles://${gsiArchiveUrl}`, attribution: '<a href="https://maps.gsi.go.jp/development/vt_expt.html" target="_blank" rel="noopener noreferrer">地理院地図Vector（加工）</a>' },
+          },
+          layers: [
+            { id: 'land-background', type: 'background', paint: { 'background-color': ['step', ['zoom'], '#dceff3', 8, '#f5f5f3'] } },
+            { id: 'land', type: 'fill', source: 'gsi', 'source-layer': 'AdmArea', maxzoom: 8, paint: { 'fill-color': '#f5f5f3' } },
+            { id: 'water', type: 'fill', source: 'gsi', 'source-layer': 'WA', paint: { 'fill-color': '#dceff3', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 10, ['case', ['in', ['get', 'vt_code'], ['literal', [5201, 5202, 5203, 5211, 5212, 5290]]], 0, 1], 11, 1] } },
+            { id: 'rivers', type: 'line', source: 'gsi', 'source-layer': 'RvrCL', paint: { 'line-color': '#c8e6ec', 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 1, 16, 3, 19, 5] } },
+            ...gsiTransportLayers(false),
+          ],
+        },
+      });
+      hotelMap.addControl(new window.maplibregl.NavigationControl({ showCompass: false }), 'top-left');
+      hotelMap.scrollZoom.disable();
+      hotelMap.touchZoomRotate.disableRotation();
+      points.forEach((point) => {
+        const lon = Number(point.dataset.lon) / 3600;
+        const lat = Number(point.dataset.lat) / 3600;
+        if (!Number.isFinite(lon) || !Number.isFinite(lat)) return;
+        const element = document.createElement('button');
+        element.type = 'button';
+        element.className = `hotel-map-marker${point.dataset.directBus === 'true' ? ' hotel-map-marker--bus' : ''}`;
+        element.setAttribute('aria-label', `${point.dataset.name}の宿泊エリア`);
+        element.setAttribute('aria-pressed', String(point.getAttribute('aria-pressed') === 'true'));
+        const markerText = document.createElement('span');
+        markerText.textContent = 'H';
+        element.append(markerText);
+        const popupLabel = document.createElement('strong');
+        popupLabel.textContent = `${point.dataset.name}エリア`;
+        const marker = new window.maplibregl.Marker({ element, anchor: 'bottom' })
+          .setLngLat([lon, lat])
+          .setPopup(new window.maplibregl.Popup({ offset: 34, closeButton: false }).setDOMContent(popupLabel))
+          .addTo(hotelMap);
+        element.addEventListener('click', () => selectArea(point));
+        marker.getElement().hidden = !!point.closest<HTMLElement>('.hotel-area-item')?.hidden;
+        hotelMarkers.set(point.dataset.name || '', marker);
+      });
+      hotelMap.on('load', () => {
+        if (status) status.hidden = true;
+        mapRoot.classList.add('map-interactive');
+        const selected = document.querySelector<HTMLButtonElement>('[data-hotel-area][aria-pressed="true"]');
+        const selectedMarker = selected?.dataset.name ? hotelMarkers.get(selected.dataset.name) : null;
+        if (selectedMarker) {
+          hotelMap.easeTo({ center: selectedMarker.getLngLat(), zoom: 10.5, duration: 0 });
+          if (!selectedMarker.getPopup().isOpen()) selectedMarker.togglePopup();
+        } else fitVisibleAreas();
+      });
+      hotelMap.on('error', (event: any) => {
+        console.warn('Hotel map data could not be loaded', event.error);
+        if (status) {
+          status.hidden = false;
+          status.textContent = '地図を読み込めませんでした。エリア一覧は引き続き利用できます。';
+        }
+        mapRoot.classList.remove('map-interactive');
+      });
+    } catch (error) {
+      console.warn('Hotel map could not be initialized', error);
+      if (status) {
+        status.hidden = false;
+        status.textContent = '地図を読み込めませんでした。エリア一覧は引き続き利用できます。';
+      }
+    }
+  }
+
+  const scheduleHotelMap = () => {
+    const queueMap = () => {
+      window.taviMapQueue = (window.taviMapQueue || Promise.resolve()).then(() => initializeHotelMap());
+    };
+    if ('requestIdleCallback' in window) window.requestIdleCallback(queueMap, { timeout: 2000 });
+    else setTimeout(queueMap, 0);
+  };
+  if (document.readyState === 'complete') scheduleHotelMap();
+  else window.addEventListener('load', scheduleHotelMap, { once: true });
+
   updateLinks();
-  window.addEventListener('resize', layoutMobileLabels);
   document.querySelector('.map-close')?.addEventListener('click', closeCard);
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeCard(); });
 </script>
