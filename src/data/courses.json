@@ -347,9 +347,9 @@
   {
     "id": "station-course-shiroishizao-3",
     "stationId": "shiroishizao",
-    "nights": 1,
+    "nights": 0,
     "title": "宮城蔵王キツネ村を訪ねる",
-    "description": "1泊2日・バスまたはタクシー",
+    "description": "日帰り・往復タクシーの事前予約が条件",
     "url": "/miyagi/dokokani-shiroishizao-fox-1night-2days/",
     "order": 3
   },

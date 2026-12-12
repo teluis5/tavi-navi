@@ -386,8 +386,8 @@ export const stationAccess: Record<string, { href: string; route: string; method
     },
     {
       "href": "/miyagi/dokokani-shiroishizao-fox-1night-2days/",
-      "route": "白石蔵王駅 → ベネシアンホテル白石蔵王",
-      "method": "徒歩"
+      "route": "白石蔵王駅 ⇄ 宮城蔵王キツネ村",
+      "method": "事前予約タクシー（要予約）"
     }
   ],
   "nasushiobara": [

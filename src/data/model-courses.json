@@ -112,5 +112,16 @@
     "storeIds": [],
     "hotelIds": ["8538"],
     "routeIds": []
+  },
+  {
+    "id": "miyagi-dokokani-shiroishizao-fox-1night-2days",
+    "stationId": "shiroishizao",
+    "nights": 0,
+    "transportModes": ["shinkansen", "taxi", "bus"],
+    "themes": ["動物", "日帰り", "車なし", "蔵王"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
   }
 ]
