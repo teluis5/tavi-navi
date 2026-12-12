@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "stores": [
     {
+      "id": "kitakami-midori-an",
+      "name": "十割そば みどり庵",
+      "prefecture": "岩手県",
+      "locality": "北上市大通り",
+      "category": "飲食店",
+      "regularHours": "朝 6:30〜8:50 / 昼 11:15〜14:00 / 夜 17:00〜21:30（L.O. 21:00）",
+      "sourceUrl": "https://www.green-hotel.net/restaurant/",
+      "checkedAt": "2026-12-12"
+    },
+    {
       "id": "tazawako-momoya",
       "name": "割烹 桃屋",
       "prefecture": "秋田県",

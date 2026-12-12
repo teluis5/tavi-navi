@@ -1,57 +1,168 @@
 ---
-title: "どこかにビューーン！北上駅から鬼の館で民俗芸能を知る1泊2日"
-description: "北上駅前に泊まり、鬼の館で鬼をめぐる文化と北上の民俗芸能に触れます。"
+title: "どこかにビューーン！北上・鬼の館を訪ねる日帰り案"
+description: "北上駅から鬼の館へ。指定新幹線と予約タクシーの接続を条件にした日帰り行程と、2026年改正おに丸号の選択肢を紹介します。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-12
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
-season: "通年"
+season: "初夏"
 departure: "tokyo"
-duration: "1泊2日"
-tags: ["どこかにビューーン！", "北上駅", "鬼の館", "鬼剣舞"]
+duration: "日帰り"
+cities: ["kitakami"]
+tags: ["どこかにビューーン！", "北上駅", "鬼の館", "鬼剣舞", "日帰り", "車なし", "タクシー", "おに丸号"]
 draft: false
 ---
-import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
-import TourismPhoto from '../../components/TourismPhoto.astro';
-import festivalPhoto from '../blog/iwate-dokokani-kitakami-oni-1night-2days/find47_Xvpfi.jpg';
-import rakutenHotels from '../../data/hotel-catalog';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import oniFigurePhoto from '../blog/iwate-dokokani-kitakami-oni-1night-2days/oninoyakata-exhibit-3-20230325.jpg';
+import oniFigureMetadata from '../blog/iwate-dokokani-kitakami-oni-1night-2days/oninoyakata-exhibit-3-20230325.jpg.source.json';
+import oniMasksPhoto from '../blog/iwate-dokokani-kitakami-oni-1night-2days/oninoyakata-exhibit-5-20230325.jpg';
+import oniMasksMetadata from '../blog/iwate-dokokani-kitakami-oni-1night-2days/oninoyakata-exhibit-5-20230325.jpg.source.json';
 
-地域に伝わる鬼の文化を知るため、北上市立鬼の館へ。展示を見て、鬼剣舞などの民俗芸能の背景に触れる旅です。
+北上市立鬼の館で鬼文化や鬼剣舞の資料を見て、北上駅へ戻る日帰りコースです。2027年初夏の木曜日、東京発の往復新幹線と事前予約タクシーを使う例で、展示見学は約90分。指定された列車の時刻によっては成立しないため、予約後に往復の接続を確かめてください。
 
-<TourismPhoto src={festivalPhoto} alt="北上・みちのく芸能まつりでの民俗芸能" caption="北上・みちのく芸能まつりの様子。鬼の館での演舞は開催日を確認してください。" credit="北上・みちのく芸能まつり／北上市（FIND/47）" creditUrl="https://find47.jp/ja/i/Xvpfi.html" />
+<TrainCondition text="どこかにビューーン！は申込後に行先と往復列車が決まります。北上駅が選ばれる保証はなく、指定列車は変更できません。以下の列車は2026年12月号の参考例で、実際の割当ではありません。北上へ朝に到着し、帰りは北上12:30発以降の列車に乗れる場合の行程例です。申込前後に旅行日の時刻・運転日と往復接続を確認してください。" />
 
-写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき掲載しています。
+## 参考にする列車時刻
 
-<TrainCondition text="東京〜北上は指定された直通新幹線です。鬼の館へ直接向かうおに丸号は木曜のみ、祝日・年末年始は運休です。ほかの日はタクシーを手配。館は原則月曜と年末年始などに休館し、演舞は常時開催ではありません。" />
+往路は2026年12月号の「やまびこ51号」が参考例です。東京06:04発、北上08:54着です。
 
-北上市と宿の公式案内をもとにしています（2026年12月5日確認）。最新の時刻・開館日を旅行前に確認してください。
+復路は「やまびこ56号」を例にします。北上12:30発、東京15:24着です。
 
-## 1日目：北上駅前へ
+どちらも2027年旅行日の確定時刻ではありません。運転日と指定列車を確認してください。[やまびこ51号](https://timetables.jreast.co.jp/2612/train/010/013011.html)／[やまびこ56号](https://timetables.jreast.co.jp/2612/train/010/013861.html)
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 北上駅 → 駅前泊', steps: [
-  { title: '指定新幹線で北上駅に到着', points: ['翌日の交通と展示、帰りの新幹線を確認します。'], transitDetail: { method: '徒歩', route: '北上駅西口 → 南部ホテル', specs: ['徒歩約1分。'] }, links: [{ label: '南部ホテル公式', href: 'https://www.nanbuhotel.com/access/' }] },
-  { title: '南部ホテルに宿泊', image: rakutenHotels.hotel1668.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel1668, points: ['駅前に泊まり、翌日の見学に備えます。食事・料金は予約時に確認。'] }
-]}]} />
+## 主案：予約タクシーで鬼の館を往復
 
-<DokokaniHotelChoices hotels={[
-  { ...rakutenHotels.hotel76399, note: '北上駅東口すぐ。駅に近い宿を探すときの候補です。' }
-]} />
+<TravelTimeline
+  days={[
+    {
+      dayNumber: 1,
+      title: '東京 → 北上 → 鬼の館 → 北上 → 東京',
+      steps: [
+        {
+          title: '06:04 東京発 → 08:54 北上着（やまびこ51号・参考例）',
+          points: [
+            'この列車は時刻の参考例です。行先と指定列車は申込後に決まります。',
+            '北上駅西口へ移動し、09:05頃に予約タクシーへ乗る想定です。',
+          ],
+          links: [
+            { label: 'えきねっと：どこかにビューーン！', href: 'https://www.eki-net.com/top/product/shinkansen/e-dokokani.html' },
+            { label: 'JR東日本：やまびこ51号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/010/013011.html' },
+            { label: '平和・安全タクシー：予約・運賃目安', href: 'https://www.hxataxi.com/' },
+            { label: '北上市：鬼の館の開館・交通案内', href: 'https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/oninoyakata/5416.html' },
+          ],
+          transitDetail: {
+            method: '事前予約タクシー 約20分',
+            route: '北上駅西口 → 北上市立鬼の館',
+            specs: [
+              '09:05頃発・09:25頃着は行程例。',
+              '普通車は片道約3,400円が目安。実額と往復迎車を予約時に確認。',
+            ],
+          },
+        },
+        {
+          title: '09:25頃〜10:55頃 北上市立鬼の館を見学',
+          duration: '目安90分',
+          imageLayout: 'grid-2',
+          images: [
+            {
+              image: oniFigurePhoto,
+              alt: '鬼の館に展示された鬼の造形。2023年3月撮影。',
+              caption: '鬼の館の展示。2023年3月25日撮影。現在の展示内容を示すものではありません。',
+              imageCredit: 'Kyotohippie / Wikimedia Commons（CC BY-SA 4.0）',
+              imageMetadata: oniFigureMetadata,
+            },
+            {
+              image: oniMasksPhoto,
+              alt: '鬼の館に展示された、形や色の異なる鬼面。2023年3月撮影。',
+              caption: '鬼の面の展示。2023年3月25日撮影。',
+              imageCredit: 'Kyotohippie / Wikimedia Commons（CC BY-SA 4.0）',
+              imageMetadata: oniMasksMetadata,
+            },
+          ],
+          points: [
+            '90分は見学の目安です。約7分の映像や「鬼曼荼羅」を見られます。',
+            '国内外の鬼まつりや、北上の鬼剣舞の資料も展示されています。',
+            '開館9:00〜17:00、最終入館16:30。月曜、11月27〜30日、12月28日〜1月4日は休館。臨時休館も旅行前に確認してください。',
+          ],
+          links: [
+            { label: '北上市立鬼の館：常設展示室', href: 'https://www.city.kitakami.iwate.jp/life/kurashi_tetsuduki/bunka_sports/bunkashisetsu/1/18191.html' },
+            { label: '北上市立鬼の館：利用案内・観覧料', href: 'https://www.city.kitakami.iwate.jp/life/soshikikarasagasu/oninoyakata/5416.html' },
+          ],
+          transitDetail: {
+            method: '事前予約タクシー 約20分',
+            route: '北上市立鬼の館 → 北上駅西口',
+            specs: ['10:55頃迎車・11:15頃着は行程例。迎車時刻を事前に確認。'],
+          },
+        },
+        {
+          title: '11:20頃〜11:55頃 駅前で十割そばの昼食',
+          points: [
+            'みどり庵は北上駅西口から徒歩約2分。',
+            '昼営業は11:15〜14:00。平日は日替わりランチもあります。',
+            '食事は35分ほどの計画例です。混雑時は列車時刻に注意。',
+          ],
+          links: [
+            { label: '十割そば みどり庵（公式）', href: 'https://www.green-hotel.net/restaurant/' },
+          ],
+          transitDetail: {
+            method: '徒歩 約5分',
+            route: 'グリーンホテル北上1階 → 北上駅改札',
+            specs: ['12:00頃に店を出る想定。列車まで30分あります。'],
+          },
+        },
+        {
+          title: '12:30 北上発 → 15:24 東京着（やまびこ56号・参考例）',
+          points: [
+            '駅へは発車20分前を目安に戻ります。',
+            '指定列車が12:30より早い場合、この日帰り案は成立しません。',
+          ],
+          links: [
+            { label: 'JR東日本：やまびこ56号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/010/013861.html' },
+          ],
+        },
+      ],
+    },
+  ]}
+/>
 
-## 2日目：鬼をめぐる文化を学ぶ
+## おに丸号を使う場合
 
-<TravelTimeline days={[{ dayNumber: 2, title: '北上駅 → 鬼の館 → 北上駅', steps: [
-  { title: '鬼の館へ', points: ['木曜のバスを利用する場合は往復の便を先に確認。運行しない日はタクシーの帰りの迎えも予約します。'], transitDetail: { method: 'おに丸号またはタクシー', route: '北上駅前 → 鬼の館', specs: ['バスは木曜のみ、祝日等運休。タクシーは約20分。'] }, links: [{ label: '北上市：鬼の館への交通', href: 'https://www.city.kitakami.iwate.jp/life/kurashi_tetsuduki/bunka_sports/bunkashisetsu/1/8776.html' }, { label: '北上市：2026年おに丸号マップ', href: 'https://www.city.kitakami.iwate.jp/material/files/group/56/260324map.pdf' }] },
-  { title: '北上市立鬼の館', duration: '見学の目安 90分', points: ['国内外の鬼に関する展示や鬼剣舞の資料を見学。9〜17時、最終入館16時30分。一般500円。'], transitDetail: { method: 'おに丸号またはタクシー', route: '鬼の館 → 北上駅', specs: ['便数が限られるため、乗車時刻までに見学を終えます。'] }, links: [{ label: '北上市：鬼の館利用案内', href: 'https://www.city.kitakami.iwate.jp/life/search/facility/kyouikubunkashisetu/11646.html' }] },
-  { title: '北上駅から指定列車で帰路へ', points: ['宿に預けた荷物を受け取り、余裕を持って乗車します。'] }
-]}]} />
+北上市の2026年4月改正で、木曜は立花岩崎線の「岩崎・新田コース」が鬼の館に乗り入れます。祝日と12月29日〜1月3日は運休です。
 
-## 費用と条件
+| 北上駅前発 → 鬼の館着 | 鬼の館発 → 北上駅前着 |
+| --- | --- |
+| 08:22 → 09:04 | 08:11 → 08:57 |
+| 10:42 → 11:24 | 10:21 → 11:07 |
+| 13:22 → 14:04 | 12:56 → 13:42 |
+| 15:22 → 16:04 | 14:56 → 15:42 |
 
-新幹線のJRE POINT、宿泊・食事、入館料に加え、バスまたはタクシー代が必要です。演舞や企画展を希望する場合は開催日と料金を事前に確認してください。
+運賃はゾーン制で100〜300円です。ICカードとバスカードは使えません。5千円札・1万円札も車内で利用・両替できません。[北上市のおに丸号案内](https://www.city.kitakami.iwate.jp/life/kurashi_tetsuduki/douro/kokyokotsu/17766.html)／[立花岩崎線の時刻表](https://www.city.kitakami.iwate.jp/material/files/group/56/tachibanaiwasaki_260401.pdf)
 
-<TransitBookingHub destination="北上" station="北上駅" pref="iwate" ticketType="dokokani" />
+08:22発は参考列車の北上08:54着より早く、乗り継げません。
+
+10:42発に乗り、12:56発で戻ると見学は92分です。遅延への余裕がありません。
+
+14:56発で戻れば滞在は約3時間32分です。帰りの列車は北上15:42着より後を選びます。2027年の時刻と運行日は出発前に確認してください。
+
+おに丸号は片道100〜300円のゾーン制で、運賃を抑えられます。一方、予約タクシーなら駅と館を直接往復でき、見学後に駅前で昼食を取る時間を組みやすくなります。人数、運行日、帰りの指定列車を見て選んでください。
+
+タクシーは平和タクシー（0197-64-1234）または安全タクシー（0197-65-4321）へ予約可否を確認します。往復の迎車時刻・乗り場・車種を伝え、駅への到着予定と実際の運賃も予約時に確認してください。
+
+## 費用と成立条件
+
+- どこかにビューーン！：首都圏発・普通車の例は6,000 JRE POINT／人。商品条件と必要ポイントは申込時に再確認。
+- 鬼の館：一般500円。高校生240円、小中学生170円、未就学児は無料です。
+- 障害者手帳などの対象者と付添1名は無料。受付で手帳を提示します。
+- タクシー：[平和・安全タクシーの表示](https://www.hxataxi.com/)は約3,400円／片道・普通車の目安。単純計算で往復約6,800円／台ですが、交通状況で変わります。
+- 昼食と、指定列車を利用できない場合に必要となる宿泊費等は別です。確認できない金額は合算していません。
+
+日帰り案は、指定列車で朝に北上へ着き、帰りは12:30発の参考例以降に乗れる場合に成立します。条件が合わなければ、申込時に選べる時間帯で見直してください。1泊の場合も列車・開館・移動手段を確認します。宿泊だけで交通の不一致が解消するとは限りません。
+
+この記事は実際の旅行記ではなく、2026年12月12日に確認できた施設・交通案内と2026年12月号の時刻例をもとにした計画です。2027年の列車指定、バス時刻、鬼剣舞公演日、食事場所は未確定です。
+
+<TransitBookingHub destination="鬼の館" station="北上駅" pref="iwate" ticketType="dokokani" transportType="transit" />
 
 [北上駅ガイドへ戻る](/special/dokokanibyun/station/kitakami/)

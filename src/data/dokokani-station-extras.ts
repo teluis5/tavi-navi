@@ -18,7 +18,7 @@ import stationPhoto14 from "../content/blog/iwate-dokokani-iwatenumakunai-art-1n
 import stationPhoto15 from "../content/blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/find47_mMKai.jpg";
 import stationPhoto16 from "../content/blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/find47_mMKai.jpg";
 import stationPhoto17 from "../content/blog/iwate-dokokani-kitakami-tenshochi-1night-2days/find47_Xvpfi.jpg";
-import stationPhoto18 from "../content/blog/iwate-dokokani-kitakami-oni-1night-2days/find47_Xvpfi.jpg";
+import stationPhoto18 from "../content/blog/iwate-dokokani-kitakami-oni-1night-2days/oninoyakata-exhibit-5-20230325.jpg";
 import stationPhoto19 from "../content/blog/iwate-dokokani-kitakami-geto-1night-2days/find47_ZulkL.jpg";
 import stationPhoto20 from "../content/blog/miyagi-dokokani-shiroishizao-castle-1night-2days/find47_RsA7j.jpg";
 import stationPhoto21 from "../content/blog/miyagi-dokokani-shiroishizao-kokeshi-1night-2days/find47_06GqI.jpg";
@@ -80,7 +80,7 @@ export const coursePhotos: Record<string, { image: ImageMetadata; title: string;
   "/iwate/dokokani-iwatenumakunai-yuhazu-1night-2days/": { image: stationPhoto15, title: "盛岡市玉山から9月に撮影した岩手山。撮影地は弓弭の泉の行程に含まれません。", credit: "岩手山、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/mMKai.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/iwate/dokokani-iwatenumakunai-okunakayama-1night-2days/": { image: stationPhoto16, title: "盛岡市玉山から9月に撮影した岩手山。撮影地は奥中山の行程に含まれません。", credit: "岩手山、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/mMKai.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/iwate/dokokani-kitakami-tenshochi-1night-2days/": { image: stationPhoto17, title: "北上・みちのく芸能まつりの写真。まつりはこの行程に含まれません。", credit: "北上・みちのく芸能まつり、©北上市、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/Xvpfi.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
-  "/iwate/dokokani-kitakami-oni-1night-2days/": { image: stationPhoto18, title: "北上・みちのく芸能まつりの様子。鬼の館での演舞は開催日を確認してください。", credit: "北上・みちのく芸能まつり、©北上市、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/Xvpfi.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
+  "/iwate/dokokani-kitakami-oni-1night-2days/": { image: stationPhoto18, title: "北上市立鬼の館に展示されている鬼面。2023年3月撮影。", credit: "鬼の館の展示、Kyotohippie / Wikimedia Commons、CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B9_5.jpg", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
   "/iwate/dokokani-kitakami-geto-1night-2days/": { image: stationPhoto19, title: "北上市の多聞院伊澤家住宅。写真の場所はこの夏油の行程には含まれません。", credit: "多聞院伊澤家住宅、©北上市、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/ZulkL.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/miyagi/dokokani-shiroishizao-castle-1night-2days/": { image: stationPhoto20, title: "白石川堤一目千本桜の春。写真の場所は白石城ではなく、この行程に含まれません。", credit: "宮城 白石川堤一目千本桜、©Syuta、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/RsA7j.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/miyagi/dokokani-shiroishizao-kokeshi-1night-2days/": { image: stationPhoto21, title: "宮城県柴田町の船岡城址公園の夜桜。この行程には含まれません。", credit: "夜桜も名所、©furuken3、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/06GqI.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
@@ -313,8 +313,8 @@ export const stationAccess: Record<string, { href: string; route: string; method
     },
     {
       "href": "/iwate/dokokani-kitakami-oni-1night-2days/",
-      "route": "北上駅西口 → 南部ホテル",
-      "method": "徒歩"
+      "route": "北上駅西口 ⇄ 鬼の館",
+      "method": "事前予約タクシー（おに丸号は曜日・接続条件を確認）"
     },
     {
       "href": "/iwate/dokokani-kitakami-geto-1night-2days/",

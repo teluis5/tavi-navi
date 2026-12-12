@@ -230,9 +230,9 @@
   {
     "id": "station-course-kitakami-2",
     "stationId": "kitakami",
-    "nights": 1,
+    "nights": 0,
     "title": "鬼の館で民俗芸能を知る",
-    "description": "1泊2日・バスは木曜のみ",
+    "description": "日帰り・予約タクシー利用を前提",
     "url": "/iwate/dokokani-kitakami-oni-1night-2days/",
     "order": 2
   },

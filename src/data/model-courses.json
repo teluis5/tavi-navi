@@ -44,6 +44,17 @@
     "routeIds": []
   },
   {
+    "id": "iwate-dokokani-kitakami-oni-1night-2days",
+    "stationId": "kitakami",
+    "nights": 0,
+    "transportModes": ["shinkansen", "taxi", "bus"],
+    "themes": ["鬼文化", "鬼剣舞", "民俗芸能", "博物館", "日帰り"],
+    "facilityIds": [],
+    "storeIds": ["kitakami-midori-an"],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
     "id": "aomori-dokokani-hachinohe-sake-market-2nights",
     "stationId": "hachinohe",
     "nights": 2,

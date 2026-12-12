@@ -9,7 +9,7 @@ export interface PhotoMetadata {
 interface Props { metadata: PhotoMetadata; }
 const { metadata } = Astro.props;
 ---
-<span class="photo-credit-links">写真：{metadata.sourceUrl ? <a href={metadata.sourceUrl} target="_blank" rel="noopener noreferrer">{metadata.creator || '写真の出典'}</a> : metadata.creator}{metadata.license && <> / {metadata.licenseUrl ? <a href={metadata.licenseUrl} target="_blank" rel="noopener noreferrer">{metadata.license}</a> : metadata.license}</>}{metadata.derivative && '（表示用に加工）'}</span>
+<span class="photo-credit-links">写真：{metadata.sourceUrl ? <a href={metadata.sourceUrl} target="_blank" rel="noopener noreferrer">{metadata.creator || '写真の出典'}</a> : metadata.creator}{metadata.license && <> / {metadata.licenseUrl ? <a href={metadata.licenseUrl} target="_blank" rel="noopener noreferrer">{metadata.license}</a> : metadata.license}</>}</span>
 <style>
   .photo-credit-links { pointer-events: auto; }
   .photo-credit-links a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
