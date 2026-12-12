@@ -1,5 +1,11 @@
 {
   "schemaVersion": "1.0",
+  "creator": "公益社団法人山形県観光物産協会",
+  "creditText": "写真提供：山形県観光物産協会（夏の上杉神社）",
+  "sourceUrl": "https://yamagatakanko.com/photos/detail_1795.html",
+  "license": "利用条件",
+  "licenseUrl": "https://yamagatakanko.com/photos/detail_1795.html#terms",
+  "derivative": "掲載用に縮小・圧縮",
   "assetId": "yamagata_1795",
   "provider": {
     "nameJa": "公益社団法人山形県観光物産協会",
@@ -44,6 +50,8 @@
   "source": {
     "detailUrl": "https://yamagatakanko.com/photos/detail_1795.html",
     "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=1795&type=5",
-    "retrievedAt": "2026-11-25T02:29:43.346103+00:00"
-  }
+    "retrievedAt": "2026-11-25T11:29:43.346103+09:00"
+  },
+  "authorizationBasis": "共有素材フォトライブラリは掲載許可済みとして扱うユーザー確認に基づく（プロジェクトコピーのみ）",
+  "usageAuthorizationVerified": true
 }

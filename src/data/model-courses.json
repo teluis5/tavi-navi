@@ -114,6 +114,17 @@
     "routeIds": ["tendo-yamadera-liner"]
   },
   {
+    "id": "yamagata-dokokani-yonezawa-uesugi-1night-2days",
+    "stationId": "yonezawa",
+    "nights": 1,
+    "transportModes": ["shinkansen", "bus", "walk"],
+    "themes": ["上杉神社", "米沢市上杉博物館", "米沢牛", "酒蔵", "冬"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["31472"],
+    "routeIds": []
+  },
+  {
     "id": "akita-dokokani-omagari-yokote-1night-2days",
     "stationId": "omagari",
     "nights": 1,

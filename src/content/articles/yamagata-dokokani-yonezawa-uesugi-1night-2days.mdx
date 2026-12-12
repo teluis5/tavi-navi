@@ -1,54 +1,232 @@
 ---
-title: "どこかにビューーン！米沢駅から上杉神社と博物館を巡る1泊2日"
-description: "米沢駅前に泊まり、市街地循環バスで上杉神社と米沢市上杉博物館を訪ねる城下町の旅です。"
+title: "どこかにビューーン！東京から米沢へ｜上杉神社・博物館・酒蔵を巡る冬の1泊2日"
+description: "冬の米沢を1泊2日で訪ねる行程例。上杉神社と上杉博物館、米沢牛の食事、東光の酒蔵を市街地循環バスでつなぎます。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-12
 lang: "ja"
 pref: "yamagata"
 category: "モデルコース"
-season: "通年"
+season: "冬"
 departure: "tokyo"
 duration: "1泊2日"
-tags: ["どこかにビューーン！", "米沢駅", "上杉神社", "米沢市上杉博物館", "車なし"]
+heroImageAsset: "yamagata-dokokani-yonezawa-uesugi-1night-2days/yamagata_1795.jpg"
+heroImageAlt: "夏の上杉神社。境内へ続く鳥居と参道の風景で、冬の積雪を示す写真ではありません。"
+tags: ["どこかにビューーン！", "米沢駅", "上杉神社", "米沢市上杉博物館", "東光の酒蔵", "車なし", "冬"]
 draft: false
 ---
-import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
-import yamagataPhoto1795 from '../blog/yamagata-dokokani-yonezawa-uesugi-1night-2days/yamagata_1795.jpg';
-import rakutenHotels from '../../data/hotel-catalog';
+import ProblemBox from '../../components/ProblemBox.astro';
+import QuickJumpBar from '../../components/QuickJumpBar.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import yamagataPhoto1795 from '../blog/yamagata-dokokani-yonezawa-uesugi-1night-2days/yamagata_1795.jpg';
+import yamagataPhoto1795Metadata from '../blog/yamagata-dokokani-yonezawa-uesugi-1night-2days/yamagata_1795.jpg.source.json';
+import yamagataPhoto1798 from '../blog/yamagata-dokokani-yonezawa-uesugi-1night-2days/yamagata_1798.webp';
+import yamagataPhoto1798Metadata from '../blog/yamagata-dokokani-yonezawa-uesugi-1night-2days/yamagata_1798.webp.source.json';
 
-上杉家の城下町として栄えた米沢へ。米沢駅前に泊まり、翌日は米沢城跡の上杉神社と、隣接する上杉博物館を訪ねます。
+冬の米沢を、車を使わず1泊2日で巡る行程例です。初日は上杉神社と博物館を訪ね、米沢牛の夕食を楽しみます。翌日は東光の酒蔵を見学してから米沢駅へ戻ります。
 
-<TrainCondition text="循環バスのダイヤは季節で変わります。博物館は月によって休館日が異なり、展示替えや臨時休館もあります。旅行日のバスと開館、駅に戻ってから復路新幹線に乗り換える時間を確認してください。" />
+<ProblemBox>
+- 東京から車なしで、上杉神社・博物館・酒蔵をどうつなぐ？
+- 冬の循環バスで、どこまでの立ち寄りを組み込める？
+- どこかにビューーン！の列車が違っても、この行程を使える？
+</ProblemBox>
 
-米沢市、博物館、神社と宿の公式案内に基づく計画です（2026年12月5日確認）。運行と開館は旅行日に再確認します。
+<TrainCondition text="代表日を2027年1月19日（火）〜20日（水）とした冬の行程例です。列車は通常購入の参考時刻で、どこかにビューーン！は行先と指定列車が決まり、決定後の変更はできません。初日は東京8:07発・米沢10:22着のつばさ127号と、米沢駅東口11:02発の市街地循環バスを前提にしています。割り当て列車がこの到着条件に合わなければ、予約前に行程を組み直してください。2日目のつばさ144号14:38発は、酒蔵見学後に駅で昼食と乗車準備をする参考例です。より早い列車では、酒蔵の滞在時間・駅までの移動・昼食と乗車余裕が保てるかを旅行日の時刻表で再計算し、必要に応じ行程を短縮・変更してください。市街地循環バスの冬ダイヤは2026年12月1日〜2027年3月31日が対象です。降雪による遅れ、展示替え、臨時休館や店舗の営業変更を含め、旅行前に公式案内を再確認してください。" />
 
-## 1日目：米沢駅前に宿泊
+<QuickJumpBar lang="ja" />
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 米沢駅 → 駅周辺 → 駅前泊', steps: [
-  { title: '東京駅から指定されたつばさで米沢駅へ', points: ['翌日のバスと復路新幹線を確認し、夕食を選びます。'], transitDetail: { method: '徒歩約3分', route: '米沢駅西口 → 東横INN米沢駅前' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.toyoko-inn.com/search/detail/00052/' }] },
-  { title: '東横INN米沢駅前に宿泊', image: rakutenHotels.hotel31472.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel31472, points: ['米沢駅西口から徒歩約3分。翌朝は駅東口のバス停へ向かいます。宿泊費、朝食と荷物の扱いは予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.toyoko-inn.com/search/detail/00052/' }] }
-]}]} />
+## 1日目：上杉神社と博物館、米沢牛の夕食
 
+<TravelTimeline days={[{
+  dayNumber: 1,
+  title: '東京 → 米沢駅 → 上杉神社・博物館 → 米沢駅前泊',
+  steps: [
+    {
+      title: 'つばさ127号で米沢へ。東口から循環バスに乗る',
+      time: '東京 08:07発 → 米沢 10:22着',
+      icon: '🚅',
+      points: ['2026年12月時点で確認できる通常購入の時刻例です。指定列車の時刻は旅行日に確認してください。', '駅で約40分待ち、右回りの冬ダイヤで上杉神社前へ向かいます。'],
+      transitDetail: {
+        method: '米沢市市街地循環バス・右回り 約18分',
+        route: '米沢駅前（東口）11:02発 → 上杉神社前（上杉城史苑）11:20着',
+        specs: ['冬ダイヤの適用は2026年12月1日〜2027年3月31日。大人運賃は1回210円です。'],
+        links: [
+          { label: 'JR東日本：つばさ127号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/000/002071.html' },
+          { label: 'JR東日本：どこかにビューーン！の列車変更FAQ', href: 'https://jreastfaq.jreast.co.jp/faq/show/3154?category_id=19&site_domain=default' },
+          { label: '米沢市：循環バス右回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10206.html' },
+          { label: '米沢市：循環バスの運賃', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/4/1211.html' }
+        ]
+      }
+    },
+    {
+      title: '上杉神社の鳥居と参道を歩く（写真は夏）',
+      time: '11:20〜11:40',
+      image: yamagataPhoto1795,
+      imageCredit: '山形県観光物産協会（夏の上杉神社）',
+      imageMetadata: yamagataPhoto1795Metadata,
+      points: ['上杉神社の境内を参拝します。掲載写真は夏の風景で、1月の積雪状況を示すものではありません。', '雪や凍結がある日は歩きやすい靴を選び、屋外の時間を調整してください。'],
+      links: [{ label: '上杉神社：アクセス', href: 'https://uesugi-jinja.or.jp/access/' }],
+      transitDetail: {
+        method: '徒歩',
+        route: '上杉神社境内 → 松が岬公園内の神社前',
+        specs: ['境内から神社前へ移動する短い散策です。']
+      }
+    },
+    {
+      title: '上杉神社前の橋と参道を歩く（写真は夏）',
+      time: '11:40〜11:55',
+      image: yamagataPhoto1798,
+      imageCredit: '山形県観光物産協会（夏の上杉神社前）',
+      imageMetadata: yamagataPhoto1798Metadata,
+      points: ['上杉神社前の橋と参道を歩いて、近くの昼食場所へ向かいます。写真は夏に撮影された風景です。', '積雪や凍結がある場合は屋外散策を切り上げ、昼食場所へ向かいます。'],
+      transitDetail: {
+        method: '徒歩',
+        route: '松が岬公園・上杉神社前 → 上杉城史苑（アビシス）',
+        specs: ['昼食は12時から。店の最新メニューや営業を旅行前に確認してください。'],
+        links: [{ label: '上杉城史苑：米沢牛レストラン アビシス', href: 'https://www.uesugijoshien.jp/restaurant/abcys/' }]
+      }
+    },
+    {
+      title: 'アビシスで米沢牛の昼食',
+      time: '12:00〜13:00',
+      icon: '🍽️',
+      points: ['米沢牛ステーキ丼など、米沢牛を使った定番メニューがあります。公式掲載の価格は旅行前に再確認してください。', '昼は11:00〜14:30、ラストオーダー14:00。木曜定休です。'],
+      links: [{ label: '上杉城史苑：メニュー・営業時間', href: 'https://www.uesugijoshien.jp/restaurant/abcys/' }],
+      transitDetail: {
+        method: '徒歩',
+        route: '上杉城史苑 → 伝国の杜・米沢市上杉博物館',
+        links: [{ label: '米沢市上杉博物館：開館・展示案内', href: 'https://www.denkoku-no-mori.yonezawa.yamagata.jp/uesugi.htm' }]
+      }
+    },
+    {
+      title: '米沢市上杉博物館の常設展示を見学',
+      time: '13:05〜14:35',
+      duration: '見学の目安 約90分',
+      icon: '🏯',
+      points: ['上杉家と米沢の歴史を常設展示でたどります。開館9:00〜17:00、展示室の最終入館は16:30。冬季は月曜休館で、1月19日（火）は開館予定です。', '2026年度予定では1月19日は企画展会期外で、常設展示の一般料金は410円の予定です。展示替え・料金変更・臨時休館を旅行前に公式情報で確認してください。'],
+      links: [
+        { label: '米沢市上杉博物館：開館・展示案内', href: 'https://www.denkoku-no-mori.yonezawa.yamagata.jp/uesugi.htm' },
+        { label: '米沢市上杉博物館：2026年度展示予定', href: 'https://www.denkoku-no-mori.yonezawa.yamagata.jp/uesugi_schedule2026.htm' }
+      ],
+      transitDetail: {
+        method: '徒歩（公園内散策）',
+        route: '伝国の杜・博物館 → 松が岬公園',
+        specs: ['博物館に隣接する公園へ戻り、屋外を歩きます。積雪や凍結が強い日は散策を短縮してください。']
+      }
+    },
+    {
+      title: '松が岬公園を散策し、循環バスで駅へ',
+      time: '公園散策 14:35〜15:30／駅着 16:29',
+      icon: '🚌',
+      points: ['公園の散策を15:30ごろまでに切り上げ、停留所へ向かいます。冬ダイヤの右回りは上杉神社前15:44発・米沢駅前（東口）16:29着です。'],
+      transitDetail: {
+        method: '米沢市市街地循環バス・右回り 約45分',
+        route: '上杉神社前（上杉城史苑）15:44発 → 米沢駅前（東口）16:29着',
+        specs: ['15:30ごろまでに屋外散策を切り上げ、停留所へ戻る例です。冬季の道路状況で遅れる場合があります。'],
+        links: [{ label: '米沢市：循環バス右回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10206.html' }]
+      }
+    },
+    {
+      title: '東横INN米沢駅前に泊まる',
+      time: '米沢駅東口16:29着ごろ → 駅西口へ移動 → ホテル',
+      image: rakutenHotels.hotel31472.imageUrl,
+      imageCredit: '楽天トラベル',
+      hotelData: rakutenHotels.hotel31472,
+      icon: '🏨',
+      points: ['チェックインは15時から。朝食は6:30〜9:00です。', '翌朝の荷物預かりが必要な場合はホテルへ事前に確認してください。'],
+      links: [{ label: '東横INN米沢駅前：アクセス・宿泊案内', href: 'https://www.toyoko-inn.com/search/detail/00052/' }],
+      transitDetail: {
+        method: '徒歩（米沢駅前）',
+        route: '東横INN米沢駅前 → 牛の恩返し 鷹山公',
+        links: [{ label: '牛の恩返し 鷹山公：営業時間・予約', href: 'https://www.beko.co.jp/shop/index.html' }]
+      }
+    },
+    {
+      title: '鷹山公で米沢牛の夕食',
+      time: '17:30ごろ〜',
+      icon: '🥩',
+      points: ['駅前にある米沢牛の食事処です。夕食は17:00〜21:00、ラストオーダー20:30、水曜定休。火曜の訪問例ですが、席と予約条件は店舗へ確認してください。', '食後は駅前のホテルへ戻ります。'],
+      links: [{ label: '米澤佐藤畜産：鷹山公の店舗案内', href: 'https://www.beko.co.jp/shop/index.html' }],
+      transitDetail: {
+        method: '徒歩（米沢駅前）',
+        route: '牛の恩返し 鷹山公 → 東横INN米沢駅前'
+      }
+    }
+  ]
+}]} />
 
-<DokokaniHotelChoices hotels={[
-  { ...rakutenHotels.hotel84591, note: '米沢駅から車で約5分。市街地を歩きたいときの候補です。' },
-  { ...rakutenHotels.hotel29675, note: '米沢駅から徒歩約20分または車で約5分。移動方法を事前に確認しましょう。' }
-]} />
+## 2日目：東光の酒蔵から米沢駅へ
 
-## 2日目：上杉神社と博物館へ
+<TravelTimeline days={[{
+  dayNumber: 2,
+  title: '米沢駅 → 東光の酒蔵 → 米沢駅 → 東京',
+  steps: [
+    {
+      title: '朝食後、ホテルをチェックアウト',
+      time: '朝食 6:30〜9:00／9:15までにチェックアウト',
+      icon: '🧳',
+      points: ['荷物をホテルに預けられるか事前に確認します。預けられない場合は駅ロッカーを探せますが、空きがあるとは限りません。'],
+      transitDetail: {
+        method: '徒歩・駅構内移動',
+        route: '東横INN西口 → 米沢駅東口のバス乗り場',
+        specs: ['9:36発のバスに間に合うよう、荷物預けやロッカー利用の時間を含めて移動します。'],
+        links: [{ label: '東横INN米沢駅前：アクセス・宿泊案内', href: 'https://www.toyoko-inn.com/search/detail/00052/' }]
+      }
+    },
+    {
+      title: '冬ダイヤの循環バスで大町一丁目へ',
+      time: '米沢駅東口 9:36発 → 大町一丁目 9:51着',
+      icon: '🚌',
+      points: ['大町一丁目から東光の酒蔵までは約200m・徒歩約3分の目安です。雪道や歩道の状態に合わせて余裕を取ります。'],
+      transitDetail: {
+        method: '市街地循環バス右回り＋徒歩',
+        route: '米沢駅前（東口） → 大町一丁目 → 東光の酒蔵',
+        links: [
+          { label: '米沢市：循環バス右回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10206.html' },
+          { label: 'NAVITIME：大町一丁目からの徒歩ルート（目安）', href: 'https://www.navitime.co.jp/walk/route/guidance/00008122/02301.3400110' }
+        ]
+      }
+    },
+    {
+      title: '酒造資料館 東光の酒蔵を見学',
+      time: '10:00〜11:25',
+      icon: '🍶',
+      points: ['酒造りの道具や資料を見て、併設の蔵元直営店にも立ち寄れます。入館料は一般350円。', '開館9:00〜16:30。1〜3月は毎週火曜休館のため、水曜に訪ねる例です。展示や営業は出発前に確認してください。'],
+      links: [
+        { label: '東光：酒蔵の開館・アクセス', href: 'https://www.sake-toko.co.jp/shop/' },
+        { label: '山形県観光：東光の酒蔵の見学料金', href: 'https://yamagatakanko.com/attractions/detail_10302.html' }
+      ],
+      transitDetail: {
+        method: '徒歩約3分の目安＋市街地循環バス・左回り',
+        route: '東光の酒蔵 → 大町一丁目11:55発 → 米沢駅前（東口）12:11着',
+        specs: ['停留所まで戻る時間を含む例です。冬の積雪や遅延を考え、バス時刻を現地でも確認してください。'],
+        links: [{ label: '米沢市：循環バス左回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10207.html' }]
+      }
+    },
+    {
+      title: '駅そばで昼食を取り、つばさ144号で東京へ',
+      time: '12:15ごろ〜 東京 16:48着',
+      icon: '🚄',
+      points: ['米沢駅1階の「立ちそば処 鷹」は7:00〜18:45営業。列車の前に、そばやうどんなどで昼食を取れます。', '東京行きの参考例は、つばさ144号が米沢14:38発、東京16:48着。車内で昼食を取る場合は、駅構内での購入時間も確保してください。'],
+      links: [
+        { label: 'JR東日本：つばさ144号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/030/030232.html' },
+        { label: 'JR東日本東北総合サービス：立ちそば処 鷹', href: 'https://www.livit.jregroup.ne.jp/detail/182' }
+      ]
+    }
+  ]
+}]} />
 
-<TravelTimeline days={[{ dayNumber: 2, title: '米沢駅 → 上杉神社 → 米沢市上杉博物館 → 米沢駅', steps: [
-  { title: '朝食後、米沢駅東口から循環バスへ', points: ['冬ダイヤの一例は米沢駅前（東口）9時36分発、上杉神社前9時54分着。2026年12月1日〜2027年3月31日の時刻です。'], transitDetail: { method: '米沢市市街地循環バス・右回り', route: '米沢駅前（東口） → 上杉神社前（上杉城史苑）', specs: ['ほかの季節や旅行日の運行は米沢市の最新時刻表で確認。'] }, links: [{ label: '米沢市：右回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10206.html' }] },
-  { title: '上杉神社と松が岬公園', image: yamagataPhoto1795, imageCredit: '山形県（夏の上杉神社）', duration: '散策の目安 45〜60分', points: ['米沢城跡の堀や神社周辺を歩きます。宝物殿などに入る場合は公開日と料金を確認。'], links: [{ label: '上杉神社：アクセス', href: 'https://uesugi-jinja.or.jp/access/' }], transitDetail: { method: '徒歩', route: '上杉神社 → 伝国の杜・米沢市上杉博物館' } },
-  { title: '米沢市上杉博物館', duration: '見学の目安 90分', points: ['上杉家や米沢の歴史に触れます。所蔵品の公開は時期により異なるため、見たい展示の会期を確認。', '開館9〜17時、最終入館16時30分。4〜11月は第4水曜、12〜3月は毎週月曜を基本とし、祝日・年末年始・臨時休館に注意。'], transitDetail: { method: '徒歩・循環バス左回り', route: '博物館 → 上杉神社前 → 米沢駅前（東口）', specs: ['冬ダイヤの一例は上杉神社前13時26分発、米沢駅前（東口）13時45分着。'] }, links: [{ label: '博物館公式：開館と展示', href: 'https://www.denkoku-no-mori.yonezawa.yamagata.jp/sp/index.html' }, { label: '米沢市：左回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10207.html' }] },
-  { title: '米沢駅で昼食・買い物をして帰路へ', points: ['ホテルなどから荷物を受け取り、指定されたつばさに乗車。冬の例は13時45分より後の新幹線に乗り換え時間と食事の余裕がある場合に限ります。'] }
-]}]} />
+## 費用と旅行前の確認
 
-## 費用と条件
+大人1名で博物館の常設展料金が適用された場合、市街地循環バス4回分840円、博物館410円、東光の酒蔵350円の小計は約1,600円です。ここに新幹線・宿泊・食事代は含みません。博物館の企画展期間や展示替えで料金が変わることがあります。
 
-新幹線のJRE POINTとは別に、市街地循環バス運賃、博物館などの観覧料、宿泊費、食事代が必要です。冬ダイヤの例は見学・昼食の時間や積雪による遅れを保証するものではありません。別の時期は最新の時刻表を確認します。
+- どこかにビューーン！の行先と指定列車、乗車日を確認する。指定列車は決定後に変更できません。
+- 初日の行程は米沢10:22着・11:02発バスの接続例。割当列車が異なる場合は、施設と昼食の営業時間を照合して旅程を再構成する。
+- 市街地循環バスの季節ダイヤと運行状況、冬道の歩きやすさを確認する。
+- 博物館の展示会期・料金・休館日、東光の酒蔵の営業日、飲食店の営業時間・予約条件を旅行前に確認する。
+- 酒蔵から駅へ戻る便と復路列車を確認する。駅前で食事を取る場合は、営業状況と列車の発車時刻を照合する。
 
 <TransitBookingHub destination="米沢" station="米沢駅" pref="yamagata" ticketType="dokokani" />
 

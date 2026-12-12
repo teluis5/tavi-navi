@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1798",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_1798.html"
+  },
+  "subject": {
+    "titleJa": "上杉神社",
+    "titleEn": "Uesugi shrine",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "1798",
+      "カテゴリ": [
+        "文化・歴史 / History and Culture"
+      ],
+      "エリア": [
+        "米沢市 / Yonezawa"
+      ],
+      "向き": [
+        "横 / Horizontal"
+      ],
+      "季節": [
+        "夏 / Summer"
+      ],
+      "写真サイズ": "5184px×3456px (13MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_1798.jpg",
+    "width": 5184,
+    "height": 3456,
+    "fileSizeBytes": 12767152,
+    "sha256": "dbbfea754879b26fab20a2c6017f0db483a8488d219c0ecc3c875c180101a30c"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1798.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": false,
+    "creditNotice": "© 山形県観光物産協会"
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_1798.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=1798&type=5",
+    "retrievedAt": "2026-11-25T11:29:54.254163+09:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 山形県観光物産協会",
+      "creditShort": "山形県観光物産協会",
+      "credits": [
+        "山形県観光物産協会"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://yamagatakanko.com/photos/detail_1798.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://yamagatakanko.com/photos/detail_1798.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 山形県観光物産協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1798.html#terms",
+    "termsUrlEn": null,
+    "policyId": "yamagata_photos",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "per_item",
+    "policyNotes": " 画像の権利者は山形県及び提供者。詳細ページの提供者・個別の表示指定を確認し、所有者を推測しない。URLは規約の確認例。 記事プロジェクトコピー: 共有フォト素材は許可済みとして扱うというユーザー確認に基づき掲載。 記事プロジェクトコピー: 共有フォト素材は許可済みとして扱うユーザー確認に基づき掲載。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "creator": "山形県観光物産協会",
+  "creditText": "© 山形県観光物産協会（夏の上杉神社）",
+  "sourceUrl": "https://yamagatakanko.com/photos/detail_1798.html",
+  "license": "写真ダウンロード利用条件",
+  "licenseUrl": "https://yamagatakanko.com/photos/detail_1798.html#terms",
+  "derivative": "原本から最大1200px・WebP品質80で変換。トリミングなし。"
+}
