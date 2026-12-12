@@ -101,5 +101,16 @@
     "storeIds": [],
     "hotelIds": ["5954"],
     "routeIds": ["tendo-yamadera-liner"]
+  },
+  {
+    "id": "akita-dokokani-omagari-yokote-1night-2days",
+    "stationId": "omagari",
+    "nights": 1,
+    "transportModes": ["shinkansen", "train", "walk"],
+    "themes": ["雪まつり", "かまくら文化", "郷土料理", "鉄道旅行"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["8538"],
+    "routeIds": []
   }
 ]
