@@ -202,6 +202,28 @@
     "routeIds": []
   },
   {
+    "id": "iwate-dokokani-ninohe-kunohe-1night-2days",
+    "stationId": "ninohe",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "taxi",
+      "walk"
+    ],
+    "themes": [
+      "九戸城跡",
+      "二戸の食",
+      "南部せんべい",
+      "チョコレート"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [
+      "32073"
+    ],
+    "routeIds": []
+  },
+  {
     "id": "miyagi-dokokani-kurikomakogen-geopark-1night-2days",
     "stationId": "kurikomakogen",
     "nights": 1,
