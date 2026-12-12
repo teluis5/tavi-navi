@@ -134,5 +134,15 @@
     "storeIds": [],
     "hotelIds": [],
     "routeIds": []
+  },
+  {
+    "id": "shizuoka-from-tokyo-2days",
+    "nights": 1,
+    "transportModes": ["shinkansen", "bus", "train", "walk"],
+    "themes": ["三島スカイウォーク", "富士山", "熱海温泉", "來宮神社", "車なし"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
   }
 ]

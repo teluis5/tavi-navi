@@ -1,0 +1,195 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "shizuoka_877",
+  "asset_id": "shizuoka_877",
+  "provider": {
+    "id": "hellonavi_shizuoka",
+    "source_id": "hellonavi_shizuoka",
+    "nameJa": "公益社団法人 静岡県観光協会",
+    "nameEn": "Shizuoka Prefectural Tourism Association",
+    "source_name": "静岡県観光ガイド Hello Navi フォトライブラリー",
+    "organization": "公益社団法人 静岡県観光協会",
+    "libraryName": "フォトライブラリー",
+    "official_url": "https://hellonavi.jp/photo/877",
+    "sourceUrl": "https://hellonavi.jp/photo/877",
+    "raw_id": "877",
+    "photoId": "877"
+  },
+  "subject": {
+    "photoId": "877",
+    "titleJa": "熱海・来宮神社の社殿と境内の大樹",
+    "titleEn": "Main Hall and Sacred Trees at Kinomiya Shrine in Atami",
+    "title_ja": "来宮神社",
+    "title_en": "来宮神社",
+    "prefecture": "静岡県",
+    "city": "静岡県",
+    "cityEn": "Shizuoka",
+    "region": "伊豆エリア",
+    "area": "伊豆エリア",
+    "categories": [
+      "伊豆エリア"
+    ],
+    "rawTitleJa": "来宮神社",
+    "season": "all_year",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "神社社殿",
+      "大楠",
+      "のぼり旗",
+      "境内"
+    ],
+    "tags": [
+      "来宮神社",
+      "熱海",
+      "静岡",
+      "神社",
+      "パワースポット",
+      "大楠",
+      "歴史観光",
+      "参拝"
+    ],
+    "tagsEn": [
+      "Kinomiya Shrine",
+      "Atami",
+      "Shizuoka",
+      "Shrine",
+      "Power Spot",
+      "Sacred Tree"
+    ]
+  },
+  "specs": {
+    "width": 2958,
+    "height": 2336,
+    "orientation": "landscape",
+    "aspectRatio": "1.27:1",
+    "fileSizeBytes": 9846905,
+    "sha256": "03ca867db61d39ea36afd18dd488353929337f754cf76dd9e736a9368e06bdc5",
+    "filename": "shizuoka_877.jpg",
+    "originalFilename": "zcc0Y4MQPtkVjBshTBXId1UjAZZMr8SE69UD0Nwt.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供:静岡県観光協会",
+    "termsUrl": "https://hellonavi.jp/photo/guide"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供:静岡県観光協会",
+    "terms_url": "https://hellonavi.jp/photo/guide",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "観光旅行情報メディア「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "熱海・来宮神社の社殿と境内の大樹（静岡県）- 緑豊かな木々に囲まれた熱海の来宮神社。厳かな雰囲気が漂う境内の美しい社殿と大楠の風景。",
+      "caption": "緑豊かな木々に囲まれた熱海の来宮神社。厳かな雰囲気が漂う境内の美しい社殿と大楠の風景。（写真提供:静岡県観光協会）",
+      "credit": "写真提供:静岡県観光協会",
+      "creditShort": "静岡県観光協会",
+      "credits": [
+        "静岡県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Main Hall and Sacred Trees at Kinomiya Shrine in Atami - Surrounded by lush greenery, the main hall of Kinomiya Shrine in Atami offers a serene and sacred atmosphere with massive trees.",
+      "caption": "Surrounded by lush greenery, the main hall of Kinomiya Shrine in Atami offers a serene and sacred atmosphere with massive trees.",
+      "credit": "© Shizuoka Prefectural Tourism Association",
+      "creditShort": "Shizuoka Prefectural Tourism Association",
+      "credits": [
+        "Shizuoka Prefectural Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/shizuoka_877.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 606,
+    "fileSizeBytes": 142254,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "緑豊かな木々に囲まれた熱海の来宮神社。厳かな雰囲気が漂う境内の美しい社殿と大楠の風景。",
+    "descriptionEn": "Surrounded by lush greenery, the main hall of Kinomiya Shrine in Atami offers a serene and sacred atmosphere with massive trees.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "bottom",
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "green",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "来宮神社の見どころ紹介",
+      "熱海のおすすめパワースポット巡り",
+      "神社仏閣の参拝ガイド"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "写真提供:静岡県観光協会",
+        "modifiedText": null,
+        "sourceUrl": "https://hellonavi.jp/photo/877"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://hellonavi.jp/photo/877"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供:静岡県観光協会",
+    "requiredNoticeOrigin": "official_terms_verified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://hellonavi.jp/photo/guide",
+    "termsUrlEn": null,
+    "policyId": "shizuoka_hellonavi",
+    "policyVerifiedAt": "2026-12-12",
+    "creditRequirement": "generally_required",
+    "policyNotes": "2026-12-12: Hello Navi利用規約第10条の指定クレジット「写真提供:静岡県観光協会」を確認。ワークスペース責任者より13_Assets/photosの共有素材は掲載許可済みと確認。指定表記と掲載目的を遵守。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  }
+}

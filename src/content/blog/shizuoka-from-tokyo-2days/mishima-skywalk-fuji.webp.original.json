@@ -1,0 +1,201 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "shizuoka_640",
+  "asset_id": "shizuoka_640",
+  "provider": {
+    "id": "hellonavi_shizuoka",
+    "source_id": "hellonavi_shizuoka",
+    "nameJa": "公益社団法人 静岡県観光協会",
+    "nameEn": "Shizuoka Prefectural Tourism Association",
+    "source_name": "静岡県観光ガイド Hello Navi フォトライブラリー",
+    "organization": "公益社団法人 静岡県観光協会",
+    "libraryName": "フォトライブラリー",
+    "official_url": "https://hellonavi.jp/photo/640",
+    "sourceUrl": "https://hellonavi.jp/photo/640",
+    "raw_id": "640",
+    "photoId": "640"
+  },
+  "subject": {
+    "photoId": "640",
+    "titleJa": "三島スカイウォークからの富士山と吊橋の絶景",
+    "titleEn": "Mount Fuji and Mishima Skywalk Suspension Bridge",
+    "title_ja": "【しずおか富嶽三十六景】6景 三島スカイウォーク",
+    "title_en": "【しずおか富嶽三十六景】6景 三島スカイウォーク",
+    "prefecture": "静岡県",
+    "city": "静岡県",
+    "cityEn": "Shizuoka",
+    "region": "伊豆エリア",
+    "area": "伊豆エリア",
+    "categories": [
+      "伊豆エリア"
+    ],
+    "rawTitleJa": "【しずおか富嶽三十六景】6景 三島スカイウォーク",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "facility",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "三島スカイウォーク",
+      "富士山",
+      "吊橋",
+      "山林"
+    ],
+    "tags": [
+      "三島スカイウォーク",
+      "富士山",
+      "吊橋",
+      "絶景",
+      "静岡県",
+      "三島市",
+      "観光スポット",
+      "大吊橋"
+    ],
+    "tagsEn": [
+      "Mishima Skywalk",
+      "Mount Fuji",
+      "suspension bridge",
+      "scenic view",
+      "Shizuoka",
+      "landmark"
+    ]
+  },
+  "specs": {
+    "width": 4900,
+    "height": 3268,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 11472919,
+    "sha256": "460bda40dde5ffe850cf004f171b04ee220157a18d3981a89d30a069a8ef8f83",
+    "filename": "shizuoka_640.jpg",
+    "originalFilename": "eNEYFD7eYaOpAxEPf7Hsgzi4n55vyNayacDumpvG.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供:静岡県観光協会",
+    "termsUrl": "https://hellonavi.jp/photo/guide"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供:静岡県観光協会",
+    "terms_url": "https://hellonavi.jp/photo/guide",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "観光旅行情報メディア「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "三島スカイウォークからの富士山と吊橋の絶景（静岡県）- 日本一長い歩行者専用吊橋「三島スカイウォーク」から望む、青空と雄大な富士山の壮麗な絶景パノラマ。",
+      "caption": "日本一長い歩行者専用吊橋「三島スカイウォーク」から望む、青空と雄大な富士山の壮麗な絶景パノラマ。（写真提供:静岡県観光協会）",
+      "credit": "写真提供:静岡県観光協会",
+      "creditShort": "静岡県観光協会",
+      "credits": [
+        "静岡県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Mount Fuji and Mishima Skywalk Suspension Bridge - A magnificent panoramic view of Mount Fuji under a clear blue sky, seen from Mishima Skywalk, Japan's longest pedestrian suspension bridge.",
+      "caption": "A magnificent panoramic view of Mount Fuji under a clear blue sky, seen from Mishima Skywalk, Japan's longest pedestrian suspension bridge.",
+      "credit": "© Shizuoka Prefectural Tourism Association",
+      "creditShort": "Shizuoka Prefectural Tourism Association",
+      "credits": [
+        "Shizuoka Prefectural Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/shizuoka_640.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 65940,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "日本一長い歩行者専用吊橋「三島スカイウォーク」から望む、青空と雄大な富士山の壮麗な絶景パノラマ。",
+    "descriptionEn": "A magnificent panoramic view of Mount Fuji under a clear blue sky, seen from Mishima Skywalk, Japan's longest pedestrian suspension bridge.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "bottom",
+      "left"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "majestic",
+      "serene",
+      "vibrant"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "富士山の絶景スポット紹介",
+      "静岡県の観光モデルコース",
+      "三島スカイウォークの見どころ案内",
+      "絶景吊橋の特集記事"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "写真提供:静岡県観光協会",
+        "modifiedText": null,
+        "sourceUrl": "https://hellonavi.jp/photo/640"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://hellonavi.jp/photo/640"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供:静岡県観光協会",
+    "requiredNoticeOrigin": "official_terms_verified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://hellonavi.jp/photo/guide",
+    "termsUrlEn": null,
+    "policyId": "shizuoka_hellonavi",
+    "policyVerifiedAt": "2026-12-12",
+    "creditRequirement": "generally_required",
+    "policyNotes": "2026-12-12: Hello Navi利用規約第10条の指定クレジット「写真提供:静岡県観光協会」を確認。ワークスペース責任者より13_Assets/photosの共有素材は掲載許可済みと確認。指定表記と掲載目的を遵守。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  }
+}
