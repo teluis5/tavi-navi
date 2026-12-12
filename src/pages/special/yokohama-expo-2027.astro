@@ -12,7 +12,7 @@ const ACCESS_STATIONS = [
     line: '相鉄本線',
     bus: 'シャトルバス約10分',
     walk: '徒歩約25〜30分（約2km）',
-    note: '会場に最も近い駅。徒歩アクセスも可能な距離です。',
+    note: '会場に最も近い駅。徒歩の場合は公式の推奨ルートをご利用ください。',
   },
   {
     name: '三ツ境駅',
@@ -109,35 +109,35 @@ const HOTEL_AREAS = [
       <p class="eyebrow">LATEST NEWS &amp; HIGHLIGHTS</p>
       <h2 id="news-title">花博のニュース・見どころ</h2>
       <p class="lead-note">
-        2027年3月の開幕に向けて、チケットの来場日時予約や主要パビリオン・ゾーンの概要が順次公開されています。
+        公式発表を確認した日：2026年12月12日。販売期限や観覧方法は変更されることがあるため、申込前にリンク先の最新情報もご確認ください。
       </p>
       <ul class="news-list">
         <li class="news-item">
-          <span class="news-tag">予約開始</span>
+          <span class="news-tag">12/15まで</span>
           <div>
-            <h3>「来場日時予約」の受付がスタート（2026年9月18日〜）</h3>
-            <p>入場には来場日時の予約が必要です。日時予約のない券は購入後に予約し、コンビニの日時予約付き券はそのまま入場できます。早割1日券（大人4,900円／通常5,500円）は2027年3月18日まで販売されています。</p>
+            <h3>ガーデンベア×トゥンクトゥンクのコラボチケット</h3>
+            <p>チケットぴあでは2026年12月15日（火）23:59まで販売予定です。券種や在庫を確認し、購入は<a href="https://t.pia.jp/pia/event/event.do?eventCd=2617273" target="_blank" rel="noopener noreferrer">チケットぴあの販売ページ</a>からお手続きください。</p>
           </div>
         </li>
         <li class="news-item">
-          <span class="news-tag">パビリオン</span>
+          <span class="news-tag">12/9発表</span>
           <div>
-            <h3>テーマ館「ねっこ」・日本政府苑・専門ビレッジ</h3>
-            <p>最先端のグリーン技術を体験できる「Urban GX Village」や、農業・食をテーマにした「Farm &amp; Food Village」、世界各国の庭園文化が集う「国際ゾーン」などが予定されています。</p>
+            <h3>会場内外を巡る公式スタンプラリー</h3>
+            <p>会場内に130か所以上、横浜・神奈川・広域関東に39か所のスポットを設置予定。紙のパスポートと専用アプリを連携して楽しむ企画です。<a href="https://expo2027yokohama.or.jp/news/detail/001741.html" target="_blank" rel="noopener noreferrer">公式発表を見る ↗</a></p>
           </div>
         </li>
         <li class="news-item">
-          <span class="news-tag">観覧ルール</span>
+          <span class="news-tag">11/27発表</span>
           <div>
-            <h3>完全事前予約制は少なめ・一部「当日観覧予約」を導入予定</h3>
-            <p>基本的には事前予約なしで回れる展示が中心となる見通しですが、一部の人気展示では来場当日に取得できる「観覧予約」の導入が予定されています。</p>
+            <h3>展示ごとの観覧方法が公表されました</h3>
+            <p>完全予約制、予約と並び列の併用、予約不要の展示があります。テーマ館「ねっこ」など施設ごとの方式は<a href="https://expo2027yokohama.or.jp/assets/docs/news/exhibits_facilities_list_20261127r3.pdf" target="_blank" rel="noopener noreferrer">公式一覧（PDF）</a>をご確認ください。対象施設や運用は変更・追加される場合があります。</p>
           </div>
         </li>
         <li class="news-item">
-          <span class="news-tag">キャラクター</span>
+          <span class="news-tag">入場準備</span>
           <div>
-            <h3>公式マスコット「トゥンクトゥンク」グッズ・コラボ展開</h3>
-            <p>自然界の幸せなエネルギーに反応する公式マスコット「トゥンクトゥンク」の公式グッズやコラボチケットも展開中です。</p>
+            <h3>入場には来場日時予約が必要</h3>
+            <p>日時未予約の券は購入後に公式チケットサイトで予約してください。早割1日券（大人4,900円）は2027年3月18日まで販売予定です。券種・料金は<a href="https://expo2027yokohama.or.jp/tickets-index/" target="_blank" rel="noopener noreferrer">公式チケット情報</a>をご確認ください。</p>
           </div>
         </li>
       </ul>
@@ -157,7 +157,7 @@ const HOTEL_AREAS = [
         </div>
         <div class="spec-row">
           <dt>開場時間</dt>
-          <dd>9:30 〜 21:30（予定）</dd>
+          <dd>9:30 〜 21:30</dd>
         </div>
         <div class="spec-row">
           <dt>会場</dt>
@@ -174,7 +174,7 @@ const HOTEL_AREAS = [
       <p class="eyebrow">ACCESS &amp; SHUTTLE BUS</p>
       <h2 id="access-title">アクセス・最寄り駅（4つの発着駅）</h2>
       <p class="lead-note">
-        会場に直結する鉄道駅はありません。周辺の主要4駅から<strong>事前予約制のシャトルバス</strong>を利用するか、瀬谷駅から徒歩でアクセスします（会場駐車場も事前予約制です）。
+        会場に直結する鉄道駅はありません。周辺の主要4駅から<strong>事前予約制のシャトルバス</strong>を利用できます。瀬谷駅から徒歩の場合は、環状4号線沿いの公式推奨ルート（約2km・25〜30分）をご利用ください。会場駐車場も事前予約制です。
       </p>
 
       <ul class="station-grid">
@@ -229,7 +229,7 @@ const HOTEL_AREAS = [
         <a class="official" href="https://expo2027yokohama.or.jp/faq/guide/" target="_blank" rel="noopener noreferrer">持ち物・貸出の公式FAQを見る ↗</a>
         <a class="official" href="https://expo2027yokohama.or.jp/assets/docs/tickets-index/greenexpo2027-prohibition.pdf" target="_blank" rel="noopener noreferrer">持込禁止物の公式規約を見る（PDF） ↗</a>
         <a class="official" href="https://expo2027yokohama.or.jp/faq/content/" target="_blank" rel="noopener noreferrer">会場内の支払いについて公式FAQを見る ↗</a>
-        <p>公式情報確認日：2026年11月25日</p>
+        <p>公式情報確認日：2026年12月12日</p>
         <a class="official" href="https://expo2027yokohama.or.jp/" target="_blank" rel="noopener noreferrer">
           GREEN×EXPO 2027 公式ウェブサイトを見る <span aria-hidden="true">↗</span>
         </a>
