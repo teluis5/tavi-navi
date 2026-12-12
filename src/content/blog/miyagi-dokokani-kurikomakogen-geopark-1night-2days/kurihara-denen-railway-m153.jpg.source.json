@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-kurihara-denen-m153-2011",
+  "creator": "まも (Mamo)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurihara_Denen_Railway_M153.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "creditText": "写真：まも (Mamo)（Wikimedia Commons・960px縮小版、2011年撮影）",
+  "derivative": "Wikimedia Commonsが生成した960px縮小版を使用。元画像は若柳駅で2011年11月9日に撮影。TravelTimelineの表示枠に合わせてトリミング。",
+  "provider": {
+    "nameJa": "まも (Mamo)",
+    "libraryName": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Kurihara_Denen_Railway_M153.jpg"
+  },
+  "subject": {
+    "titleJa": "若柳駅に停車するくりはら田園鉄道M153形",
+    "prefecture": "宮城県",
+    "city": "栗原市",
+    "photographedAt": "2011-11-09"
+  },
+  "specs": {
+    "filename": "kurihara-denen-railway-m153.jpg",
+    "width": 960,
+    "height": 624,
+    "fileSizeBytes": 206982,
+    "sha256": "45C2778E3669C57DC28C2A3043A14665EF873C5A4521FAC9A6C81117E3876F7F"
+  },
+  "rights": {
+    "licenseId": "CC-BY-SA-3.0",
+    "licenseName": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "まも (Mamo)"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Kurihara_Denen_Railway_M153.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kurihara_Denen_Railway_M153.jpg/960px-Kurihara_Denen_Railway_M153.jpg",
+    "retrievedAt": "2026-12-12"
+  }
+}

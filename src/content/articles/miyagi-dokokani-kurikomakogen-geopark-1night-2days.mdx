@@ -1,52 +1,184 @@
 ---
-title: "どこかにビューーン！くりこま高原駅から栗駒山麓の大地を学ぶ1泊2日"
-description: "駅前のホテルに泊まり、栗駒山麓ジオパークビジターセンターを訪ねます。"
+title: "どこかにビューーン！栗駒山麓ジオパークとくりでんを巡る1泊2日"
+description: "栗駒山麓ジオパークビジターセンターとくりでんミュージアムを訪ねる、東京発1泊2日の参考案。現地移動は事前予約タクシーが成立条件です。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-12
 lang: "ja"
 pref: "miyagi"
 category: "モデルコース"
-season: "通年"
+season: "5月"
 departure: "tokyo"
 duration: "1泊2日"
-tags: ["どこかにビューーン！", "くりこま高原駅", "栗駒山麓ジオパーク", "自然"]
+cities: ["栗原市"]
+heroImageAsset: "miyagi-dokokani-kurikomakogen-geopark-1night-2days/hero-aratozawa-landslide.jpg"
+heroImageAlt: "森林の中に広がる荒砥沢地すべりの航空写真（2009年撮影）"
+tags: ["どこかにビューーン！", "くりこま高原駅", "栗駒山麓ジオパーク", "くりでんミュージアム", "タクシー", "1泊2日"]
 draft: false
 ---
-import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
 import rakutenHotels from '../../data/hotel-catalog';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import aratozawaPhoto from '../../content/blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/hero-aratozawa-landslide.jpg';
+import aratozawaPhotoMeta from '../../content/blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/hero-aratozawa-landslide.jpg.source.json';
+import kuridenPhoto from '../../content/blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/kurihara-denen-railway-m153.jpg';
+import kuridenPhotoMeta from '../../content/blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/kurihara-denen-railway-m153.jpg.source.json';
 
-栗駒山から伊豆沼に至る大地の成り立ちを知る旅。駅前に泊まり、翌日は旧校舎を活用したジオパークの拠点へ向かいます。
+車なしで栗原の地形と地域の鉄道史に触れたい人向けの、東京発1泊2日案です。1日目に栗駒山麓ジオパークビジターセンター、2日目にくりでんミュージアムを訪ね、くりこま高原駅前のホテルエポカに泊まります。
 
-<TrainCondition text="東京〜くりこま高原は指定された直通新幹線。駅からビジターセンターへのタクシーは別料金で、片道約40分です。火曜（祝日は翌平日）・年末年始は休館。往復の配車と料金を事前に確認してください。" />
+以下は、2027年5月12日（水）〜13日（木）を例にした計画です。列車時刻は2026年12月時点の現行平日ダイヤを参考に置いており、2027年5月の運転時刻や「どこかにビューーン！」で割り当てられる列車ではありません。駅と2施設を結ぶタクシーを事前に予約できることが、行程の成立条件です。
 
-栗駒山麓ジオパークとホテルの公式案内をもとにしています（2026年12月5日確認）。
+<TrainCondition text="旅行日と割当列車が決まったら、往復の発着時刻を確認してください。施設間のタクシー予約・料金は未確認です。各便の配車を確保できない場合、この行程どおりには回れません。ビジターセンターは火曜休館（祝日の場合は翌平日）です。" />
 
-## 1日目：駅前に泊まる
+## 1日目：ビジターセンターで栗原の大地を知る
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → くりこま高原駅 → 駅前泊', steps: [
-  { title: '指定列車でくりこま高原駅へ', points: ['翌日の開館と帰りの新幹線を確認します。'], transitDetail: { method: '徒歩', route: 'くりこま高原駅 → ホテルエポカ', specs: ['駅から徒歩約1分。'] }, links: [{ label: 'ホテルエポカ公式', href: 'https://epoca21.co.jp/' }] },
-  { title: 'ホテルエポカに宿泊', image: rakutenHotels.hotelEpoca.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotelEpoca, points: ['駅前の宿に泊まり、翌日のタクシーを予約。食事条件は宿へ確認。'] }
-]}]} />
-
-<DokokaniHotelChoices hotels={[
-  { ...rakutenHotels.hotel11371, note: 'くりこま高原駅からタクシー約10〜15分。移動手段を事前に確認しましょう。' },
-  { ...rakutenHotels.hotel15409, note: 'くりこま高原駅からタクシー約10分。宿泊後の移動も確認しましょう。' }
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '東京駅 → くりこま高原駅 → ビジターセンター → ホテルエポカ',
+    steps: [
+      {
+        leadHeading: '朝の新幹線で栗原へ',
+        title: '東京駅からくりこま高原駅へ',
+        duration: '6:04発 → 8:26着（現行平日ダイヤの参考）',
+        points: [
+          '2026年12月時点の平日参考ダイヤでは「やまびこ51号」が東京6:04発、くりこま高原8:26着。2027年5月の時刻と割当列車は未確認です。',
+          '「どこかにビューーン！」の予約画面で、到着駅と往復の指定列車を確認してから旅程を確定します。'
+        ],
+        transitDetail: { method: '東北新幹線', route: '東京駅 → くりこま高原駅', specs: ['所要約2時間22分の現行参考例'] },
+        links: [{ label: 'JR東日本：やまびこ51号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/010/013011.html' }]
+      },
+      {
+        leadHeading: '荷物を預けて、予約したタクシーへ',
+        title: 'くりこま高原駅からビジターセンターへ',
+        duration: '駅で荷物を預ける時間を含む参考：8:26〜8:45',
+        points: [
+          'JR東日本の駅情報ではコインロッカーを案内しています。大きさ・空き・料金は確認できていないため、荷物が入るかは当日までに確認してください。',
+          '8:45頃に駅を出て、車で約40分。9:25頃の到着を見込む参考時刻です。タクシーの予約成立と実際の所要時間は未確認です。'
+        ],
+        transitDetail: { method: '事前予約タクシー', route: 'くりこま高原駅 → 栗駒山麓ジオパークビジターセンター', specs: ['8:45頃発 → 9:25頃着の参考', '片道約40分（市公式案内）'] },
+        links: [
+          { label: 'JR東日本：くりこま高原駅の設備', href: 'https://www.jreast.co.jp/estation/station/info.aspx?StationCd=632' },
+          { label: '栗原市：ビジターセンターの案内', href: 'https://www.kuriharacity.jp/geopark/060/index.html' }
+        ]
+      },
+      {
+        leadHeading: '床面航空写真と大型シアターで地形をたどる',
+        title: '栗駒山麓ジオパークビジターセンター',
+        duration: '9:25頃〜10:55頃（見学90分の参考）',
+        image: aratozawaPhoto,
+        imageMetadata: aratozawaPhotoMeta,
+        imageCredit: 'Peka / 国土地理院',
+        points: [
+          '床一面の航空写真で栗駒山から伊豆沼・内沼までを見渡し、大型スクリーンの映像で荒砥沢地すべりなどを学べます。写真は2009年撮影の荒砥沢地すべりです。',
+          '5月の開館時間は9:00〜17:00、入館無料。休館日は火曜日（祝日の場合は翌平日）と年末年始です。'
+        ],
+        transitDetail: { method: '事前予約タクシー', route: 'ビジターセンター → くりこま高原駅', specs: ['11:00頃に時間指定で迎車を依頼する参考', '車で約40分。運転手の現地待機は前提にしません。'] },
+        links: [
+          { label: '栗原市：施設・開館案内', href: 'https://www.kuriharacity.jp/geopark/060/index.html' },
+          { label: '栗原市：施設紹介', href: 'https://www.kuriharacity.jp/geopark/060/020/PAGE000000000000005215.html' }
+        ]
+      },
+      {
+        leadHeading: '駅に戻ってからホテルで昼食とチェックイン',
+        title: 'ホテルエポカ・B&Jキッチン',
+        duration: '11:50頃〜12:50頃 昼食／12:50頃〜15:00 チェックイン前の自由時間（待機場所・荷物預け要確認）',
+        image: rakutenHotels.hotelEpoca.imageUrl,
+        imageCredit: '楽天トラベル',
+        hotelData: rakutenHotels.hotelEpoca,
+        points: [
+          '駅から徒歩約1分のホテル内レストランで昼食。11:50頃〜12:50頃は行程上の目安です。現行のランチ営業は11:00〜14:30（ラストオーダー14:00）、定休日は第3水曜日。2027年5月12日は第2水曜日ですが、当日の営業を確認してください。',
+          'チェックインは15:00です。昼食後の待機場所と早着時の荷物預かりは未確認です。ホテルへ荷物預かりと館内での待機可否を事前に問い合わせてください。預けられない場合に駅ロッカーを使うなら、空き・サイズ・利用時間・料金を確認してください。どちらも確保済みとはしていません。',
+          '宿泊予約リンクには広告を含みます。料金と朝食の有無は予約画面で確認してください。'
+        ],
+        links: [
+          { label: 'ホテルエポカ公式：宿泊・チェックイン', href: 'https://epoca21.co.jp/stay' },
+          { label: 'ホテルエポカ公式：レストラン営業時間', href: 'https://epoca21.co.jp/restaurant' }
+        ]
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: 'ホテルエポカ → くりでんミュージアム → くりこま高原駅 → 東京駅',
+    steps: [
+      {
+        leadHeading: 'チェックアウト後、駅で荷物を預ける',
+        title: 'ホテルエポカからくりこま高原駅へ',
+        duration: '朝〜10:00頃',
+        points: [
+          'ホテルのチェックアウトは10:00。朝食の提供時間や宿泊プランに含まれるかを予約時に確認してください。',
+          '駅のコインロッカーへ荷物を預けてから、予約したタクシーに乗る想定です。ロッカーのサイズ・空き・料金は未確認です。'
+        ],
+        transitDetail: { method: '徒歩・事前予約タクシー', route: 'ホテルエポカ → くりこま高原駅（荷物預け） → くりでんミュージアム', specs: ['ホテルから駅は徒歩約1分', '駅を10:00頃発、ミュージアム10:15頃着の参考'] },
+        links: [
+          { label: 'ホテルエポカ公式：宿泊案内', href: 'https://epoca21.co.jp/stay' },
+          { label: 'JR東日本：くりこま高原駅の設備', href: 'https://www.jreast.co.jp/estation/station/info.aspx?StationCd=632' }
+        ]
+      },
+      {
+        leadHeading: '廃線になった栗原電鉄の車両と資料にふれる',
+        title: 'くりでんミュージアム',
+        duration: '10:15頃〜11:45頃（見学90分の参考）',
+        image: kuridenPhoto,
+        imageMetadata: kuridenPhotoMeta,
+        imageCredit: 'まも (Mamo)',
+        points: [
+          '開館は10:00〜17:00（最終入館16:00）、一般入館料500円。火曜日（祝日の場合は翌日）と年末年始は休館です。',
+          '写真は若柳駅で2011年に撮影されたM153形です。現在の館内展示や車両状態を示す写真ではありません。'
+        ],
+        transitDetail: { method: '事前予約タクシー', route: 'くりでんミュージアム → くりこま高原駅', specs: ['12:00頃に迎車、12:15頃に駅へ戻る参考', '所要約10分は観光案内の目安。予約・料金は未確認。'] },
+        links: [
+          { label: 'くりでんミュージアム公式：利用案内', href: 'https://www.kuridenpark.com/guide' },
+          { label: 'くりでんミュージアム公式：アクセス', href: 'https://www.kuridenpark.com/access' }
+        ]
+      },
+      {
+        leadHeading: '帰りの新幹線まで駅前で昼食',
+        title: 'ホテルエポカ・B&Jキッチン',
+        duration: '12:30頃〜13:30頃',
+        points: [
+          '駅から徒歩約1分。現行のランチ営業は11:00〜14:30（ラストオーダー14:00）、定休日は第3水曜日です。',
+          '食後は駅へ戻って荷物を受け取り、15:00発の参考列車まで乗車準備をします。'
+        ],
+        transitDetail: { method: '徒歩', route: 'くりこま高原駅 → ホテルエポカ → くりこま高原駅', specs: ['駅から徒歩約1分。荷物の受け取り時間を確保します。'] },
+        links: [{ label: 'ホテルエポカ公式：レストラン営業時間', href: 'https://epoca21.co.jp/restaurant' }]
+      },
+      {
+        leadHeading: '現行ダイヤの参考列車で東京へ',
+        title: 'くりこま高原駅から帰路へ',
+        duration: '15:00発 → 17:24着（現行平日ダイヤの参考）',
+        points: [
+          '2026年12月時点の平日参考ダイヤでは「やまびこ60号」がくりこま高原15:00発、東京17:24着。2027年5月の時刻と割当列車は未確認です。',
+          '13:30頃には駅へ戻る計画ですが、タクシー遅延や荷物の状況を考えて、旅行日が決まったら実際の発車時刻と必要な余裕を再確認してください。'
+        ],
+        transitDetail: { method: '東北新幹線', route: 'くりこま高原駅 → 東京駅', specs: ['所要約2時間24分の現行参考例'] },
+        links: [{ label: 'JR東日本：やまびこ60号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/020/021871.html' }]
+      }
+    ]
+  }
 ]} />
 
-## 2日目：大地と暮らしを学ぶ
+## 費用の目安
 
-<TravelTimeline days={[{ dayNumber: 2, title: 'くりこま高原駅 → ジオパークビジターセンター → くりこま高原駅', steps: [
-  { title: '駅からビジターセンターへ', points: ['往復の配車・待機・料金を相談してから出発します。'], transitDetail: { method: 'タクシー', route: 'くりこま高原駅 → 栗駒山麓ジオパークビジターセンター', specs: ['車で約40分。天候や道路状況で変動。'] }, links: [{ label: '栗駒山麓ジオパーク：施設案内', href: 'https://www.kuriharacity.jp/geopark/060/index.html' }] },
-  { title: 'ビジターセンターを見学', duration: '見学の目安 90分', points: ['航空写真や大画面の映像から、火山・地すべりと地域の暮らしを学びます。入館無料、営業時間は季節により異なります。'], transitDetail: { method: 'タクシー', route: 'ビジターセンター → くりこま高原駅', specs: ['迎えを手配し、指定列車に十分な余裕を確保。'] }, links: [{ label: '栗駒山麓ジオパーク：開館・休館', href: 'https://www.kuriharacity.jp/geopark/060/index.html' }] },
-  { title: 'くりこま高原駅から指定新幹線で帰る', points: ['駅に戻って宿の荷物を受け取る場合は、その時間も確保します。'] }
-]}]} />
+ビジターセンターは無料、くりでんミュージアムは一般500円です。タクシーは国土交通省の宮城地区運賃と道路距離を使った単純計算で、駅とビジターセンターの片道約8,100円、駅とミュージアムの片道約3,200円が参考額です。両施設を往復する4区間の合計は約22,600円ですが、実際の見積もりではありません。待機・迎車・渋滞などは含まず、乗車人数で割る前の概算です。運賃はタクシー会社に確認してください（[国土交通省東北運輸局：宮城地区の運賃表](https://wwwtb.mlit.go.jp/tohoku/yg/press/yg_press_20260602_yuso.pdf#page=10)）。
 
-## 費用と条件
+宿泊料金、昼食代、新幹線の費用はこの参考額に含めていません。宿泊プランと料金は予約画面で確認してください。
 
-新幹線のJRE POINTに加え、宿泊・食事と往復タクシー代が必要です。片道距離が長いため、乗車前に運賃の目安を確認。積雪や道路事情によっては訪問を取りやめます。
+## 日帰りではなく1泊2日にする理由
 
-<TransitBookingHub destination="栗原" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
+ビジターセンターだけなら、朝の列車と往復タクシーが確保できる場合に日帰りで訪ねる余地があります。一方、このコースは栗原の地形を学ぶセンターと、地域の鉄道史にふれるくりでんミュージアムの両方を目的にしています。タクシーの区間予約と食事時間を無理なく分けるため、標準案は1泊2日としました。日帰りで両施設を回る計画は、往復列車と複数区間の配車が成立すると確認できる場合に限ってください。
+
+## 予約前に確認すること
+
+- **新幹線と割当列車**：2027年5月のダイヤは未確認です。どこかにビューーン！で割り当てられた往復列車の時刻を確認してください。
+- **タクシー**：1日目は駅8:45頃発・センター11:00頃迎車、2日目は駅10:00頃発・ミュージアム12:00頃迎車を想定しています。[栗原市観光物産協会のタクシー一覧](https://visit-kurihara.travel/access)に掲載された会社へ、時間指定の配車、料金、迎車条件を相談してください。今回の予約成立は確認できていません。
+- **荷物と待ち時間**：駅ロッカーの大きさ・空き・料金、ホテルの早着時の荷物預かり、昼食後にチェックインまで過ごせる場所は未確認です。大きな荷物はホテルにも事前相談してください。
+- **営業**：ビジターセンター、くりでんミュージアム、B&Jキッチンの営業日・営業時間は変更されることがあります。訪問前に各公式ページで再確認してください。
+
+<TransitBookingHub destination="栗原・栗駒山麓" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
+
+<RelatedCourseCards pref="miyagi" currentSlug="miyagi-dokokani-kurikomakogen-geopark-1night-2days" />
 
 [くりこま高原駅ガイドへ戻る](/special/dokokanibyun/station/kurikomakogen/)

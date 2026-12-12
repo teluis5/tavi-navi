@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-aratozawa-landslide-gsi-2009",
+  "creator": "Peka / 国土地理院",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Aratozawa_Landslide_Site_on_2009-06-02.jpg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "creditText": "航空写真：Peka / 国土地理院（Wikimedia Commons・960px縮小版、表示時トリミング）",
+  "derivative": "Wikimedia Commonsが生成した960px縮小版を使用。元画像はPekaが国土地理院の航空写真を切り出したもの。記事のヒーローおよびTravelTimelineでは表示枠に合わせてトリミング。",
+  "provider": {
+    "nameJa": "Peka / 国土地理院",
+    "libraryName": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Aratozawa_Landslide_Site_on_2009-06-02.jpg"
+  },
+  "subject": {
+    "titleJa": "荒砥沢地すべりの航空写真",
+    "prefecture": "宮城県",
+    "city": "栗原市",
+    "photographedAt": "2009-06-02"
+  },
+  "specs": {
+    "filename": "hero-aratozawa-landslide.jpg",
+    "width": 960,
+    "height": 1280,
+    "fileSizeBytes": 569791,
+    "sha256": "E8D282E5561F47669CB4E9BE6BE04A322C662FADF5B760F1E343318E27DB262B"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "Creative Commons Attribution 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "Peka / 国土地理院"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Aratozawa_Landslide_Site_on_2009-06-02.jpg",
+    "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Aerial_photograph_of_Aratozawa_Landslide_Site_on_2009-06-02.jpg/960px-Aerial_photograph_of_Aratozawa_Landslide_Site_on_2009-06-02.jpg",
+    "retrievedAt": "2026-12-12"
+  }
+}

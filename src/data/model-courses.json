@@ -79,5 +79,16 @@
       "84786"
     ],
     "routeIds": []
+  },
+  {
+    "id": "miyagi-dokokani-kurikomakogen-geopark-1night-2days",
+    "stationId": "kurikomakogen",
+    "nights": 1,
+    "transportModes": ["shinkansen", "taxi", "walk"],
+    "themes": ["ジオパーク", "地形", "鉄道史", "車なし"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["16180"],
+    "routeIds": []
   }
 ]
