@@ -898,6 +898,26 @@
     "routeIds": []
   },
   {
+    "id": "yamagata-dokokani-oishida-ginzan-1night-2days",
+    "stationId": "oishida",
+    "nights": 1,
+    "transportModes": [
+      "shinkansen",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "温泉街",
+      "温泉",
+      "冬景色",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
     "id": "yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days",
     "stationId": "oishida",
     "nights": 2,

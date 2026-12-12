@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1548",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_1548.html"
+  },
+  "subject": {
+    "titleJa": "銀山温泉",
+    "titleEn": "Ginzan Hot Springs(Ginzan Onsen)",
+    "prefecture": "山形県",
+    "sourceFields": {
+      "ID": "1548",
+      "カテゴリ": [
+        "温泉 / Hot Springs",
+        "街並み / Streets"
+      ],
+      "エリア": [
+        "尾花沢市 / Obanazawa"
+      ],
+      "向き": [
+        "縦 / Vertical"
+      ],
+      "季節": [
+        "冬 / Winter"
+      ],
+      "写真サイズ": "3456px×5184px (11MB)"
+    },
+    "description": ""
+  },
+  "specs": {
+    "filename": "yamagata_1548.jpg",
+    "width": 3456,
+    "height": 5184,
+    "fileSizeBytes": 10707699,
+    "sha256": "91770fbc64057e9f956e1f8f96ca84436d7788ee36bdf43ba3a75a266667135c"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1548.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": false,
+    "creditNotice": "© 山形県観光物産協会"
+  },
+  "source": {
+    "detailUrl": "https://yamagatakanko.com/photos/detail_1548.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=1548&type=5",
+    "retrievedAt": "2026-11-25T02:38:11.138427+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 山形県観光物産協会",
+      "creditShort": "山形県観光物産協会",
+      "credits": [
+        "山形県観光物産協会"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://yamagatakanko.com/photos/detail_1548.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://yamagatakanko.com/photos/detail_1548.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 山形県観光物産協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1716.html",
+    "termsUrlEn": null,
+    "policyId": "yamagata_photos",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "per_item",
+    "policyNotes": "画像の権利者は山形県及び提供者。詳細ページの提供者・個別の表示指定を確認し、所有者を推測しない。URLは規約の確認例。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  }
+}

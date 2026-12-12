@@ -1,46 +1,140 @@
 ---
-title: "大石田駅から銀山温泉へ｜温泉街に泊まる1泊2日"
-description: "大石田駅を起点に銀山温泉へ向かう旅。路線バスと冬季規制を確認して計画します。"
+title: "雪の銀山温泉に泊まる｜大石田駅から宿の送迎で向かう1泊2日"
+description: "東京から大石田へ新幹線で向かい、予約した宿の送迎で銀山温泉へ。駅そば、雪の温泉街、宿の湯を楽しむ車なしの冬の行程です。"
+heroImageAsset: "yamagata-dokokani-oishida-ginzan-1night-2days/hero.webp"
+heroImageAlt: "雪の積もった銀山温泉で、川沿いの木造旅館に明かりがともる"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "yamagata"
 category: "モデルコース"
-season: "通年"
+season: "冬（12月〜3月）"
 departure: "tokyo"
 duration: "1泊2日"
-tags: ["どこかにビューーン！", "大石田駅", "銀山温泉"]
+cities: ["oishida", "obanazawa"]
+tags: ["どこかにビューーン！", "大石田駅", "銀山温泉", "冬", "車なし"]
 draft: false
 ---
 import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
-import TourismPhoto from '../../components/TourismPhoto.astro';
-import photoGinzan from '../blog/dokokani-oishida-ginzan-1night-2days/yamagata_172.jpg';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import { buildRakutenTravelUrl } from '../../utils/affiliate';
+import photoGinzanDay from '../blog/yamagata-dokokani-oishida-ginzan-1night-2days/day-street.webp';
+import metaGinzanDay from '../blog/yamagata-dokokani-oishida-ginzan-1night-2days/day-street.webp.source.json';
+import photoGinzanNight from '../blog/yamagata-dokokani-oishida-ginzan-1night-2days/night-street.webp';
+import metaGinzanNight from '../blog/yamagata-dokokani-oishida-ginzan-1night-2days/night-street.webp.source.json';
+import photoGinzanMorning from '../blog/yamagata-dokokani-oishida-ginzan-1night-2days/morning-street.webp';
+import metaGinzanMorning from '../blog/yamagata-dokokani-oishida-ginzan-1night-2days/morning-street.webp.source.json';
 
-銀山川沿いに木造旅館が並ぶ銀山温泉へ。宿を確保し、湯と夜の温泉街を楽しむ旅です。
+銀山温泉の雪景色と温泉を目的にした、車なしの1泊2日です。大石田駅で昼食をとってから宿の送迎で温泉街へ入り、夕方・夜・翌朝に分けて歩きます。宿泊予約と往復の送迎予約を先に済ませてから、列車を手配してください。
 
-<TourismPhoto src={photoGinzan} alt="銀山温泉の夏の夜景" caption="夏の銀山温泉。川沿いの旅館に明かりがともる頃の風景です。" credit="写真提供：山形県" creditUrl="https://yamagatakanko.com/photos/detail_172.html" />
+<TrainCondition text="時刻は2026年12月のJR東日本時刻表を使った例です。行きは東京7:12発・大石田10:29着のつばさ123号、帰りは大石田13:33発・東京16:48着のつばさ144号。指定日での運転と「どこかにビューーン！」の利用条件を確認してください。旅館 永澤平八の送迎は電話予約が必要で、迎えは大石田駅13:40発、送りは旅館10:00発です。2026年12月19日〜2027年3月7日の冬季交通案内では、温泉街に宿泊する人は宿の交通案内を確認するよう案内されています。旅行日にも往復送迎が運行することを宿に確認してください。" />
 
-<TrainCondition text="東京〜大石田は指定された直通新幹線です。路線バスや宿泊は別料金。宿泊前に往復の交通と冬季規制を確認してください。" />
+## 1日目：大石田で昼食をとり、宿の送迎で銀山温泉へ
 
-施設・交通の公式案内を2026年12月5日に確認しています。営業時間や運行は旅行前に再確認してください。
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '新幹線で大石田へ。昼食後、銀山温泉に宿泊',
+    steps: [
+      {
+        title: '東京駅7:12発「つばさ123号」で大石田駅へ',
+        duration: '大石田駅10:29着（2026年12月の時刻表例）',
+        points: ['東京から大石田まで直通の山形新幹線を利用します。列車の運転日と、申込時に選べる列車を旅行日に合わせて確認してください。'],
+        links: [{ label: 'JR東日本：つばさ123号の停車駅・時刻', href: 'https://timetables.jreast.co.jp/2612/train/000/001861.html' }],
+        transitDetail: { method: '駅舎内を徒歩', route: '大石田駅の改札 → そば処ふうりゅう', specs: ['ふうりゅうは大石田駅舎内。開店は11:00です。'] }
+      },
+      {
+        title: '駅そば「ふうりゅう」で昼食',
+        duration: '11:00〜12:00ごろを目安に',
+        points: ['大石田町の案内では、地元産そば粉100％の石臼挽き二八そばを提供。営業時間は11:00〜14:00、木曜定休です。行程は木曜にかからない日程を例にしています。', '食後は駅で休憩し、13:40発の宿送迎に合わせて乗り場を確認します。駅周辺の観光は加えず、送迎に遅れない行程です。'],
+        links: [{ label: '大石田町：そば処ふうりゅうの案内', href: 'https://www.town.oishida.yamagata.jp/kankou/sobakaidou/sobakaido1.html' }],
+        transitDetail: { method: '旅館の無料送迎（電話予約）', route: '大石田駅13:40発 → 旅館 永澤平八', specs: ['迎えは13:40または15:45。利用日の2日前までに旅館へ電話予約。', '冬季に送迎が運行するか、銀山温泉の当日の入場・交通条件に合うかを旅館へ確認。'], links: [{ label: '旅館 永澤平八：送迎と交通アクセス', href: 'https://www.nagasawa-heihachi.com/access' }, { label: '銀山温泉公式：2026年のアクセス案内', href: 'https://www.ginzanonsen.jp/blog/archives/620' }] }
+      },
+      {
+        title: '旅館 永澤平八にチェックインして温泉へ',
+        categoryLabel: '温泉旅館',
+        image: 'https://trvimg.r10s.jp/share/image_up/148966/origin/4d369865b150f34c44c1fe37fd73a781238a42cf.47.1.26.2.jpg',
+        imageCredit: '楽天トラベル',
+        hotelData: { rakutenUrl: buildRakutenTravelUrl({ hotelNo: '148966' }) },
+        points: ['基本のチェックインは14:00〜18:00。夕食は17:30・18:00・18:30開始から選びます。遅い到着で夕食に間に合わないことがないよう、送迎予約時に到着見込みと食事時刻を旅館へ確認してください。', '館内には階段や段差が多く、エレベーターはありません。キャリーケースはMサイズまでの案内です。荷物は小さくまとめます。'],
+        links: [{ label: '旅館公式：館内・食事・温泉', href: 'https://www.nagasawa-heihachi.com/facility' }, { label: '楽天トラベル：旅館 永澤平八', href: 'https://hotel.travel.rakuten.co.jp/hinfo/?f_no=148966' }],
+        transitDetail: { method: '徒歩', route: '旅館 永澤平八 → 銀山温泉街', specs: ['旅館は温泉街の中央にあります。積雪・凍結時は歩ける範囲を短くします。'] }
+      },
+      {
+        title: '夕食前に雪の銀山温泉街を歩く',
+        duration: '宿への到着後、夕食まで',
+        image: photoGinzanDay,
+        imageMetadata: metaGinzanDay,
+        points: ['宿から白銀橋へ進み、銀山川沿いに木造旅館が続く温泉街を上流へ歩きます。雪道が歩ける状態なら白銀の滝まで往復し、夕食時刻に合わせて宿へ戻ります。', '滝までの散策路は雪や凍結、冬季閉鎖の状況を現地で確認してください。通行できない場合は温泉街の通りを歩いて戻ります。'],
+        links: [{ label: '尾花沢市観光物産協会：銀山温泉の散策コース', href: 'https://obanazawa-kankou.jp/ginzan-onsen/' }],
+        transitDetail: { method: '徒歩', route: '旅館 → 白銀橋 → 銀山川沿いの温泉街 → 白銀の滝（通行可能な場合） → 旅館', specs: ['予約した夕食開始時刻に遅れないよう、宿へ戻ります。'] }
+      },
+      {
+        title: '夕食後は灯りのともる温泉街へ',
+        duration: '食事後、天候と足元を見て短時間',
+        image: photoGinzanNight,
+        imageMetadata: metaGinzanNight,
+        points: ['冬の夕景を楽しむ散策は、雪道が凍る前後に合わせて短めに。旅館の浴場はチェックイン後から23:00まで利用できます。'],
+        links: [{ label: '旅館 永澤平八：館内・入浴時間', href: 'https://www.nagasawa-heihachi.com/facility' }]
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '温泉街の朝を歩き、送迎で大石田駅へ',
+    steps: [
+      {
+        title: '朝風呂と朝食のあと、温泉街を歩く',
+        duration: '朝風呂5:30〜／朝食7:30〜8:00／散策8:00〜9:20の目安',
+        image: photoGinzanMorning,
+        imageMetadata: metaGinzanMorning,
+        points: ['朝風呂は5:30から利用できます。朝食後は8:00〜9:20を目安に、宿から白銀橋、銀山川沿いの温泉街を歩いて宿へ戻ります。雪や凍結がある日は散策を短くし、旅館の集合時刻を優先してください。', '9:20ごろまでに宿へ戻って荷物をまとめ、チェックアウト。送迎は9:40にフロント集合です。'],
+        transitDetail: { method: '徒歩', route: '旅館 → 白銀橋 → 銀山川沿いの温泉街 → 旅館', specs: ['白銀の滝まで歩く場合は、当日の積雪・遊歩道の状況を宿で確認してください。', '10:00発の送迎に乗るため、9:40までに戻ります。'] }
+      },
+      {
+        title: '旅館10:00発の送迎で大石田駅へ',
+        points: ['送りは10:00発の1便で、9:40にフロント集合。迎えと同様、利用日の2日前までに電話で予約します。', '10:00の送迎出発から13:33の列車発車までは3時間33分ありますが、この全体時間を駅で過ごせる乗換時間とは見込みません。雪道の所要時間と駅への到着見込みを旅館に確認し、列車に間に合う計画か判断してください。'],
+        links: [{ label: '旅館 永澤平八：送迎の時刻', href: 'https://www.nagasawa-heihachi.com/access' }],
+        transitDetail: { method: '旅館の無料送迎', route: '旅館 永澤平八10:00発 → 大石田駅', specs: ['駅への到着見込みは道路状況によって変わります。旅館に確認し、雪による遅れも含めて列車に間に合うか判断してください。'] }
+      },
+      {
+        title: '大石田駅で昼食をとり、つばさ144号へ',
+        duration: '列車は大石田駅13:33発の時刻表例',
+        points: ['送迎の到着が早く、店の営業に間に合えば、駅舎内の「ふうりゅう」でそばを食べます。11:00〜14:00営業・木曜定休のため、木曜は避けて日程を組みます。', '送迎が遅れたり臨時休業になったりすると駅そばを食べられない場合があります。列車時刻と店の営業を旅行前に確認し、必要なら軽食を用意してください。'],
+        links: [{ label: 'JR東日本：つばさ144号の停車駅・時刻', href: 'https://timetables.jreast.co.jp/2612/train/030/030232.html' }, { label: '大石田町：そば処ふうりゅうの案内', href: 'https://www.town.oishida.yamagata.jp/kankou/sobakaidou/sobakaido1.html' }],
+        transitDetail: { method: '山形新幹線 つばさ144号', route: '大石田駅13:33発 → 東京駅16:48着', specs: ['2026年12月の時刻表例です。運転日・発着時刻を乗車日に合わせて確認してください。'] }
+      },
+      {
+        title: '東京駅に到着',
+        points: ['温泉街の散策と宿の湯を中心にした1泊2日の行程です。大石田駅から別の観光地を回る予定を加える場合は、泊数と列車・送迎の組み合わせを組み直してください。']
+      }
+    ]
+  }
+]} />
 
-## 1日目：大石田から温泉街へ
+## 予約前に確認すること
 
-1. 東京駅から指定列車で大石田駅へ。昼食をとり、銀山温泉行きの路線バスに乗ります。はながさバスは予約不要・先着順で、大人片道1,000円。旅館の送迎を利用できる場合は宿に条件を確認します。
-2. 銀山温泉に着いたら宿へ。温泉で一息つき、川沿いの町並みを歩きます。積雪時は滑りにくい靴を用意しましょう。
-3. 宿で夕食をとり、灯りのともる温泉街を楽しみます。
+- **宿泊と送迎を先に予約**：旅館 永澤平八の駅迎えは13:40・15:45、送りは10:00（9:40フロント集合）。送迎は電話予約が必要で、2日前までに申し込みます。冬季に運行する便と乗り場は宿へ再確認してください。
+- **冬の交通規制**：2026年12月19日〜2027年3月7日の銀山温泉公式案内では、温泉街に宿泊する人は宿の交通案内を確認するよう示されています。旅行日にも宿の送迎が運行するか確認してください。送迎を予約できない場合は、旅館と銀山温泉案内所に宿泊者が利用できる方法を確認してから日程を決めます。
+- **列車と駅そば**：新幹線の時刻は2026年12月の例です。そば処ふうりゅうは11:00〜14:00、木曜定休。運転日と営業日を照合し、木曜にかからない日程を選びます。
+- **宿の設備と食事**：夕食開始時刻・プラン料金・客室条件は予約時に確認。館内に階段や段差があり、キャリーケースはMサイズまでです。
+- **雪道**：滑りにくい靴と小さめの荷物で歩き、積雪や凍結が強いときは街歩きを短くします。
 
-## 2日目：朝の銀山と大石田
+施設・交通情報は2026年12月13日に確認しました。予約時にも、JR東日本の運転日、旅館の送迎、銀山温泉の冬季アクセス案内を確認してください。
 
-1. 朝食後、宿からバス停までの移動に余裕を持って出発。路線バスまたは事前に確認した宿の送迎で大石田駅へ戻ります。
-2. 時間があれば駅周辺で昼食や土産を探し、指定列車で東京へ。
+## 費用の目安
 
-## 交通と予約
+- **宿泊費**：客室・食事プラン・日程で変わるため、予約時に料金を確認してください。
+- **宿の送迎**：旅館 永澤平八の大石田駅送迎は無料です。
+- **入湯税**：楽天トラベルの施設案内では、大人1人150円が別途必要です。
+- **新幹線・昼食**：乗車日や購入方法、注文内容で変わるため、予約画面と店頭で確認してください。どこかにビューーン！の必要ポイント・申込条件も利用時点の案内を確認します。
 
-路線バスは便数が限られ、冬は雪で遅れることがあります。宿の空室と合わせて往復のバス時刻を確認してください。2026年12月19日〜2027年3月7日は冬季の交通規制が案内されています。宿泊客の移動方法は宿に確認し、日帰り観光を組み合わせる場合も温泉組合の最新案内に従ってください。
-
-[はながさバス：時刻・運賃](https://www.hanagasa-bus-taisei.co.jp/base.html)／[銀山温泉公式：アクセス](https://www.ginzanonsen.jp/blog/archives/620)／[山形県公式：銀山温泉](https://yamagatakanko.com/attractions/detail_2832.html)
+## 予約・関連記事
 
 <TransitBookingHub destination="銀山温泉" station="大石田駅" pref="yamagata" ticketType="dokokani" />
 
-[大石田駅ガイドへ戻る](/special/dokokanibyun/station/oishida/)
+<RelatedCourseCards pref="yamagata" currentSlug="yamagata-dokokani-oishida-ginzan-1night-2days" />
+
+[大石田駅のコース一覧へ](/special/dokokanibyun/station/oishida/)
