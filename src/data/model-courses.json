@@ -155,5 +155,16 @@
     "storeIds": [],
     "hotelIds": [],
     "routeIds": []
+  },
+  {
+    "id": "miyagi-dokokani-furukawa-yubikan-naruko-2nights-3days",
+    "stationId": "furukawa",
+    "nights": 2,
+    "transportModes": ["shinkansen", "train", "walk"],
+    "themes": ["伊達家の歴史", "庭園", "感覚体験", "共同浴場", "温泉街散策"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["9300"],
+    "routeIds": []
   }
 ]

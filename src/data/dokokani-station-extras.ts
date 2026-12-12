@@ -363,9 +363,9 @@ export const stationAccess: Record<string, { href: string; route: string; method
       "method": "徒歩"
     },
     {
-      "href": "/miyagi/dokokani-furukawa-yubikan-1night-2days/",
-      "route": "古川駅 → スマイルホテル古川",
-      "method": "徒歩"
+      "href": "/miyagi/dokokani-furukawa-yubikan-naruko-2nights-3days/",
+      "route": "古川駅 → 醸室 → 有備館 → 鳴子温泉",
+      "method": "徒歩・JR陸羽東線"
     },
     {
       "href": "/miyagi/dokokani-furukawa-naruko-1night-2days/",

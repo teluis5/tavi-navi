@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "Kamuro_Furukawa_exterior_20261104",
+  "creator": "畠山紳悟",
+  "creditText": "撮影：畠山紳悟 / Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamuro_Furukawa_exterior_20261104.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "derivative": "画像ファイルは原本JPEGのまま。タイムラインの16:9枠でCSS object-fit: cover表示するため、上下をトリミング。",
+  "subject": {
+    "titleJa": "醸室の外観と店舗案内板",
+    "shootingDate": "2026-11-04",
+    "season": "晩秋"
+  },
+  "specs": {
+    "filename": "Kamuro_Furukawa_exterior_20261104.jpg",
+    "width": 1477,
+    "height": 1108,
+    "fileSizeBytes": 396442
+  },
+  "rights": {
+    "creditRequired": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changesIndicated": true
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Kamuro_Furukawa_exterior_20261104.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Kamuro_Furukawa_exterior_20261104.jpg",
+    "retrievedAt": "2026-12-13"
+  }
+}

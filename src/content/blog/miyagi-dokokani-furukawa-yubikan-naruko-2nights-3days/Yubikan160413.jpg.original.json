@@ -1,0 +1,26 @@
+{
+  "assetId": "Yubikan160413",
+  "provider": {
+    "name": "Wikimedia Commons"
+  },
+  "subject": {
+    "title": "旧有備館（宮城県大崎市岩出）",
+    "dateTaken": "2016-04-13T11:56:02"
+  },
+  "specs": {
+    "filename": "Yubikan160413.jpg",
+    "width": 5152,
+    "height": 3864,
+    "fileSizeBytes": 4554944
+  },
+  "rights": {
+    "creator": "Asasa198",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Yubikan160413.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yubikan160413.jpg",
+    "retrievedAt": "2026-12-13"
+  }
+}

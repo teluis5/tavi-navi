@@ -311,10 +311,10 @@
   {
     "id": "station-course-furukawa-2",
     "stationId": "furukawa",
-    "nights": 1,
-    "title": "旧有備館と庭園を訪ねる",
-    "description": "1泊2日・陸羽東線",
-    "url": "/miyagi/dokokani-furukawa-yubikan-1night-2days/",
+    "nights": 2,
+    "title": "醸室・旧有備館と鳴子温泉を巡る",
+    "description": "冬の2泊3日・古川、岩出山、鳴子温泉を公共交通で巡る",
+    "url": "/miyagi/dokokani-furukawa-yubikan-naruko-2nights-3days/",
     "order": 2
   },
   {

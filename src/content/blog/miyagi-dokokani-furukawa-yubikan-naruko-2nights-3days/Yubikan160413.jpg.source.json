@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "Yubikan160413",
+  "creator": "Asasa198",
+  "creditText": "撮影：Asasa198 / Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yubikan160413.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "derivative": "画像ファイルは原本JPEGのまま。PCヒーローは横長の表示枠に合わせて上下をトリミングし、スマートフォンでは元の縦横比で表示。タイムラインは16:9枠に合わせて上下をトリミング。",
+  "subject": {
+    "titleJa": "池越しに見る旧有備館",
+    "shootingDate": "2016-04-13",
+    "season": "春"
+  },
+  "specs": {
+    "filename": "Yubikan160413.jpg",
+    "width": 5152,
+    "height": 3864,
+    "fileSizeBytes": 4554944
+  },
+  "rights": {
+    "creditRequired": true,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changesIndicated": true
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Yubikan160413.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yubikan160413.jpg",
+    "retrievedAt": "2026-12-13"
+  }
+}

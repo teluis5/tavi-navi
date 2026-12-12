@@ -1,0 +1,11 @@
+{
+  "original": "Yubikan160413.jpg",
+  "original_root": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Yubikan160413.jpg",
+  "original_size": 4554944,
+  "width": 5152,
+  "height": 3864,
+  "format": "jpg",
+  "file_processing": "原本JPEGをそのまま配置。画像の縮小・形式変換なし。",
+  "display_processing": "PCヒーローは横長表示枠で上下をトリミング。スマートフォンでは元の縦横比。タイムラインはCSS object-fit: coverによる16:9表示で上下をトリミング。"
+}

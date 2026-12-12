@@ -125,6 +125,7 @@ const EXCLUDED_EXACT_PATHS = new Set([
 	'/preview-timeline-wide/',
 	'/preview-headings/',
 	'/tokyo/dokokani-nannichimae/',
+	'/miyagi/dokokani-furukawa-yubikan-1night-2days/',
 	'/special/spot-editorial-sample/',
 ]);
 

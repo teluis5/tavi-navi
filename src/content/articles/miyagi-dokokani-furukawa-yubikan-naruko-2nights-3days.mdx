@@ -1,0 +1,190 @@
+---
+title: "東京発・冬の古川、岩出山、鳴子温泉を巡る2泊3日"
+description: "古川の醸室、岩出山の旧有備館と感覚ミュージアム、鳴子温泉を公共交通で巡る冬の2泊3日。列車時刻と営業条件を、2027年1月の例で紹介します。"
+pubDate: 2026-12-05
+updatedDate: 2026-12-13
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "冬"
+departure: "tokyo"
+duration: "2泊3日"
+heroImageAsset: "miyagi-dokokani-furukawa-yubikan-naruko-2nights-3days/Yubikan160413.jpg"
+heroImageAlt: "池越しに見える茅葺き屋根の旧有備館。2016年4月撮影の春の景色"
+tags: ["どこかにビューーン！", "古川駅", "醸室", "旧有備館", "感覚ミュージアム", "鳴子温泉", "陸羽東線", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import rakutenHotels from '../../data/hotel-catalog';
+import kamuroPhoto from '../blog/miyagi-dokokani-furukawa-yubikan-naruko-2nights-3days/Kamuro_Furukawa_exterior_20261104.jpg';
+import kamuroPhotoMetadata from '../blog/miyagi-dokokani-furukawa-yubikan-naruko-2nights-3days/Kamuro_Furukawa_exterior_20261104.jpg.source.json';
+import yubikanPhoto from '../blog/miyagi-dokokani-furukawa-yubikan-naruko-2nights-3days/Yubikan160413.jpg';
+import yubikanPhotoMetadata from '../blog/miyagi-dokokani-furukawa-yubikan-naruko-2nights-3days/Yubikan160413.jpg.source.json';
+
+東京から新幹線で古川へ向かい、醸室、旧有備館と庭園、感覚ミュージアムを巡って鳴子温泉に2連泊。最終日は温泉街を歩いてから東京へ戻ります。初めて訪れる成人2人、車を使わない想定です。
+
+写真は冬の現地を写したものではありません。ヒーロー写真の旧有備館は2016年4月撮影です。PCでは横長ヒーロー枠に合わせて上下をトリミングし、スマートフォンでは元の縦横比で表示します。醸室の写真は2026年11月4日撮影で、タイムラインの16:9枠に合わせて上下をトリミングしています。
+
+<TrainCondition text="2027年1月19日（火）〜21日（木）の例です。時刻はJR東日本の2026年12月号を参照しています。2027年3月13日のダイヤ改正後や5月の時刻には流用できません。『どこかにビューーン！』では列車を指定できないため、割当列車がこの接続に合わない場合は行程を組み直してください。新幹線と陸羽東線は別運賃です。" />
+
+## 1日目｜東京から古川へ、醸室を歩いて鳴子温泉へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 古川駅・醸室 → 鳴子温泉', steps: [
+  {
+    title: '08:45 東京発 → 11:45頃 醸室で昼食',
+    images: [{ image: kamuroPhoto, alt: '醸室に並ぶ蔵と店舗案内板。2026年11月4日撮影', imageMetadata: kamuroPhotoMetadata }],
+    imageMetadata: kamuroPhotoMetadata,
+    points: [
+      '東北新幹線やまびこ53号で東京08:45発、古川11:03着。駅から醸室までは徒歩約20分です。',
+      '11:45頃から12:45まで、醸室の「Vin-ya-jete’ Ashigaru」で昼食。火曜は営業日で、昼の営業時間は11:30〜14:00（L.O.13:30）。石窯ピザなどのメニューは変わる場合があるため、当日内容を確認します。'
+    ],
+    transitDetail: { method: '徒歩', route: 'Ashigaru → 醸室の蔵・営業中店舗', specs: ['同じ敷地内を散策します。店舗ごとに営業時間が異なります。'] },
+    links: [
+      { label: 'JR東日本：やまびこ53号', href: 'https://timetables.jreast.co.jp/2612/train/010/013351.html' },
+      { label: '醸室：Ashigaru', href: 'https://www.kamuro-osaki.com/vin-ya-jete-ashigaru' },
+      { label: '醸室 公式サイト', href: 'https://www.kamuro-osaki.com/' }
+    ]
+  },
+  {
+    title: '12:45〜14:20 醸室の蔵と営業中の店舗を見学',
+    points: [
+      '醸室は江戸時代の酒蔵を活用した施設です。食事の後は、公開中の蔵や当日営業している店を見て回ります。',
+      '店舗ごとに営業時間が異なるため、立ち寄りたい店の営業状況を公式案内で確認します。14:20頃を目安に駅へ戻ります。'
+    ],
+    transitDetail: { method: '徒歩 約20分', route: '醸室 → 古川駅', specs: ['14:25頃に醸室を出て駅へ向かいます。15:15発まで余裕をもって到着する想定です。'] },
+    links: [
+      { label: '醸室：蔵の案内', href: 'https://www.kamuro-osaki.com/dozo' },
+      { label: '大崎市：醸室へのアクセス', href: 'https://www.city.osaki.miyagi.jp/kanko/asobu/1_1/4143.html' }
+    ]
+  },
+  {
+    title: '15:15 古川発 → 15:59 鳴子温泉着、ホテルに2連泊',
+    image: rakutenHotels.hotel9300.imageUrl,
+    imageCredit: '楽天トラベル',
+    isHotel: true,
+    categoryLabel: '温泉旅館',
+    hotelData: rakutenHotels.hotel9300,
+    points: [
+      'JR陸羽東線で古川15:15発、鳴子温泉15:59着。駅から徒歩約2分の鳴子観光ホテルに宿泊します。2泊するので、大きな荷物を置いて翌日の岩出山観光へ出かけられます。',
+      '夕食と朝食は予約プランに含まれるか確認してください。食事の開始時刻や内容も、予約するプランにより異なります。'
+    ],
+    links: [
+      { label: 'JR東日本：古川駅・陸羽東線下り', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1388/1388040.html' },
+      { label: 'JR東日本：陸羽東線下り全駅時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable-v/268d2p.html' },
+      { label: '鳴子観光ホテル：交通アクセス', href: 'https://www.narukokankouhotel.co.jp/access/' },
+      { label: '鳴子観光ホテル：過ごし方', href: 'https://www.narukokankouhotel.co.jp/spend/' }
+    ]
+  }
+]}]} />
+
+## 2日目｜旧有備館、感覚ミュージアム、鳴子温泉
+
+<TravelTimeline days={[{ dayNumber: 2, title: '鳴子温泉 → 岩出山 → 鳴子温泉', steps: [
+  {
+    title: '朝食後、08:31 鳴子温泉発 → 08:54 有備館着',
+    points: [
+      '朝食は7:30頃を目安に、8:15までに鳴子温泉駅へ。朝食付きの宿泊プランか、当日の提供時刻を予約時に確認します。',
+      '陸羽東線の上り列車で鳴子温泉08:31発、有備館08:54着。駅から旧有備館までは徒歩約1分です。'
+    ],
+    transitDetail: { method: 'JR陸羽東線・徒歩', route: '鳴子温泉駅 → 有備館駅 → 旧有備館および庭園', specs: ['08:31発は古川・小牛田方面の上りです。'] },
+    links: [
+      { label: 'JR東日本：鳴子温泉駅・陸羽東線上り', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1131/1131020.html' },
+      { label: '旧有備館：観覧案内', href: 'https://yubikan.jp/admission/index.html' }
+    ]
+  },
+  {
+    title: '09:00〜11:10頃 旧有備館と庭園を見学',
+    images: [{ image: yubikanPhoto, alt: '池越しに見える茅葺き屋根の旧有備館。2016年4月13日撮影', imageMetadata: yubikanPhotoMetadata }],
+    imageMetadata: yubikanPhotoMetadata,
+    points: [
+      '開館は9:00〜17:00、最終入館16:30。月曜休館（祝日の場合は翌日）で、12月29日〜1月3日も休館です。大人400円。',
+      '掲載写真は2016年4月13日のものです。冬の庭園の色や積雪を示していません。画像はタイムラインの16:9表示枠に合わせ、上下をトリミングしています。'
+    ],
+    transitDetail: { method: '徒歩', route: '旧有備館 → 創作割烹 水月', specs: ['有備館駅周辺から店までは徒歩約6分です。'] },
+    links: [
+      { label: '旧有備館：観覧案内', href: 'https://yubikan.jp/admission/index.html' },
+      { label: '大崎市：旧有備館と庭園', href: 'https://www.city.osaki.miyagi.jp/shisei/yokuarutoiawaseqa/syougaigakusyubunkasportqa/14540.html' }
+    ]
+  },
+  {
+    title: '11:30予約の水月で昼食（12:40頃まで）',
+    points: [
+      '水曜は営業日。昼の営業時間は11:30〜14:00（L.O.13:30）です。11:30に予約し、12:40頃までに食べ終える想定です。予約時に昼食の所要時間、当日の献立、価格を店へ確認してください。',
+      '店から感覚ミュージアムまでは徒歩15〜20分の見積りです。'
+    ],
+    transitDetail: { method: '徒歩 約15〜20分（目安）', route: '創作割烹 水月 → 感覚ミュージアム', specs: ['徒歩時間は企画時の見積りです。'] },
+    links: [
+      { label: '創作割烹 水月：昼食', href: 'https://kapposuigetsu.com/lunch/' },
+      { label: '創作割烹 水月：アクセス', href: 'https://kapposuigetsu.com/access/' }
+    ]
+  },
+  {
+    title: '13:00〜14:00頃 感覚ミュージアムを見学',
+    points: [
+      '五感をテーマにした展示を、平均約1時間の見学目安で巡ります。開館9:30〜17:00、最終入館16:30。月曜休館（祝日の場合は翌日）で、12月29日〜1月3日も休館です。大人800円。',
+      '感覚ミュージアムから有備館駅までは徒歩約10分。14:10頃の駅到着を目安にします。13:10以降に入館する場合は見学を急がず、有備館15:36発→鳴子温泉15:59着の次便に切り替え、滝の湯の訪問時間も調整してください。'
+    ],
+    transitDetail: { method: '徒歩 約10分', route: '感覚ミュージアム → 有備館駅', specs: ['14:10頃駅着、14:39発の下り列車へ。13:10以降の入館は15:36発を利用します。'] },
+    links: [
+      { label: '感覚ミュージアム：利用案内', href: 'https://www.kankaku.org/visitor-information/' },
+      { label: '大崎市：感覚ミュージアム', href: 'https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/iwadeyamasogoushisho/shiminhukushika/1/1894.html' }
+    ]
+  },
+  {
+    title: '通常便は14:39発→15:02着、遅ければ15:36発→15:59着',
+    points: [
+      '通常は陸羽東線の下り列車で有備館14:39発、鳴子温泉15:02着。古川・小牛田方面へ向かう上り列車と取り違えないよう、乗る方向を確認してください。感覚ミュージアムへの入館が13:10以降になった場合は、有備館15:36発、鳴子温泉15:59着の便に切り替えます。',
+      '通常便なら15:20頃から共同浴場「滝の湯」へ。次便を使う場合は到着後に訪問時間を後ろ倒しします。営業時間7:30〜21:00、最終受付20:30、大人300円です。小規模な浴場で、混雑時は待機や短時間の入浴を求められることがあります。',
+      '入浴後はホテルへ戻ります。夕食は宿泊プランに含まれる場合に利用し、食事開始時刻と内容を予約時に確認してください。'
+    ],
+    transitDetail: { method: 'JR陸羽東線・徒歩', route: '有備館駅 → 鳴子温泉駅 → 滝の湯 → 鳴子観光ホテル', specs: ['14:39発は鳴子温泉・新庄方面の下りです。'] },
+    links: [
+      { label: 'JR東日本：有備館駅・陸羽東線下り', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1616/1616010.html' },
+      { label: 'JR東日本：陸羽東線下り全駅時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable-v/268d2p.html' },
+      { label: '大崎市：滝の湯（公衆浴場）', href: 'https://www.city.osaki.miyagi.jp/kanko/atatamaru/1/5543.html' }
+    ]
+  }
+]}]} />
+
+## 3日目｜鳴子温泉街を歩いて東京へ
+
+<TravelTimeline days={[{ dayNumber: 3, title: '鳴子温泉街 → 鳴子温泉駅 → 古川駅 → 東京駅', steps: [
+  {
+    title: '朝食後、08:15頃から温泉街・こけし巡りへ',
+    points: [
+      '鳴子温泉郷観光協会の公式コースは、鳴子温泉駅のこけし看板から駅前「ぽっぽの足湯」まで徒歩約50分です。',
+      '朝食後、荷物を事前にまとめて客室に置いて出発します。散策後は駅からホテルへ戻り、荷物を回収して精算。9:40頃に駅へ着き、10:08発まで約28分を確保する想定です。朝食の提供時刻、精算の方法、チェックアウト時刻は宿へ確認してください。凍結している場合は散策を短縮します。'
+    ],
+    transitDetail: { method: '徒歩 約2分', route: '鳴子観光ホテル → 鳴子温泉駅', specs: ['ホテル公式の駅からの徒歩目安です。'] },
+    links: [
+      { label: '鳴子温泉郷観光協会：温泉街の歩き方', href: 'https://www.welcome-naruko.jp/%E9%B3%B4%E5%AD%90%E6%B8%A9%E6%B3%89%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%BF%E6%96%B9-%E8%A1%97%E6%AD%A9%E3%81%8D' },
+      { label: '鳴子観光ホテル：交通アクセス', href: 'https://www.narukokankouhotel.co.jp/access/' }
+    ]
+  },
+  {
+    title: '10:08 鳴子温泉発 → 14:24 東京着',
+    points: [
+      '陸羽東線で鳴子温泉10:08発、古川10:54着。乗換時間は約75分で、やまびこ54号に乗り換えます。東京には14:24着の想定です。',
+      '古川駅で確実に昼食を取れる店は確認できていません。朝食を遅らせず、駅で買える軽食を当日確認するか、東京到着後に昼食を取る計画にしてください。'
+    ],
+    links: [
+      { label: 'JR東日本：鳴子温泉駅・陸羽東線上り', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1131/1131020.html' },
+      { label: 'JR東日本：やまびこ54号', href: 'https://timetables.jreast.co.jp/2612/train/010/013611.html' }
+    ]
+  }
+]}]} />
+
+## 費用と出発前の確認
+
+- 旧有備館は大人400円、感覚ミュージアムは大人800円、滝の湯は大人300円。入館・入浴料は1人あたり合計1,500円、2人で3,000円です。
+- 新幹線と陸羽東線の運賃、宿泊料金、食事代は購入・予約条件で変動するため、合計には含めていません。予約画面と当日の案内を確認してください。
+- 2027年3月13日のダイヤ改正後と5月の時刻は未確認です。旅行日には対象日の時刻表と運行情報を確認してください。[JR東日本の改正案内](https://www.jreast.co.jp/press/2026/sendai_j/20261211_s01.pdf)
+- 2026年12月13日時点で、陸羽東線は大雨の影響で鳴子温泉〜新庄間が運転見合わせです。この行程が使う古川〜鳴子温泉〜有備館の区間とは別です。旅行日が近づいたら利用区間の運行情報を確認してください。
+- 冬は積雪・凍結で徒歩時間が変わる可能性があります。Ashigaruの献立と営業、水月の予約・所要時間・価格、ホテルの食事条件、滝の湯の当日営業や混雑を出発前に確認してください。
+- 時刻と施設情報の確認日：2026年12月13日。ダイヤは2026年12月号を基準にした例で、すべての旅行日で同じ接続が成立するとは限りません。
+
+<TransitBookingHub destination="岩出山・鳴子温泉" station="古川駅" pref="miyagi" ticketType="dokokani" />
+
+[古川駅のコース一覧へ戻る](/special/dokokanibyun/station/furukawa/)
