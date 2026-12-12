@@ -352,8 +352,8 @@ export const stationAccess: Record<string, { href: string; route: string; method
     },
     {
       "href": "/miyagi/dokokani-kurikomakogen-geopark-1night-2days/",
-      "route": "くりこま高原駅 → ビジターセンター・くりでん",
-      "method": "事前予約タクシー"
+      "route": "くりこま高原駅 → ジオパーク → くりでん・細倉",
+      "method": "駅前レンタカー"
     }
   ],
   "furukawa": [
