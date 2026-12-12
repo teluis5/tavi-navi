@@ -23,6 +23,8 @@ import photoKiritanpo from '../blog/akita-dokokani-gourmet-1night-2days/body-kir
 import photoKiritanpoMeta from '../blog/akita-dokokani-gourmet-1night-2days/body-kiritanpo.webp.source.json';
 import photoHatahata from '../blog/akita-dokokani-gourmet-1night-2days/body-hatahatazushi.webp';
 import photoHatahataMeta from '../blog/akita-dokokani-gourmet-1night-2days/body-hatahatazushi.webp.source.json';
+import photoTakashimizu from '../blog/akita-dokokani-gourmet-1night-2days/hero.webp';
+import photoTakashimizuMeta from '../blog/akita-dokokani-gourmet-1night-2days/hero.webp.source.json';
 
 <TrainCondition text={"秋田駅到着後の行動は指定列車の時刻に合わせて調整します。高清水の酒蔵見学は平日予約制（10:30または13:30、約45分の案内）で、土日祝日は休みです。見学枠・路線バス接続・施設の営業日を確かめて、平日を含む連続3日を選んでください。"} />
 
@@ -202,8 +204,8 @@ JR東日本および各施設・店舗の公式案内を基にした行程案で
 ## 2日目：高清水を予約見学、秋田の地酒と発酵食
 
 <TravelTimeline days={[{ dayNumber: 2, title: '秋田駅 → 高清水の予約見学 → 市街の酒食 → 2泊目', steps: [
-  { title: '秋田駅から高清水へ', points: ['秋田駅周辺から市民病院方面の路線バスを利用し、停留所から徒歩で蔵へ向かう案。見学開始時刻、利用する停留所、訪問日のバス接続を予約時に確かめます。'] },
-  { title: '秋田酒類製造 高清水を予約見学', points: ['平日10:30または13:30開始、所要約45分の案内があります。土日祝は休みで、見学は予約制。仕込みの様子を見られる時期は主に12〜2月ですが、旅行日の受入可否を必ず問い合わせてください。'], links: [{ label: '秋田市観光サイト・高清水見学案内', href: 'https://www.akita-yulala.jp/see/200010507' }] },
+  { title: '秋田駅から高清水へ', points: ['秋田駅周辺から市民病院方面の路線バスを利用し、停留所から徒歩で蔵へ向かう案。見学開始時刻、利用する停留所、訪問日のバス接続を予約時に確かめます。'], transitDetail: { method: '路線バス・徒歩', route: '秋田駅 → 市民病院方面の停留所 → 高清水', specs: ['利用する停留所と訪問日のバス接続を予約時に確認。'] } },
+  { title: '秋田酒類製造 高清水を予約見学', image: photoTakashimizu, imageMetadata: photoTakashimizuMeta, points: ['写真は高清水の醸造元・秋田酒類製造の工場外観です。見学時に撮影した写真ではありません。', '平日10:30または13:30開始、所要約45分の案内があります。土日祝は休みで、見学は予約制。仕込みの様子を見られる時期は主に12〜2月ですが、旅行日の受入可否を必ず問い合わせてください。'], transitDetail: { method: '徒歩・路線バス', route: '高清水 → 秋田駅 → 市街地の飲食店', specs: ['利用する停留所と見学後のバス接続を予約時に確認。'] }, links: [{ label: '秋田市観光サイト・高清水見学案内', href: 'https://www.akita-yulala.jp/see/200010507' }] },
   { title: '市街地で発酵食と地酒の夕食（写真はハタハタ寿司の一例）', image: photoHatahata, imageMetadata: photoHatahataMeta, isImageSample: true, points: ['掲載写真は秋田市内で撮影されたハタハタ寿司の一例で、訪問する店の実際の料理ではありません。', '蔵から秋田駅周辺へ戻り、きりたんぽ・いぶりがっこなど秋田の発酵食と県内の酒を楽しみます。営業時間、定休日、酒の提供、予約を確認してください。'] },
   { title: '2泊目の宿を選ぶ', alternatives: [
     { title: 'ホテルメトロポリタン秋田', alternativeLabel: '駅直結', categoryLabel: 'シティホテル', points: ['秋田駅直結。見学後に市街へ戻りやすく、最終日の荷物移動も簡単な候補です。'], incomingTransitDetail: { method: '路線バス・徒歩', route: '高清水 → 秋田駅周辺', specs: ['見学後のバス接続を確認'] }, transitDetail: { method: '徒歩', route: 'ホテル → 秋田駅', specs: ['帰路の指定列車に合わせる'] }, links: [{ label: 'ホテル公式アクセス', href: 'https://akita.metropolitan.jp/access/' }] },

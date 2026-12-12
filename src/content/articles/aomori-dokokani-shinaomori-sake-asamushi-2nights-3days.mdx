@@ -31,15 +31,15 @@ import AsamushiBayMeta from '../blog/aomori-dokokani-shinaomori-sake-asamushi-2n
 ## 1日目：青森駅前で魚介と地酒
 
 <TravelTimeline days={[{ dayNumber: 1, title: '新青森駅 → 青森駅周辺 → 市街泊', steps: [
-  { title: '指定列車で新青森駅へ', points: ['奥羽本線で青森駅方面へ移動。新幹線到着後の接続、乗車券の扱いを確認してください。'] },
-  { title: '青森魚菜センターの海鮮丼（写真例）', image: NokkedonSample, imageMetadata: NokkedonSampleMeta, isImageSample: true, points: ['営業日が合えば市場で海鮮や青森の食材を選んで昼食に。火曜休業の案内があるため、訪問日と各店舗の営業時間を確認。'], links: [{ label: '青森市観光ガイド・食べる', href: 'https://www.atca.info/taberu/' }] },
+  { title: '指定列車で新青森駅へ', points: ['奥羽本線で青森駅方面へ移動。新幹線到着後の接続、乗車券の扱いを確認してください。'], transitDetail: { method: 'JR奥羽本線・徒歩', route: '新青森駅 → 青森駅 → 青森魚菜センター', specs: ['列車接続と市場までの徒歩経路を確認。'] } },
+  { title: '青森魚菜センターの海鮮丼（写真例）', image: NokkedonSample, imageMetadata: NokkedonSampleMeta, isImageSample: true, points: ['営業日が合えば市場で海鮮や青森の食材を選んで昼食に。火曜休業の案内があるため、訪問日と各店舗の営業時間を確認。'], transitDetail: { method: '徒歩', route: '青森魚菜センター → ホテルJALシティ青森' }, links: [{ label: '青森市観光ガイド・食べる', href: 'https://www.atca.info/taberu/' }] },
   { title: 'ホテルJALシティ青森に宿泊', categoryLabel: 'シティホテル', points: ['青森駅から徒歩圏の市街ホテルを拠点にする案。荷物預けと駅からの徒歩ルートは公式案内で確認してください。'], links: [{ label: 'アクセス', href: 'https://www.aomori-jalcity.co.jp/access/' }] }
 ]}]} />
 
 ## 2日目：青森の郷土料理から浅虫温泉へ
 
 <TravelTimeline days={[{ dayNumber: 2, title: '青森市街 → 浅虫温泉 → 温泉泊', steps: [
-  { title: '郷土料理と地酒を楽しむ', points: ['青森駅周辺の飲食店で郷土料理と県内の日本酒を。酒肴旬 三ツ石など候補店は休業日があるため、訪問日の営業・予約を確認します。'], links: [{ label: '青森市観光ガイド', href: 'https://www.atca.info/taberu/' }] },
+  { title: '郷土料理と地酒を楽しむ', points: ['青森駅周辺の飲食店で郷土料理と県内の日本酒を。酒肴旬 三ツ石など候補店は休業日があるため、訪問日の営業・予約を確認します。'], transitDetail: { method: '徒歩・青い森鉄道', route: '飲食店 → 青森駅 → 浅虫温泉駅', specs: ['旅行日別の列車接続を確認。'] }, links: [{ label: '青森市観光ガイド', href: 'https://www.atca.info/taberu/' }] },
   { title: '浅虫温泉へ移動して青森湾の夕景を望む', image: AsamushiBay, imageMetadata: AsamushiBayMeta, points: ['青森駅から浅虫温泉駅へ移動し、駅周辺を散策。列車の発車時刻と宿のチェックイン時間を照合してください。'] },
   { title: '2泊目の宿を選ぶ', alternatives: [
     { title: 'ホテルJALシティ青森', alternativeLabel: '青森市街', categoryLabel: 'シティホテル', points: ['市街に連泊する案。青森駅から新青森駅へ戻る移動が短く、旅程変更にも対応しやすい拠点です。'], incomingTransitDetail: { method: '青い森鉄道', route: '浅虫温泉駅 → 青森駅周辺', specs: ['訪問日別の列車接続を確認'] }, transitDetail: { method: '徒歩・奥羽本線', route: 'ホテル → 青森駅 → 新青森駅', specs: ['帰路の指定列車に合わせる'] }, links: [{ label: 'ホテル公式アクセス', href: 'https://www.aomori-jalcity.co.jp/access/' }] },
@@ -50,7 +50,7 @@ import AsamushiBayMeta from '../blog/aomori-dokokani-shinaomori-sake-asamushi-2n
 ## 3日目：青森駅周辺から新青森駅へ
 
 <TravelTimeline days={[{ dayNumber: 3, title: '青森市街または浅虫温泉 → 新青森駅 → 帰路', steps: [
-  { title: '朝食と街歩き', points: ['浅虫温泉泊は宿の朝食・チェックアウト時間を確認。市街泊は営業中の市場・飲食店で朝食を取る案です。'] },
+  { title: '朝食と街歩き', points: ['浅虫温泉泊は宿の朝食・チェックアウト時間を確認。市街泊は営業中の市場・飲食店で朝食を取る案です。'], transitDetail: { method: '徒歩・青い森鉄道・JR奥羽本線', route: '宿泊地 → 青森駅 → 新青森駅', specs: ['浅虫温泉泊は青い森鉄道で青森駅へ、市街泊は青森駅から奥羽本線に乗車。旅行日別の接続を確認。'] } },
   { title: '新青森駅へ戻る', points: ['青森駅から奥羽本線で新青森駅へ。浅虫温泉泊の場合は青い森鉄道で青森駅へ移動して乗り継ぎます。旅行日の運行と指定列車接続を確認してください。'], transitDetail: { method: '青い森鉄道・奥羽本線', route: '宿泊地 → 青森駅 → 新青森駅', specs: ['旅行日別の接続を確認'] } }
 ]}]} />
 

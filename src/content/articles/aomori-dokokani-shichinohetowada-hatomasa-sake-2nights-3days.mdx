@@ -31,8 +31,8 @@ import OiraseKeiryuHotelMeta from '../blog/aomori-dokokani-shichinohetowada-hato
 ## 1日目：七戸十和田から十和田市へ
 
 <TravelTimeline days={[{ dayNumber: 1, title: '七戸十和田駅 → 十和田市中心部 → 市街泊', steps: [
-  { title: '指定列車で七戸十和田駅へ', points: ['駅から十和田市中心部へ十和田観光電鉄バスを利用する案。到着列車とバスの接続、運行日、乗り場を確認してください。'], links: [{ label: '七戸十和田駅発バス案内', href: 'https://toutetsu.co.jp/jikoku/shichinohe-towada.html' }] },
-  { title: '十和田市現代美術館の外観を見学', image: TowadaArtCenter, imageMetadata: TowadaArtCenterMeta, points: ['市街地で美術館や商店街を歩き、夕食は十和田バラ焼きなど地元料理と日本酒を。施設の開館日、飲食店の営業・予約は訪問日に確認します。'], links: [{ label: '十和田市観光案内', href: 'https://www.city.towada.lg.jp/kanko/guide/files/towadatabi_nihongo.pdf' }] },
+  { title: '指定列車で七戸十和田駅へ', points: ['駅から十和田市中心部へ十和田観光電鉄バスを利用する案。到着列車とバスの接続、運行日、乗り場を確認してください。'], transitDetail: { method: '十和田観光電鉄バス', route: '七戸十和田駅 → 十和田市中心部', specs: ['到着列車との接続、運行日、乗り場を確認。'] }, links: [{ label: '七戸十和田駅発バス案内', href: 'https://toutetsu.co.jp/jikoku/shichinohe-towada.html' }] },
+  { title: '十和田市現代美術館の外観を見学', image: TowadaArtCenter, imageMetadata: TowadaArtCenterMeta, points: ['市街地で美術館や商店街を歩き、夕食は十和田バラ焼きなど地元料理と日本酒を。施設の開館日、飲食店の営業・予約は訪問日に確認します。'], transitDetail: { method: '徒歩・路線バス', route: '十和田市現代美術館 → ホテルルートイン十和田', specs: ['市街地内の乗り場・経路を旅行日に確認。'] }, links: [{ label: '十和田市観光案内', href: 'https://www.city.towada.lg.jp/kanko/guide/files/towadatabi_nihongo.pdf' }] },
   { title: 'ホテルルートイン十和田に宿泊', categoryLabel: 'ビジネスホテル', points: ['市街地を拠点にする案。到着駅からのバス停とホテルまでの移動、荷物預かりは旅行日・宿泊条件に合わせて確認してください。'], links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_548/parking/' }] }
 ]}]} />
 
@@ -49,7 +49,7 @@ import OiraseKeiryuHotelMeta from '../blog/aomori-dokokani-shichinohetowada-hato
 ## 3日目：宿から駅へ戻って帰路
 
 <TravelTimeline days={[{ dayNumber: 3, title: '十和田市または奥入瀬 → 七戸十和田駅 → 帰路', steps: [
-  { title: '朝食とチェックアウト', points: ['奥入瀬泊は宿の食事時間・送迎予約を確認。市街泊はバス停までの徒歩と乗車便を確認します。'] },
+  { title: '朝食とチェックアウト', points: ['奥入瀬泊は宿の食事時間・送迎予約を確認。市街泊はバス停までの徒歩と乗車便を確認します。'], transitDetail: { method: '十和田観光電鉄バス・宿の予約送迎', route: 'ホテルルートイン十和田または奥入瀬渓流ホテル → 七戸十和田駅', specs: ['宿泊地別に旅行日の運行と指定列車への接続を確認。'] } },
   { title: '七戸十和田駅から指定列車で帰路へ', points: ['バスの遅れや冬季運行も考慮し、余裕のある便を選びます。駅到着後の買い物時間を含めて列車接続を調整してください。'], transitDetail: { method: '路線バス・予約送迎', route: '宿泊地 → 七戸十和田駅', specs: ['旅行日別の運行・指定列車接続を確認'] } }
 ]}]} />
 

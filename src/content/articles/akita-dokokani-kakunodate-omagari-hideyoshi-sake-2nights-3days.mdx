@@ -31,15 +31,15 @@ import HideyoshiBreweryMeta from '../blog/akita-dokokani-kakunodate-omagari-hide
 ## 1日目：到着駅に合わせて角館へ
 
 <TravelTimeline days={[{ dayNumber: 1, title: '角館駅または大曲駅 → 角館の街並み → 市街泊', steps: [
-  { title: '指定列車で角館駅または大曲駅へ', points: ['角館到着なら駅から徒歩で市街へ。大曲到着の場合はJRで角館へ移動する案です。到着列車と在来線の接続、荷物預けを確認してください。'] },
-  { title: '角館の小田野家住宅を見学', image: KakunodateOdanoHouse, imageMetadata: KakunodateOdanoHouseMeta, points: ['武家屋敷通りを散策し、営業中の飲食店で秋田の郷土料理と日本酒を。店舗の開館・定休日・地酒の提供を事前確認します。'] },
+  { title: '指定列車で角館駅または大曲駅へ', points: ['角館到着なら駅から徒歩で市街へ。大曲到着の場合はJRで角館へ移動する案です。到着列車と在来線の接続、荷物預けを確認してください。'], transitDetail: { method: '徒歩・JR田沢湖線', route: '角館駅 → 武家屋敷通り／大曲駅 → 角館駅 → 武家屋敷通り', specs: ['到着駅に応じて歩行経路または列車接続を確認。'] } },
+  { title: '角館の小田野家住宅を見学', image: KakunodateOdanoHouse, imageMetadata: KakunodateOdanoHouseMeta, points: ['武家屋敷通りを散策し、営業中の飲食店で秋田の郷土料理と日本酒を。店舗の開館・定休日・地酒の提供を事前確認します。'], transitDetail: { method: '徒歩', route: '小田野家住宅・武家屋敷通り → ホテルB4T角館' } },
   { title: 'ホテルB4T角館に宿泊', categoryLabel: 'シティホテル', points: ['角館駅近くを拠点にする案。大曲到着の場合も、初日に角館まで移動する行程です。列車の接続と宿泊条件を確認。'], links: [{ label: 'JR東日本・ホテルB4T角館案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] }
 ]}]} />
 
 ## 2日目：秀よしを予約見学
 
 <TravelTimeline days={[{ dayNumber: 2, title: '角館 → 羽後長野 → 秀よし → 2泊目', steps: [
-  { title: 'JR田沢湖線で羽後長野駅へ', points: ['訪問日に運行する列車と見学開始時刻を照合。駅から蔵までの徒歩区間、見学後の駅への戻り方も事前に確認してください。'] },
+  { title: 'JR田沢湖線で羽後長野駅へ', points: ['訪問日に運行する列車と見学開始時刻を照合。駅から蔵までの徒歩区間、見学後の駅への戻り方も事前に確認してください。'], transitDetail: { method: 'JR田沢湖線・徒歩', route: '角館駅 → 羽後長野駅 → 鈴木酒造店・秀よし', specs: ['駅から蔵までの徒歩経路と見学開始時刻を確認。'] } },
   { title: '鈴木酒造店・秀よしの蔵見学', image: HideyoshiBrewery, imageMetadata: HideyoshiBreweryMeta, points: ['季節によって見学時間・受入条件が異なります。前日17時までに電話予約する案内を確認し、見学休止日と試飲の有無を申し込み時に問い合わせます。'], links: [{ label: '秀よし・酒蔵観光', href: 'https://www.hideyoshi.co.jp/tour/' }] },
     { title: '2泊目の宿を選ぶ', alternatives: [
     { title: 'ホテルB4T角館', alternativeLabel: '角館駅前', categoryLabel: 'シティホテル', points: ['見学後に角館へ戻って宿泊する案。公共交通の接続が読める場合に選びやすい拠点です。'], incomingTransitDetail: { method: 'JR田沢湖線', route: '羽後長野駅 → 角館駅', specs: ['見学終了後の列車を確認'] }, transitDetail: { method: '徒歩・JR', route: 'ホテル → 角館駅または大曲駅', specs: ['帰路の指定列車に接続'] }, links: [{ label: 'JR東日本・ホテルB4T角館案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] },
@@ -50,7 +50,7 @@ import HideyoshiBreweryMeta from '../blog/akita-dokokani-kakunodate-omagari-hide
 ## 3日目：角館または大曲から帰路
 
 <TravelTimeline days={[{ dayNumber: 3, title: '宿泊地 → 到着時に選んだ駅 → 帰路', steps: [
-  { title: '朝の散策と食事', points: ['角館市街泊は朝の武家屋敷周辺を散策。夏瀬温泉 都わすれ泊は宿の朝食後、予約した送迎時刻に合わせて出発します。'] },
+  { title: '朝の散策と食事', points: ['角館市街泊は朝の武家屋敷周辺を散策。夏瀬温泉 都わすれ泊は宿の朝食後、予約した送迎時刻に合わせて出発します。'], transitDetail: { method: '徒歩・宿の予約送迎・JR田沢湖線', route: 'ホテルB4T角館または夏瀬温泉 都わすれ → 角館駅 → 大曲駅（必要な場合）', specs: ['都わすれ泊は送迎予約と駅到着時刻を確認。大曲へ向かう場合は角館からJRで移動。'] } },
   { title: '指定列車の発駅へ', points: ['往路が角館なら角館駅へ。大曲から出発する旅程では、夏瀬温泉 都わすれから角館駅まで宿の予約送迎で戻り、JR田沢湖線で大曲駅へ移動します。送迎の駅到着時刻と列車の接続を旅行日別に確認し、余裕を確保してください。'], transitDetail: { method: '宿の予約送迎・徒歩・JR', route: '夏瀬温泉 都わすれ → 角館駅 →（必要な場合）大曲駅', specs: ['都わすれ発の送迎は事前予約制。通常は9:00・10:00・11:00発ですが、季節別の時刻と角館駅到着時刻を宿へ確認。', '大曲駅へ向かう場合は角館駅からJR田沢湖線に乗車。旅行日別の列車と指定列車接続を確認。'] } }
 ]}]} />
 
