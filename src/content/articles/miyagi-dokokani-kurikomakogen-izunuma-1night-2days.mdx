@@ -19,6 +19,8 @@ import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import goosePhoto from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1night-2days/izunuma-goose.jpg';
 import goosePhotoMetadata from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1night-2days/izunuma-goose.jpg.source.json';
+import swanPhoto from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1night-2days/izunuma-swan.jpg';
+import swanPhotoMetadata from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1night-2days/izunuma-swan.jpg.source.json';
 
 伊豆沼・内沼で、日没ごろに鳥が戻る「ねぐら入り」と、翌朝の日の出ごろに飛び立つ様子を観察する旅です。観察場所まで何度も往復しないよう、沼のほとりにある伊豆沼ウェットランド交流館に泊まります。
 
@@ -58,6 +60,11 @@ import goosePhotoMetadata from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1n
         '伊豆沼のほとりにある公共の宿です。予約ページには素泊まりプランがあり、1人1泊3,660円〜（2026年12月確認）。部屋や日程で料金は変わります。',
         '食堂は併設されていますが、夕食・朝食の提供時間や当日の営業は予約前に施設へ確認します。食事を現地調達するつもりで出発せず、持ち込みの可否も聞いて準備します。'
       ],
+      transitDetail: {
+        method: '徒歩',
+        route: '宿泊棟 → 宿が案内する観察場所',
+        specs: ['観察できる場所や敷地外への移動は、宿の案内に従います。']
+      },
       links: [
         { label: '伊豆沼交流センター：宿泊予約', href: 'https://reserva.be/yaei/reserve' },
         { label: 'くりはらツーリズムネットワーク：施設・食堂の案内', href: 'https://ktnpr.com/' }
@@ -65,6 +72,9 @@ import goosePhotoMetadata from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1n
     },
     {
       title: '日没ごろに鳥の「ねぐら入り」を観察',
+      image: swanPhoto,
+      imageCredit: '写真：SEKIUCHI / Wikimedia Commons（伊豆沼のオオハクチョウ、2005年撮影）',
+      imageMetadata: swanPhotoMetadata,
       points: [
         '渡り鳥は日中に周辺の田んぼで過ごし、夕方に伊豆沼・内沼へ戻ります。施設からも観察できます。日没時刻に合わせ、宿が案内する場所で静かに待ちます。',
         'ガイド付きの「ねぐら入り」プランは予約ページに10月16日〜1月31日、2名以上、1人1泊6,160円〜と掲載（2026年12月確認）。申込は2週間前まで。実施日・集合時刻は予約時に確認してください。'
@@ -93,6 +103,11 @@ import goosePhotoMetadata from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1n
         '飛び立ちは日の出ごろが目安ですが、天候によって遅れることがあります。防寒着を重ね、観察場所と終了時刻を前夜に宿へ確認します。',
         '朝の観察ガイドも2名以上・中学生以上で、2週間前までの申込が必要です。申し込まない場合も、宿の案内に従って敷地内や指定された場所から観察します。'
       ],
+      transitDetail: {
+        method: '徒歩',
+        route: '観察場所 → 宿泊棟・玄関',
+        specs: ['荷物を受け取り、予約した送迎かタクシーの乗車場所へ向かいます。']
+      },
       links: [
         { label: '伊豆沼交流センター：朝の観察・送迎条件', href: 'https://reserva.be/yaei/reserve' },
         { label: '栗原市観光サイト：伊豆沼ウェットランド交流館', href: 'https://visit-kurihara.travel/spots/17' }

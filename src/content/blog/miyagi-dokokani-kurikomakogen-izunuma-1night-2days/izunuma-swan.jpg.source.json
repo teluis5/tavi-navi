@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "izunuma-whooper-swan-2005-sekiuchi",
+  "creator": "SEKIUCHI",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swan_cygnus.jpg",
+  "originalFile": "Swan cygnus.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "creditText": "写真：SEKIUCHI / Wikimedia Commons（伊豆沼のオオハクチョウ、2005年撮影）",
+  "derivative": "Wikimedia Commonsの原寸画像を使用。写真の利用条件に従いCC BY-SA 3.0で提供します。",
+  "rights": {
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "commercialUse": true,
+    "derivativesAllowed": true
+  },
+  "notes": "2005年1月10日撮影。日没のねぐら入りを撮影した写真ではなく、伊豆沼で越冬する水鳥の例として掲載。",
+  "specs": {
+    "width": 512,
+    "height": 384,
+    "fileSizeBytes": 43222,
+    "sha256": "DEBFA0F0CC6F6A1A69CD6CD712D956C03C5C0CEE559FBC6050BCA7EFA98FCBA8"
+  }
+}
