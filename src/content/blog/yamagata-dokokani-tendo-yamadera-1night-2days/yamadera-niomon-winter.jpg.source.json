@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-yamadera-niomon-winter-2006",
+  "creator": "excl-zoo",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Risshakuji_Nio-Gate_on_winter.jpg",
+  "license": "Public domain (released by the author)",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+  "creditText": "写真：excl-zoo（Wikimedia Commons・パブリックドメイン）",
+  "derivative": "Wikimedia Commonsの原ファイル（960×1280）を使用。追加加工なし。",
+  "provider": {
+    "nameJa": "excl-zoo",
+    "libraryName": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Risshakuji_Nio-Gate_on_winter.jpg"
+  },
+  "subject": {
+    "titleJa": "冬の立石寺・仁王門",
+    "prefecture": "山形県",
+    "city": "山形市",
+    "photographedAt": "2006-12"
+  },
+  "specs": {
+    "filename": "yamadera-niomon-winter.jpg",
+    "width": 960,
+    "height": 1280,
+    "fileSizeBytes": 431287,
+    "sha256": "BF2A8C95DE08C337F4B47F744A35BBFC8C19D81BD717352EA61C03FBF1D59551"
+  },
+  "rights": {
+    "licenseId": "Public domain",
+    "licenseName": "Public domain, released by the author",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "写真：excl-zoo（Wikimedia Commons・パブリックドメイン）"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Risshakuji_Nio-Gate_on_winter.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Risshakuji_Nio-Gate_on_winter.jpg",
+    "retrievedAt": "2026-12-12"
+  }
+}

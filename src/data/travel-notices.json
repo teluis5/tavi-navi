@@ -22,6 +22,21 @@
         }
       ],
       "checkedAt": null
+    },
+    {
+      "id": "tendo-yamadera-liner-trial-2026-2027",
+      "title": "山寺ライナーの実証運行期間",
+      "start": "2026-11-01",
+      "end": "2027-01-31",
+      "subjects": ["route:tendo-yamadera-liner"],
+      "message": "山寺ライナーは2026年11月1日〜2027年1月31日の実証運行です。運賃は片道1,000円（現金）、予約不要。時刻・停留所・運行日が変更または運休となる場合があるため、利用前に最新情報をご確認ください。",
+      "links": [
+        {
+          "label": "山形県観光公式：山寺ライナー",
+          "href": "https://yamagatakanko.com/topics/detail_719.html"
+        }
+      ],
+      "checkedAt": "2026-12-12"
     }
   ]
 }

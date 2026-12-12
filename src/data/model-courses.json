@@ -90,5 +90,16 @@
     "storeIds": [],
     "hotelIds": ["16180"],
     "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-tendo-yamadera-1night-2days",
+    "stationId": "tendo",
+    "nights": 1,
+    "transportModes": ["shinkansen", "taxi", "walk"],
+    "themes": ["天童温泉", "山寺", "立石寺", "将棋", "冬"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["5954"],
+    "routeIds": ["tendo-yamadera-liner"]
   }
 ]

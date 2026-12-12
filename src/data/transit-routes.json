@@ -27,6 +27,16 @@
       "seasonNote": "館鼻岸壁朝市開催日のみ。旅行日の運行と臨時休止を確認。",
       "sourceUrl": "https://www.city.hachinohe.aomori.jp/section/bus/onecoin_isabagou.html",
       "checkedAt": "2026-12-10"
+    },
+    {
+      "id": "tendo-yamadera-liner",
+      "mode": "taxi",
+      "operator": "天童タクシー・山形交通・山寺観光タクシー",
+      "origin": "天童駅・天童温泉各停留所",
+      "destinations": ["山寺駅"],
+      "seasonNote": "2026年11月1日〜2027年1月31日の実証運行。時刻・停留所・運行日変更や運休の可能性があるため、利用前に最新情報を確認。",
+      "sourceUrl": "https://yamagatakanko.com/topics/detail_719.html",
+      "checkedAt": "2026-12-12"
     }
   ]
 }
