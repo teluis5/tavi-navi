@@ -119,7 +119,7 @@
     "id": "iwate-dokokani-shinhanamaki-hanamakionsen-2nights-3days",
     "stationId": "shinhanamaki",
     "nights": 2,
-    "transportModes": ["shinkansen", "taxi", "sightseeing-taxi", "hotel-shuttle", "walk"],
+    "transportModes": ["shinkansen", "taxi", "bus", "walk"],
     "themes": ["温泉", "宮沢賢治", "観光タクシー", "冬の花巻"],
     "facilityIds": [],
     "storeIds": [],
