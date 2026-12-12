@@ -536,10 +536,10 @@
   {
     "id": "station-course-shinhanamaki-3",
     "stationId": "shinhanamaki",
-    "nights": 1,
-    "title": "花巻温泉の宿に泊まる",
-    "description": "1泊2日・要予約送迎",
-    "url": "/iwate/dokokani-shinhanamaki-hanamakionsen-1night-2days/",
+    "nights": 2,
+    "title": "花巻温泉と賢治の里を巡る",
+    "description": "2泊3日・観光タクシー要予約",
+    "url": "/iwate/dokokani-shinhanamaki-hanamakionsen-2nights-3days/",
     "order": 3
   },
   {

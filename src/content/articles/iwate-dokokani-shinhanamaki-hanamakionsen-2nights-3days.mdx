@@ -1,0 +1,58 @@
+---
+title: "どこかにビューーン！花巻温泉と宮沢賢治の里を楽しむ2泊3日"
+description: "新花巻駅から花巻温泉へ。初日は園内で温泉と冬のバラ園、2日目は予約制観光タクシーで賢治ゆかりの地を巡る、東京発の2泊3日です。"
+pubDate: 2026-12-13
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "12月"
+departure: "tokyo"
+duration: "2泊3日"
+tags: ["どこかにビューーン！", "新花巻駅", "花巻温泉", "宮沢賢治", "車なし", "2泊3日"]
+heroImageAsset: "iwate-dokokani-shinhanamaki-dowamura-1night-2days/dowamura-commons.jpg"
+heroImageAlt: "宮沢賢治童話村の建物と広場。2005年撮影で、冬の景観を示す写真ではありません。"
+draft: false
+---
+import rakutenHotels from '../../data/hotel-catalog';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import dowaVillage from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/dowamura-commons.jpg';
+import shinhanamakiStation from '../blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/shinhanamaki-station.jpg';
+
+花巻温泉に2連泊し、初日は温泉地でひと息、2日目は花巻市内を一日かけて巡ります。2026年12月16日（水）〜18日（金）を例にした、大人2人・車なしの行程です。
+
+<TrainCondition text="この例は、往路が新花巻駅9:05着、復路が12:20以降発の列車に接続する想定です。どこかにビューーン！で割り当てられた列車と送迎の接続を先に確認してください。12月の観光タクシー1日コースは予約制で2名以上の申込が必要です。花巻温泉の無料送迎も完全予約制です。運行日・時刻・コース内容は旅行日と季節の公式案内で再確認してください。" />
+
+## 1日目：新花巻駅から花巻温泉へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '東京 → 新花巻駅 → 花巻温泉', steps: [
+  { title: '東京から新花巻駅へ', leadHeading: '朝の新幹線で花巻へ', image: shinhanamakiStation, imageCredit: 'Yasu / Wikimedia Commons', imageMetadata: { creator: 'Yasu', sourceUrl: 'https://commons.wikimedia.org/wiki/File:JR_East_Shin-Hanamaki_Station_east_side.jpg', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' }, points: ['2026年12月の時刻表例は、東京6:04発のやまびこ51号で新花巻9:05着です。旅行日に割り当てられた列車が異なる場合は、その到着時刻で組み直してください。'], transitDetail: { method: '花巻温泉郷の定額タクシー', route: '新花巻駅 → ホテル花巻', specs: ['花巻温泉はAゾーン。片道4,400円／1台、所要20〜30分。', '駅構内の花巻観光センターで乗車券を購入します。営業時間は9:00〜17:30（12:30〜13:30を除く）、支払いは現金のみ。'], links: [{ label: 'JR東日本：やまびこ51号', href: 'https://timetables.jreast.co.jp/2612/train/010/013011.html' }, { label: '花巻観光協会：定額タクシー', href: 'https://www.kanko-hanamaki.ne.jp/special/onsen_taxi/' }] } },
+  { title: 'ホテル花巻で昼食、園内散策、温泉', leadHeading: '初日は宿の敷地内でゆっくり過ごす', duration: 'チェックイン15:00／2連泊', image: rakutenHotels.hotel13485.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel13485, points: ['荷物を先に送りたい場合は、ホテルへ宿泊日と宿泊者名を記載して配送できます。到着後の預かり方法は予約時に確認しましょう。', '冬季の花巻温泉バラ園は8:00〜16:30。温室は通年営業で、冬はクリスマスローズの展示販売があります。冬季は入園無料です。雪や凍結で歩きにくい場合は園内散策を短くします。', 'ホテル花巻7階の和食処「羽山」で昼食（11:30〜14:00）。15時にチェックインしたら、宿泊者が利用できる3館の温泉で休みます。'], links: [{ label: 'ホテル花巻：客室・荷物・温泉・チェックイン', href: 'https://www.hanamakionsen.co.jp/hanamaki/rooms/' }, { label: '花巻温泉：バラ園の冬季営業', href: 'https://www.hanamakionsen.co.jp/rose/' }, { label: '花巻温泉：和食処「羽山」', href: 'https://www.hanamakionsen.co.jp/facilities/restaurant.php' }] }
+]}]} />
+
+## 2日目：観光タクシーで花巻と賢治ゆかりの地へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '花巻温泉 → 花巻市内の見学地 → 花巻温泉', steps: [
+  { title: '「どんぐりとやまねこ号」1日コース', leadHeading: '宿を拠点に、荷物を置いたまま市内周遊', duration: 'ホテル花巻9:00発／16:40頃着の運行例', image: dowaVillage, imageCredit: 'Ocavis Leechroot / Wikimedia Commons', imageMetadata: { creator: 'Ocavis Leechroot', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Miyazawa_Kenji_Dowa-mura_(Village_of_Fairy_Tales)_-_panoramio.jpg', license: 'CC BY 3.0', licenseUrl: 'https://creativecommons.org/licenses/by/3.0/' }, points: ['2026年10〜12月の行程例：高村光太郎記念館（40分）→「雨ニモマケズ」詩碑（15分）→宮沢賢治イーハトーブ館（20分）→宮沢賢治記念館と周辺散策（80分）。', '記念館周辺の散策時間に、山猫軒本店で昼食を取れます。昼食代はツアー料金に含まれず、現地精算です。', '続いて花巻ゆかりのメジャーリーガー記念モニュメント（20分）→南部杜氏伝承館（20分）→酒匠館（20分）→宮沢賢治童話村（40分）。道路状況等により順序や内容が変わる場合があります。'], links: [{ label: '花巻観光協会：運行日・予約・コース', href: 'https://www.kanko-hanamaki.ne.jp/donguri_yamanekogou/' }, { label: 'じゃらん：2026年10〜12月の1日コース行程', href: 'https://www.jalan.net/kankou/spt_guide000000184920/activity/l00006F998/' }] }
+]}]} />
+
+## 3日目：送迎バスで新花巻駅へ
+
+<TravelTimeline days={[{ dayNumber: 3, title: '花巻温泉 → 新花巻駅 → 東京方面', steps: [
+  { title: 'ホテル花巻から予約制無料送迎バスへ', leadHeading: '朝食後にチェックアウト', points: ['新花巻駅行きはホテル花巻10:23発、駅11:00着の便を利用する例です。無料ですが、予約がない便は運行しません。'], transitDetail: { method: '花巻温泉の予約制無料送迎バス', route: 'ホテル花巻 → 新花巻駅', specs: ['10:23発 → 11:00着。時刻表・乗り場・予約を旅行前に確認。'], links: [{ label: '花巻温泉：送迎バスの時刻と予約', href: 'https://www.hanamakionsen.co.jp/access/' }] } },
+  { title: '新花巻駅から東京方面へ', leadHeading: '乗換時間に余裕を持って帰路へ', points: ['2026年12月の平日時刻表では、東京方面のやまびこが12:20発。11:00駅着から80分あるため、乗車前の休憩や準備に充てられます。', '割り当て列車が12:20より早い場合は、8:13発・9:13発の送迎便も含めて接続を確認し、合わなければタクシーを手配してください。'], links: [{ label: 'JR東日本：新花巻駅・東京方面の平日時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable/tt0878/0878030.html' }] }
+]}]} />
+
+## 予約前に確認すること
+
+- **2泊3日にする理由**：2日目は朝から夕方までの観光タクシーです。1泊2日に詰めると、チェックアウト後の荷物の扱いと観光終了後の新花巻駅への移動が重なります。2泊目も花巻温泉に泊まれば、観光後に温泉で休み、翌朝の予約制送迎で帰れます。観光タクシーは大きな荷物の積載スペースに限りがあるため、行程中に荷物を持ち歩かない形にしました。
+- **観光タクシー**：12月の1日コースは月曜・火曜運休（祝日を除く）です。3営業日前までの予約制で、2名以上で運行します。通常料金は大人1人7,000円。例にした12月17日（木）は曜日上の運行日ですが、受付状況と当日の運行は予約時に確認してください。
+- **費用の目安**：大人2人の場合、初日の定額タクシー4,400円／1台と、観光タクシー14,000円で、確認できた交通・周遊費は計18,400円です。宿泊2泊分、食事、東京〜新花巻のJRE POINTは別途。観光タクシーの昼食代も別です。帰りのホテル送迎は予約制の無料便を使います。
+- **列車**：記載時刻は2026年12月の平日ダイヤを使った例です。「どこかにビューーン！」で割り当てられる列車がこの条件と合わなければ、送迎・観光タクシーの予約を先に進めず、到着から帰路まで組み直してください。
+
+施設・運行情報は2026年12月13日に確認しました。旅行日には観光タクシーの季節別コース、列車時刻、宿の営業と送迎を公式情報で再確認してください。ヒーロー写真は2005年撮影の宮沢賢治童話村で、現在の冬景色を示す写真ではありません。
+
+<TransitBookingHub destination="花巻" station="新花巻駅" pref="iwate" ticketType="dokokani" />
+
+[新花巻駅ガイドへ戻る](/special/dokokanibyun/station/shinhanamaki/)

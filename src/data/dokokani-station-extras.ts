@@ -504,9 +504,9 @@ export const stationAccess: Record<string, { href: string; route: string; method
       "method": "JR釜石線"
     },
     {
-      "href": "/iwate/dokokani-shinhanamaki-hanamakionsen-1night-2days/",
+      "href": "/iwate/dokokani-shinhanamaki-hanamakionsen-2nights-3days/",
       "route": "新花巻駅 → 花巻温泉",
-      "method": "花巻温泉の予約制送迎"
+      "method": "定額タクシー／予約制送迎バス"
     }
   ],
   "yonezawa": [
