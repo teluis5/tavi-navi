@@ -85,15 +85,15 @@
   "rights": {
     "licenseType": "terms_accepted_free",
     "commercialUse": true,
-    "creditRequired": false,
-    "creditNotice": "© 静岡県観光協会",
+    "creditRequired": true,
+    "creditNotice": "写真提供:静岡県観光協会",
     "termsUrl": "https://hellonavi.jp/photo/guide"
   },
   "policy": {
     "terms_type": "terms_accepted_free",
     "commercial_use": "permitted_with_conditions",
-    "credit_required": false,
-    "credit_notice": "写真提供：公益社団法人 静岡県観光協会",
+    "credit_required": true,
+    "credit_notice": "写真提供:静岡県観光協会",
     "terms_url": "https://hellonavi.jp/photo/guide",
     "published_url": "https://tavi-navi.net",
     "purpose": "観光旅行情報メディア「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
@@ -101,8 +101,8 @@
   "i18n": {
     "ja": {
       "alt": "三島スカイウォークと富士山（静岡県）- 青空の下、三島スカイウォークのモニュメント越しに冠雪した美しい富士山を望む絶景。",
-      "caption": "青空の下、三島スカイウォークのモニュメント越しに冠雪した美しい富士山を望む絶景。（写真提供：公益社団法人 静岡県観光協会）",
-      "credit": "© 静岡県観光協会",
+      "caption": "青空の下、三島スカイウォークのモニュメント越しに冠雪した美しい富士山を望む絶景。（写真提供:静岡県観光協会）",
+      "credit": "写真提供:静岡県観光協会",
       "creditShort": "静岡県観光協会",
       "credits": [
         "静岡県観光協会"
@@ -179,18 +179,18 @@
     "license": null,
     "licenseUrl": null,
     "sourceUrlKind": "provider",
-    "requiredNotice": "写真提供：公益社団法人 静岡県観光協会",
-    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredNotice": "写真提供:静岡県観光協会",
+    "requiredNoticeOrigin": "official_terms_verified",
     "requiredLink": null,
     "derivative": null,
     "termsUrl": "https://hellonavi.jp/photo/guide",
     "termsUrlEn": null,
     "policyId": "shizuoka_hellonavi",
-    "policyVerifiedAt": "2026-12-10",
+    "policyVerifiedAt": "2026-12-12",
     "creditRequirement": "generally_required",
-    "policyNotes": "指定クレジットを原則表示。©への置換・英訳は確認できていない。申請した目的での使用条件は別途確認。",
+    "policyNotes": "2026-12-12: Hello Navi利用規約第10条の指定クレジット「写真提供:静岡県観光協会」を確認。ワークスペース責任者より13_Assets/photosの共有素材は掲載許可済みと確認。指定表記と掲載目的を遵守。",
     "policyVerified": true,
-    "usageAuthorizationVerified": false,
-    "needsReview": true
+    "usageAuthorizationVerified": true,
+    "needsReview": false
   }
 }
