@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-kitakami-station-gates",
+  "creator": "Mister0124",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Kitakami_Station_Shinkansen_Gate_and_East_Gate,_Iwate_Pref.jpg",
+  "originalFile": "JR East Kitakami Station Shinkansen Gate and East Gate, Iwate Pref.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creditText": "写真：Mister0124 / Wikimedia Commons（サイズ調整）",
+  "derivative": "Wikimedia Commonsの1280pxサムネイルを使用。Astroの画像処理で長辺1200pxを上限にWebPへ変換し、トリミングなし。派生画像もCC BY-SA 4.0で提供。",
+  "rights": {
+    "attributionRequired": true,
+    "commercialUse": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "北上駅の新幹線改札と東口。送迎乗り場へ向かう記事ステップの写真。",
+  "derivativeDimensions": {
+    "height": 853,
+    "source": "Wikimedia Commons 1280px thumbnail",
+    "format": "JPEG",
+    "width": 1280
+  }
+}

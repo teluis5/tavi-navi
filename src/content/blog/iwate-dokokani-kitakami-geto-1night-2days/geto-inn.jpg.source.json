@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-geto-geto-inn",
+  "creator": "さかおり",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geto_Hot_Spring_Motoyu_Geto-Kan_Accommodation_Building.jpg",
+  "originalFile": "Geto Hot Spring Motoyu Geto-Kan Accommodation Building.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creditText": "写真：さかおり / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1280pxサムネイルを使用。Astroの画像処理で長辺1200pxを上限にWebPへ変換し、トリミングなし。派生画像もCC BY-SA 4.0で提供。",
+  "rights": {
+    "shareAlikeRequired": true,
+    "attributionRequired": true,
+    "commercialUse": true
+  },
+  "notes": "元湯夏油の宿泊棟。到着・チェックインの行程写真。",
+  "derivativeDimensions": {
+    "format": "JPEG",
+    "source": "Wikimedia Commons 1280px thumbnail",
+    "width": 1280,
+    "height": 853
+  }
+}

@@ -1292,5 +1292,25 @@
     "storeIds": [],
     "hotelIds": [],
     "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-kitakami-geto-1night-2days",
+    "stationId": "kitakami",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "温泉",
+      "湯めぐり",
+      "湯治",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
   }
 ]

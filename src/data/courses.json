@@ -239,9 +239,9 @@
   {
     "id": "station-course-kitakami-3",
     "stationId": "kitakami",
-    "nights": 1,
+    "nights": 2,
     "title": "元湯夏油に泊まる",
-    "description": "1泊2日・冬季休業・送迎要予約",
+    "description": "2泊3日・冬季休業・送迎3日前まで要予約",
     "url": "/iwate/dokokani-kitakami-geto-1night-2days/",
     "order": 3
   },

@@ -1,49 +1,187 @@
 ---
-title: "どこかにビューーン！北上駅から元湯夏油に泊まる1泊2日"
-description: "北上駅から予約制送迎で元湯夏油へ。春から秋に楽しむ山あいの温泉旅。"
+title: "【どこかにビューーン！】北上駅から元湯夏油で湯めぐりを楽しむ2泊3日"
+description: "送迎時刻に合わせて北上駅から元湯夏油へ。2泊して中日に一日かけ、渓谷沿いの露天風呂と湯治場の食事を楽しむ春〜秋の温泉旅。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
 season: "春・夏・秋"
 departure: "tokyo"
-duration: "1泊2日"
-tags: ["どこかにビューーン！", "北上駅", "元湯夏油", "温泉", "季節限定"]
+duration: "2泊3日"
+tags: ["どこかにビューーン！", "北上駅", "元湯夏油", "温泉", "湯めぐり", "季節限定"]
 draft: false
 ---
 import TourismPhoto from '../../components/TourismPhoto.astro';
-import regionalPhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/find47_ZulkL.jpg';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import innPhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/geto-inn.jpg';
+import oyuPhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/geto-oyu-kotengu.jpg';
+import shinMePhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/geto-shinyu-menoyu.jpg';
+import senkiPhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/geto-senki-no-yu.jpg';
+import takiPhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/geto-taki-no-yu.jpg';
+import pathPhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/geto-inn-path.jpg';
+import stationPhoto from '../blog/iwate-dokokani-kitakami-geto-1night-2days/kitakami-station-gates.jpg';
 
-北上の山あいにある元湯夏油へ。川沿いの露天風呂と自然の中で、春から秋だけの温泉滞在を楽しみます。
+const photoMetadata = {
+  station: { creator: 'Mister0124', creditText: '写真：Mister0124 / Wikimedia Commons（サイズ調整）', sourceUrl: 'https://commons.wikimedia.org/wiki/File:JR_East_Kitakami_Station_Shinkansen_Gate_and_East_Gate,_Iwate_Pref.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  oyu: { creator: 'さかおり', creditText: '写真：さかおり / Wikimedia Commons（サイズ調整）', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Oyu_open-air_bath_and_Kotengu_Calcareous_Sinter_at_Geto_Hot_Springs.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  inn: { creator: 'さかおり', creditText: '写真：さかおり / Wikimedia Commons（サイズ調整）', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Geto_Hot_Spring_Motoyu_Geto-Kan_Accommodation_Building.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  shinMe: { creator: 'さかおり', creditText: '写真：さかおり / Wikimedia Commons（サイズ調整）', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Geto_hot_spring_Motoyu_Shin_Yu_and_Me_no_Yu_open-air_bath.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  senki: { creator: 'さかおり', creditText: '写真：さかおり / Wikimedia Commons（サイズ調整）', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Geto_Hot_Springs_Motoyu_Senki_no_Yu.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  taki: { creator: 'さかおり', creditText: '写真：さかおり / Wikimedia Commons（サイズ調整）', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Geto_Hot_Springs_Motoyu_Taki_no_Yu.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  path: { creator: 'さかおり', creditText: '写真：さかおり / Wikimedia Commons（サイズ調整）', sourceUrl: 'https://commons.wikimedia.org/wiki/File:Geto_Hot_spring_Motoyu_Passage_of_the_lodging_buildings._E.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+};
 
-<TourismPhoto src={regionalPhoto} alt="北上市の多聞院伊澤家住宅" caption="北上市の多聞院伊澤家住宅。写真の場所はこの夏油の行程には含まれません。" credit="多聞院伊澤家住宅／北上市（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/ZulkL.html" />
+東京から北上駅へ向かい、北上駅東口発の宿送迎で元湯夏油へ。送迎はチェックインとチェックアウト時の1日1往復です。初日の到着後に一湯、翌日は温泉と休憩に使い、最終日は朝食後に駅へ戻る2泊3日にしました。滞在中に別の観光地へ出る行程は組まず、その日に利用できる浴場を急がず巡ります。
 
-写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+温泉を旅の目的にして2泊でき、自炊部の共同設備や携帯電話が圏外になる環境も受け入れられる人向けのコースです。
 
-<TrainCondition text="東京〜北上は指定された直通新幹線。元湯夏油は冬季休業中で、2027年5月中旬ごろ再開予定です。宿泊者の駅送迎は前日までの予約制。迎え13時45分発、送り宿8時50分発を目安に、指定列車・営業日・最新時刻が合うか宿に確認してください。" />
+<TourismPhoto src={oyuPhoto} alt="夏油温泉の大湯と対岸の小天狗の湯、川沿いの露天風呂" caption="夏油温泉の大湯と対岸の小天狗の湯。2022年9月撮影。" credit="写真：さかおり / Wikimedia Commons（サイズ調整）" creditUrl="https://commons.wikimedia.org/wiki/File:Oyu_open-air_bath_and_Kotengu_Calcareous_Sinter_at_Geto_Hot_Springs.jpg" />
 
-JR東日本と日本秘湯を守る会の案内をもとにしています（2026年12月5日確認）。再開日や送迎時刻は変更される場合があります。
+写真は [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) で公開された作品です。掲載画像はサイズを調整しています。
 
-## 1日目：山あいの湯宿へ
+<TrainCondition text="元湯夏油は冬季休業し、2027年は5月中旬ごろの営業再開予定（2026年12月13日時点で日付未確定）。宿の休館日は火曜日です。宿公式の送迎は北上駅東口13時45分発、宿8時50分発で、3日前までの予約が必要。送迎付き宿泊プランは宿泊料金に1,100円加算され、チェックイン・チェックアウト時のみ利用できます。JR東日本の紹介ページは予約期限を前日までと案内しているため、予約前に宿へ直接確認してください。" />
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 北上駅 → 元湯夏油', steps: [
-  { title: '北上駅から送迎で宿へ', points: ['前日までに宿へ電話で予約。指定列車が迎えに間に合わない場合は別の交通手段を相談します。'], transitDetail: { method: '宿泊者送迎（要予約）', route: '北上駅東口 → 元湯夏油', specs: ['北上駅発13時45分が目安。天候・道路状況に注意。'] }, links: [{ label: 'JR東日本：元湯夏油の営業・送迎', href: 'https://www.jreast.co.jp/the-onsen/geto.html' }] },
-  { title: '元湯夏油に宿泊', points: ['山の自然の中で温泉と食事を楽しみます。露天風呂の利用条件や食事時刻、料金は予約時に確認。'], links: [{ label: '日本秘湯を守る会：宿のアクセス', href: 'https://www.hitou.or.jp/provider/map?providerId=650' }] }
-]}]} />
+## 1日目：北上駅から宿へ、到着後に一湯
 
-## 2日目：湯上がりに北上へ
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '東京駅 → 北上駅 → 元湯夏油',
+    steps: [
+      {
+        leadHeading: '13:45の宿送迎に合わせて北上駅へ',
+        title: '北上駅東口で送迎に乗る',
+        image: stationPhoto,
+        imageCredit: '写真：Mister0124 / Wikimedia Commons（サイズ調整）',
+        imageMetadata: photoMetadata.station,
+        points: [
+          '2026年12月の平日時刻表では、やまびこ55号は東京9:40発・北上12:31着。13:45の送迎まで74分ある接続例です。2027年の旅行日は実際の運転時刻を確認してください。',
+          '北上駅1階の「そば処北上」で昼食を取ってから、東口の送迎乗り場へ。営業時間は7:00〜15:00、定休日なし。混雑時は食事を短めにして、13:45の集合に遅れないようにします。'
+        ],
+        transitDetail: {
+          method: '宿泊者専用送迎（3日前までに要予約）',
+          route: '北上駅東口 → 元湯夏油',
+          specs: ['迎えは13:45発が目安、所要約50分。道路・天候で変わります。', '送迎付き宿泊プランは1,100円加算。滞在中の移動には利用できません。'],
+          links: [
+            { label: '元湯夏油：送迎・アクセス', href: 'https://www.motoyugeto.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/' },
+            { label: 'JR東日本：やまびこ55号（2026年12月の時刻例）', href: 'https://timetables.jreast.co.jp/2612/train/010/013672.html' },
+            { label: 'そば処北上：営業時間・メニュー', href: 'https://www.livit.jregroup.ne.jp/detail/157' }
+          ]
+        },
+        links: [{ label: '元湯夏油：送迎・アクセス', href: 'https://www.motoyugeto.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/' }]
+      },
+      {
+        leadHeading: '到着後は一湯だけ楽しむ',
+        title: '元湯夏油にチェックインし、最初の一湯',
+        categoryLabel: '温泉旅館',
+        duration: '北上駅から車で約50分',
+        imageLayout: 'carousel',
+        images: [
+          { image: innPhoto, caption: '元湯夏油の宿泊棟', imageCredit: '写真：さかおり / Wikimedia Commons', imageMetadata: photoMetadata.inn },
+          { image: oyuPhoto, caption: '夏油温泉の大湯と対岸の小天狗の湯', imageCredit: '写真：さかおり / Wikimedia Commons', imageMetadata: photoMetadata.oyu }
+        ],
+        points: [
+          '送迎は車で約50分。チェックインは15:00からなので、到着後に当日利用できる浴場と食事の案内を確認します。',
+          '初日は営業中の湯を一つ選びます。写真の大湯は混浴で女性専用時間があり、宿公式案内では季節によって47〜48℃になることも。掲示と湯温を確かめて短めにし、体を洗うときはシャワーのある内湯を使います。',
+          '自炊部なら、夕食は当日17:00ごろまでに注文して18:00に受け取ります。到着後に翌朝食の手配も確認。'
+        ],
+        hotelData: { hotelNo: '145418' },
+        links: [
+          { label: '元湯夏油：宿泊案内', href: 'https://www.motoyugeto.com/%E3%81%94%E5%AE%BF%E6%B3%8A/' },
+          { label: '元湯夏油：営業期間・温泉', href: 'https://www.motoyugeto.com/%E6%B8%A9%E6%B3%89/' }
+        ]
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '元湯夏油に滞在して、湯めぐりと休憩を楽しむ',
+    steps: [
+      {
+        leadHeading: '午前は案内図を見ながら湯めぐり',
+        title: '内湯から川沿いの露天風呂へ',
+        image: shinMePhoto,
+        imageCredit: '写真：さかおり / Wikimedia Commons',
+        imageMetadata: photoMetadata.shinMe,
+        points: [
+          '館内には内湯と露天風呂を合わせて七つの湯があります。まず内湯で体を洗い、その日の掲示で利用できる露天風呂を確認してから川沿いへ。',
+          '混浴の露天風呂には女性専用時間があり、滝の湯は女性専用です。時間は現地の掲示を確認し、熱い湯の長湯を避けて休みながら回ります。'
+        ],
+        transitDetail: {
+          method: '宿敷地内を徒歩',
+          route: '川沿いの浴場 → 昼食場所',
+          specs: ['露天風呂は離れた場所にあるものもあります。館内の温泉案内図に沿って歩きます。'],
+          links: [{ label: '元湯夏油：温泉案内図', href: 'https://www.motoyugeto.com/%E6%B8%A9%E6%B3%89%E6%A1%88%E5%86%85%E5%9B%B3/' }]
+        }
+      },
+      {
+        leadHeading: '昼食と休憩をはさんで午後の湯へ',
+        title: '昼食後はもう一度、好みの湯を選ぶ',
+        imageLayout: 'carousel',
+        images: [
+          { image: senkiPhoto, caption: '元湯夏油の疝気の湯', imageCredit: '写真：さかおり / Wikimedia Commons', imageMetadata: photoMetadata.senki },
+          { image: takiPhoto, caption: '元湯夏油の滝の湯（女性専用）', imageCredit: '写真：さかおり / Wikimedia Commons', imageMetadata: photoMetadata.taki }
+        ],
+        points: [
+          '自炊部を利用する場合、昼食券は旅館部フロントで11:30〜13:30に販売。食事の注文や当日の提供状況をチェックイン時に確認します。',
+          '昼食後は部屋で休み、午後はまだ入っていない湯や気に入った湯へ。夕食・朝食を自炊部で注文する場合は、夕食は18:00、朝食は7:00受け取り。注文は当日17:00ごろまでです。'
+        ],
+        links: [
+          { label: '元湯夏油：自炊部の食事・設備', href: 'https://www.motoyugeto.com/%E8%87%AA%E7%82%8A%E9%83%A8-2/' },
+          { label: '元湯夏油：浴場の利用条件', href: 'https://www.motoyugeto.com/%E9%A4%A8%E5%86%85%E6%96%BD%E8%A8%AD/' }
+        ]
+      }
+    ]
+  },
+  {
+    dayNumber: 3,
+    title: '朝食後に北上駅へ戻り、東京方面へ',
+    steps: [
+      {
+        leadHeading: '朝食を済ませて出発準備',
+        title: '8:50発の送迎に乗る',
+        image: pathPhoto,
+        imageCredit: '写真：さかおり / Wikimedia Commons',
+        imageMetadata: photoMetadata.path,
+        points: [
+          '自炊部の朝食は7:00に本館厨房で受け取ります。宿の通常チェックアウトは10:00ですが、送迎は8:50発。前夜に精算方法と荷物を確認して出発します。',
+          '最終日は朝風呂を予定に入れず、朝食と送迎に余裕を残します。'
+        ],
+        transitDetail: {
+          method: '宿泊者専用送迎（要予約）',
+          route: '元湯夏油 → 北上駅東口',
+          specs: ['宿8:50発が目安、車で約50分。到着時刻は道路状況で前後します。'],
+          links: [{ label: '元湯夏油：送迎・アクセス', href: 'https://www.motoyugeto.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/' }]
+        }
+      },
+      {
+        leadHeading: '北上駅で乗車前の時間を確保',
+        title: '北上駅から東京方面の新幹線へ',
+        points: [
+          '宿から駅までは約50分が目安。2026年12月の平日ダイヤには北上11:30発のやまびこがありますが、これは時刻の参考例です。2027年の旅行日は、宿の到着見込みと乗換余裕を合わせて列車を選びます。',
+          '新幹線改札内のNewDaysミニ北上東口は6:00〜20:00営業。昼食を買う場合は、乗車前に商品と在庫を確認します。'
+        ],
+        links: [
+          { label: 'JR東日本：北上駅・東京方面の時刻表（2026年12月）', href: 'https://timetables.jreast.co.jp/2612/timetable/tt0564/0564030.html' },
+          { label: 'NewDaysミニ北上東口：営業時間・場所', href: 'https://shop.jr-cross.co.jp/eki/spot/detail?code=1551323' }
+        ]
+      }
+    ]
+  }
+]} />
 
-<TravelTimeline days={[{ dayNumber: 2, title: '元湯夏油 → 北上駅 → 東京駅', steps: [
-  { title: '朝の温泉を楽しみ出発', points: ['送迎の出発時刻と荷物を確認し、宿から北上駅へ戻ります。'], transitDetail: { method: '宿泊者送迎（要予約）', route: '元湯夏油 → 北上駅', specs: ['宿8時50分発が目安。実際の駅到着を宿に確認。'] }, links: [{ label: 'JR東日本：送迎の案内', href: 'https://www.jreast.co.jp/the-onsen/geto.html' }] },
-  { title: '北上駅から指定列車で帰る', points: ['道路状況による遅れも見込み、余裕を持って接続できる日を選びます。'] }
-]}]} />
+## 予約前に確認すること
 
-## 費用と条件
+- **営業日**：[JR東日本の案内](https://www.jreast.co.jp/the-onsen/geto.html)では2026年11月9日から冬季休業中で、2027年は5月中旬ごろ再開予定。再開日は確定前のため、営業日を確認してから新幹線を手配します。宿の休館日は火曜日です。
+- **送迎**：[宿公式のアクセス案内](https://www.motoyugeto.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/)は3日前までの予約と送迎付きプラン、宿泊料金への1,100円加算を案内しています。[JR東日本の案内](https://www.jreast.co.jp/the-onsen/geto.html)は予約期限を前日までと記載しているため、宿へ電話（090-5834-5151、10:00〜19:00、火曜休）して期限・加算の対象・発着時刻を確認します。送迎はチェックイン・チェックアウト時専用で、中日の北上駅往復には使えません。
+- **泊まる部屋と食事**：この行程は中日の昼食を宿で取れる[自炊部](https://www.motoyugeto.com/%E8%87%AA%E7%82%8A%E9%83%A8-2/)を想定しています。自炊部は共同設備を使う湯治向けの部屋で、客室にトイレ・浴室はありません。食事の注文期限・内容・料金は予約時に確認してください。
+- **温泉**：浴場の利用時間、女性専用時間、入浴できる湯は変わることがあります。[温泉案内図](https://www.motoyugeto.com/%E6%B8%A9%E6%B3%89%E6%A1%88%E5%86%85%E5%9B%B3/)と現地掲示に従い、混浴露天風呂のマナーを守ります。露天風呂にはシャワーがないため、洗髪や体を洗うときは内湯を使います。
+- **通信**：宿の案内では携帯電話は圏外です。予約・送迎先の連絡先、地図、必要な案内は事前に保存しておきます。
 
-新幹線のJRE POINTのほか、宿泊・食事代と、送迎以外の交通を利用する場合はその料金が必要です。冬季は休業するため、予約前に営業再開を確認します。
+宿の送迎に合わせて初日と最終日の時間を固定し、中日に温泉と食事のための一日を置く旅程です。1泊だと送迎に挟まれた短い滞在になるため、温泉を主目的にする場合は2泊で計画してください。
 
 <TransitBookingHub destination="北上" station="北上駅" pref="iwate" ticketType="dokokani" />
 

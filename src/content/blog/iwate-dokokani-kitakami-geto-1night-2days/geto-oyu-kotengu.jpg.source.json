@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-geto-geto-oyu-kotengu",
+  "creator": "さかおり",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oyu_open-air_bath_and_Kotengu_Calcareous_Sinter_at_Geto_Hot_Springs.jpg",
+  "originalFile": "Oyu open-air bath and Kotengu Calcareous Sinter at Geto Hot Springs.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creditText": "写真：さかおり / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1280pxサムネイルを使用。Astroの画像処理で長辺1200pxを上限にWebPへ変換し、トリミングなし。派生画像もCC BY-SA 4.0で提供。",
+  "rights": {
+    "shareAlikeRequired": true,
+    "attributionRequired": true,
+    "commercialUse": true
+  },
+  "notes": "夏油温泉の大湯と対岸の小天狗の湯の石灰華。",
+  "derivativeDimensions": {
+    "format": "JPEG",
+    "source": "Wikimedia Commons 1280px thumbnail",
+    "width": 1280,
+    "height": 853
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-geto-geto-inn-path",
+  "creator": "さかおり",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geto_Hot_spring_Motoyu_Passage_of_the_lodging_buildings._E.jpg",
+  "originalFile": "Geto Hot spring Motoyu Passage of the lodging buildings. E.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "creditText": "写真：さかおり / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1280pxサムネイルを使用。Astroの画像処理で長辺1200pxを上限にWebPへ変換し、トリミングなし。派生画像もCC BY-SA 4.0で提供。",
+  "rights": {
+    "shareAlikeRequired": true,
+    "attributionRequired": true,
+    "commercialUse": true
+  },
+  "notes": "宿泊棟から浴場へ向かう元湯夏油の小道。",
+  "derivativeDimensions": {
+    "format": "JPEG",
+    "source": "Wikimedia Commons 1280px thumbnail",
+    "width": 1280,
+    "height": 853
+  }
+}
