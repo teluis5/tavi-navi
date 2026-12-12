@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_FrXjJ",
+  "provider": {
+    "nameJa": "Akiko_Toshinai",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/FrXjJ.html"
+  },
+  "subject": {
+    "titleJa": "蔵王",
+    "sourceFields": {
+      "photoNo": "NO.00001168",
+      "h1Raw": "宮城県 蔵王",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "",
+      "photographerUrl": "https://app.find47.jp/ja/u/XAMIa",
+      "shootingProfile": {
+        "カメラ": "RICOH IMAGING COMPANY, LTD. PENTAX K-3",
+        "撮影日時": "2016-08-14 13:49:39 +0900",
+        "ISO感度": "100",
+        "露出時間": "1/320",
+        "露光補正値": "0",
+        "絞り": "9.0",
+        "焦点距離": "19 mm",
+        "ホワイトバランス": "Manual"
+      },
+      "views": 381,
+      "downloads": 6970,
+      "latitude": 38.1331148,
+      "longitude": 140.4683472,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.1331148,140.4683472&ll=38.1331148,140.4683472&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 851 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/168/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1277 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/168/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2332 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/168/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "6016 x 4000 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/168/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "宮城県"
+  },
+  "specs": {
+    "filename": "find47_FrXjJ.jpg",
+    "width": 6016,
+    "height": 4000,
+    "fileSizeBytes": 3907636,
+    "sha256": "9681de107a0721955fffcf30ebdc76d1e72435045f7a6d0b729cf28e8f02d41a"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 蔵王、©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "蔵王（©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/FrXjJ.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=4.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/001/168/xl.jpg",
+    "retrievedAt": "2026-11-30T06:51:56.186319+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 蔵王、©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "蔵王、©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "蔵王、©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "蔵王、©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "蔵王（©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/FrXjJ.html"
+      },
+      "en": {
+        "text": "蔵王, ©Akiko_Toshinai, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 蔵王 (©Akiko_Toshinai, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/FrXjJ.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 蔵王、©Akiko_Toshinai、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  }
+}

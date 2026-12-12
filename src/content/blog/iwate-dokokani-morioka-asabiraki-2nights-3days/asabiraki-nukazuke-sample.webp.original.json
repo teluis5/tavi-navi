@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-morioka_onino_te_nukazuke",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Nukazuke_and_kome_shochu_by_rhosoi.jpg"
+  },
+  "subject": {
+    "titleJa": "あさ開製の米焼酎「鬼之手」と糠漬け",
+    "description": "Nukazuke pickles and Onino-Te rice shochu by Asabiraki; the rice shochu is made by Asabiraki in Morioka."
+  },
+  "specs": {
+    "filename": "morioka_onino_te_nukazuke.jpg",
+    "width": 1280,
+    "height": 960,
+    "fileSizeBytes": 184166
+  },
+  "rights": {
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "shareAlikeRequired": false,
+    "creditNotice": "rhosoi / Wikimedia Commons"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Nukazuke_and_kome_shochu_by_rhosoi.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nukazuke_and_kome_shochu_by_rhosoi.jpg",
+    "retrievedAt": "2026-12-12T18:27:56.937622+00:00"
+  },
+  "creator": "rhosoi",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nukazuke_and_kome_shochu_by_rhosoi.jpg"
+}

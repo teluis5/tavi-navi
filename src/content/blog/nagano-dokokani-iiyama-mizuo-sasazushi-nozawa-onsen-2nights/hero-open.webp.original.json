@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "iiyama_oyu",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AO-Yu_onsen_on_rainy_night.jpg"
+  },
+  "subject": {
+    "titleJa": "O-Yu onsen on rainy night.jpg",
+    "description": "Two men walk in rain near the O-Yu public bath house in Nozawaonsen."
+  },
+  "specs": {
+    "filename": "iiyama_oyu.jpg",
+    "width": 4000,
+    "height": 6000,
+    "fileSizeBytes": 7591240
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Zacharymccune"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AO-Yu_onsen_on_rainy_night.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/O-Yu_onsen_on_rainy_night.jpg",
+    "retrievedAt": "2026-12-12T17:49:40.2294524Z"
+  },
+  "creator": "Zacharymccune",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AO-Yu_onsen_on_rainy_night.jpg"
+}

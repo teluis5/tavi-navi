@@ -1,0 +1,53 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "gunma_commons_tanigawadake_ichinokurasawa",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "organization": "TANAKA Juuyoh (田中十洋)",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Tanigawadake_Minakami_Gunma_Japan.jpg"
+  },
+  "subject": {
+    "titleJa": "谷川岳・一ノ倉沢の風景",
+    "titleEn": "Ichinokurasawa on Mount Tanigawa",
+    "prefecture": "群馬県",
+    "region": "利根沼田・みなかみ",
+    "sourceFields": {
+      "description": "谷川岳の一ノ倉沢の風景。",
+      "dateTaken": "2010-08-01",
+      "originalFilename": "Tanigawadake Minakami Gunma Japan.jpg"
+    }
+  },
+  "specs": {
+    "width": 5616,
+    "height": 3744,
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 17769523,
+    "sha256": "52470B57D14E7750233D08942E60592CEEBCEFB00A9BA809A1AE6739A37D9BBE"
+  },
+  "rights": {
+    "licenseType": "cc_by_2.0",
+    "licenseName": "Creative Commons Attribution 2.0 Generic",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "TANAKA Juuyoh (田中十洋)",
+    "changesMustBeIndicated": true
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "群馬県みなかみ町を紹介する観光記事に掲載",
+    "terms_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "谷川岳の一ノ倉沢。緑の谷の奥に岩壁が見える夏の風景。",
+      "caption": "谷川岳・一ノ倉沢。撮影：TANAKA Juuyoh (田中十洋)、CC BY 2.0。"
+    },
+    "en": {
+      "alt": "Ichinokurasawa valley on Mount Tanigawa, with green slopes and rocky cliffs in summer.",
+      "caption": "Ichinokurasawa on Mount Tanigawa. Photo by TANAKA Juuyoh, CC BY 2.0."
+    }
+  }
+}

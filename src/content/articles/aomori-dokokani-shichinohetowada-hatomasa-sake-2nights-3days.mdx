@@ -1,0 +1,69 @@
+---
+title: "どこかにビューーン！七戸十和田駅から十和田の地酒と奥入瀬へ2泊3日"
+description: "七戸十和田駅からバスで十和田市へ。鳩正宗の公開見学日を軸に、地酒と温泉宿を組み合わせる車なし旅の条件付き案です。"
+heroImageAsset: "aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/hero.webp"
+heroImageAlt: "奥入瀬渓流。木々と苔むした岩の間を水が流れる。"
+pubDate: 2026-12-12
+updatedDate: 2026-12-12
+lang: "ja"
+pref: "aomori"
+category: "モデルコース"
+season: "2〜3月の公開見学日を含む旅程候補"
+departure: "tokyo"
+duration: "2泊3日"
+tags: ["どこかにビューーン！", "七戸十和田駅", "十和田", "鳩正宗", "地酒", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import TowadaArtCenter from '../blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/route-01.webp';
+import TowadaArtCenterMeta from '../blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/route-01.webp.source.json';
+import OiraseKeiryuHotel from '../blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/route-02.webp';
+import OiraseKeiryuHotelMeta from '../blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/route-02.webp.source.json';
+
+七戸十和田駅から十和田市中心部へバスで移動し、地酒と郷土料理、公開日に合えば鳩正宗の見学を組み合わせる2泊3日案です。奥入瀬方面へ足を延ばす場合は、季節運行のバスや宿の送迎が確保できたときに限ります。
+
+
+<TrainCondition text="鳩正宗の公開見学は2〜3月の実施日が候補です。次回開催日・予約条件・試飲の有無を酒蔵に確認してから旅行日を決めます。七戸十和田駅〜十和田市のバス、奥入瀬方面の季節運行、宿の送迎は旅行日ごとに接続確認が必要です。条件が合わない場合は十和田市内2泊に変更してください。" />
+
+## 1日目：七戸十和田から十和田市へ
+
+<TravelTimeline days={[{ dayNumber: 1, title: '七戸十和田駅 → 十和田市中心部 → 市街泊', steps: [
+  { title: '指定列車で七戸十和田駅へ', points: ['駅から十和田市中心部へ十和田観光電鉄バスを利用する案。到着列車とバスの接続、運行日、乗り場を確認してください。'], links: [{ label: '七戸十和田駅発バス案内', href: 'https://toutetsu.co.jp/jikoku/shichinohe-towada.html' }] },
+  { title: '十和田市現代美術館の外観を見学', image: TowadaArtCenter, imageMetadata: TowadaArtCenterMeta, points: ['市街地で美術館や商店街を歩き、夕食は十和田バラ焼きなど地元料理と日本酒を。施設の開館日、飲食店の営業・予約は訪問日に確認します。'], links: [{ label: '十和田市観光案内', href: 'https://www.city.towada.lg.jp/kanko/guide/files/towadatabi_nihongo.pdf' }] },
+  { title: 'ホテルルートイン十和田に宿泊', categoryLabel: 'ビジネスホテル', points: ['市街地を拠点にする案。到着駅からのバス停とホテルまでの移動、荷物預かりは旅行日・宿泊条件に合わせて確認してください。'], links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_548/parking/' }] }
+]}]} />
+
+## 2日目：鳩正宗の公開見学と宿の選択
+
+<TravelTimeline days={[{ dayNumber: 2, title: '十和田市内 → 公開見学または地酒探訪 → 2泊目', steps: [
+  { title: '鳩正宗の見学日が合えば予約して訪問', points: ['公開見学の実施日・申込方法・集合場所・見学内容を事前に確認。開催日が合わない場合は、酒販店や飲食店で十和田の地酒と料理を楽しむ日に切り替えます。'], links: [{ label: '十和田市観光案内', href: 'https://www.city.towada.lg.jp/kanko/guide/files/towadatabi_nihongo.pdf' }] },
+  { title: '2泊目の宿を選ぶ', alternatives: [
+    { title: 'ホテルルートイン十和田', alternativeLabel: '十和田市街', categoryLabel: 'ビジネスホテル', points: ['市街に連泊する案。翌日は同じ宿からバスで七戸十和田駅へ戻れます。具体的な朝食・チェックアウト時間を確認。'], incomingTransitDetail: { method: '徒歩・路線バス', route: '見学先または市街 → ホテル', specs: ['見学場所からの移動方法を確認'] }, transitDetail: { method: '十和田観光電鉄バス', route: '十和田市中心部 → 七戸十和田駅', specs: ['帰路の指定列車に合う便を確認'] }, links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_548/parking/' }] },
+    { title: '奥入瀬渓流ホテルの外観', image: OiraseKeiryuHotel, imageMetadata: OiraseKeiryuHotelMeta, alternativeLabel: '奥入瀬温泉', categoryLabel: 'リゾートホテル', points: ['自然の中で過ごす案。路線バスまたは宿の予約送迎が旅行日に利用できる場合に限り選択し、食事・送迎枠を先に確認。'], incomingTransitDetail: { method: '路線バス・予約送迎', route: '十和田市 → 奥入瀬渓流ホテル', specs: ['季節運行・予約条件・荷物移動を要確認'] }, transitDetail: { method: '予約送迎・路線バス', route: '奥入瀬渓流ホテル → 七戸十和田駅', specs: ['帰路当日の運行と接続を宿へ確認'] }, links: [{ label: 'ホテル公式アクセス', href: 'https://hoshinoresorts.com/ja/hotels/oirasekeiryu/access/' }] }
+  ] }
+]}]} />
+
+## 3日目：宿から駅へ戻って帰路
+
+<TravelTimeline days={[{ dayNumber: 3, title: '十和田市または奥入瀬 → 七戸十和田駅 → 帰路', steps: [
+  { title: '朝食とチェックアウト', points: ['奥入瀬泊は宿の食事時間・送迎予約を確認。市街泊はバス停までの徒歩と乗車便を確認します。'] },
+  { title: '七戸十和田駅から指定列車で帰路へ', points: ['バスの遅れや冬季運行も考慮し、余裕のある便を選びます。駅到着後の買い物時間を含めて列車接続を調整してください。'], transitDetail: { method: '路線バス・予約送迎', route: '宿泊地 → 七戸十和田駅', specs: ['旅行日別の運行・指定列車接続を確認'] } }
+]}]} />
+
+## 予約前に確認すること
+
+- 鳩正宗の次回見学日、予約方法、参加条件、見学内容。
+- 七戸十和田駅と十和田市間の最新バス時刻、奥入瀬方面の季節運行・送迎。
+- 2泊目を奥入瀬にする場合の交通手段と送迎枠が確保できるか。成立しない場合は市街2泊に変更。
+- 現地の食事処・美術館の営業日と予約。
+
+<TransitBookingHub destination="十和田・奥入瀬" station="七戸十和田駅" pref="aomori" ticketType="dokokani" />
+<RelatedCourseCards pref="aomori" currentSlug="aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days" />
+
+[七戸十和田駅ガイドへ戻る](/special/dokokanibyun/station/shichinohetowada/)
+
+情報は2026年12月12日確認。見学日・交通・施設営業は旅行前に公式情報で再確認してください。
+

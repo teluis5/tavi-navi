@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "isobe_senbei",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AIsobe_Senbei_01.JPG"
+  },
+  "subject": {
+    "titleJa": "Isobe Senbei 01.JPG",
+    "description": "Isobe Senbei"
+  },
+  "specs": {
+    "filename": "isobe_senbei.jpg",
+    "width": 3648,
+    "height": 2736,
+    "fileSizeBytes": 2002547
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": false,
+    "creditNotice": "Abasaa"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AIsobe_Senbei_01.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Isobe_Senbei_01.JPG",
+    "retrievedAt": "2026-12-12T17:29:21.0297968Z"
+  },
+  "creator": "Abasaa",
+  "license": "Public domain",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIsobe_Senbei_01.JPG"
+}

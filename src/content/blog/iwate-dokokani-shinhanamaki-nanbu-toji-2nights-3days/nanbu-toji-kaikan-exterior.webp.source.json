@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-commons-body-hanamaki-nanbu-toji-kaikan",
+  "creator": "Ebiebi2",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanbu_Toji_Kaikan_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "derivative": "記事表示用WebP変換・長辺1200px以内に縮小（縦横比維持、トリミング・色補正・合成なし）。改変物も元画像と同じライセンスで共有。",
+  "creditText": "Nanbu Toji Kaikan 1 — Ebiebi2 / Wikimedia Commons",
+  "titleJa": "南部杜氏会館の外観",
+  "rightsEvidence": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Nanbu_Toji_Kaikan_1.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Nanbu_Toji_Kaikan_1.jpg",
+    "licenseEvidence": "Wikimedia Commonsの個別ファイルページにCC BY-SA 4.0と表示。表示と同一ライセンス継承の条件で商用利用・改変が可能。",
+    "modification": "WebP変換・長辺1200px以内への縮小。縦横比維持、クロップ・色補正・合成なし。",
+    "licenseShareAlike": true
+  }
+}

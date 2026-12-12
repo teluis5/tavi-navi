@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-morioka_onino_te_nukazuke",
+  "creator": "rhosoi",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nukazuke_and_kome_shochu_by_rhosoi.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "creditText": "rhosoi / Wikimedia Commons",
+  "derivative": "記事用に長辺1200px以内へ縮小しWebP変換（品質80）。縦横比維持、切り抜き・色調補正・合成なし。",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "organization": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nukazuke_and_kome_shochu_by_rhosoi.jpg"
+  },
+  "rights": {
+    "commercialUse": true,
+    "licenseName": "CC BY 2.0",
+    "attributionRequired": true,
+    "shareAlikeRequired": false
+  },
+  "notes": "あさ開製の米焼酎「鬼之手」と糠漬け。Wikimedia Commonsの個別ファイルページを2026年12月13日に確認。記事では訪問店のメニューと誤認しない料理イメージ写真として表示。"
+}

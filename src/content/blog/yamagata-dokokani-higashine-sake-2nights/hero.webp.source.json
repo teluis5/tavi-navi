@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1516",
+  "creator": "山形県及び写真提供者",
+  "sourceUrl": "https://yamagatakanko.com/photos/detail_1516.html",
+  "license": "やまがたへの旅 写真利用規約（観光宣伝・観光出版物で利用可／貸与・製造販売不可）",
+  "licenseUrl": "https://yamagatakanko.com/photos/detail_1516.html#terms",
+  "creditText": "© 山形県観光物産協会",
+  "derivative": "共有原本 photos/yamagata/yamagata_1516.jpg から横幅1600px以下・品質82でWebP変換。追加トリミングなし。",
+  "provider": {
+    "sourceUrl": "https://yamagatakanko.com/photos/detail_1516.html",
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "organization": "公益社団法人山形県観光物産協会"
+  },
+  "rights": {
+    "commercialUse": "conditional",
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1516.html#terms",
+    "creditNotice": "© 山形県観光物産協会",
+    "creditRequired": false,
+    "permittedUse": "観光宣伝・販売促進資料、観光出版物",
+    "prohibitedUse": "写真データの貸与、製造・販売などの営業行為",
+    "rightsHolder": "山形県及び写真提供者（個別の撮影者・提供者名は出典メタデータに記載なし）"
+  },
+  "notes": "対象画像「東根温泉　足湯」（assetId yamagata_1516）。原本 photos/yamagata/yamagata_1516.jpg を横幅1600px以下・品質82でWebP化。2026-12-13に個別写真ページと利用規約を確認。観光宣伝・販売促進資料、観光出版物での利用が可能。画像データの貸与・製造販売は禁止。",
+  "subject": "東根温泉　足湯"
+}

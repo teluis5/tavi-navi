@@ -1,0 +1,59 @@
+---
+title: "どこかにビューーン！さくらんぼ東根から六歌仙と温泉を訪ねる2泊3日"
+description: "六歌仙の見学・試飲を事前確認し、東根の食と温泉街を楽しむ2泊3日。酒蔵への往復はタクシーを含め、予約時に移動を確定します。"
+heroImageAsset: "yamagata-dokokani-higashine-sake-2nights/hero.webp"
+heroImageAlt: "東根温泉の足湯で、訪れた人たちが温泉に足を浸してくつろぐ。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["東根市"]
+tags: ["どこかにビューーン！", "さくらんぼ東根駅", "六歌仙", "地酒", "東根温泉"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import higashineCherries from '../blog/yamagata-dokokani-higashine-sake-2nights/course-01.webp';
+import higashineCherriesMeta from '../blog/yamagata-dokokani-higashine-sake-2nights/course-01.webp.source.json';
+import higashineOnsen from '../blog/yamagata-dokokani-higashine-sake-2nights/course-02.webp';
+import higashineOnsenMeta from '../blog/yamagata-dokokani-higashine-sake-2nights/course-02.webp.source.json';
+
+
+さくらんぼ東根駅を起点に、六歌仙の見学・試飲と東根の食、温泉を楽しむ2泊3日です。蔵までは駅から車で約10分の案内が中心のため、タクシーの往復を予約できる日に合わせます。
+
+<TrainCondition text="六歌仙は10:00〜16:00の案内があり、年中営業とされていますが臨時休業があります。見学・試飲の受入と予約要否、駅からのタクシー確保を訪問前に確認してください。蔵までの一般公共交通は確認できていません。温泉宿の駅送迎や路線バスも予約時に確認。" />
+
+## 1日目：駅周辺で東根の食を楽しむ
+
+<TravelTimeline days={[
+  { dayNumber: 1, title: '東京駅 → さくらんぼ東根駅 → 市街地', steps: [
+    { title: '季節の果物と東根の郷土食・地酒を楽しむ', image: higashineCherries, imageMetadata: higashineCherriesMeta, isImageSample: true, points: ['昼食・夕食は東根の食材や郷土料理を扱う市内店から選び、地酒の提供・営業時間・定休日を確認。', '季節の果物は収穫時期と販売場所が合う場合に楽しみます。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → さくらんぼ東根駅' }, transitDetail: { method: '徒歩または路線バス', route: '駅 → 宿・市街地' } },
+    { title: '駅前ホテルか温泉旅館を選んで2連泊', alternatives: [
+      { alternativeLabel: '駅前ホテル', title: 'スマイルホテルさくらんぼ東根', categoryLabel: 'ビジネスホテル', points: ['駅周辺を拠点にでき、蔵へは予約したタクシーで往復する案。', '宿の食事と地酒の提供はプランごとに確認。'], incomingTransitDetail: { method: '徒歩または駅周辺の移動', route: 'さくらんぼ東根駅 → スマイルホテル' }, transitDetail: { method: '予約タクシー', route: 'ホテル → 六歌仙酒造', specs: ['所要・乗降場所・帰りの配車を事前確認。'] }, links: [{ label: 'スマイルホテル公式・さくらんぼ東根', href: 'https://smile-hotels.com/hotels/higashine/' }] },
+      { alternativeLabel: '温泉旅館', title: 'さくらんぼ東根温泉 旅館さくら湯', categoryLabel: '温泉旅館', points: ['温泉街の宿。さくらんぼ東根駅からの移動はタクシー約10分の案内があり、送迎の可否は宿へ確認。', '2泊し、酒蔵見学後は温泉と宿の夕食を楽しむ案。地酒の銘柄・提供は予約時確認。'], incomingTransitDetail: { method: 'タクシーまたは宿送迎（要確認）', route: 'さくらんぼ東根駅 → 旅館さくら湯' }, transitDetail: { method: 'タクシー（要手配）', route: '旅館さくら湯 → 六歌仙酒造' }, links: [{ label: '旅館さくら湯公式・アクセス', href: 'https://sakurayu-higashine.com/access.html' }] }
+    ] }
+  ]},
+  { dayNumber: 2, title: '予約を確認して六歌仙へ', steps: [
+    { title: '六歌仙の見学・試飲・買い物', points: ['見学・試飲の受入状況と所要時間を事前に電話等で確認。酒蔵では飲酒運転をせず、往復タクシーを手配します。', '案内時間は10:00〜16:00ですが、臨時休業や受付条件を訪問前に確認。'], transitDetail: { method: '予約タクシー', route: '宿 → 六歌仙酒造 → 東根市街・宿' }, links: [{ label: '六歌仙・山形県観光情報', href: 'https://yamagatakanko.com/attractions/detail_2627.html' }] },
+    { title: '東根市内で地酒と昼食', points: ['蔵を訪ねた後の食事先は、酒の提供と営業日を確認して選択。宿へ戻る交通も確保します。'] },
+    { title: '東根温泉と地元の夕食を楽しむ', image: higashineOnsen, imageMetadata: higashineOnsenMeta, points: ['旅館の夕食に山形の酒が含まれるか、飲酒なしの食事にも変更できるか予約時に確認。'] }
+  ]},
+  { dayNumber: 3, title: '東根の食と帰路', steps: [
+    { title: '駅周辺で買い物・食事', points: ['市街地の営業中の店で朝食や昼食を取り、駅へ。果物の直売は旬・営業日を確認します。'], transitDetail: { method: '徒歩・予約タクシー', route: '市街地・宿 → さくらんぼ東根駅' } },
+    { title: 'さくらんぼ東根駅から帰路へ', points: ['ホテルから駅の移動時間と指定列車の発車時刻を照合します。'] }
+  ]}
+]} />
+
+## 予約前に確認
+
+六歌仙の見学・試飲、タクシーの往復確保、宿の送迎・食事、地酒を提供する飲食店の曜日営業を確認します。公共交通で蔵へ行けると未確認のまま書かず、タクシーが取れない場合は蔵訪問を外した市内プランに切り替えてください。
+
+[さくらんぼ東根駅ガイドへ戻る](/special/dokokanibyun/station/sakuranbo-higashine/)
+
+<TransitBookingHub destination="東根・六歌仙" station="さくらんぼ東根駅" pref="yamagata" ticketType="dokokani" />
+<RelatedCourseCards pref="yamagata" currentSlug="yamagata-dokokani-higashine-sake-2nights" />

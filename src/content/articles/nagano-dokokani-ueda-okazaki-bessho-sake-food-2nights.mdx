@@ -1,0 +1,59 @@
+---
+title: "どこかにビューーン！上田で岡崎酒造と城下町の食｜別所温泉も選べる2泊3日"
+description: "上田駅から城下町を歩き、岡崎酒造の直営店で信州の地酒を選ぶ2泊3日。上田駅前のシティホテルと、上田電鉄で向かう別所温泉の旅館を比較します。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "nagano"
+category: "モデルコース"
+season: "通年（店舗営業・列車接続を確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["ueda", "bessho-onsen"]
+tags: ["どこかにビューーン！", "上田駅", "岡崎酒造", "信州亀齢", "別所温泉", "美味だれ焼き鳥", "2泊3日", "車なし", "モデルコース"]
+heroImageAsset: "nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/hero-open.webp"
+heroImageAlt: "桜が咲く上田城の櫓と堀。"
+draft: false
+---
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgBesshoStation from '../blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/bessho-station.webp';
+import metaBesshoStation from '../blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/bessho-station.webp.source.json';
+import imgUedaOkazaki from '../blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/okazaki-brewery.webp';
+import metaUedaOkazaki from '../blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/okazaki-brewery.webp.source.json';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+
+<TrainCondition text="岡崎酒造は販売・試飲を楽しむ立ち寄り先で、酒蔵見学は行っていません。直営店の営業時間・販売状況は公式サイトのお知らせで確認してください。別所温泉泊にする場合は上田電鉄別所線の列車接続と宿の食事・チェックイン時刻を照合してください。飲食店の営業日は旅行日ごとに確認が必要です。" />
+
+上田駅から城下町を歩き、岡崎酒造の直営店で地酒を選び、信州の食と合わせる2泊3日です。酒蔵見学は組み込まず、販売状況を確認して訪問します。駅前に泊まる案と、上田電鉄で別所温泉へ移動して宿泊する案を比較してください。
+
+## 1日目：上田城下町と郷土食
+
+<TravelTimeline days={[
+  { dayNumber: 1, title: "上田駅 → 柳町・城下町散策 → 上田泊", steps: [
+    { leadHeading: "上田駅周辺で郷土料理と地元の酒を探す", areaLabel: "上田駅・柳町", title: "上田の食と地酒", categoryLabel: "ご当地グルメ", points: ["美味だれ焼き鳥や信州の食材を扱う店を選び、営業日・地酒の提供を確認", "柳町や城下町は徒歩で散策し、昼・夜の店を旅行日前に選定"], links: [{ label: "上田観光協会・上田の食", href: "https://ueda-kanko.or.jp/spot/koinishi/" }] },
+    { leadHeading: "駅前泊か、上田電鉄で別所温泉へ移動する宿泊を選ぶ", areaLabel: "上田駅・別所温泉", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
+      { alternativeLabel: "駅前シティホテル", title: "上田東急REIホテル", categoryLabel: "シティホテル", areaLabel: "上田駅温泉口から徒歩約1分", points: ["駅前に泊まり、岡崎酒造や城下町へ徒歩で出かけやすい", "列車到着後の荷物預けやチェックイン条件は公式案内で確認"], links: [{ label: "上田東急REIホテル公式アクセス", href: "https://www.tokyuhotels.co.jp/ueda-r/access/index.html" }] },
+      { alternativeLabel: "温泉旅館", title: "別所温泉 緑屋", categoryLabel: "温泉旅館", areaLabel: "上田電鉄別所線・別所温泉駅周辺", points: ["上田駅から別所線で別所温泉駅へ。駅から宿までの徒歩ルートと列車接続を確認", "宿の夕食・地元酒の提供、チェックイン時刻を予約時に確認"], links: [{ label: "別所温泉 緑屋公式アクセス", href: "https://jinya-inn.com/bessho/access/" }, { label: "上田観光協会・別所温泉アクセス", href: "https://go.ueda-kanko.or.jp/access" }] }
+    ] }
+  ]},
+  { dayNumber: 2, title: "岡崎酒造と上田の地酒・食", steps: [
+    { leadHeading: "岡崎酒造の直営店で日本酒を選ぶ", areaLabel: "上田市中央", title: "岡崎酒造の蔵元直営店", image: imgUedaOkazaki, imageMetadata: metaUedaOkazaki, categoryLabel: "地酒", points: ["営業時間は9:00〜16:00の案内。定休日は固定でないが、販売状況・臨時休業のお知らせを確認", "酒蔵見学は実施していません。試飲の可否も当日の案内に従う"], links: [{ label: "岡崎酒造公式・店舗情報", href: "https://shinshu-kirei.com/shop/" }] },
+    { leadHeading: "地酒に合う川魚料理や信州の食を楽しむ", areaLabel: "上田市街", title: "上田の酒食", categoryLabel: "郷土料理", points: ["鯉料理や地元食材の店を候補にし、営業・予約・日本酒の取扱いを確認", "別所温泉泊の場合は夕方の別所線に間に合うよう、夕食場所と宿への移動を調整"], links: [{ label: "上田観光協会・鯉西", href: "https://ueda-kanko.or.jp/spot/koinishi/" }] }
+  ]},
+  { dayNumber: 3, title: "別所温泉または上田駅周辺で過ごし帰路へ", steps: [
+    { leadHeading: "宿泊地に応じて上田駅へ戻る", areaLabel: "別所温泉・上田駅", title: "別所温泉駅（上田電鉄別所線）", image: imgBesshoStation, imageMetadata: metaBesshoStation, categoryLabel: "ご当地グルメ", points: ["別所温泉泊なら上田電鉄別所線で上田駅へ。列車時刻と駅での乗換時間を確認", "駅周辺泊なら、帰りの列車まで城下町の食・土産を追加"] }
+  ]}
+]} />
+
+<TransitBookingHub destination="上田・別所温泉" station="上田駅" pref="nagano" ticketType="dokokani" />
+
+## 交通・営業日の確認先
+
+- [岡崎酒造・直営店案内](https://shinshu-kirei.com/shop/)
+- [上田東急REIホテル・アクセス](https://www.tokyuhotels.co.jp/ueda-r/access/index.html)
+- [別所温泉 緑屋・アクセス](https://jinya-inn.com/bessho/access/)
+- [上田電鉄・別所温泉アクセス](https://go.ueda-kanko.or.jp/access)
+
+<RelatedCourseCards pref="nagano" currentSlug="nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights" limit={3} />

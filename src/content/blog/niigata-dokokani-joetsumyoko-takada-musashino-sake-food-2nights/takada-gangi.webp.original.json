@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "joetsu_takada_gangi",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ATakada_Honcho_Gangi_Arcade_Street_001_August2020.jpg"
+  },
+  "subject": {
+    "titleJa": "Takada Honcho Gangi Arcade Street 001 August2020.jpg",
+    "description": "高田本町の雁木風アーケードと高田まちかど交流館（旧第四銀行高田支店）の建物（2020年8月、パノラマ撮影）"
+  },
+  "specs": {
+    "filename": "joetsu_takada_gangi.jpg",
+    "width": 2692,
+    "height": 1558,
+    "fileSizeBytes": 1242092
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Drph17"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ATakada_Honcho_Gangi_Arcade_Street_001_August2020.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Takada_Honcho_Gangi_Arcade_Street_001_August2020.jpg",
+    "retrievedAt": "2026-12-12T17:29:17.7719241Z"
+  },
+  "creator": "Drph17",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATakada_Honcho_Gangi_Arcade_Street_001_August2020.jpg"
+}

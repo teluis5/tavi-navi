@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-commons-body-mizusawa-maesawa-gate",
+  "creator": "Mister0124",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Maesawa_Station_Gate,_Iwate_Pref.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "derivative": "記事表示用WebP変換・長辺1200px以内に縮小（縦横比維持、トリミング・色補正・合成なし）。改変物も元画像と同じライセンスで共有。",
+  "creditText": "JR East Maesawa Station Gate, Iwate Pref. — Mister0124 / Wikimedia Commons",
+  "titleJa": "JR前沢駅改札口",
+  "rightsEvidence": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JR_East_Maesawa_Station_Gate,_Iwate_Pref.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/JR_East_Maesawa_Station_Gate%2C_Iwate_Pref.jpg",
+    "licenseEvidence": "Wikimedia Commonsの個別ファイルページにCC BY-SA 4.0と表示。表示と同一ライセンス継承の条件で商用利用・改変が可能。",
+    "modification": "WebP変換・長辺1200px以内への縮小。縦横比維持、クロップ・色補正・合成なし。",
+    "licenseShareAlike": true
+  }
+}

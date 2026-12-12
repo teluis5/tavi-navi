@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-commons-hero-ichinoseki-office",
+  "creator": "Ty19080914",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sekinoichi_sake_breweries_office.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "derivative": "WebP変換・長辺1200px以内に縮小（縦横比維持、トリミング・色補正・合成なし）。改変物も元画像と同じライセンスで共有。",
+  "creditText": "Ty19080914 / Wikimedia Commons — 世嬉の一酒造場事務所（CC BY-SA 4.0）",
+  "titleJa": "世嬉の一酒造場事務所",
+  "rightsEvidence": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Sekinoichi_sake_breweries_office.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sekinoichi_sake_breweries_office.jpg",
+    "licenseEvidence": "Wikimedia Commonsの個別ファイルページにCC BY-SA 4.0と表示。商用利用・改変はライセンス条件に従い可能で、表示と同一ライセンス継承が必要。",
+    "modification": "記事表示用WebP変換、長辺1200px以内への縮小。縦横比維持、クロップ・色補正・合成なし。",
+    "licenseShareAlike": true
+  }
+}

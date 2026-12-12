@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days-route-01",
+  "creator": "掬茶",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odano_Samurai_House_in_Kakunodate_20231008.jpg",
+  "originalFile": "Odano Samurai House in Kakunodate 20231008.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：掬茶 / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "角館武家屋敷通りの小田野家住宅。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 800,
+    "format": "WebP",
+    "quality": 80
+  }
+}

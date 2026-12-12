@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days-route-01",
+  "creator": "上条ジョー",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komine_castle.jpg",
+  "originalFile": "Komine castle.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "creditText": "写真：上条ジョー / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "白河小峰城の景観。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 701,
+    "format": "WebP",
+    "quality": 80
+  }
+}

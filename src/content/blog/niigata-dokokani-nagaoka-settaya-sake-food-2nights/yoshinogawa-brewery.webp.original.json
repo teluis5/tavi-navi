@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "nagaoka_yoshinogawa",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AYoshinogawa_Sake_Brewing_02.jpg"
+  },
+  "subject": {
+    "titleJa": "Yoshinogawa Sake Brewing 02.jpg",
+    "description": "Yoshinogawa Sake Brewing in Nagaoka, Niigata Prefecture, Japan"
+  },
+  "specs": {
+    "filename": "nagaoka_yoshinogawa.jpg",
+    "width": 5760,
+    "height": 3840,
+    "fileSizeBytes": 10797177
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Norio NAKAYAMA"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AYoshinogawa_Sake_Brewing_02.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Yoshinogawa_Sake_Brewing_02.jpg",
+    "retrievedAt": "2026-12-12T17:29:18.3254148Z"
+  },
+  "creator": "Norio NAKAYAMA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AYoshinogawa_Sake_Brewing_02.jpg"
+}

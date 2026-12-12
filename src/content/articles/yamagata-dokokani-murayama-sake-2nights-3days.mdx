@@ -1,0 +1,122 @@
+---
+title: "どこかにビューーン！村山でそばと地酒を味わう2泊3日｜車なしの条件付きモデルコース"
+description: "村山駅の地酒・物産と村山市のそば街道、駅前の地酒店をつなぐ2泊3日の案。そば店への路線バスと温泉宿への公共交通が旅行日に成立することを条件にしています。"
+heroImageAsset: "yamagata-dokokani-murayama-sake-2nights-3days/hero.jpg"
+heroImageAlt: "村山駅のホーム。村山市のそばと地酒を訪ねる旅の出発点"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年（交通・営業日は要確認）"
+departure: "東京発"
+duration: "2泊3日"
+cities: ["murayama"]
+tags: ["どこかにビューーン！", "山形", "村山", "そば", "日本酒", "車なし", "2泊3日", "モデルコース"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import imgMurayamaBerries from '../blog/yamagata-dokokani-murayama-sake-2nights-3days/murayama-berries.webp';
+import metaMurayamaBerries from '../blog/yamagata-dokokani-murayama-sake-2nights-3days/murayama-berries.webp.source.json';
+import imgMurayamaSoba from '../blog/yamagata-dokokani-murayama-sake-2nights-3days/murayama-soba.webp';
+import metaMurayamaSoba from '../blog/yamagata-dokokani-murayama-sake-2nights-3days/murayama-soba.webp.source.json';
+
+村山駅を起点に、地元のそばと山形の地酒を味わう2泊3日の条件付きプランです。レンタカーを使わず、駅前の買い物・飲食と路線バスを中心に組みます。そば街道の店は市内に点在するため、旅行日に公共交通で往復できる場合に限って訪問します。
+
+<TrainCondition text={"曜日は水〜金の想定です。村山駅2階の観光物産館は木曜休業の案内があるため初日に訪ね、そば店は各店の定休日を確認して2日目に置きます。指定列車の村山駅到着が物産館の営業時間に間に合うこと、そば店・飲食店の当日営業、路線バスの運行が前提です。"} />
+
+## 1日目：村山駅で地酒を選び、駅前に泊まる
+
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '村山駅に到着して、地元の食と酒を探す',
+    steps: [
+      {
+        leadHeading: '駅2階で村山の食と地酒をチェック',
+        title: '村山市でも栽培されるブルーベリー（夏の農産物の一例）', image: imgMurayamaBerries, imageMetadata: metaMurayamaBerries, isImageSample: true,
+        points: ['市の案内では、駅2階の観光物産館で地元の物産・地酒を扱います。酒類販売の時間と品ぞろえは訪問日に確認してください。', '木曜休業の案内があるため、水曜到着の旅程例です。到着列車は営業時間内に着く便を選びます。'],
+        links: [{ label: '村山市・市民の友（観光物産館の営業案内）', href: 'https://www.city.murayama.lg.jp/shisei/kokoku/shiminnnotomo/r8_siminnotomo.files/20261201.pdf#page=20' }],
+        transitDetail: { method: '徒歩', route: '村山駅 → 駅西口周辺' }
+      },
+      {
+        leadHeading: '駅前で休み、2泊の拠点を選ぶ',
+        title: '村山で選ぶ宿',
+        alternatives: [
+          {
+            alternativeLabel: '駅前ホテル',
+            title: '村山西口ホテル',
+            categoryLabel: 'ビジネスホテル',
+            points: ['駅西口前のホテルを2泊の拠点にする案。翌日の市内移動と駅への戻りを組みやすい立地です。', '宿泊日の営業・空室・食事提供は公式情報で確認してください。'],
+            incomingTransitDetail: { method: '徒歩', route: '村山駅西口 → ホテル' },
+            transitDetail: { method: '徒歩', route: 'ホテル → 村山駅' },
+            hotelData: { rakutenUrl: 'https://travel.rakuten.co.jp/HOTEL/165978/165978.html' },
+            links: [{ label: '公式サイト', href: 'https://murayama-west-hotel.com/' }]
+          },
+          {
+            alternativeLabel: '温泉宿',
+            title: 'クアハウス碁点',
+            categoryLabel: '温泉旅館',
+            points: ['温泉のある宿に2泊する案。村山駅から市営バスの利用案内がありますが、停留所・運行日・帰りの便を旅行日で確認できた場合に選んでください。', '駅からの宿泊者送迎は10名以上の団体向けで事前予約制と案内されています。個人旅行では送迎を前提にできません。'],
+            incomingTransitDetail: { method: '路線バス（旅行日確認）', route: '村山駅西口 → クアハウス碁点' },
+            transitDetail: { method: '路線バス（旅行日確認）', route: 'クアハウス碁点 → 村山駅' },
+            hotelData: { rakutenUrl: 'https://travel.rakuten.co.jp/HOTEL/38446/38446.html' },
+            links: [{ label: '公式アクセス・送迎条件', href: 'https://www.kur-goten.jp/access' }]
+          }
+        ]
+      },
+      {
+        leadHeading: '夜は地酒の提供を確認して食事',
+        title: '駅前の酒場 まだこえちゃ',
+        points: ['公式サイトには村山駅から徒歩1分、地元の酒を扱う店として紹介されています。営業時間・定休日・料理の内容を予約前に確認してください。', '到着が遅い場合は夕食の提供が終わることもあるため、営業中の予約枠を取れない日はこの日の食事先として数えないでください。'],
+        links: [{ label: 'まだこえちゃ 公式サイト', href: 'https://www.madakoe.com/index.html' }]
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '路線バスでそば街道へ。地元のそばを味わう',
+    steps: [
+      {
+        leadHeading: '店の営業日とバスを先に照合',
+        title: '山形の肉そばの一例（村山のそば街道の店とは異なるイメージ写真）', image: imgMurayamaSoba, imageMetadata: metaMurayamaSoba, isImageSample: true,
+        points: ['市内にそば店が点在するため、バスで往復できる店を一軒選びます。乗車停留所・便・徒歩区間を確保できない場合は訪問を見送り、駅近くで食事を取る前提で旅程を再調整してください。', '候補の手打蕎麦おんどりは市の店一覧に掲載されています。掲載情報の営業時間・定休日は来店前に最新状況を確認してください。'],
+        links: [{ label: '村山市・そば街道参加店一覧', href: 'https://www.city.murayama.lg.jp/kanko/soba/sobakaidou-kameiten.html' }],
+        transitDetail: { method: '路線バス（便が合う場合）', route: '村山駅 → 営業を確認したそば店', specs: ['現行の時刻・停留所・徒歩区間を乗車前に確認', '帰りの便も先に確保し、接続できなければ店を変更または訪問を見送る'] }
+      },
+      {
+        leadHeading: '市街地へ戻って夕食',
+        title: '駅前で地酒と食事',
+        points: ['1日目に確認した店を再訪する場合も、曜日ごとの営業時間と予約可否を確認してください。日本酒の銘柄・提供方法は店舗へ直接問い合わせます。'],
+        links: [{ label: 'まだこえちゃ 公式サイト', href: 'https://www.madakoe.com/index.html' }],
+        transitDetail: { method: '徒歩または確認済みの路線バス', route: '市内のそば店 → 宿' }
+      },
+      {
+        leadHeading: '2泊目も同じ宿を拠点にする',
+        title: '宿泊候補（1日目と同じ宿）',
+        points: ['宿の選択は初日のカルーセルを参照してください。碁点温泉を選ぶ場合、そば店から宿、翌朝の駅までの公共交通が旅行日に接続するか確認してください。']
+      }
+    ]
+  },
+  {
+    dayNumber: 3,
+    title: '村山駅周辺で買い物をして帰路へ',
+    steps: [
+      { leadHeading: '宿から駅へ戻る', title: '村山駅へ', points: ['碁点温泉からは予約済みの路線バス等で駅へ。宿の団体送迎は個人旅行で利用できる前提にしません。', '駅前ホテル泊の場合は徒歩で移動します。帰りの列車と、駅の店舗の営業時刻を確認してください。'], transitDetail: { method: '徒歩または旅行日を確認した路線バス', route: '宿 → 村山駅' } },
+      { leadHeading: '駅で最後の買い物・軽食', title: '村山駅周辺', points: ['駅2階の物産館は曜日により休業します。木曜にあたる日程では営業を確認し、営業しない日は購入先として予定に含めません。', '到着駅・帰路の指定列車に合わせ、改札や乗車位置へ余裕を持って移動します。'] }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- どこかにビューーン！で指定される到着・出発列車の時刻と、1日目に物産館へ立ち寄れる時間。
+- 村山駅から選んだそば店までの現行路線バス、店から駅へ戻る便、停留所からの徒歩区間。これらが成立しない場合、この案は公共交通中心の旅程として成立しません。
+- まだこえちゃの営業日、営業時間、席と地酒の提供内容。料理・酒の銘柄は事前に確認してください。
+- クアハウス碁点の宿泊営業、個人客のアクセスと帰路。団体向け送迎を個人旅行の交通手段として数えないでください。
+- そば街道の店は曜日・季節で営業が変わる場合があります。水〜金の例でも各店に確認してください。
+
+計画資料：[村山の条件付き案・確認先](../../docs/research/dokokani-sake-route-plans-yamagata-east-hokuriku-2026-12-12.md)。
+
+<RelatedCourseCards pref="yamagata" currentSlug="yamagata-dokokani-murayama-sake-2nights-3days" />

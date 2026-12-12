@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "urasa_hakkaisan_brewery",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AHAKKAISAN_BREWERY_1.jpg"
+  },
+  "subject": {
+    "titleJa": "HAKKAISAN BREWERY 1.jpg",
+    "description": "八海醸造の工場"
+  },
+  "specs": {
+    "filename": "urasa_hakkaisan_brewery.jpg",
+    "width": 4618,
+    "height": 3464,
+    "fileSizeBytes": 3024333
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Rebirth10"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AHAKKAISAN_BREWERY_1.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/HAKKAISAN_BREWERY_1.jpg",
+    "retrievedAt": "2026-12-12T17:29:20.4942254Z"
+  },
+  "creator": "Rebirth10",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHAKKAISAN_BREWERY_1.jpg"
+}

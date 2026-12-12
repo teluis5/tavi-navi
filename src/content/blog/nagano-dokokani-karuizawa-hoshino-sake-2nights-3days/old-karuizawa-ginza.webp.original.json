@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "karuizawa_old_ginza",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AOld_Karuizawa_ginza01s3200.jpg"
+  },
+  "subject": {
+    "titleJa": "Old Karuizawa ginza01s3200.jpg",
+    "description": "Old Karuizawa Ginza in Karuizawa, Nagano, Japan"
+  },
+  "specs": {
+    "filename": "karuizawa_old_ginza.jpg",
+    "width": 3200,
+    "height": 2142,
+    "fileSizeBytes": 1801211
+  },
+  "rights": {
+    "licenseName": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "663highland"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AOld_Karuizawa_ginza01s3200.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Old_Karuizawa_ginza01s3200.jpg",
+    "retrievedAt": "2026-12-12T17:29:22.6058493Z"
+  },
+  "creator": "663highland",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOld_Karuizawa_ginza01s3200.jpg"
+}

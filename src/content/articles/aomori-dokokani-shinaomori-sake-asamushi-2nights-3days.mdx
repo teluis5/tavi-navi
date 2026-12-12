@@ -1,0 +1,69 @@
+---
+title: "どこかにビューーン！新青森駅から青森の地酒と浅虫温泉へ2泊3日"
+description: "新青森駅から青森市街へ移動し、魚菜センターや地酒の食事、浅虫温泉を楽しむ公共交通の2泊3日です。"
+heroImageAsset: "aomori-dokokani-shinaomori-sake-asamushi-2nights-3days/hero.webp"
+heroImageAlt: "青森港の夜景。青森ベイブリッジと青森県観光物産館ASPAMが見える。"
+pubDate: 2026-12-12
+updatedDate: 2026-12-12
+lang: "ja"
+pref: "aomori"
+category: "モデルコース"
+season: "通年候補（施設・交通の営業日による）"
+departure: "tokyo"
+duration: "2泊3日"
+tags: ["どこかにビューーン！", "新青森駅", "青森市", "浅虫温泉", "地酒", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import NokkedonSample from '../blog/aomori-dokokani-shinaomori-sake-asamushi-2nights-3days/route-01.webp';
+import NokkedonSampleMeta from '../blog/aomori-dokokani-shinaomori-sake-asamushi-2nights-3days/route-01.webp.source.json';
+import AsamushiBay from '../blog/aomori-dokokani-shinaomori-sake-asamushi-2nights-3days/route-02.webp';
+import AsamushiBayMeta from '../blog/aomori-dokokani-shinaomori-sake-asamushi-2nights-3days/route-02.webp.source.json';
+
+新青森駅を到着・帰路の起点に、奥羽本線で青森駅へ移動。青森の魚介と地酒を味わい、2泊目は浅虫温泉で過ごす2泊3日の案です。魚菜センターの休業日を避け、旅行日ごとの鉄道接続を確かめてから組み立てます。
+
+
+<TrainCondition text="新青森駅〜青森駅は奥羽本線、青森駅〜浅虫温泉駅は青い森鉄道を利用する案です。接続・運賃・運行状況は旅行日別に確認。青森魚菜センターは火曜休業の案内があるため営業日を確認し、店舗や飲食店の営業・予約も事前確認してください。" />
+
+## 1日目：青森駅前で魚介と地酒
+
+<TravelTimeline days={[{ dayNumber: 1, title: '新青森駅 → 青森駅周辺 → 市街泊', steps: [
+  { title: '指定列車で新青森駅へ', points: ['奥羽本線で青森駅方面へ移動。新幹線到着後の接続、乗車券の扱いを確認してください。'] },
+  { title: '青森魚菜センターの海鮮丼（写真例）', image: NokkedonSample, imageMetadata: NokkedonSampleMeta, isImageSample: true, points: ['営業日が合えば市場で海鮮や青森の食材を選んで昼食に。火曜休業の案内があるため、訪問日と各店舗の営業時間を確認。'], links: [{ label: '青森市観光ガイド・食べる', href: 'https://www.atca.info/taberu/' }] },
+  { title: 'ホテルJALシティ青森に宿泊', categoryLabel: 'シティホテル', points: ['青森駅から徒歩圏の市街ホテルを拠点にする案。荷物預けと駅からの徒歩ルートは公式案内で確認してください。'], links: [{ label: 'アクセス', href: 'https://www.aomori-jalcity.co.jp/access/' }] }
+]}]} />
+
+## 2日目：青森の郷土料理から浅虫温泉へ
+
+<TravelTimeline days={[{ dayNumber: 2, title: '青森市街 → 浅虫温泉 → 温泉泊', steps: [
+  { title: '郷土料理と地酒を楽しむ', points: ['青森駅周辺の飲食店で郷土料理と県内の日本酒を。酒肴旬 三ツ石など候補店は休業日があるため、訪問日の営業・予約を確認します。'], links: [{ label: '青森市観光ガイド', href: 'https://www.atca.info/taberu/' }] },
+  { title: '浅虫温泉へ移動して青森湾の夕景を望む', image: AsamushiBay, imageMetadata: AsamushiBayMeta, points: ['青森駅から浅虫温泉駅へ移動し、駅周辺を散策。列車の発車時刻と宿のチェックイン時間を照合してください。'] },
+  { title: '2泊目の宿を選ぶ', alternatives: [
+    { title: 'ホテルJALシティ青森', alternativeLabel: '青森市街', categoryLabel: 'シティホテル', points: ['市街に連泊する案。青森駅から新青森駅へ戻る移動が短く、旅程変更にも対応しやすい拠点です。'], incomingTransitDetail: { method: '青い森鉄道', route: '浅虫温泉駅 → 青森駅周辺', specs: ['訪問日別の列車接続を確認'] }, transitDetail: { method: '徒歩・奥羽本線', route: 'ホテル → 青森駅 → 新青森駅', specs: ['帰路の指定列車に合わせる'] }, links: [{ label: 'ホテル公式アクセス', href: 'https://www.aomori-jalcity.co.jp/access/' }] },
+    { title: '浅虫さくら観光ホテル', alternativeLabel: '浅虫温泉', categoryLabel: '温泉旅館', points: ['温泉地で一泊する案。夕朝食、駅からの徒歩・送迎、チェックアウト後の列車接続を確認してください。'], incomingTransitDetail: { method: '青い森鉄道', route: '青森駅 → 浅虫温泉駅', specs: ['列車・駅から宿までの移動を確認'] }, transitDetail: { method: '青い森鉄道・奥羽本線', route: '浅虫温泉駅 → 青森駅 → 新青森駅', specs: ['乗換時間と指定列車接続を確認'] }, links: [{ label: '宿公式アクセス', href: 'https://asamushi-kanko-hotel.com/access.html' }] }
+  ] }
+]}]} />
+
+## 3日目：青森駅周辺から新青森駅へ
+
+<TravelTimeline days={[{ dayNumber: 3, title: '青森市街または浅虫温泉 → 新青森駅 → 帰路', steps: [
+  { title: '朝食と街歩き', points: ['浅虫温泉泊は宿の朝食・チェックアウト時間を確認。市街泊は営業中の市場・飲食店で朝食を取る案です。'] },
+  { title: '新青森駅へ戻る', points: ['青森駅から奥羽本線で新青森駅へ。浅虫温泉泊の場合は青い森鉄道で青森駅へ移動して乗り継ぎます。旅行日の運行と指定列車接続を確認してください。'], transitDetail: { method: '青い森鉄道・奥羽本線', route: '宿泊地 → 青森駅 → 新青森駅', specs: ['旅行日別の接続を確認'] } }
+]}]} />
+
+## 予約前に確認すること
+
+- 青森魚菜センターと利用したい店舗の訪問日営業（火曜休業案内に注意）。
+- 地酒を扱う飲食店の定休日・予約と、浅虫温泉宿の食事・送迎。
+- 奥羽本線・青い森鉄道の旅行日別接続、新青森駅での乗換余裕。
+
+<TransitBookingHub destination="青森市・浅虫温泉" station="新青森駅" pref="aomori" ticketType="dokokani" />
+<RelatedCourseCards pref="aomori" currentSlug="aomori-dokokani-shinaomori-sake-asamushi-2nights-3days" />
+
+[新青森駅ガイドへ戻る](/special/dokokanibyun/station/shinaomori/)
+
+情報は2026年12月12日確認。店舗・宿・交通は旅行前に公式情報で再確認してください。
+

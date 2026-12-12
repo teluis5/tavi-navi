@@ -1,0 +1,232 @@
+---
+title: "どこかにビューーン！白石蔵王駅から蔵王酒造と白石温麺へ2泊3日"
+description: "白石蔵王駅から白石市街へ。蔵王酒造の予約見学と白石温麺を楽しみ、温泉宿と駅近ホテルを組み合わせる2泊3日です。"
+heroImageAsset: "miyagi-dokokani-shiroishizao-zaoshuzo-2nights-3days/hero.webp"
+heroImageAlt: "蔵王の山並み"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年（酒蔵の受入日を確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["白石市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import shiroishiUumenPhoto from '../blog/miyagi-dokokani-shiroishizao-zaoshuzo-2nights-3days/shiroishi-uumen.jpg';
+import shiroishiUumenCredit from '../blog/miyagi-dokokani-shiroishizao-zaoshuzo-2nights-3days/shiroishi-uumen.jpg.source.json';
+import zaoshuTenjikanPhoto from '../blog/miyagi-dokokani-shiroishizao-zaoshuzo-2nights-3days/zaoshu-tenjikan.jpg';
+import zaoshuTenjikanCredit from '../blog/miyagi-dokokani-shiroishizao-zaoshuzo-2nights-3days/zaoshu-tenjikan.jpg.source.json';
+
+白石蔵王駅から市街へ移動し、蔵王酒造の見学と白石温麺を楽しみます。1泊目に湯主一條を選ぶ場合は、到着列車が宿の定時送迎に間に合うことを旅行日別に確認してください。
+
+<TrainCondition text="蔵王酒造の見学は予約制で、予約ページの開始枠は13:30です。湯主一條の定時送迎は14:15または14:30発の案内のため、見学後に同便へ乗る計画は成立しません。温泉宿を1泊目にする場合は到着列車と送迎の接続が必要。2泊目に選ぶ場合は見学後の予約タクシーが確保できた場合のみ。市バスは路線により曜日運休があり、2026年4月1日改正の時刻表で確認します。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "白石蔵王駅 → 白石市街または鎌先温泉 → 1泊目",
+    "steps": [
+      {
+        "title": "到着列車と宿の動線を選ぶ",
+        "points": [
+          "湯主一條の送迎を使う場合は14:15発に間に合う列車を旅行日別に選び、前日までに予約。間に合わない場合は市街泊の動線に切り替えます。"
+        ],
+        "transitDetail": {
+          "method": "市民バス・徒歩・予約済み送迎",
+          "route": "白石蔵王駅 → 白石市街または鎌先温泉",
+          "specs": [
+            "市バスの曜日運休と送迎予約を確認"
+          ]
+        }
+      },
+      {
+        "title": "白石温麺と城下町の散策",
+        "image": shiroishiUumenPhoto,
+        "imageMetadata": shiroishiUumenCredit,
+        "isImageSample": true,
+        "points": [
+          "写真は白石温麺（冷やし）の一例で、訪問店のメニューや旅行日の提供を示すものではありません。",
+          "白石駅周辺で温麺を楽しみ、営業を確認した店や観光スポットを巡ります。やまぶき亭は白石駅から徒歩約15分の案内。"
+        ],
+        "links": [
+          {
+            "label": "白石うーめん組合・加盟店",
+            "href": "https://www.shiroishi-umen.com/"
+          },
+          {
+            "label": "やまぶき亭の案内",
+            "href": "https://shiroishi-navi.jp/detail/detail_3116/"
+          }
+        ]
+      },
+      {
+        "title": "1泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "湯主一條",
+            "alternativeLabel": "温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "鎌先温泉に泊まる案。白石蔵王駅または白石駅からの無料送迎は前日までに予約。初日の指定列車が14:15または14:30発の送迎に合う場合のみ選択。"
+            ],
+            "incomingTransitDetail": {
+              "method": "予約制無料送迎",
+              "route": "白石蔵王駅 → 湯主一條",
+              "specs": [
+                "送迎便・予約条件・到着列車の接続を確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "予約制無料送迎",
+              "route": "湯主一條 → 白石蔵王駅",
+              "specs": [
+                "翌朝9:50発の送迎案内。乗車を事前予約"
+              ]
+            },
+            "links": [
+              {
+                "label": "アクセス・送迎",
+                "href": "https://www.ichijoh.co.jp/access/"
+              }
+            ]
+          },
+          {
+            "title": "パシフィックホテル白石",
+            "alternativeLabel": "駅近ホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "白石駅から徒歩1分の市街拠点。蔵王酒造や白石温麺へ歩く案。"
+            ],
+            "incomingTransitDetail": {
+              "method": "市民バス・徒歩",
+              "route": "白石蔵王駅 → 白石駅 → ホテル",
+              "specs": [
+                "採用するバスの運行曜日を確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "ホテル → 白石駅・蔵王酒造"
+            },
+            "links": [
+              {
+                "label": "アクセス",
+                "href": "https://www.pacific-hotel-shiroishi.com/access/index.html"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "湯主一條または白石市街 → 蔵王酒造見学 → 市街泊",
+    "steps": [
+      {
+        "title": "温泉泊を選んだ場合は市街へ戻る",
+        "points": [
+          "湯主一條からの送迎は9:50発・白石蔵王駅10:10着の公式案内。市街泊なら徒歩等で見学先へ。駅から市街のバスは採用便の運行曜日を確認します。"
+        ],
+        "transitDetail": {
+          "method": "宿送迎・市民バス・徒歩",
+          "route": "宿泊地 → 白石市街",
+          "specs": [
+            "送迎とバスの接続は予約確定後に照合"
+          ]
+        }
+      },
+      {
+        "title": "蔵王酒造を13:30開始で予約見学",
+        "image": zaoshuTenjikanPhoto,
+        "imageMetadata": zaoshuTenjikanCredit,
+        "points": [
+          "写真は蔵王酒造展示館です。",
+          "見学は事前予約。季節により受入条件が異なり、製造期は週末を含む案内、製造期外は祝日を除く平日案内があります。60〜120分、飲酒後の見学は原則不可。前夜から納豆を避ける条件も予約時に再確認。"
+        ],
+        "links": [
+          {
+            "label": "蔵見学予約ページ",
+            "href": "https://zaoshuzo-shop.com/reserve/zaokurakengaku"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "蔵王酒造 → 白石市街",
+          "specs": [
+            "白石駅から蔵まで徒歩約8分の案内"
+          ]
+        }
+      },
+      {
+        "title": "2泊目は白石市街のホテル",
+        "categoryLabel": "ビジネスホテル",
+        "points": [
+          "予約タクシーで湯主一條へ向かう案は、蔵見学後の配車を確保できた場合のみ。成立しなければ市街泊を選びます。夕食は営業確認済みの店で温麺や日本酒を。"
+        ],
+        "links": [
+          {
+            "label": "パシフィックホテル白石",
+            "href": "https://www.pacific-hotel-shiroishi.com/access/index.html"
+          },
+          {
+            "label": "ベネシアンホテル白石蔵王",
+            "href": "https://www.venezian.jp/access/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "白石市街 → 白石蔵王駅 → 帰路",
+    "steps": [
+      {
+        "title": "白石城・温麺・買い物",
+        "points": [
+          "白石城や城下町を散策し、営業を確認した店で温麺や昼食。駅行きの市民バスは運行曜日と停留所を確認します。"
+        ],
+        "transitDetail": {
+          "method": "徒歩・市民バス",
+          "route": "白石市街 → 白石蔵王駅",
+          "specs": [
+            "2026年4月改正後の時刻表で確認"
+          ]
+        }
+      },
+      {
+        "title": "白石蔵王駅から帰路へ",
+        "points": [
+          "駅へ早めに戻り、指定列車に乗車。温泉宿を2泊目に選んだ場合は、宿から駅までの個別タクシー等を事前に手配。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は施設の営業・蔵見学予約に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続をその都度確認してください。
+- 記載の宿は異なる宿泊スタイルの比較候補です。ホテルDBの料金は表示していません。宿の営業、食事、空室、予約先と駅までの移動を確かめてから決めてください。
+- 酒蔵見学・試飲は予約必須または受入日限定の場合があります。飲酒後は自動車・自転車を運転せず、公共交通・徒歩で移動してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [蔵王酒造：蔵見学予約](https://zaoshuzo-shop.com/reserve/zaokurakengaku)
+- [宮城県酒造組合：蔵元案内](https://miyagisake.jp/kuramoto/zao/)
+- [白石市：市民バス時刻表](https://www.city.shiroishi.miyagi.jp/soshiki/17/883.html)
+- [湯主一條：アクセス・送迎](https://www.ichijoh.co.jp/access/)
+- [白石市観光ナビ：蔵王酒造](https://shiroishi-navi.jp/detail/detail_3121/)
+- [白石うーめん組合](https://www.shiroishi-umen.com/)
+- [白石市観光ナビ：やまぶき亭](https://shiroishi-navi.jp/detail/detail_3116/)
+- [旬菜旬肴 天花](https://bimitan.jp/restaurant/%E6%97%AC%E8%8F%9C%E6%97%AC%E8%82%B4%E3%80%80%E5%A4%A9%E8%8A%B1)
+
+<TransitBookingHub destination="白石蔵王" station="白石蔵王駅" pref="miyagi" ticketType="dokokani" />
+<RelatedCourseCards pref="miyagi" currentSlug="miyagi-dokokani-shiroishizao-zaoshuzo-2nights-3days" />
+

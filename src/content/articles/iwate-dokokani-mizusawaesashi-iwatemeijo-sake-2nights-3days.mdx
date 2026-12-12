@@ -1,0 +1,227 @@
+---
+title: "どこかにビューーン！水沢江刺駅から岩手銘醸と前沢牛を楽しむ2泊3日"
+description: "水沢江刺駅を起点に前沢の岩手銘醸を予約見学。前沢牛と奥州市の食を公共交通で巡る2泊3日です。"
+heroImageAsset: "iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hero.webp"
+heroImageAlt: "奥州市にあるJR前沢駅の西口"
+pubDate: 2026-12-12
+updatedDate: 2026-12-13
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "平日（月〜木曜の酒蔵見学後、翌朝の路線バスが動く日）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["奥州市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import maesawaBeefPhoto from '../blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/maezawa-beef-sample.webp';
+import maesawaBeefCredit from '../blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/maezawa-beef-sample.webp.source.json';
+import maesawaStationGatePhoto from '../blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/maesawa-station-gate.webp';
+import maesawaStationGateCredit from '../blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/maesawa-station-gate.webp.source.json';
+
+水沢江刺駅から奥州市街と前沢へ移動し、岩手銘醸の予約見学と前沢牛を楽しみます。2泊目は水沢駅近くのビジネスホテルか、前沢駅から予約タクシーで向かう温泉旅館を選びます。翌朝の路線バスは平日運行の便に合わせます。
+
+<TrainCondition text="岩手銘醸は予約制で土日祝は原則休み、予約は3日前18時まで。酒造りを見られるのは冬季です。前沢駅から蔵は徒歩約10分。ホテルルートイン奥州は水沢駅から徒歩約6分、ITSUMUは前沢駅からタクシー約10分で送迎はありません。水沢駅通り6:48発→水沢江刺駅7:03着のバスは平日便です。土日祝は朝の便がないため、2泊目の宿と帰路列車の組み合わせは曜日・旅行日を確認してください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "水沢江刺駅 → 奥州市街の酒食 → 市街泊",
+    "steps": [
+      {
+        "title": "水沢江刺駅に到着",
+        "points": [
+          "指定列車で到着後、訪問日のバス・在来線で奥州市街へ移動。駅から市街への経路と荷物預けを確認。"
+        ],
+        "transitDetail": {
+          "method": "路線バス・JR（要確認）",
+          "route": "水沢江刺駅 → 奥州市街",
+          "specs": [
+            "訪問日別の乗り場・時刻を確認"
+          ]
+        }
+      },
+      {
+        "title": "前沢牛の生肉写真と奥州の地酒・郷土食",
+        "image": maesawaBeefPhoto,
+        "imageMetadata": maesawaBeefCredit,
+        "isImageSample": true,
+        "points": [
+          "写真は千葉県の飲食店「大興」で撮影された前沢牛リブの生肉で、奥州市の訪問店や提供メニューを示すものではありません。",
+          "営業を確認した店で奥州市の料理と地酒を。店舗名・定休・日本酒の提供を確認してから訪れます。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "市街の宿 → 飲食店"
+        }
+      },
+      {
+        "title": "ホテルルートイン奥州に宿泊",
+        "categoryLabel": "ビジネスホテル",
+        "points": [
+          "水沢駅から徒歩約6分のホテルを1泊目の拠点にします。翌朝はJRで前沢駅へ向かう接続を確認。"
+        ],
+        "transitDetail": { "method": "徒歩", "route": "水沢駅 → ホテルルートイン奥州", "specs": ["公式案内は水沢駅から徒歩約6分"] },
+        "links": [
+          { "label": "ホテル公式・アクセスと宿泊予約", "href": "https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/" }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "奥州市街 → 前沢・岩手銘醸 → 2泊目",
+    "steps": [
+      {
+        "title": "前沢駅から岩手銘醸へ徒歩",
+        "image": maesawaStationGatePhoto,
+        "imageMetadata": maesawaStationGateCredit,
+        "points": [
+          "水沢駅からJR東北本線で前沢駅へ。水沢江刺駅着の指定列車から水沢市街へ移る場合は、路線バス・JRの当日接続を確認します。前沢駅から蔵までは徒歩約10分です。"
+        ],
+        "transitDetail": {
+          "method": "JR・徒歩",
+          "route": "水沢駅 → 前沢駅 → 岩手銘醸",
+          "specs": [
+            "列車接続と徒歩経路を確認"
+          ]
+        }
+      },
+      {
+        "title": "岩手銘醸の予約見学と前沢牛",
+        "points": [
+          "見学を3日前18時までに予約し、受入れ日時を確定。酒造りを見たい場合は冬季の実施可否を確認。食事は前沢駅から徒歩約5分の和風れすとらん牛の里が候補です。11時開店・20時ラストオーダー、火曜定休なので、見学後の到着時刻と営業日を合わせてください。"
+        ],
+        "links": [
+          {
+            "label": "見学予約",
+            "href": "https://iwate-meijo.stores.jp/reserve/iwatemeijo/2326034"
+          },
+          {
+            "label": "岩手銘醸公式",
+            "href": "https://www.iwate-meijo.com/"
+          },
+          {
+            "label": "和風れすとらん牛の里・店舗案内",
+            "href": "https://ushinosato.oshushi.com/shop.php"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩・JR",
+          "route": "岩手銘醸 → 前沢駅 → 宿泊地"
+        }
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "ホテルルートイン奥州",
+            "alternativeLabel": "水沢駅近くのビジネスホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "前沢駅からJR東北本線で水沢駅へ戻り、駅から徒歩約6分のホテルに泊まる案です。"
+            ],
+            "incomingTransitDetail": {
+              "method": "JR東北本線・徒歩",
+              "route": "前沢駅 → 水沢駅 → ホテルルートイン奥州",
+              "specs": ["列車接続と徒歩約6分の経路を確認"]
+            },
+            "transitDetail": {
+              "method": "徒歩・路線バス",
+              "route": "ホテルルートイン奥州 → 水沢駅通り → 水沢江刺駅",
+              "specs": [
+                "平日6:48発→7:03着の便が案内されています。土日祝の朝は運行がないため、指定列車に合う運行日を確認"
+              ]
+            },
+            "links": [
+              { "label": "ホテル公式・アクセスと宿泊予約", "href": "https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/" }
+            ]
+          },
+          {
+            "title": "平泉温泉旅館 ITSUMU",
+            "alternativeLabel": "温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "温泉旅館に泊まる案です。前沢駅から宿までタクシーで約10分、宿の送迎はありません。翌朝はタクシーを事前に手配し、前沢駅6:16発→水沢駅6:24着のJRと、水沢駅通り6:48発→水沢江刺駅7:03着の平日バスを使います。土日祝・運休日や指定列車が7:03より前の場合は選べません。"
+            ],
+            "incomingTransitDetail": {
+              "method": "JR・事前予約タクシー",
+              "route": "岩手銘醸 → 前沢駅 → ITSUMU",
+              "specs": [
+                "前沢駅からタクシー約10分。送迎なしのため往路の配車を予約"
+              ]
+            },
+            "transitDetail": {
+              "method": "事前予約タクシー・JR・路線バス",
+              "route": "ITSUMU → 前沢駅6:16発 → 水沢駅6:24着 → 水沢駅通り6:48発 → 水沢江刺駅7:03着",
+              "specs": [
+                "平日運行便の接続。休日・運休日は朝のバスがないため選ばない。指定列車は7:03以降の発車が条件"
+              ]
+            },
+            "links": [
+              {
+                "label": "ITSUMU公式・アクセス",
+                "href": "https://itsumu.com/access/"
+              },
+              {
+                "label": "ITSUMU公式・宿泊予約",
+                "href": "https://www.489pro-x.com/ja/s/itsumu/search/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "水沢駅または前沢温泉 → 水沢江刺駅 → 帰路",
+    "steps": [
+      {
+        "title": "平日朝の公共交通で水沢江刺駅へ",
+        "points": [
+          "2泊目がホテルルートイン奥州なら水沢駅通り6:48発→水沢江刺駅7:03着の平日バスを確認。ITSUMUなら宿から前沢駅までの早朝タクシーを予約し、前沢6:16発→水沢6:24着のJRから同じ6:48発バスへ接続します。土日祝・運休日は朝の便がないため、この宿比較は平日行程に限ります。"
+        ],
+        "transitDetail": {
+          "method": "徒歩・路線バス／タクシー・JR・路線バス",
+          "route": "ホテルルートイン奥州 → 水沢駅通り6:48発／ITSUMU → 前沢駅6:16発 → 水沢駅6:24着 → 水沢駅通り6:48発 → 水沢江刺駅7:03着",
+          "specs": [
+            "運行日と指定新幹線への接続を確認。7:03より早い列車の場合は別の宿泊案を選ぶ"
+          ]
+        }
+      },
+      {
+        "title": "水沢江刺駅から帰路へ",
+        "points": [
+          "指定列車に間に合うよう駅へ戻ります。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は蔵の受入日・飲食店営業に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続を確認してください。
+- 宿は水沢駅近くのビジネスホテルと、前沢駅から予約タクシーで向かう温泉旅館の比較です。ホテルDB料金・評価は載せていません。ITSUMUの送迎はなく、タクシーは前沢駅への往復を予約してください。
+- 水沢駅通り6:48発→水沢江刺駅7:03着のバスは平日便です。土日祝の朝は運行がないため、2日目を月〜木曜にして3日目を平日とする場合のみ成立します。運休日・臨時変更と、指定列車への接続を旅行日ごとに確認してください。
+- 計画根拠（2026年12月13日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [岩手銘醸：見学予約](https://iwate-meijo.stores.jp/reserve/iwatemeijo/2326034)
+- [岩手銘醸公式](https://www.iwate-meijo.com/)
+- [和風れすとらん牛の里・営業時間と前沢駅からのアクセス](https://ushinosato.oshushi.com/shop.php)
+- [ホテルルートイン奥州：アクセス・宿泊予約](https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/)
+- [奥州・平泉温泉旅館 ITSUMU：アクセス](https://itsumu.com/access/)
+- [奥州・平泉温泉旅館 ITSUMU：宿泊予約](https://www.489pro-x.com/ja/s/itsumu/search/)
+- [岩手県交通：奥州地区の路線・時刻表](https://www.iwatekenkotsu.co.jp/oshuu.html)
+- [岩手県交通：水沢江刺駅線 平日時刻表](https://www.iwatekenkotsu.co.jp/pdf/timetable/35_tanko/35150_mizusawa-esashieki_w_20251001.pdf)
+
+<TransitBookingHub destination="水沢江刺" station="水沢江刺駅" pref="iwate" ticketType="dokokani" />
+<RelatedCourseCards pref="iwate" currentSlug="iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days" />
+

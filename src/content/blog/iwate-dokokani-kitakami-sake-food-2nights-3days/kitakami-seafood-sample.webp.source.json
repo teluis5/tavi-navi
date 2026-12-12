@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "photock_sushi",
+  "creator": "Photock",
+  "sourceUrl": "https://photock.jp/photo/sushi",
+  "license": "Photock利用規約（商用利用可・加工可・クレジット任意）",
+  "licenseUrl": "https://photock.jp/terms",
+  "derivative": "WebP変換・長辺1200px以内に縮小（縦横比維持、切り抜き・色補正・合成なし）。",
+  "creditText": "Photock（料理のイメージ写真）",
+  "originalPath": "photos/photock/sushi_original.jpg",
+  "titleJa": "寿司",
+  "rightsEvidence": {
+    "providerTermsChecked": "https://photock.jp/terms",
+    "usageScope": "個人・法人の商用利用が可能。記事内では実際の店舗やメニューの写真ではなく、料理のイメージとして使用。",
+    "conversion": "記事表示用WebP変換・長辺1200px以内の縮小のみ。",
+    "permissionBasis": "提供元の利用規約と原本メタデータを確認。クレジット表記は任意だが出典リンクを残す。"
+  }
+}

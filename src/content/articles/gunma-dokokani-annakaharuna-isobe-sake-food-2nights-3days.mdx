@@ -1,0 +1,145 @@
+---
+title: "どこかにビューーン！安中榛名から磯部温泉へ、日本酒と食を楽しむ2泊3日"
+description: "磯部温泉の酒屋と日本酒「聖徳」を扱う食事処を巡る条件付き2泊3日案。現行あんバスの乗り継ぎ条件と、温泉旅館・高崎駅前ビジネスホテルを比べます。"
+heroImageAsset: "gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/hero.jpg"
+heroImageAlt: "磯部温泉街の入口に立つ「愛妻湯の町 磯部温泉」の看板"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "gunma"
+category: "モデルコース"
+season: "通年（火曜の休業日・バス運行日を要確認）"
+departure: "東京発"
+duration: "2泊3日"
+cities: ["annaka"]
+tags: ["どこかにビューーン！", "群馬", "安中榛名", "磯部温泉", "日本酒", "地酒", "2泊3日"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgIsobeFootbath from '../blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/isobe-footbath.webp';
+import metaIsobeFootbath from '../blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/isobe-footbath.webp.source.json';
+import imgIsobeSenbei from '../blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/isobe-senbei.webp';
+import metaIsobeSenbei from '../blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/isobe-senbei.webp.source.json';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+安中榛名駅から磯部温泉へ進み、温泉街の酒店で群馬の地酒を選び、日本酒「聖徳」と料理を楽しむ2泊3日の案です。酒蔵見学ではなく、磯部温泉の酒食を味わいます。初日は磯部温泉の旅館、2泊目は温泉旅館か高崎駅前のビジネスホテルから選べます。
+
+<TrainCondition text={"月〜水の例で、2日目が第2または第4火曜になる日程を想定します。高野酒店は水曜・第3火曜休み、恵みの湯は第1・第3火曜休みです。あんバスは日曜・祝日・12月30日〜1月3日に全便運休。現行時刻表（2026年6月1日現在）の例は北シャトル安中榛名駅9:15発→安中駅9:38着、南ループ碓氷病院先回り安中駅10:40発→磯部駅11:05着です。この便に乗るには、指定列車で安中榛名駅へ9:15までに到着する必要があります。到着列車が間に合わない場合は安中榛名駅から磯部温泉までタクシー約20分の案（配車・料金要確認）などへ変更し、当日の接続を確認してください。"} />
+
+## 1日目：安中榛名から磯部温泉へ
+
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: 'あんバスを乗り継いで磯部温泉へ',
+    steps: [
+      {
+        leadHeading: '到着列車と北シャトルの時刻を合わせる',
+        title: '安中榛名駅から安中駅へ',
+        points: ['現行の北シャトルは安中榛名駅を経由して安中駅へ向かいます。2026年6月1日現在の平日時刻表では、安中榛名駅9:15発の便が安中駅9:38着です。指定列車が9:15より後に着く場合、この便には乗れません。', '運行は曜日・便によって異なり、日曜・祝日・年末年始は全便運休です。乗車日直前に最新時刻表を見てください。'],
+        links: [{ label: '安中市・あんバス運行ルートと時刻表', href: 'https://www.city.annaka.lg.jp/page/24330.html' }, { label: '北シャトル時刻表（2026年6月1日現在）', href: 'https://www.city.annaka.lg.jp/uploaded/attachment/21624.pdf' }],
+        transitDetail: { method: 'あんバス・北シャトル', route: '安中榛名駅 → 安中駅（9:15発の例）' }
+      },
+      {
+        leadHeading: '安中駅で南ループへ乗り換える',
+        title: '安中駅から磯部駅へ',
+        points: ['北シャトル到着後、南ループ碓氷病院先回りへ乗り換える例です。2026年6月1日現在の時刻表では安中駅10:40発、磯部温泉停留所11:03着、磯部駅11:05着。待ち時間と乗り場を現地案内で確認してください。', '旧案内にある安中榛名駅から磯部温泉への直行バスは、2026年3月2日の路線再編後の現行ルートとして扱わず、北シャトルと南ループを別々に確認します。'],
+        links: [{ label: '南ループ碓氷病院先回り時刻表（2026年6月1日現在）', href: 'https://www.city.annaka.lg.jp/uploaded/attachment/21625.pdf' }, { label: '安中市内の公共交通案内', href: 'https://www.city.annaka.lg.jp/page/2441.html' }],
+        transitDetail: { method: 'あんバス・南ループ', route: '安中駅 → 磯部温泉 → 磯部駅' }
+      },
+      {
+        leadHeading: '駅から徒歩5分の温泉旅館へ',
+        title: 'ホテル磯部ガーデンに宿泊',
+        points: ['ホテル公式案内はJR磯部駅から徒歩5分としています。到着後に荷物を預けられるか、チェックイン前の対応を宿へ確認してください。', '1泊目は群馬の地元野菜や上州銘柄の肉などを使う和食膳を宿泊プランから選べます。献立は季節・プランで変わります。日本酒の銘柄や食事との組み合わせは公式案内で確認できないため、予約時に宿へ尋ねてください。'],
+        links: [{ label: 'ホテル磯部ガーデン・公式宿泊予約', href: 'https://www.489pro.com/asp/489/menu.asp?id=10161620&lan=JPN&list=YES&ty=ser' }, { label: '公式アクセス', href: 'https://www.isobesuzume.co.jp/access/' }, { label: '公式お料理案内', href: 'https://www.isobesuzume.co.jp/cuisine/' }],
+        transitDetail: { method: '徒歩', route: '磯部駅 → ホテル磯部ガーデン（約5分）' }
+      },
+      {
+        leadHeading: '温泉街の足湯でひと休み',
+        title: '磯部温泉の足湯', image: imgIsobeFootbath, imageMetadata: metaIsobeFootbath,
+        points: ['足湯は磯部駅から徒歩約3分、利用時間は8:00〜19:00、無料です。第3木曜の清掃日と給湯設備のメンテナンス時は利用できません。', 'ホテルから足湯までの徒歩経路と、到着後の荷物の扱いを確認してから散策します。'],
+        links: [{ label: '安中市・磯部温泉「足湯」', href: 'https://www.city.annaka.lg.jp/page/2034.html' }],
+        transitDetail: { method: '徒歩', route: 'ホテル → 磯部温泉街・足湯' }
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '磯部せんべい（磯部温泉の名物菓子の例）', image: imgIsobeSenbei, imageMetadata: metaIsobeSenbei, isImageSample: true,
+    steps: [
+      {
+        leadHeading: '磯部温泉の酒店で群馬の地酒を選ぶ',
+        title: '高野酒店',
+        points: ['磯部温泉1-14-23の実店舗で、公式サイトは群馬の地酒を案内しています。営業時間は9:30〜19:00、水曜・第3火曜定休です。', '店頭試飲は公式案内で確認できないため、試飲を前提にせず、取扱銘柄の購入・相談を目的に立ち寄ります。チェックアウト後の荷物預かりは宿へ事前に確認してください。酒類を購入した後は飲酒運転をせず、徒歩で移動します。'],
+        links: [{ label: '高野酒店・実店舗案内', href: 'https://takanosaketen.com/pages/%E5%AE%9F%E5%BA%97%E8%88%97' }],
+        transitDetail: { method: '徒歩', route: 'ホテル周辺 → 高野酒店（磯部温泉1-14-23）' }
+      },
+      {
+        leadHeading: '入浴を先に済ませてから食事へ',
+        title: '恵みの湯で温泉と日本酒「聖徳」',
+        points: ['恵みの湯はJR磯部駅から徒歩5分。公式の営業時間は10:00〜21:00、休館日は第1・第3火曜（祝日の場合は翌日）と12月30日〜1月1日です。砂塩風呂は毎週火曜休みです。', '公式メニューには食券制の食事、おつまみ、日本酒「聖徳」が掲載されています。先に入浴し、食事提供時間内に日本酒と料理を楽しむ順にします。料理提供時間やメニューは訪問前に確認してください。'],
+        links: [{ label: '恵みの湯・公式アクセス', href: 'https://www.megumi-spa.com/access/' }, { label: '公式メニュー', href: 'https://www.megumi-spa.com/room/food/' }, { label: '公式営業時間・休館日', href: 'https://www.megumi-spa.com/price/' }],
+        transitDetail: { method: '徒歩', route: '高野酒店 → 恵みの湯（距離・所要時間は地図で確認）' }
+      },
+      {
+        leadHeading: '2泊目は温泉旅館か駅前ビジネスホテルを選ぶ',
+        title: '宿泊先を比較',
+        alternatives: [
+          {
+            alternativeLabel: '磯部温泉に連泊',
+            title: 'ホテル磯部ガーデン',
+            categoryLabel: '温泉旅館',
+            points: ['磯部温泉にもう1泊し、温泉街を歩いて過ごしたい人向け。公式の夕食案内は群馬の地元食材を使う和食膳で、内容は季節・プランにより変わります。', '日本酒の銘柄や食事とのペアリング、2泊目の夕食付きプラン、荷物預かりの可否は予約時に確認してください。'],
+            incomingTransitDetail: { method: '徒歩', route: '恵みの湯 → ホテル磯部ガーデン（磯部温泉街）' },
+            transitDetail: { method: '徒歩', route: 'ホテル → 磯部駅（約5分）' },
+            links: [{ label: '公式宿泊予約', href: 'https://www.489pro.com/asp/489/menu.asp?id=10161620&lan=JPN&list=YES&ty=ser' }, { label: '公式アクセス・食事', href: 'https://www.isobesuzume.co.jp/access/' }]
+          },
+          {
+            alternativeLabel: '高崎駅前に移動',
+            title: 'アパホテル〈高崎駅前〉',
+            categoryLabel: 'ビジネスホテル（館内に天然温泉大浴殿）',
+            points: ['磯部駅から信越本線で高崎駅へ移動し、駅西口から徒歩1分。翌朝に高崎駅から新幹線で安中榛名駅へ戻る動線です。列車と指定列車の接続を確認してください。', '天然温泉大浴殿もあります。高崎駅周辺で2泊目を過ごしたい場合の候補で、宿泊料金や空室は公式予約ページで確認します。'],
+            incomingTransitDetail: { method: 'JR信越本線・徒歩', route: '磯部駅 → 高崎駅 → ホテル（西口から徒歩1分）' },
+            transitDetail: { method: '徒歩・北陸新幹線', route: 'ホテル → 高崎駅 → 安中榛名駅' },
+            links: [{ label: 'アパホテル〈高崎駅前〉公式・宿泊予約', href: 'https://www.apahotel.com/hotel/syutoken/gunma/takasaki-ekimae/' }]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    dayNumber: 3,
+    title: '安中榛名駅へ戻り、指定列車で帰路へ',
+    steps: [
+      {
+        leadHeading: '宿の場所に合わせて安中榛名駅へ',
+        title: '磯部温泉または高崎から移動',
+        points: ['ホテル磯部ガーデン泊は、徒歩で磯部駅へ。現行の南ループ磯部駅先回り8:45発→安中駅9:13着、北シャトル安中駅9:50発→安中榛名駅10:11着という接続例があります。運行日・乗り場・指定列車の発車時刻を確認してください。', 'アパホテル〈高崎駅前〉泊は、高崎駅西口まで徒歩1分。高崎駅から安中榛名駅まで新幹線を利用する案です。列車時刻と指定列車までの余裕は予約前に確認してください。'],
+        links: [{ label: '南ループ磯部駅先回り時刻表（2026年6月1日現在）', href: 'https://www.city.annaka.lg.jp/uploaded/attachment/21626.pdf' }, { label: '北シャトル時刻表（2026年6月1日現在）', href: 'https://www.city.annaka.lg.jp/uploaded/attachment/21624.pdf' }, { label: 'JR東日本・時刻表と運行情報', href: 'https://www.jreast.co.jp/' }],
+        transitDetail: { method: 'あんバス・JRまたは新幹線', route: '選んだ宿 → 安中榛名駅' }
+      },
+      {
+        leadHeading: '指定列車の時刻に合わせて駅へ',
+        title: '安中榛名駅から帰路へ',
+        points: ['どこかにビューーン！の指定列車の発車時刻を確認し、接続に余裕を持って駅へ戻ります。現地での食事や買い物は、駅の営業状況と列車時刻に合わせてください。']
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- このコースは酒蔵見学を含まず、磯部温泉での地酒選び・食事・温泉を軸にした条件付き案です。
+- 2日目を高野酒店と恵みの湯の営業日に合わせます。高野酒店は水曜・第3火曜休み、恵みの湯は第1・第3火曜休みです。月〜水なら第2・第4火曜を含む日程を選び、祝日・振替休日の休館や営業変更も確認してください。
+- あんバスは2026年3月2日に路線再編されました。本文の時刻は2026年6月1日現在のPDFにある便の例で、曜日・便の運休日があります。北シャトルと南ループの接続、運行日、停留所、乗車方法を旅行日で再確認してください。日曜・祝日・12月30日〜1月3日は全便運休です。
+- 到着列車が北シャトルの9:15発に間に合わない場合、バス案は成立しません。磯部ガーデン公式は安中榛名駅からタクシー約20分のアクセスを案内していますが、配車状況・料金を事前に確認してください。旧来の直行バス時刻は現行便として使わないでください。
+- 高野酒店の店頭試飲、恵みの湯の食事提供時間と当日の日本酒在庫、磯部ガーデンの食事プラン・日本酒提供は事前に施設へ確認してください。記事では試飲や具体的な銘柄の提供を確約していません。
+- ホテル磯部ガーデンとアパホテル〈高崎駅前〉の予約・空室・料金、夕食・朝食の内容を各公式ページで確認してください。アパホテルを選ぶ場合は磯部駅から高崎駅の列車、高崎駅から安中榛名駅への新幹線接続を確認します。
+
+出典： [安中市・あんバス時刻表](https://www.city.annaka.lg.jp/page/24330.html)、[磯部ガーデン公式アクセス](https://www.isobesuzume.co.jp/access/)、[磯部ガーデン公式料理・予約](https://www.isobesuzume.co.jp/cuisine/)、[高野酒店](https://takanosaketen.com/pages/%E5%AE%9F%E5%BA%97%E8%88%97)、[恵みの湯・営業時間と食事](https://www.megumi-spa.com/price/)、[安中市・磯部温泉足湯](https://www.city.annaka.lg.jp/page/2034.html)、[アパホテル〈高崎駅前〉](https://www.apahotel.com/hotel/syutoken/gunma/takasaki-ekimae/)。
+
+<TransitBookingHub destination="磯部温泉" station="安中榛名駅" pref="gunma" ticketType="dokokani" transportType="transit" />
+
+<RelatedCourseCards pref="gunma" currentSlug="gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days" />
+

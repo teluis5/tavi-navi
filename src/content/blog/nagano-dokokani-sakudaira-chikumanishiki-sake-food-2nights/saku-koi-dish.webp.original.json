@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "sakudaira_carp",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AArai_of_Carp_at_Saku_city.jpg"
+  },
+  "subject": {
+    "titleJa": "Arai of Carp at Saku city.jpg",
+    "description": "This is  Koi-no-Arai (Sashimi of carp). It was served at Saku, Nagano, Japan."
+  },
+  "specs": {
+    "filename": "sakudaira_carp.jpg",
+    "width": 3264,
+    "height": 2448,
+    "fileSizeBytes": 2553209
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Miyuki Meinaka"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AArai_of_Carp_at_Saku_city.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Arai_of_Carp_at_Saku_city.jpg",
+    "retrievedAt": "2026-12-12T17:29:23.3632132Z"
+  },
+  "creator": "Miyuki Meinaka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AArai_of_Carp_at_Saku_city.jpg"
+}

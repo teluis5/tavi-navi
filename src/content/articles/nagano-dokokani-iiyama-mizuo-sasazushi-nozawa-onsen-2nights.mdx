@@ -1,0 +1,60 @@
+---
+title: "どこかにビューーン！飯山で水尾と笹ずし・富倉そば｜野沢温泉も選べる2泊3日"
+description: "飯山駅から市街の寺町や田中酒造「水尾」の直売所、笹ずし・富倉そばを楽しむ2泊3日。飯山駅周辺のホテルと野沢温泉の旅館を比べ、路線バスの運行日に合わせます。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "nagano"
+category: "モデルコース"
+season: "通年（酒販店・路線バスの運行日に注意）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["iiyama", "nozawa-onsen"]
+tags: ["どこかにビューーン！", "飯山駅", "水尾", "笹ずし", "富倉そば", "野沢温泉", "2泊3日", "車なし", "モデルコース"]
+heroImageAsset: "nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/hero-open.webp"
+heroImageAlt: "雨の夜、野沢温泉の共同浴場「大湯」近くを歩く人。"
+draft: false
+---
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgNozawaEgg from '../blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/nozawa-onsentamago.webp';
+import metaNozawaEgg from '../blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/nozawa-onsentamago.webp.source.json';
+import imgIiyamaTemple from '../blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/iiyama-temple.webp';
+import metaIiyamaTemple from '../blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/iiyama-temple.webp.source.json';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+
+<TrainCondition text="田中酒造『水尾』の直売所は平日のみ営業し、昼休み・日祝休があります。酒蔵見学ではなく売店訪問として組みます。野沢温泉ライナーは冬ダイヤを含む季節別運行です。飯山駅と宿の送迎・チェックイン時間を照合し、旅行日に運行する最新の時刻表で往復の接続を確認してください。笹ずしや富倉そばを扱う店舗も営業曜日が異なるため、候補店を旅行日前に確定します。" />
+
+飯山駅周辺の寺町と郷土食、水尾の直売所をめぐり、希望に応じて野沢温泉へ足を延ばす2泊3日です。水尾は酒蔵見学ではなく、営業日に直売所を訪ねます。駅周辺ホテルに泊まる案と、路線バスで野沢温泉の旅館へ向かう案で、宿の動線を比べてください。
+
+## 1日目：飯山の寺町と笹ずし
+
+<TravelTimeline days={[
+  { dayNumber: 1, title: "飯山駅 → 寺町散策と郷土食 → 飯山または野沢温泉泊", steps: [
+    { leadHeading: "到着後は六兵衛で飯山の郷土食を味わう", areaLabel: "飯山駅周辺", title: "飯山市の光蓮寺（六兵衛の料理写真ではありません）", image: imgIiyamaTemple, imageMetadata: metaIiyamaTemple, isImageSample: true, categoryLabel: "郷土料理", points: ["飯山名物の富倉そば・笹ずしや地元食材の料理を提供し、日本酒も扱う店として掲載されています", "営業時間の掲載は昼11:30〜14:00、夜17:00〜21:00と18:00〜21:00で異なるため、旅行日の営業・地酒・席を店へ確認。不定休"], links: [{ label: "北信州の食・農デジタルフェア2026・六兵衛", href: "https://kitashinshu-oishii-fair.jp/shops/view/180" }, { label: "信州いいやま観光局・六兵衛の店舗案内", href: "https://www.iiyama-ouendan.net/food/" }] },
+    { leadHeading: "飯山駅近くに泊まるか、野沢温泉へ移動するか選ぶ", areaLabel: "飯山駅・野沢温泉", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
+      { alternativeLabel: "駅周辺ホテル", title: "ホテルほていや", categoryLabel: "ビジネスホテル", areaLabel: "飯山駅周辺", points: ["飯山の町を拠点にし、水尾の直売所や市内の飲食店に向かいやすい", "飯山駅からの実際の徒歩ルート・荷物預かり・夕食条件を公式案内で確認"], links: [{ label: "ホテルほていや公式サイト", href: "https://www.hotel-hoteiya.com/" }] },
+      { alternativeLabel: "温泉旅館", title: "野沢温泉 旅館さかや", categoryLabel: "温泉旅館", areaLabel: "野沢温泉", points: ["飯山駅から野沢温泉ライナーで約25分、終点から徒歩約3分の案内", "路線バスの季節ダイヤ・運行日と、旅館のチェックイン・夕食時刻を確認"], links: [{ label: "旅館さかや公式アクセス", href: "https://www.ryokan-sakaya.co.jp/access.html" }, { label: "野沢温泉観光協会・アクセス", href: "https://www.nozawakanko.jp/access/" }] }
+    ] }
+  ]},
+  { dayNumber: 2, title: "水尾の直売所と飯山の郷土食", steps: [
+    { leadHeading: "平日に田中酒造・水尾の直売所へ", areaLabel: "飯山市", title: "田中酒造・水尾の直売所", categoryLabel: "地酒", points: ["平日9:00〜17:30、12:00〜13:15は休止、日曜・祝日休の案内。営業を訪問前に確認", "酒蔵見学とはせず、売店での購入・案内を目的にする。事前連絡を推奨"], links: [{ label: "田中酒造・水尾公式会社案内", href: "https://www.mizuo.co.jp/company/" }] },
+    { leadHeading: "六兵衛で笹ずし・そばと日本酒を味わう", areaLabel: "飯山市南町", title: "六兵衛", categoryLabel: "郷土料理", points: ["富倉そば・笹ずし、地元食材の一品料理と日本酒が紹介されています。営業時間の掲載に差があるため、営業日・提供内容・予約可否は訪問前に確認", "野沢温泉泊の場合、夕食後に戻る野沢温泉ライナーの最新便があるか確認。接続が取れない日は飯山駅周辺で食事してください"], links: [{ label: "北信州の食・農デジタルフェア2026・六兵衛", href: "https://kitashinshu-oishii-fair.jp/shops/view/180" }, { label: "信州いいやま観光局・六兵衛の店舗案内", href: "https://www.iiyama-ouendan.net/food/" }] }
+  ]},
+  { dayNumber: 3, title: "飯山駅または野沢温泉から帰路へ", steps: [
+    { leadHeading: "野沢温泉街の散策後、旅行日に合うライナーで飯山駅へ", areaLabel: "野沢温泉 → 飯山駅", title: "野沢温泉ライナー（季節別ダイヤ）", categoryLabel: "路線バス", points: ["所要は約25分の案内ですが、冬を含む季節や運行日によりダイヤが異なります。往復とも旅行日に有効な最新時刻表を確認", "荷物を飯山駅で預ける場合は預かり場所・営業時間も確認。新幹線への接続が取れない便は選ばない"], links: [{ label: "野沢温泉村公式・ライナーの季節別時刻表", href: "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000201/index.html" }, { label: "野沢温泉観光協会・アクセス", href: "https://www.nozawakanko.jp/access/" }] },
+    { leadHeading: "飯山駅で食・土産を選び列車に乗る", areaLabel: "飯山駅", title: "野沢温泉の温泉卵（帰路前に選べるご当地食の例）", image: imgNozawaEgg, imageMetadata: metaNozawaEgg, isImageSample: true, categoryLabel: "ご当地グルメ", points: ["出発時刻に合わせて食事・買物を調整", "バス遅延や季節運休を想定し、列車への接続に余裕を持つ"] }
+  ]}
+]} />
+
+<TransitBookingHub destination="飯山・野沢温泉" station="飯山駅" pref="nagano" ticketType="dokokani" />
+
+## 交通・営業日の確認先
+
+- [田中酒造・水尾](https://www.mizuo.co.jp/company/)
+- [飯山観光局・郷土料理](https://www.iiyama-ouendan.net/weekend/kyoudoryouri/)
+- [野沢温泉村公式・ライナーの季節別時刻表](https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000201/index.html)
+- [旅館さかや・アクセス](https://www.ryokan-sakaya.co.jp/access.html)
+
+<RelatedCourseCards pref="nagano" currentSlug="nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights" limit={3} />

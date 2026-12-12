@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-kaminoyama-castle-20230806a",
+  "creator": "掬茶",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaminoyama_Castle_20230806a.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：掬茶 / Wikimedia Commons",
+  "derivative": "Wikimedia Commons Special:FilePath width=1600 resize",
+  "provider": {
+    "nameJa": "掬茶",
+    "organization": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaminoyama_Castle_20230806a.jpg"
+  },
+  "rights": {
+    "commercialUse": true,
+    "licenseName": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "2026年12月12日にWikimedia Commonsのファイル情報を確認。CC BY-SA 4.0。上山城の写真をWikimediaの幅1600px派生画像として取得。"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days-route-01",
+  "creator": "ぺ有家音",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koriyama_city.jpg",
+  "originalFile": "Koriyama city.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "creditText": "写真：ぺ有家音 / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "郡山市街の眺望（東北新幹線から撮影）。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 850,
+    "format": "WebP",
+    "quality": 80
+  }
+}

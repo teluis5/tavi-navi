@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days-route-02",
+  "creator": "lumoplank",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyuto_Onsen_-_NyutoOnsen7044.jpg",
+  "originalFile": "Nyuto Onsen - NyutoOnsen7044.jpg",
+  "license": "CC0 1.0 Universal Public Domain Dedication",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "creditText": "写真：lumoplank / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": false,
+    "shareAlikeRequired": false
+  },
+  "notes": "乳頭温泉郷で渓流沿いに建つ旅館の景観。特定の宿の写真ではありません。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 800,
+    "format": "WebP",
+    "quality": 80
+  }
+}

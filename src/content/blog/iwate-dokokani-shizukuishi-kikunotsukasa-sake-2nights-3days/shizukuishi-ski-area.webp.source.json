@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-commons-body-shizukuishi-ski-area",
+  "creator": "Yasu",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Iwate_and_Mount_Kurakake_from_Shizukuishi_Ski_Area.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "derivative": "記事表示用WebP変換・長辺1200px以内に縮小（縦横比維持、トリミング・色補正・合成なし）。改変物も元画像と同じライセンスで共有。",
+  "creditText": "Mount Iwate and Mount Kurakake from Shizukuishi Ski Area — Yasu / Wikimedia Commons",
+  "titleJa": "雫石スキー場から望む岩手山と鞍掛山",
+  "rightsEvidence": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mount_Iwate_and_Mount_Kurakake_from_Shizukuishi_Ski_Area.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mount_Iwate_and_Mount_Kurakake_from_Shizukuishi_Ski_Area.jpg",
+    "licenseEvidence": "Wikimedia Commonsの個別ファイルページにCC BY-SA 3.0と表示。表示と同一ライセンス継承の条件で商用利用・改変が可能。",
+    "modification": "WebP変換・長辺1200px以内への縮小。縦横比維持、クロップ・色補正・合成なし。",
+    "licenseShareAlike": true
+  }
+}

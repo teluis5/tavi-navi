@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "iiyama_temple",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AK%C5%8Dren-ji_Temple_in_Iiyama.jpg"
+  },
+  "subject": {
+    "titleJa": "Kōren-ji Temple in Iiyama.jpg",
+    "description": "Kōren-ji Temple in Iiyama, Nagano prefecture, Japan"
+  },
+  "specs": {
+    "filename": "iiyama_temple.jpg",
+    "width": 4608,
+    "height": 3456,
+    "fileSizeBytes": 3564993
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Miyuki Meinaka"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AK%C5%8Dren-ji_Temple_in_Iiyama.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/K%C5%8Dren-ji_Temple_in_Iiyama.jpg",
+    "retrievedAt": "2026-12-12T17:29:21.8008069Z"
+  },
+  "creator": "Miyuki Meinaka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AK%C5%8Dren-ji_Temple_in_Iiyama.jpg"
+}

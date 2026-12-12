@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-commons-hero-kitakami-station-west",
+  "creator": "Mister0124",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Kitakami_Station_West_Exit,_Iwate_Pref.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "derivative": "WebP変換・長辺1200px以内に縮小（縦横比維持、トリミング・色補正・合成なし）。改変物も元画像と同じライセンスで共有。",
+  "creditText": "Mister0124 / Wikimedia Commons — JR北上駅西口（CC BY-SA 4.0）",
+  "titleJa": "JR北上駅西口",
+  "rightsEvidence": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JR_East_Kitakami_Station_West_Exit,_Iwate_Pref.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/JR_East_Kitakami_Station_West_Exit%2C_Iwate_Pref.jpg",
+    "licenseEvidence": "Wikimedia Commonsの個別ファイルページにCC BY-SA 4.0と表示。商用利用・改変はライセンス条件に従い可能で、表示と同一ライセンス継承が必要。",
+    "modification": "記事表示用WebP変換、長辺1200px以内への縮小。縦横比維持、クロップ・色補正・合成なし。",
+    "licenseShareAlike": true
+  }
+}

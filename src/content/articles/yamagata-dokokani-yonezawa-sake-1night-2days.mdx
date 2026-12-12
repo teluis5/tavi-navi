@@ -1,55 +1,63 @@
 ---
-title: "どこかにビューーン！米沢駅から上杉家廟所と酒蔵を訪ねる1泊2日"
-description: "上杉家廟所で歴代藩主の歴史に触れ、東光の酒蔵で米沢の酒造りを知る車なしの旅です。"
+title: "どこかにビューーン！米沢・高畠で酒蔵と米沢牛を味わう2泊3日"
+description: "米沢駅・高畠駅のどちらに着いても楽しめる、東光の酒蔵と米沢牛を軸にした2泊3日。高畠の米鶴酒造は予約・現地交通の確認を前提に組み込みます。"
+heroImageAsset: "yamagata-dokokani-yonezawa-sake-1night-2days/hero.webp"
+heroImageAlt: "米沢市の上杉神社。杉木立に囲まれた参道の鳥居と石灯籠。"
 pubDate: 2026-12-05
 lang: "ja"
 pref: "yamagata"
 category: "モデルコース"
-season: "通年"
+season: "通年（高畠は4〜9月の平日案）"
 departure: "tokyo"
-duration: "1泊2日"
-tags: ["どこかにビューーン！", "米沢駅", "上杉家廟所", "東光の酒蔵", "車なし"]
+duration: "2泊3日"
+cities: ["米沢市", "高畠町"]
+tags: ["どこかにビューーン！", "米沢駅", "高畠駅", "日本酒", "米沢牛", "車なし"]
 draft: false
 ---
-import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
-import yamagataPhoto1793 from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/yamagata_1793.jpg';
-import rakutenHotels from '../../data/hotel-catalog';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
-
-上杉家の城下町に残る廟所と酒造文化へ。米沢駅前に泊まり、翌日に上杉家廟所と酒造資料館「東光の酒蔵」を訪ねます。
-
-<TrainCondition text="市街地循環バスは季節でダイヤが変わります。廟所と酒蔵の公開日・入場締切、区間ごとのバスや徒歩と復路列車の接続を確認してください。酒蔵で試飲する場合は飲酒可能な方のみ利用します。" />
-
-米沢市、観光案内、酒蔵と宿の公式情報を基に作成しました（2026年12月5日確認）。営業と交通は旅行日に再確認します。
-
-## 1日目：米沢駅周辺に泊まる
-
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 米沢駅 → 駅周辺 → 駅前泊', steps: [
-  { title: '東京駅から指定されたつばさで米沢駅へ', points: ['翌日の帰りの列車とバスを確認し、駅周辺で夕食を取ります。'], transitDetail: { method: '徒歩約3分', route: '米沢駅西口 → 東横INN米沢駅前' }, links: [{ label: 'ホテル公式', href: 'https://www.toyoko-inn.com/search/detail/00052/' }] },
-  { title: '東横INN米沢駅前に宿泊', image: rakutenHotels.hotel31472.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel31472, points: ['米沢駅西口から徒歩約3分。翌朝は東口から市街地循環バスに向かいます。宿泊費と朝食は予約時に確認。'] }
-]}]} />
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import uesugiShrine from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/course-03.webp';
+import uesugiShrineMeta from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/course-03.webp.source.json';
+import onogawaFootbath from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/course-02.webp';
+import onogawaFootbathMeta from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/course-02.webp.source.json';
 
 
-<DokokaniHotelChoices hotels={[
-  { ...rakutenHotels.hotel84591, note: '米沢駅から車で約5分。市街地を歩きたいときの候補です。' },
-  { ...rakutenHotels.hotel29675, note: '米沢駅から徒歩約20分または車で約5分。移動方法を事前に確認しましょう。' }
+米沢駅到着なら米沢牛と上杉神社、高畠駅到着なら予約制の米鶴酒造を入口にして、米沢の酒と食へつなぐ2泊3日です。高畠側の酒蔵見学とタクシー等の確保ができない日は、米沢駅発着の市内コースに切り替えてください。
+
+<TrainCondition text="高畠駅から米鶴酒造までの公共交通は確認できていません。4〜9月の平日見学は事前予約のうえ、タクシーまたは蔵元送迎の可否を確認してください。高畠駅到着の場合は、見学後に高畠駅へ戻り、JR奥羽本線（山形線）で米沢駅へ移動して宿泊する案です。見学終了時刻に合う列車、米沢駅から宿までの交通、最終日の帰路接続が取れない場合はこの分岐を選ばないでください。東光の酒蔵は冬季に火曜休館となる期間があります。" />
+
+## 1日目：到着駅に合わせて米沢牛と城下町へ
+
+<TravelTimeline days={[
+  { dayNumber: 1, title: '東京駅 → 米沢駅または高畠駅 → 米沢市内に2連泊', steps: [
+    { title: '到着駅別に、最初の食と散策を選ぶ', alternatives: [
+      { alternativeLabel: '米沢駅', title: '米沢駅に到着｜米沢牛ランチと上杉神社', image: uesugiShrine, imageMetadata: uesugiShrineMeta, points: ['米沢駅から市街地へ移動し、まずは米沢牛を楽しみます。店の定休日と昼の営業は訪問日に確認。', '食後は上杉神社や松が岬公園を散策。開館施設の休館日も確認します。'], incomingTransitDetail: { method: '指定された新幹線', route: '東京駅 → 米沢駅' }, transitDetail: { method: '市街地循環バスまたは徒歩', route: '市街地 → 米沢駅周辺の宿', specs: ['乗る停留所と便は旅行日・季節に合わせて確認。'] } },
+      { alternativeLabel: '高畠駅', title: '高畠駅に到着｜米鶴酒造の予約見学を組む案', points: ['米鶴酒造の見学は4〜9月の平日が候補です。午前・午後の枠、所要時間、受入可否を蔵へ予約確認。', '駅から蔵は車で約15分との案内が中心です。予約したタクシー等が確保できない場合は、見学を旅程に入れないでください。'], incomingTransitDetail: { method: '指定された新幹線', route: '東京駅 → 高畠駅' }, transitDetail: { method: '予約したタクシー等（要確認）', route: '高畠駅 → 米鶴酒造 → 高畠駅', specs: ['駅からの公共交通と蔵元送迎は未確認。訪問日を決める前に確認。'] }, links: [{ label: '米鶴酒造の紹介（旅東北）', href: 'https://www.tohokukanko.jp/attractions/detail_1009343.html' }] }
+    ] },
+    { leadHeading: '高畠駅に到着した場合は、見学後にJRで米沢へ移動', areaLabel: '高畠駅 → 米沢駅', title: '高畠発の宿泊地移動（条件付き）', categoryLabel: '鉄道', points: ['米鶴酒造から高畠駅へ戻った後、JR奥羽本線（山形線）で米沢駅へ移動し、選んだ宿へ向かう行程です。', '米鶴酒造の予約枠に合う列車接続と、米沢到着後の宿までのバス・徒歩を旅行日ごとに確認。成立しない場合は高畠の見学枝を選ばないでください。'], transitDetail: { method: 'JR奥羽本線（山形線）', route: '高畠駅 → 米沢駅', specs: ['JR東日本の旅行日別時刻表で運行・接続を確認。'] }, links: [{ label: 'JR東日本・高畠駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0942.html' }] },
+    { title: '米沢市内または小野川温泉の宿を選ぶ', alternatives: [
+      { alternativeLabel: '駅前ホテル', title: '東横INN米沢駅前', categoryLabel: 'ビジネスホテル', points: ['米沢駅西口から徒歩約3分。市内観光と翌日の循環バスに動きやすい立地です。', '2泊し、最終日に米沢駅から帰路へ。料金・朝食は予約時に確認。'], incomingTransitDetail: { method: '徒歩', route: '米沢駅 → 東横INN米沢駅前' }, transitDetail: { method: '徒歩・循環バス', route: 'ホテル → 米沢市街' }, links: [{ label: '東横INN公式・米沢駅前', href: 'https://www.toyoko-inn.com/search/detail/00052/' }] },
+      { alternativeLabel: '温泉宿', title: '小野川温泉 うめや旅館', categoryLabel: '温泉旅館', points: ['米沢駅から山形交通バスで約25分。バス停は宿の近くですが、便数と帰りの接続は旅行日確認。', '2泊とも温泉街に泊まり、米沢市街へ出る日は往復のバスを確保します。'], incomingTransitDetail: { method: '山形交通バス', route: '米沢駅 → 小野川温泉', specs: ['送迎は中止中。現行時刻・運賃を確認。'] }, transitDetail: { method: '山形交通バス', route: '小野川温泉 → 米沢市街', specs: ['酒蔵訪問後に戻れる便があるか確認。'] }, links: [{ label: 'うめや旅館公式・交通案内', href: 'https://onsentamago.com/access.html' }] }
+    ] }
+  ]},
+  { dayNumber: 2, title: '米沢の酒造文化と郷土食', steps: [
+    { title: '東光の酒蔵へ', points: ['通常の案内時間は9:00〜16:30。年末年始は休館し、1〜3月は火曜休館のため水曜以降に設定します。', '大町四丁目から徒歩約7分。展示・試飲・物販の内容、入館条件と試飲の有無を公式ページで再確認。'], transitDetail: { method: '市営循環バスまたは徒歩', route: '米沢市内 → 東光の酒蔵', specs: ['発着停留所と訪問日の循環バスを確認。'] }, links: [{ label: '東光の酒蔵公式・アクセスと開館日', href: 'https://www.sake-toko.co.jp/access/' }] },
+    { title: '米沢牛と地酒の昼食', points: ['米沢観光NAVIの飲食店案内から、東光の酒蔵から移動しやすい店を選びます。酒の提供、曜日営業、昼営業を予約時に確認。'], transitDetail: { method: '徒歩または循環バス', route: '昼食場所 → 米沢市街' }, links: [{ label: '米沢観光NAVI・米沢牛の飲食店', href: 'https://www.yonezawa-kankou-navi.com/restaurant/beef.html' }] },
+    { title: '夕食は地酒と郷土料理の店へ', points: ['「まるぶん」などを候補に、地酒の銘柄と当日の営業を確認して予約。未確認のまま営業中とは扱いません。'] }
+  ]},
+  { dayNumber: 3, title: '駅前の買い物と帰路', steps: [
+    { title: '小野川温泉泊なら足湯、米沢の食・土産を楽しむ', image: onogawaFootbath, imageMetadata: onogawaFootbathMeta, points: ['宿のチェックアウト後、荷物預けの可否を確認して駅周辺で買い物。小野川温泉泊は朝の足湯利用が可能か宿に確認し、バスに間に合う範囲で散策。高畠駅着の人は帰路列車に合わせて高畠駅まで戻る接続を組みます。'], transitDetail: { method: '市街地循環バス・JR奥羽本線など', route: '米沢市内 → 帰路の出発駅', specs: ['駅間の運行本数と指定列車への乗換余裕を旅行日ごとに確認。'] } },
+    { title: '米沢駅または高畠駅から帰路へ', points: ['指定列車の発車駅・時刻と駅到着後の乗換時間を照合し、食事や買い物を調整します。'] }
+  ]}
 ]} />
 
-## 2日目：上杉家廟所と東光の酒蔵へ
+## 予約前に確認
 
-<TravelTimeline days={[{ dayNumber: 2, title: '米沢駅 → 上杉家廟所 → 東光の酒蔵 → 米沢駅', steps: [
-  { title: '米沢駅東口から循環バスへ', points: ['冬ダイヤの一例は右回りで米沢駅前（東口）9時36分発、御廟所西口10時03分着。2026年12月1日〜2027年3月31日の時刻です。'], transitDetail: { method: '米沢市市街地循環バス・右回り', route: '米沢駅前（東口） → 御廟所西口', specs: ['旅行日・季節に合う時刻表と停留所から廟所への道を確認。'] }, links: [{ label: '米沢市：右回り冬ダイヤ', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/5/10206.html' }] },
-  { title: '上杉家廟所', image: yamagataPhoto1793, imageCredit: '山形県（夏の上杉家御廟所）', duration: '見学の目安 60分', points: ['上杉家歴代の廟屋を訪ねます。拝観時間、料金と休館日を確認。'], transitDetail: { method: '循環バス・徒歩など', route: '上杉家廟所 → 東光の酒蔵', specs: ['便の間隔があるため、停留所と乗車時刻を事前に確認。'] }, links: [{ label: '米沢伝承館：上杉家廟所', href: 'https://www.yonezawadenshoukan.jp/jokamachi/uesugikebyosho.html' }, { label: '米沢市：循環バス', href: 'https://www.city.yonezawa.yamagata.jp/soshiki/2/1007/4/2/4/1211.html' }] },
-  { title: '酒造資料館 東光の酒蔵', duration: '見学の目安 60分', points: ['米沢の酒造りを資料で知り、希望者は蔵元直営店も訪ねます。展示の開館・入館締切と料金を確認。'], links: [{ label: '東光：蔵元直営店', href: 'https://www.sake-toko.co.jp/shop/' }, { label: '山形県観光：東光の酒蔵', href: 'https://yamagatakanko.com/attractions/detail_10302.html' }], transitDetail: { method: '市街地循環バスまたはタクシー', route: '東光の酒蔵 → 米沢駅', specs: ['乗り場・便・駅への到着を確認します。'] } },
-  { title: '米沢駅で食事と荷物受取、指定列車で帰路へ', points: ['バスが合わない場合の交通費と、新幹線への乗り換え時間を確保します。'] }
-]}]} />
-
-## 費用と条件
-
-新幹線のJRE POINTのほか、バスやタクシー、廟所と資料館の見学料、宿泊・食事代が必要です。2施設の見学に約2時間、移動・待ち時間・昼食・荷物受取を加えて、復路新幹線に間に合うか確認します。
-
-<TransitBookingHub destination="米沢" station="米沢駅" pref="yamagata" ticketType="dokokani" />
+東光の酒蔵の休館日・営業時間、高畠の米鶴酒造の見学枠と現地交通、米沢市街地の飲食店の営業・地酒提供、小野川温泉行きバスの便は旅行日ごとに確認します。酒蔵では運転しない人も含め、試飲後の移動方法を決めてください。高畠のワイナリー既存記事とは主題が異なるため、ここでは日本酒と米沢牛を中心にしています。
 
 [米沢駅ガイドへ戻る](/special/dokokanibyun/station/yonezawa/)
+
+<TransitBookingHub destination="米沢・高畠" station="米沢駅" pref="yamagata" ticketType="dokokani" />
+<RelatedCourseCards pref="yamagata" currentSlug="yamagata-dokokani-yonezawa-sake-1night-2days" />

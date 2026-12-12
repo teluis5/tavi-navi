@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "ueda_castle",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AUeda_Castle.JPG"
+  },
+  "subject": {
+    "titleJa": "Ueda Castle.JPG",
+    "description": "Ueda Castle in Spring, 2007"
+  },
+  "specs": {
+    "filename": "ueda_castle.jpg",
+    "width": 1280,
+    "height": 960,
+    "fileSizeBytes": 211723
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Tomorobi"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AUeda_Castle.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Ueda_Castle.JPG",
+    "retrievedAt": "2026-12-12T17:50:13.8764981Z"
+  },
+  "creator": "Tomorobi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUeda_Castle.JPG"
+}

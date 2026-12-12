@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "tsubame_sake_sample",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ASake_barrels_outside_brewery_in_Takayama%2C_May_2017.jpg"
+  },
+  "subject": {
+    "titleJa": "Sake barrels outside brewery in Takayama, May 2017.jpg",
+    "description": "Sake barrels outside brewery in Takayama, May 2017"
+  },
+  "specs": {
+    "filename": "tsubame_sake_sample.jpg",
+    "width": 5472,
+    "height": 3648,
+    "fileSizeBytes": 7553720
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Celuici"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ASake_barrels_outside_brewery_in_Takayama%2C_May_2017.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sake_barrels_outside_brewery_in_Takayama%2C_May_2017.jpg",
+    "retrievedAt": "2026-12-12T17:29:24.9334212Z"
+  },
+  "creator": "Celuici",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASake_barrels_outside_brewery_in_Takayama%2C_May_2017.jpg"
+}

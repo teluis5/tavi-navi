@@ -1,0 +1,119 @@
+---
+title: "どこかにビューーン！軽井沢で信州料理と日本酒を楽しむ2泊3日"
+description: "旧軽井沢を歩き、星野エリアの村民食堂で信州料理と日本酒を味わう車なしの2泊3日案。駅前ビジネスホテルと星野エリアのリゾートホテルを比べます。"
+heroImageAsset: "nagano-dokokani-karuizawa-sake-2nights-3days/hero.jpg"
+heroImageAlt: "雪の軽井沢駅。新幹線で訪れる信州料理と日本酒の旅の出発点"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "nagano"
+category: "モデルコース"
+season: "通年（路線バス・施設営業時間を要確認）"
+departure: "東京発"
+duration: "2泊3日"
+cities: ["karuizawa"]
+tags: ["どこかにビューーン！", "長野", "軽井沢", "日本酒", "信州料理", "車なし", "2泊3日"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgKaruizawaGinza from '../blog/nagano-dokokani-karuizawa-hoshino-sake-2nights-3days/old-karuizawa-ginza.webp';
+import metaKaruizawaGinza from '../blog/nagano-dokokani-karuizawa-hoshino-sake-2nights-3days/old-karuizawa-ginza.webp.source.json';
+import imgKaruizawaHarunire from '../blog/nagano-dokokani-karuizawa-hoshino-sake-2nights-3days/harunire-terrace.webp';
+import metaKaruizawaHarunire from '../blog/nagano-dokokani-karuizawa-hoshino-sake-2nights-3days/harunire-terrace.webp.source.json';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+旧軽井沢の商店街を歩き、星野エリアの「村民食堂」で信州の郷土料理と日本酒を楽しむ2泊3日です。酒蔵訪問ではなく、地元食材と信州の酒を食事に合わせる旅。レンタカーを使わず、軽井沢駅から路線バスと徒歩で移動します。
+
+<TrainCondition text={"月〜水の例です。2日目は火曜に村民食堂を訪問します。公式案内の営業時間は11:30〜21:30（L.O.20:30）で、第3水曜はディナー営業のみ。指定列車の到着・出発時刻と、軽井沢駅—星野エリア間の路線バスを旅行日で確認してください。ホテルの無料シャトルは便・予約条件が異なり、確約した予約がない限り行程に数えません。"} />
+
+## 1日目：軽井沢に到着、旧軽井沢を歩く
+
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '軽井沢駅から旧軽井沢へ',
+    steps: [
+      {
+        leadHeading: '駅を起点に旧軽井沢の通りを散策',
+        title: '旧軽井沢銀座通り', image: imgKaruizawaGinza, imageMetadata: metaKaruizawaGinza,
+        points: ['観光協会の案内では、約750mの通りにベーカリー、コーヒー店、土産・食べ歩きの店が並びます。営業する店を選び、軽井沢のパンや菓子、地元の食を楽しみます。', '店ごとに季節営業や営業時間が異なるため、訪問日に営業中の店を確認してください。'],
+        links: [{ label: '軽井沢観光協会・旧軽井沢銀座通り', href: 'https://karuizawa-kankokyokai.jp/spot/30092/' }],
+        transitDetail: { method: '徒歩または路線バス', route: '旧軽井沢銀座通り → 選んだ宿' }
+      },
+      {
+        leadHeading: '駅前ビジネスホテルか星野エリアのホテルか',
+        title: '2泊の宿を選ぶ',
+        alternatives: [
+          {
+            alternativeLabel: '駅前ビジネスホテル',
+            title: 'アパホテル〈軽井沢駅前〉軽井沢荘',
+            categoryLabel: 'ビジネスホテル',
+            points: ['軽井沢駅北口から徒歩約2分。駅の近くを拠点にして、星野エリアへは路線バスで日帰りします。', '2泊の宿泊・予約条件は公式サイトで確認してください。'],
+            incomingTransitDetail: { method: '徒歩', route: '軽井沢駅北口 → ホテル（約2分）' },
+            transitDetail: { method: '路線バス', route: 'ホテル周辺 → 軽井沢駅北口 → 星野エリア' },
+            links: [{ label: '公式サイト・宿泊予約', href: 'https://www.apahotel.com/hotel/koshinetsu/nagano/karuizawa-ekimae/' }]
+          },
+          {
+            alternativeLabel: '星野エリア',
+            title: '星のや軽井沢',
+            categoryLabel: 'リゾートホテル',
+            points: ['星野エリアに滞在するリゾートホテルです。軽井沢駅から路線バスで約20分、またはタクシー約15分。公式シャトルは予約制で、運行便・対象時間を確認して利用します。', '村民食堂のある星野エリアに滞在するため、2日目の移動を短くできます。'],
+            incomingTransitDetail: { method: '路線バス・タクシーまたは予約制シャトル', route: '軽井沢駅 → 星野エリア' },
+            transitDetail: { method: '徒歩（星野エリア内）', route: '星のや軽井沢 → 村民食堂' },
+            links: [{ label: '星のや軽井沢 公式サイト・宿泊予約', href: 'https://hoshinoresorts.com/ja/hotels/hoshinoyakaruizawa/' }, { label: '公式アクセス・送迎条件', href: 'https://hoshinoresorts.com/ja/hotels/hoshinoyakaruizawa/access/' }]
+          }
+        ]
+      },
+      {
+        leadHeading: '夕食は宿の場所に合わせて選ぶ',
+        title: '駅前または星野エリアで夕食',
+        points: ['駅前ホテルを選ぶ場合は、旧軽井沢・駅周辺で営業する飲食店を確認。星のや軽井沢を選ぶ場合は、宿泊プランの夕食内容や飲食施設の予約条件を確認します。', '酒を飲む日は、帰りの徒歩・バスと運行時刻を先に確保してください。']
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '村民食堂で信州の料理と日本酒',
+    steps: [
+      {
+        leadHeading: '星野エリアへ公共交通で移動',
+        title: '星野エリア',
+        points: ['軽井沢駅から西武観光バスで星野温泉方面へ向かうルートがあります。乗車停留所・便・運休日を出発前に確認します。', '星のや軽井沢泊の場合はエリア内を徒歩で移動。公式シャトルの対象はチェックイン・チェックアウト時で、席に限りがあり事前予約が必要です。'],
+        links: [{ label: '西武観光バス・軽井沢駅路線案内', href: 'https://www.seibubus.co.jp/docs/rosen/karuizawa/eki.pdf' }, { label: '星のや軽井沢・アクセス', href: 'https://hoshinoresorts.com/ja/hotels/hoshinoyakaruizawa/access/' }],
+        transitDetail: { method: '路線バスまたは徒歩', route: '軽井沢駅・ホテル → 星野エリア' }
+      },
+      {
+        leadHeading: '信州の御膳と日本酒を合わせる',
+        title: 'ハルニレテラス（村民食堂の店内・料理写真ではありません）', image: imgKaruizawaHarunire, imageMetadata: metaKaruizawaHarunire, isImageSample: true,
+        points: ['軽井沢観光協会は信州食材の「信州彩り御膳」「味噌山賊焼き定食」などを紹介し、夜はこだわりの日本酒と一品料理を案内しています。酒の銘柄・料理・提供時間は訪問日に確認してください。', '公式案内では営業時間11:30〜21:30（ラストオーダー20:30）。第3水曜はディナー営業のみです。1階は席予約を受けず、開店30分前から発券受付、混雑時は早めに受付終了する場合があります。'],
+        links: [{ label: '軽井沢観光協会・村民食堂', href: 'https://karuizawa-kankokyokai.jp/spot/1152/' }, { label: '村民食堂 公式・営業時間とメニュー', href: 'https://www.hoshino-area.jp/sonmin-shokudo/' }],
+        transitDetail: { method: '徒歩', route: '村民食堂 → 選んだ宿' }
+      },
+      {
+        leadHeading: '2泊目も同じ宿へ',
+        title: '選んだ宿に連泊',
+        points: ['APAホテル泊は路線バスで軽井沢駅方面へ戻ります。星のや軽井沢泊は星野エリア内を徒歩で移動します。帰りのバスと飲食店の営業時間を確認してください。']
+      }
+    ]
+  },
+  {
+    dayNumber: 3,
+    title: '軽井沢駅へ戻り、帰路へ',
+    steps: [
+      { leadHeading: '宿から駅へ移動', title: '軽井沢駅', points: ['APAホテル泊は駅北口まで徒歩約2分。星のや軽井沢泊は路線バス（約20分）または予約制シャトルを使う案です。シャトルの発着・予約・当日の運行を確認してください。', '指定列車への乗車時刻に合わせて駅へ戻り、土産や軽食は営業中の店を利用します。'], transitDetail: { method: '徒歩・路線バスまたは予約制シャトル', route: '宿 → 軽井沢駅' } },
+      { leadHeading: '新幹線で帰路へ', title: '軽井沢駅から出発', points: ['どこかにビューーン！の指定列車の発車時刻を確認し、駅での買い物や改札移動に余裕を持たせます。'] }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 軽井沢駅—星野エリアは路線バスで約20分の案内があります。旅行日・季節の時刻表とバス停を確認してください。タクシーを使う場合も乗車場所を確認します。
+- 星のや軽井沢の無料シャトルは予約制、席数に限りがあります。公式の最新時刻と乗車条件で予約できた場合のみ利用してください。
+- 村民食堂の1階は予約不可で、発券機による順番受付です。混雑時は早めに受付終了することがあり、第3水曜はディナー営業のみ。2日目の営業とメニューを確認してください。
+- 日本酒の銘柄・提供内容・料理との組み合わせは変更される場合があります。日本酒提供を確認できない日は、酒食企画としての条件を満たすか訪問前に判断してください。
+- 旧軽井沢銀座の店は季節営業・個別の休業があります。訪問日に営業する店舗を選んでください。
+
+出典： [軽井沢観光協会・村民食堂](https://karuizawa-kankokyokai.jp/spot/1152/)、[星野エリア・村民食堂公式](https://www.hoshino-area.jp/sonmin-shokudo/)、[星のや軽井沢アクセス](https://hoshinoresorts.com/ja/hotels/hoshinoyakaruizawa/access/)、[西武観光バス](https://www.seibubus.co.jp/docs/rosen/karuizawa/eki.pdf)。
+
+<RelatedCourseCards pref="nagano" currentSlug="nagano-dokokani-karuizawa-hoshino-sake-2nights-3days" />

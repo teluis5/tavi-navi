@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "photock_sushi",
+  "provider": {
+    "nameJa": "Photock",
+    "libraryName": "フリー写真素材フォトック",
+    "official_url": "https://photock.jp/photo/sushi"
+  },
+  "subject": {
+    "titleJa": "寿司",
+    "prefecture": "",
+    "city": "",
+    "shootingDate": "2010-06-04",
+    "description": "寿司のフリー写真素材を今すぐダウンロードできます。 商用OK・会員登録やクレジット表記不要で利用可能です。",
+    "detailText": "寿司\n撮影日：2010-06-04\nカテゴリ：飲食・グルメ > 料理・食事\nタグ：寿司, 飲食, 食べ物, 日本料理, 和食, 海鮮, お寿司, 握り寿司",
+    "postId": "8996"
+  },
+  "specs": {
+    "filename": "sushi_original.jpg",
+    "width": 4672,
+    "height": 3104,
+    "fileSizeBytes": 11941188,
+    "sha256": "34f1da877ae4ec05aec8666d390e27b907a6e782f4c53a5b76f2b1e86d3281d3"
+  },
+  "rights": {
+    "termsUrl": "https://photock.jp/terms",
+    "purposeRestriction": "なし（個人・法人問わず商用利用可）",
+    "creditRequired": false,
+    "creditNotice": "© Photock",
+    "editingRequiresReview": false,
+    "repeatedUseRequiresRedownload": false,
+    "individualNotice": "個人・法人問わず会員登録不要。商用利用可・加工OK・クレジット表記不要。利用規約に同意の上で利用すること。"
+  },
+  "source": {
+    "detailUrl": "https://photock.jp/photo/sushi",
+    "downloadUrl": "https://cdn.photock.jp/photos/a0565/original.jpg",
+    "retrievedAt": "2026-11-29T03:55:09.683349+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© Photock",
+      "creditShort": "Photock",
+      "credits": [
+        "Photock"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://photock.jp/photo/sushi"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://photock.jp/photo/sushi"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "source",
+    "requiredNotice": "© Photock",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://photock.jp/terms",
+    "termsUrlEn": null,
+    "policyId": "photock",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional",
+    "policyNotes": "クレジット・リンクは任意。写真に写る被写体の権利は別途確認。©表記の権利者は推測しない。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  }
+}

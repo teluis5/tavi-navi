@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "karuizawa_harunire",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3A160730_Harunire_Terrace_Karuizawa_Nagano_pref_Japan01n.jpg"
+  },
+  "subject": {
+    "titleJa": "160730 Harunire Terrace Karuizawa Nagano pref Japan01n.jpg",
+    "description": "Harunire Terrace in Karuizawa, Nagano prefecture, Japan."
+  },
+  "specs": {
+    "filename": "karuizawa_harunire.jpg",
+    "width": 6000,
+    "height": 4000,
+    "fileSizeBytes": 16705574
+  },
+  "rights": {
+    "licenseName": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "663highland"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3A160730_Harunire_Terrace_Karuizawa_Nagano_pref_Japan01n.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/160730_Harunire_Terrace_Karuizawa_Nagano_pref_Japan01n.jpg",
+    "retrievedAt": "2026-12-12T17:29:22.3148333Z"
+  },
+  "creator": "663highland",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A160730_Harunire_Terrace_Karuizawa_Nagano_pref_Japan01n.jpg"
+}

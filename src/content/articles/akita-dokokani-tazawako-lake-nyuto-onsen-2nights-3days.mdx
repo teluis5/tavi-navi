@@ -1,0 +1,70 @@
+---
+title: "どこかにビューーン！田沢湖と乳頭温泉で秋田の地酒食を楽しむ2泊3日"
+description: "田沢湖駅から湖畔と乳頭温泉郷へ。角館の駅前ホテルと乳頭温泉の宿を比べ、秋田の食と地酒を味わう車なし旅です。"
+heroImageAsset: "akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/hero.webp"
+heroImageAlt: "秋の田沢湖と秋田駒ケ岳。湖面の青と紅葉の山並みが広がる。"
+pubDate: 2026-12-12
+updatedDate: 2026-12-12
+lang: "ja"
+pref: "akita"
+category: "モデルコース"
+season: "通年候補（バス・施設の季節運行に注意）"
+departure: "tokyo"
+duration: "2泊3日"
+tags: ["どこかにビューーン！", "田沢湖駅", "田沢湖", "乳頭温泉", "日本酒", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import TazawakoKansaGu from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-01.webp';
+import TazawakoKansaGuMeta from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-01.webp.source.json';
+import NyutoOnsenLandscape from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-02.webp';
+import NyutoOnsenLandscapeMeta from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-02.webp.source.json';
+
+田沢湖駅から路線バスで湖畔を散策し、角館の駅前ホテルと乳頭温泉郷の宿を組み合わせる2泊3日案です。温泉宿の夕食で秋田の郷土料理や地酒を楽しめるか、予約時に確認します。
+
+
+<TrainCondition text="田沢湖畔・乳頭温泉郷へは路線バスを利用する案です。田沢湖駅〜乳頭温泉郷は約45〜50分の案内がありますが、旅行日の時刻・運行期間・冬季ダイヤ、宿の送迎を確認してください。バス接続が合わない場合は旅程を短縮・変更します。" />
+
+## 1日目：田沢湖畔を歩いて角館に泊まる
+
+<TravelTimeline days={[{ dayNumber: 1, title: '田沢湖駅 → 湖畔散策 → 角館泊', steps: [
+  { title: '指定列車で田沢湖駅へ', points: ['駅から路線バスで田沢湖畔へ。到着便とバス接続、乗り場、荷物預けを確認してください。'], links: [{ label: '田沢湖・角館のアクセス案内', href: 'https://tazawako-kakunodate.com/access/' }] },
+  { title: '田沢湖と漢槎宮を訪ねる', image: TazawakoKansaGu, imageMetadata: TazawakoKansaGuMeta, points: ['湖畔を歩き、営業中の食事処で秋田の食材を味わいます。店舗の営業日や最終入店、バス停までの徒歩を事前に確認。'] },
+  { title: 'ホテルB4T角館に宿泊', categoryLabel: 'シティホテル', points: ['田沢湖駅から秋田新幹線で角館駅へ移動し、駅近くに泊まる案。列車接続と宿の予約条件を確認してください。'], links: [{ label: 'JR東日本・ホテルB4T角館の案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] }
+]}]} />
+
+## 2日目：乳頭温泉郷へ移動
+
+<TravelTimeline days={[{ dayNumber: 2, title: '角館 → 田沢湖駅 → 乳頭温泉郷泊', steps: [
+  { title: '鉄道で田沢湖駅へ戻る', points: ['角館駅から田沢湖駅へ移動し、乳頭線のバスへ乗り継ぎます。接続と荷物の移動に余裕を持たせてください。'] },
+  { title: '乳頭温泉郷の渓流沿いの旅館風景', image: NyutoOnsenLandscape, imageMetadata: NyutoOnsenLandscapeMeta, points: ['温泉宿で過ごし、夕食に秋田の郷土料理や地酒が含まれるか、銘柄の提供状況と合わせて確認します。'], links: [{ label: '妙乃湯・アクセス', href: 'https://taenoyu.com/access/' }] },
+  { title: '2泊目の宿を選ぶ', alternatives: [
+    { title: 'ホテルB4T角館', alternativeLabel: '角館駅前', categoryLabel: 'シティホテル', points: ['角館に連泊する案。乳頭温泉は日帰り立ち寄りに変え、路線バスの往復と入浴受付時間が合う場合に選択。'], incomingTransitDetail: { method: '路線バス・秋田新幹線', route: '乳頭温泉郷 → 田沢湖駅 → 角館駅', specs: ['最終バス・列車の接続を確認'] }, transitDetail: { method: '徒歩・秋田新幹線', route: 'ホテル → 角館駅', specs: ['翌日の指定列車接続を確認'] }, links: [{ label: 'JR東日本・ホテルB4T角館の案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] },
+    { title: '乳頭温泉郷 妙乃湯', alternativeLabel: '乳頭温泉', categoryLabel: '温泉旅館', points: ['温泉地に泊まる案。宿泊予約と夕朝食、田沢湖駅との路線バス・送迎条件を確認してください。'], incomingTransitDetail: { method: '路線バス', route: '田沢湖駅 → 乳頭温泉郷', specs: ['季節・訪問日別の運行を確認'] }, transitDetail: { method: '路線バス・宿送迎', route: '妙乃湯 → 田沢湖駅', specs: ['朝の運行・宿送迎を確認'] }, links: [{ label: '妙乃湯公式アクセス', href: 'https://taenoyu.com/access/' }] }
+  ] }
+]}]} />
+
+## 3日目：温泉街から田沢湖駅へ
+
+<TravelTimeline days={[{ dayNumber: 3, title: '宿泊地 → 田沢湖駅 → 帰路', steps: [
+  { title: '朝食・温泉街の散策', points: ['宿の朝食時間とチェックアウトを確認。積雪や天候に応じて散策範囲を調整します。'] },
+  { title: 'バスで田沢湖駅へ戻る', points: ['乳頭線の運行状況、乗車場所、指定列車への接続を旅行日別に確認。余裕がない場合は温泉街の散策を短縮してください。'], transitDetail: { method: '路線バス', route: '乳頭温泉郷 → 田沢湖駅', specs: ['運行・乗換・指定列車との接続を確認'] } }
+]}]} />
+
+## 予約前に確認すること
+
+- 田沢湖畔と乳頭温泉郷のバスの運行日、冬季ダイヤ、運休・道路状況。
+- 妙乃湯の空室、夕朝食に含まれる地酒・郷土料理、送迎の有無。
+- 田沢湖畔の食事処の営業、ホテルB4T角館の宿泊条件と駅からの動線。
+- 移動が成立しない場合の予備案として、角館に2泊するか、温泉宿泊を取りやめるか。
+
+<TransitBookingHub destination="田沢湖・乳頭温泉" station="田沢湖駅" pref="akita" ticketType="dokokani" />
+<RelatedCourseCards pref="akita" currentSlug="akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days" />
+
+[田沢湖駅ガイドへ戻る](/special/dokokanibyun/station/tazawako/)
+
+情報は2026年12月12日確認。バス運行、宿の食事、施設営業は旅行前に公式情報で再確認してください。
+

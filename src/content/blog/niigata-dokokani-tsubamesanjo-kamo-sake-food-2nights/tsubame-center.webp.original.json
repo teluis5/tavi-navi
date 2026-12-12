@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "tsubame_center",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Tsubamesanjo_Regional_Industries_Promotion_Center_MESSEPIA.JPG"
+  },
+  "subject": {
+    "titleJa": "Tsubamesanjo Regional Industries Promotion Center MESSEPIA.JPG",
+    "description": "Tsubamesanjo Regional Industries Promotion Center MESSEPIA"
+  },
+  "specs": {
+    "filename": "tsubame_center.jpg",
+    "width": 2560,
+    "height": 1920,
+    "fileSizeBytes": 2990391
+  },
+  "rights": {
+    "licenseName": "Public domain",
+    "licenseUrl": null,
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Abasaa"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Tsubamesanjo_Regional_Industries_Promotion_Center_MESSEPIA.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Tsubamesanjo_Regional_Industries_Promotion_Center_MESSEPIA.JPG",
+    "retrievedAt": "2026-12-12T17:40:36.9513028Z"
+  },
+  "creator": "Abasaa",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsubamesanjo_Regional_Industries_Promotion_Center_MESSEPIA.JPG"
+}

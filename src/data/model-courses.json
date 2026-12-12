@@ -3,54 +3,138 @@
     "id": "akita-dokokanibyun-shintamagawa-onsen",
     "stationId": "tazawako",
     "nights": 1,
-    "transportModes": ["shinkansen", "bus", "walk"],
-    "themes": ["温泉", "岩盤浴", "郷土料理"],
-    "facilityIds": ["tamagawa-nature-trail", "shintamagawa-indoor-bedrock"],
-    "storeIds": ["tazawako-momoya", "tazawako-ekimae-shokudo", "tazawako-sobagoro", "newdays-tazawako", "tazawako-ichi"],
-    "hotelIds": ["15408", "14338"],
-    "routeIds": ["ugokotsu-tazawako-tamagawa"]
+    "transportModes": [
+      "shinkansen",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "温泉",
+      "岩盤浴",
+      "郷土料理"
+    ],
+    "facilityIds": [
+      "tamagawa-nature-trail",
+      "shintamagawa-indoor-bedrock"
+    ],
+    "storeIds": [
+      "tazawako-momoya",
+      "tazawako-ekimae-shokudo",
+      "tazawako-sobagoro",
+      "newdays-tazawako",
+      "tazawako-ichi"
+    ],
+    "hotelIds": [
+      "15408",
+      "14338"
+    ],
+    "routeIds": [
+      "ugokotsu-tazawako-tamagawa"
+    ]
   },
   {
     "id": "aomori-dokokani-hachinohe-art-city-1night-2days",
     "stationId": "hachinohe",
     "nights": 1,
-    "transportModes": ["shinkansen", "train", "bus", "walk"],
-    "themes": ["美術館", "縄文文化", "郷土料理", "街歩き"],
-    "facilityIds": ["hachinohe-korekawa-jomon", "hachinohe-art-museum", "hachinohe-hacchi"],
-    "storeIds": ["hachinohe-kiraku", "hachinohe-matsuzen", "hachinohe-jizake-cafe", "hachinohe-botejuu", "hachinohe-noen-marche", "hachinohe-ekiben", "hachinohe-kaneiri-hacchi", "hachinohe-youtree-souvenir", "hachinohe-gurutto"],
-    "hotelIds": ["16115", "78159", "142671"],
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "美術館",
+      "縄文文化",
+      "郷土料理",
+      "街歩き"
+    ],
+    "facilityIds": [
+      "hachinohe-korekawa-jomon",
+      "hachinohe-art-museum",
+      "hachinohe-hacchi"
+    ],
+    "storeIds": [
+      "hachinohe-kiraku",
+      "hachinohe-matsuzen",
+      "hachinohe-jizake-cafe",
+      "hachinohe-botejuu",
+      "hachinohe-noen-marche",
+      "hachinohe-ekiben",
+      "hachinohe-kaneiri-hacchi",
+      "hachinohe-youtree-souvenir",
+      "hachinohe-gurutto"
+    ],
+    "hotelIds": [
+      "16115",
+      "78159",
+      "142671"
+    ],
     "routeIds": []
   },
   {
     "id": "iwate-dokokani-shizukuishi-koiwai-1night-2days",
     "stationId": "shizukuishi",
     "nights": 1,
-    "transportModes": ["shinkansen", "taxi"],
-    "themes": ["イルミネーション", "温泉", "雪遊び", "食事"],
+    "transportModes": [
+      "shinkansen",
+      "taxi"
+    ],
+    "themes": [
+      "イルミネーション",
+      "温泉",
+      "雪遊び",
+      "食事"
+    ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["30801"],
+    "hotelIds": [
+      "30801"
+    ],
     "routeIds": []
   },
   {
     "id": "iwate-dokokani-shinhanamaki-dowamura-1night-2days",
     "stationId": "shinhanamaki",
     "nights": 1,
-    "transportModes": ["shinkansen", "train", "bus", "walk"],
-    "themes": ["宮沢賢治", "街歩き", "食事"],
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "宮沢賢治",
+      "街歩き",
+      "食事"
+    ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["8533", "167781"],
+    "hotelIds": [
+      "8533",
+      "167781"
+    ],
     "routeIds": []
   },
   {
     "id": "iwate-dokokani-kitakami-oni-1night-2days",
     "stationId": "kitakami",
     "nights": 0,
-    "transportModes": ["shinkansen", "taxi", "bus"],
-    "themes": ["鬼文化", "鬼剣舞", "民俗芸能", "博物館", "日帰り"],
+    "transportModes": [
+      "shinkansen",
+      "taxi",
+      "bus"
+    ],
+    "themes": [
+      "鬼文化",
+      "鬼剣舞",
+      "民俗芸能",
+      "博物館",
+      "日帰り"
+    ],
     "facilityIds": [],
-    "storeIds": ["kitakami-midori-an"],
+    "storeIds": [
+      "kitakami-midori-an"
+    ],
     "hotelIds": [],
     "routeIds": []
   },
@@ -58,17 +142,32 @@
     "id": "aomori-dokokani-hachinohe-sake-market-2nights",
     "stationId": "hachinohe",
     "nights": 2,
-    "transportModes": ["shinkansen", "train", "bus", "walk"],
-    "themes": ["朝市", "酒蔵", "海岸", "地酒"],
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "朝市",
+      "酒蔵",
+      "海岸",
+      "地酒"
+    ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["76800", "196698"],
-    "routeIds": ["hachinohe-isaba"]
+    "hotelIds": [
+      "76800",
+      "196698"
+    ],
+    "routeIds": [
+      "hachinohe-isaba"
+    ]
   },
   {
     "id": "iwate-dokokani-ninohe-nanbubijin-1night-2days",
     "stationId": "ninohe",
-    "nights": 1,
+    "nights": 2,
     "transportModes": [
       "shinkansen",
       "train",
@@ -95,52 +194,109 @@
     "id": "miyagi-dokokani-kurikomakogen-geopark-1night-2days",
     "stationId": "kurikomakogen",
     "nights": 1,
-    "transportModes": ["shinkansen", "car", "walk"],
-    "themes": ["ジオパーク", "地形", "鉄道史", "レンタカー"],
+    "transportModes": [
+      "shinkansen",
+      "taxi",
+      "walk"
+    ],
+    "themes": [
+      "ジオパーク",
+      "地形",
+      "鉄道史",
+      "車なし"
+    ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["16180"],
+    "hotelIds": [
+      "16180"
+    ],
     "routeIds": []
   },
   {
     "id": "yamagata-dokokani-tendo-yamadera-1night-2days",
     "stationId": "tendo",
     "nights": 1,
-    "transportModes": ["shinkansen", "taxi", "walk"],
-    "themes": ["天童温泉", "山寺", "立石寺", "将棋", "冬"],
+    "transportModes": [
+      "shinkansen",
+      "taxi",
+      "walk"
+    ],
+    "themes": [
+      "天童温泉",
+      "山寺",
+      "立石寺",
+      "将棋",
+      "冬"
+    ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["5954"],
-    "routeIds": ["tendo-yamadera-liner"]
+    "hotelIds": [
+      "5954"
+    ],
+    "routeIds": [
+      "tendo-yamadera-liner"
+    ]
   },
   {
     "id": "yamagata-dokokani-yonezawa-uesugi-1night-2days",
     "stationId": "yonezawa",
     "nights": 1,
-    "transportModes": ["shinkansen", "bus", "walk"],
-    "themes": ["上杉神社", "米沢市上杉博物館", "米沢牛", "酒蔵", "冬"],
+    "transportModes": [
+      "shinkansen",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "上杉神社",
+      "米沢市上杉博物館",
+      "米沢牛",
+      "酒蔵",
+      "冬"
+    ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["31472"],
+    "hotelIds": [
+      "31472"
+    ],
     "routeIds": []
   },
   {
     "id": "akita-dokokani-omagari-yokote-1night-2days",
     "stationId": "omagari",
     "nights": 1,
-    "transportModes": ["shinkansen", "train", "walk"],
-    "themes": ["雪まつり", "かまくら文化", "郷土料理", "鉄道旅行"],
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "walk"
+    ],
+    "themes": [
+      "雪まつり",
+      "かまくら文化",
+      "郷土料理",
+      "鉄道旅行"
+    ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["8538"],
+    "hotelIds": [
+      "8538"
+    ],
     "routeIds": []
   },
   {
     "id": "miyagi-dokokani-shiroishizao-fox-1night-2days",
     "stationId": "shiroishizao",
     "nights": 0,
-    "transportModes": ["shinkansen", "taxi", "bus"],
-    "themes": ["動物", "日帰り", "車なし", "蔵王"],
+    "transportModes": [
+      "shinkansen",
+      "taxi",
+      "bus"
+    ],
+    "themes": [
+      "動物",
+      "日帰り",
+      "車なし",
+      "蔵王"
+    ],
     "facilityIds": [],
     "storeIds": [],
     "hotelIds": [],
@@ -149,8 +305,19 @@
   {
     "id": "shizuoka-from-tokyo-2days",
     "nights": 1,
-    "transportModes": ["shinkansen", "bus", "train", "walk"],
-    "themes": ["三島スカイウォーク", "富士山", "熱海温泉", "來宮神社", "車なし"],
+    "transportModes": [
+      "shinkansen",
+      "bus",
+      "train",
+      "walk"
+    ],
+    "themes": [
+      "三島スカイウォーク",
+      "富士山",
+      "熱海温泉",
+      "來宮神社",
+      "車なし"
+    ],
     "facilityIds": [],
     "storeIds": [],
     "hotelIds": [],
@@ -160,11 +327,939 @@
     "id": "miyagi-dokokani-furukawa-yubikan-naruko-2nights-3days",
     "stationId": "furukawa",
     "nights": 2,
-    "transportModes": ["shinkansen", "train", "walk"],
-    "themes": ["伊達家の歴史", "庭園", "感覚体験", "共同浴場", "温泉街散策"],
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "walk"
+    ],
+    "themes": [
+      "伊達家の歴史",
+      "庭園",
+      "感覚体験",
+      "共同浴場",
+      "温泉街散策"
+    ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["9300"],
+    "hotelIds": [
+      "9300"
+    ],
+    "routeIds": []
+  },
+  {
+    "id": "aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days",
+    "stationId": "shichinohe-towada",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "aomori-dokokani-shinaomori-sake-asamushi-2nights-3days",
+    "stationId": "shinaomori",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days",
+    "stationId": "ichinoseki",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-kitakami-sake-food-2nights-3days",
+    "stationId": "kitakami",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days",
+    "stationId": "mizusawaesashi",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-morioka-asabiraki-2nights-3days",
+    "stationId": "morioka",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-shinhanamaki-nanbu-toji-2nights-3days",
+    "stationId": "shinhanamaki",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-shizukuishi-kikunotsukasa-sake-2nights-3days",
+    "stationId": "shizukuishi",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days",
+    "stationId": "furukawa",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days",
+    "stationId": "kurikomakogen",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "miyagi-dokokani-sendai-sake-food-2nights-3days",
+    "stationId": "sendai",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "miyagi-dokokani-shiroishizao-zaoshuzo-2nights-3days",
+    "stationId": "shiroishizao",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "akita-dokokani-gourmet-1night-2days",
+    "stationId": "akita",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days",
+    "stationId": "kakunodate",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days",
+    "stationId": "tazawako",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days",
+    "stationId": "fukushima",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days",
+    "stationId": "koriyama",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days",
+    "stationId": "shinshirakawa",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "tochigi-dokokani-nasushiobara-sake-food-2nights-3days",
+    "stationId": "nasushiobara",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-akayu-sake-2nights",
+    "stationId": "akayu",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-castle-city-1night-2days",
+    "stationId": "yamagata",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-higashine-sake-2nights",
+    "stationId": "sakuranbo-higashine",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-kaminoyama-sake-food-2nights-3days",
+    "stationId": "kaminoyama-onsen",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-murayama-sake-2nights-3days",
+    "stationId": "murayama",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days",
+    "stationId": "oishida",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-shinjo-hijiori-1night-2days",
+    "stationId": "shinjo",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-tendo-sake-2nights",
+    "stationId": "tendo",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "yamagata-dokokani-yonezawa-sake-1night-2days",
+    "stationId": "yonezawa",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "niigata-dokokani-echigoyuzawa-gala-sake-food-2nights",
+    "stationId": "echigoyuzawa",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights",
+    "stationId": "joetsumyoko",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "niigata-dokokani-nagaoka-settaya-sake-food-2nights",
+    "stationId": "nagaoka",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights",
+    "stationId": "niigata",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights",
+    "stationId": "tsubamesanjo",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "niigata-dokokani-urasa-uonuma-sake-2nights-3days",
+    "stationId": "urasa",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days",
+    "stationId": "annakaharuna",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "gunma-dokokani-kamimokogen-minakami-sake-food-2nights",
+    "stationId": "jomorekogen",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "bus",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights",
+    "stationId": "iiyama",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "nagano-dokokani-karuizawa-hoshino-sake-2nights-3days",
+    "stationId": "karuizawa",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk",
+      "taxi"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights",
+    "stationId": "nagano",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights",
+    "stationId": "sakudaira",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし",
+      "条件付き"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
+    "id": "nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights",
+    "stationId": "ueda",
+    "nights": 2,
+    "transportModes": [
+      "shinkansen",
+      "train",
+      "walk"
+    ],
+    "themes": [
+      "日本酒",
+      "酒蔵",
+      "地元の食",
+      "温泉",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
     "routeIds": []
   }
 ]

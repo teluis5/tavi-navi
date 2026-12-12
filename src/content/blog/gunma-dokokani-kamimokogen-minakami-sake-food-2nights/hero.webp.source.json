@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "gunma_commons_tanigawadake_ichinokurasawa",
+  "creator": "TANAKA Juuyoh (田中十洋)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanigawadake_Minakami_Gunma_Japan.jpg",
+  "originalFile": "gunma_commons_tanigawadake_ichinokurasawa.jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "creditText": "TANAKA Juuyoh (田中十洋) / CC BY 2.0",
+  "derivative": "共有原本を長辺最大1600px・WebP品質82で変換。画像ファイル自体の切り抜き・色調変更なし。ヒーロー表示枠ではobject-fit: coverにより表示時にトリミングされる場合があります。",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "organization": "TANAKA Juuyoh (田中十洋)",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Tanigawadake_Minakami_Gunma_Japan.jpg"
+  },
+  "originalSha256": "52470B57D14E7750233D08942E60592CEEBCEFB00A9BA809A1AE6739A37D9BBE",
+  "displayAlt": "谷川岳の一ノ倉沢。緑の谷の奥に岩壁が迫る夏の景色。",
+  "rights": {
+    "licenseName": "Creative Commons Attribution 2.0 Generic",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "attributionRequired": true,
+    "changesMustBeIndicated": true,
+    "creditNotice": "TANAKA Juuyoh (田中十洋)"
+  },
+  "notes": "Wikimedia Commonsのファイル情報に記載された作者とCC BY 2.0の条件に従い、作者・ライセンスを表示。変換による変更を明示。"
+}

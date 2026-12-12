@@ -1,0 +1,198 @@
+---
+title: "どこかにビューーン！仙台駅のむとう屋試飲と地酒・旬味で楽しむ2泊3日"
+description: "仙台駅構内のむとう屋で宮城の地酒を有料試飲し、地酒と旬味 東家で地魚や牛たんを楽しむ公共交通中心の2泊3日です。"
+heroImageAsset: "miyagi-dokokani-sendai-sake-food-2nights-3days/hero.webp"
+heroImageAlt: "仙台城跡から眺める仙台市街と紅葉した木々"
+pubDate: 2026-12-12
+updatedDate: 2026-12-13
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "通年（飲食店営業と年末年始の試飲休止を確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["仙台市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import sendaiSeafoodPhoto from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/seafood-sample.webp';
+import sendaiSeafoodCredit from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/seafood-sample.webp.source.json';
+import sendaiStationPhoto from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-station-exterior.jpg';
+import sendaiStationCredit from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-station-exterior.jpg.source.json';
+
+仙台駅に着いた日は駅から歩ける「地酒と旬味 東家」で地魚や牛たんと宮城の酒を。2日目は仙台駅1階のむとう屋で有料試飲を楽しみ、2泊目は市街のホテルか秋保温泉を選ぶ2泊3日です。
+
+<TrainCondition text="地酒と旬味 東家の店舗情報では仙台駅から徒歩約5分、夕食は17:00〜23:30（ラストオーダー22:30）、全席喫煙可と案内されています。定休日・地酒の銘柄・料理内容を訪問日に確認してください。むとう屋 仙台駅店は仙台駅1階、10:00〜20:00（試飲ラストオーダー19:30）の案内で、50mlの有料試飲や飲み比べセットがあります。年末年始は試飲を休止する期間があるため、訪問日前に公式案内を確認します。宿泊地から帰路列車への接続も旅行日ごとに確かめてください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "仙台駅 → 地酒と旬味 → 仙台市街泊",
+    "steps": [
+      {
+        "title": "仙台駅に到着",
+        "points": [
+          "指定列車で到着。宿に荷物を預け、駅周辺で旅を始めます。"
+        ]
+      },
+      {
+        "title": "地酒と旬味 東家で地酒と地魚・牛たん",
+        "image": sendaiSeafoodPhoto,
+        "imageMetadata": sendaiSeafoodCredit,
+        "isImageSample": true,
+        "points": [
+          "写真は寿司のイメージで、東家の実際の提供メニューではありません。店舗情報には地魚の刺身盛り合わせや牛たん料理が掲載されています。",
+          "仙台駅から徒歩約5分の店です。案内されている夕食時間は17:00〜23:30（ラストオーダー22:30）、全席喫煙可。営業日・地酒の銘柄・料理内容・予約を訪問日に確認してください。"
+        ],
+        "links": [
+          {
+            "label": "地酒と旬味 東家・店舗情報",
+            "href": "https://azumaya.foodre.jp/"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "仙台駅 → 地酒と旬味 東家"
+        }
+      },
+      {
+        "title": "ホテルメトロポリタン仙台に宿泊",
+        "categoryLabel": "シティホテル",
+        "points": [
+          "1泊目は仙台駅近くを拠点にします。予約プランと宿泊当日のチェックイン時刻を確認してください。"
+        ],
+        "links": [
+          {
+            "label": "ホテルメトロポリタン仙台：アクセス",
+            "href": "https://sendai.metropolitan.jp/access/index.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "仙台駅で試飲 → 市街または秋保温泉泊",
+    "steps": [
+      {
+        "title": "むとう屋 仙台駅店で宮城の地酒を有料試飲",
+        "image": sendaiStationPhoto,
+        "imageMetadata": sendaiStationCredit,
+        "points": [
+          "写真は仙台駅西口の外観で、むとう屋の店内や試飲カウンターではありません。店舗は駅1階にあります。",
+          "公式案内の営業時間は10:00〜20:00、試飲ラストオーダーは19:30。50mlの有料試飲や飲み比べセットを楽しめます。年末年始には試飲休止期間があるため、当日の営業・試飲受付を確認してください。"
+        ],
+        "links": [
+          {
+            "label": "むとう屋 仙台駅店・営業時間と試飲案内",
+            "href": "https://www.e-mutouya.jp/shop-sendai.html"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "仙台駅構内 → むとう屋 仙台駅店"
+        }
+      },
+      {
+        "title": "仙台市街で昼食と散策",
+        "points": [
+          "試飲後は駅周辺や商店街で昼食・買い物を。飲酒後は運転せず、徒歩や公共交通で移動します。"
+        ]
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "ホテルメトロポリタン仙台",
+            "alternativeLabel": "仙台駅近くのシティホテル",
+            "categoryLabel": "シティホテル",
+            "points": [
+              "市街に連泊する案。仙台駅周辺の夕食・買い物に便利です。宿泊プランと朝食時間は予約時に確認してください。"
+            ],
+            "incomingTransitDetail": {
+              "method": "徒歩",
+              "route": "仙台市街 → ホテルメトロポリタン仙台"
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "ホテル → 仙台駅"
+            },
+            "links": [
+              {
+                "label": "ホテル公式・アクセス",
+                "href": "https://sendai.metropolitan.jp/access/index.html"
+              }
+            ]
+          },
+          {
+            "title": "秋保温泉 佐勘",
+            "alternativeLabel": "温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "試飲後に仙台駅から秋保温泉へ移動して泊まる案です。路線バス・宿送迎の運行日、乗り場、夕食時刻を予約時に確定してください。"
+            ],
+            "incomingTransitDetail": {
+              "method": "路線バス・宿の予約送迎",
+              "route": "仙台駅 → 秋保温泉 佐勘",
+              "specs": [
+                "旅行日の運行と宿送迎の予約条件を確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "宿送迎・路線バス",
+              "route": "佐勘 → 仙台駅",
+              "specs": [
+                "帰路列車に合う送迎・バスを確認"
+              ]
+            },
+            "links": [
+              {
+                "label": "佐勘・アクセス",
+                "href": "https://www.hotel-sakan.com/access/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "仙台市街または秋保温泉 → 仙台駅 → 帰路",
+    "steps": [
+      {
+        "title": "宿泊地から仙台駅へ",
+        "points": [
+          "市街泊は徒歩や公共交通で、秋保泊は宿の送迎または路線バスで仙台駅へ戻ります。指定列車に間に合う便を旅行日ごとに確認してください。"
+        ]
+      },
+      {
+        "title": "仙台駅から帰路へ",
+        "points": [
+          "土産や昼食の時間を確保して、指定列車に乗車します。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- むとう屋の営業時間・試飲受付・年末年始の試飲休止日を[公式案内](https://www.e-mutouya.jp/shop-sendai.html)で確認してください。
+- 東家の店舗情報には牛たん、地魚、営業時間、全席喫煙可の案内があります。訪問日の営業・予約・料理・日本酒を確認してください。
+- 秋保温泉泊では、仙台駅からの移動と帰路便の接続、宿送迎の予約条件を旅行日ごとに確認してください。
+- 宿の候補は宿泊スタイルを比べるためのものです。宿泊プラン、食事、交通を旅行日に合わせて確定してください。
+- 計画根拠（2026年12月13日確認。営業時間・交通・予約条件は旅行日に再確認）：
+  - [むとう屋 仙台駅店](https://www.e-mutouya.jp/shop-sendai.html)
+  - [地酒と旬味 東家・店舗情報](https://azumaya.foodre.jp/)
+  - [ホテルメトロポリタン仙台・アクセス](https://sendai.metropolitan.jp/access/index.html)
+  - [佐勘・アクセス](https://www.hotel-sakan.com/access/)
+
+<TransitBookingHub destination="仙台" station="仙台駅" pref="miyagi" ticketType="dokokani" />
+<RelatedCourseCards pref="miyagi" currentSlug="miyagi-dokokani-sendai-sake-food-2nights-3days" />

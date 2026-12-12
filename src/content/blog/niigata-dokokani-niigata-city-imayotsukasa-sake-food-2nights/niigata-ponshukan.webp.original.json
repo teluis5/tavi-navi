@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "niigata_ponshukan",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ANiigata_Station_Ponsyu_kan.jpg"
+  },
+  "subject": {
+    "titleJa": "Niigata Station Ponsyu kan.jpg",
+    "description": "新潟駅・ぽんしゅ館"
+  },
+  "specs": {
+    "filename": "niigata_ponshukan.jpg",
+    "width": 3264,
+    "height": 2448,
+    "fileSizeBytes": 398240
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Rebirth10"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ANiigata_Station_Ponsyu_kan.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Niigata_Station_Ponsyu_kan.jpg",
+    "retrievedAt": "2026-12-12T17:29:18.8881108Z"
+  },
+  "creator": "Rebirth10",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANiigata_Station_Ponsyu_kan.jpg"
+}

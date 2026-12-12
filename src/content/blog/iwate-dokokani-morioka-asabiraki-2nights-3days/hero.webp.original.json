@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_S6Hd9",
+  "provider": {
+    "nameJa": "intiraymi7",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/S6Hd9.html"
+  },
+  "subject": {
+    "titleJa": "盛岡市 岩山展望台",
+    "sourceFields": {
+      "photoNo": "NO.00001594",
+      "h1Raw": "岩手県 盛岡市　岩山展望台",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "昼の姿はお休みです。",
+      "photographerUrl": "https://app.find47.jp/ja/u/GAcyP",
+      "shootingProfile": {
+        "カメラ": "SONY ILCE-7RM3",
+        "レンズ": "E 28-75mm F2.8-2.8",
+        "撮影日時": "2019-04-07 17:40:27 +0900",
+        "ISO感度": "250",
+        "露出時間": "1/500",
+        "露光補正値": "0",
+        "絞り": "8.0",
+        "焦点距離": "55 mm"
+      },
+      "views": 554,
+      "downloads": 6903,
+      "latitude": 39.699578028081,
+      "longitude": 141.183194405886,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.699578028081,141.183194405886&ll=39.699578028081,141.183194405886&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 854 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/594/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1281 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/594/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2340 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/594/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "7952 x 5304 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/001/594/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "岩手県"
+  },
+  "specs": {
+    "filename": "find47_S6Hd9.jpg",
+    "width": 7952,
+    "height": 5304,
+    "fileSizeBytes": 28421384,
+    "sha256": "31815bb7d626b75f69892b3bded0b23662cd7f4e34ef04eddb7a4cf744b58828"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 盛岡市 岩山展望台、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "盛岡市 岩山展望台（©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/S6Hd9.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=5.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/001/594/xl.jpg",
+    "retrievedAt": "2026-11-30T06:52:16.644539+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 盛岡市 岩山展望台、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "盛岡市 岩山展望台、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "盛岡市 岩山展望台、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "盛岡市 岩山展望台、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "盛岡市 岩山展望台（©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/S6Hd9.html"
+      },
+      "en": {
+        "text": "盛岡市 岩山展望台, ©intiraymi7, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 盛岡市 岩山展望台 (©intiraymi7, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/S6Hd9.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 盛岡市 岩山展望台、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  }
+}

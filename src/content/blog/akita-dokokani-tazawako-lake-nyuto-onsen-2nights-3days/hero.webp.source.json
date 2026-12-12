@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days-hero",
+  "creator": "掬茶",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Tazawa_in_autumn_2022.jpg",
+  "originalFile": "Lake Tazawa in autumn 2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：掬茶 / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "潟前山森林公園から望む田沢湖と秋田駒ケ岳。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 800,
+    "format": "WebP",
+    "quality": 80
+  }
+}

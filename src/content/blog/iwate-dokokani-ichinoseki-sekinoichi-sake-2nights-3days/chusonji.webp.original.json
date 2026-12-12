@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-ichinoseki_chusonji_2023",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:230728_Chusonji_Hiraizumi_Iwate_pref_Japan07s3.jpg"
+  },
+  "subject": {
+    "titleJa": "平泉の中尊寺",
+    "description": "Chuson-ji in Hiraizumi, Iwate"
+  },
+  "specs": {
+    "filename": "ichinoseki_chusonji_2023.jpg",
+    "width": 5472,
+    "height": 3648,
+    "fileSizeBytes": 12084043
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "shareAlikeRequired": true,
+    "creditNotice": "663highland / Wikimedia Commons"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:230728_Chusonji_Hiraizumi_Iwate_pref_Japan07s3.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/230728_Chusonji_Hiraizumi_Iwate_pref_Japan07s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "retrievedAt": "2026-12-12T18:24:45.252491+00:00"
+  },
+  "creator": "663highland",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:230728_Chusonji_Hiraizumi_Iwate_pref_Japan07s3.jpg"
+}

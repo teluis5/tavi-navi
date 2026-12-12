@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-aomori-dokokani-shinaomori-sake-asamushi-2nights-3days-route-02",
+  "creator": "663highland",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aomori_Bay_Asamushi_Onsen_Japan01n.jpg",
+  "originalFile": "Aomori Bay Asamushi Onsen Japan01n.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "creditText": "写真：663highland / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "浅虫温泉から望む青森湾の夕景。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 800,
+    "format": "WebP",
+    "quality": 80
+  }
+}

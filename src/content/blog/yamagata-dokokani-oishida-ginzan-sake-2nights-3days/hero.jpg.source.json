@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-ginzan-onsen-7426",
+  "creator": "lumoplank",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginzan_Onsen_-_GinzanOnsen7426.jpg",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "creditText": "写真：lumoplank / Wikimedia Commons（CC0）",
+  "derivative": "Wikimedia Commons Special:FilePath width=1600 resize",
+  "provider": {
+    "nameJa": "lumoplank",
+    "organization": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginzan_Onsen_-_GinzanOnsen7426.jpg"
+  },
+  "rights": {
+    "commercialUse": true,
+    "licenseName": "Creative Commons CC0 1.0 Universal Public Domain Dedication",
+    "attributionRequired": false,
+    "shareAlikeRequired": false
+  },
+  "notes": "2026年12月12日にファイルページでCC0表示とFlickrReviewによる確認を確認。銀山温泉の遊歩道と旅館群を写す写真。Wikimediaの幅1600px派生画像を取得。"
+}

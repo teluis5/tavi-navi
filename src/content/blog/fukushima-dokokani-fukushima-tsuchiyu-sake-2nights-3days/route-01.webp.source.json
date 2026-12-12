@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days-route-01",
+  "creator": "Purplepumpkins",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukushima_City_with_a_view_of_Fukushima_Station.jpg",
+  "originalFile": "Fukushima City with a view of Fukushima Station.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "creditText": "写真：Purplepumpkins / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "福島駅を含む福島市街の眺望。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 798,
+    "format": "WebP",
+    "quality": 80
+  }
+}

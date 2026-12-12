@@ -1,0 +1,191 @@
+---
+title: "どこかにビューーン！一ノ関駅から世嬉の一と平泉を巡る2泊3日"
+description: "一ノ関駅から徒歩で世嬉の一の酒造文化施設を訪ね、平泉へ移動して郷土食を楽しむ2泊3日です。"
+heroImageAsset: "iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days/hero.webp"
+heroImageAlt: "一関市にある世嬉の一酒造場の事務所棟"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "木〜土を基本（休館日要確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["一関市・平泉町"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import sekinoichiWarehousePhoto from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days/sekinoichi-warehouse.webp';
+import sekinoichiWarehouseCredit from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days/sekinoichi-warehouse.webp.source.json';
+import chusonjiPhoto from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days/chusonji.webp';
+import chusonjiCredit from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days/chusonji.webp.source.json';
+
+一ノ関の世嬉の一で酒造文化と地元食を楽しみ、翌日は平泉へ。酒造文化施設とレストランの営業日に合わせた2泊3日です。
+
+<TrainCondition text="世嬉の一の酒造文化施設は観光案内で火・水曜休館、レストランは11〜15時の案内です。レストランは2営業日前までの予約が目安で、フォーム送信だけでは予約確定になりません。平泉側のバス接続・食事営業と、宿の送迎を確認してください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "一ノ関駅 → 市街の酒食 → 一関泊",
+    "steps": [
+      {
+        "title": "一ノ関駅に到着",
+        "points": [
+          "指定列車で到着。市街を歩き、荷物を宿に預けてから夕食へ。"
+        ]
+      },
+      {
+        "title": "一関の地酒と郷土食",
+        "points": [
+          "訪問日営業を確認した店で地元食材と日本酒を楽しみます。店の営業時間・予約を事前確認。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "一ノ関駅 → 市街地の飲食店"
+        }
+      },
+      {
+        "title": "駅周辺のホテルに宿泊",
+        "categoryLabel": "ビジネスホテル",
+        "points": [
+          "1泊目は一ノ関駅近くを拠点に。翌日の世嬉の一へは徒歩圏の案内です。"
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "世嬉の一 → 平泉 → 2泊目",
+    "steps": [
+      {
+        "title": "世嬉の一酒造場の旧売場倉庫・酒造文化施設",
+        "image": sekinoichiWarehousePhoto,
+        "imageMetadata": sekinoichiWarehouseCredit,
+        "points": [
+          "施設を見学し、案内に沿って酒造りの歴史を知ります。開館案内は9〜17時、見学目安約30分。火・水曜休館情報があるため営業日を確認。"
+        ],
+        "links": [
+          {
+            "label": "施設案内",
+            "href": "https://sekinoichi.co.jp/museum/"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩・JRまたは路線バス",
+          "route": "世嬉の一 → 平泉",
+          "specs": [
+            "訪問日の平泉方面の接続を確認"
+          ]
+        }
+      },
+      {
+        "title": "レストランで昼食",
+        "points": [
+          "レストランの営業案内は11〜15時。予約は2営業日前までが目安で、受付後に予約成立を必ず確認します。"
+        ],
+        "links": [
+          {
+            "label": "レストラン予約案内",
+            "href": "https://sekinoichi.co.jp/cuisine/reservation/"
+          }
+        ]
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "一ノ関駅周辺のホテル",
+            "alternativeLabel": "駅前ホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "一ノ関に戻って泊まる案。翌日の帰路に合わせやすい一方、平泉を巡る時間は日中に確保します。"
+            ],
+            "incomingTransitDetail": {
+              "method": "JR・徒歩",
+              "route": "平泉 → 一ノ関駅"
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "ホテル → 一ノ関駅"
+            }
+          },
+          {
+            "title": "平泉温泉旅館 ITSUMU",
+            "alternativeLabel": "温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "平泉で温泉宿泊。公式アクセス案内では一ノ関駅から路線バス約35分、最寄り停留所から徒歩約8分。訪問日のバスと夕食時間を宿に確認。"
+            ],
+            "incomingTransitDetail": {
+              "method": "岩手県交通バス・徒歩",
+              "route": "一ノ関駅 → ITSUMU",
+              "specs": [
+                "所要時間・停留所は公式案内と当日ダイヤで確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "路線バス・徒歩",
+              "route": "ITSUMU → 一ノ関駅",
+              "specs": [
+                "指定列車に接続する便を確認"
+              ]
+            },
+            "links": [
+              {
+                "label": "アクセス",
+                "href": "https://itsumu.com/access/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "平泉または一ノ関 → 一ノ関駅 → 帰路",
+    "steps": [
+      {
+        "title": "平泉の中尊寺など文化施設・郷土食",
+        "image": chusonjiPhoto,
+        "imageMetadata": chusonjiCredit,
+        "points": [
+          "写真は平泉の中尊寺です。営業を確認した文化施設や飲食店を訪ね、施設の休館日・昼食営業は訪問日前に確認します。"
+        ],
+        "transitDetail": {
+          "method": "JR・路線バス",
+          "route": "平泉 → 一ノ関駅",
+          "specs": [
+            "宿泊地から駅までの経路を確認"
+          ]
+        }
+      },
+      {
+        "title": "一ノ関駅から帰路へ",
+        "points": [
+          "駅へ余裕を持って戻り、指定列車に乗車します。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は蔵の受入日・飲食店営業に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続を確認してください。
+- 宿の候補は宿泊スタイルを比べるためのものです。ホテルDB料金・評価は載せていません。宿の営業、食事、予約先、駅までの移動を旅行日に確認してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [世嬉の一：酒造文化施設](https://sekinoichi.co.jp/museum/)
+- [世嬉の一：レストラン予約](https://sekinoichi.co.jp/cuisine/reservation/)
+- [平泉温泉旅館 ITSUMU：アクセス](https://itsumu.com/access/)
+- [岩手県交通：一関周辺路線図](https://www.iwatekenkotsu.co.jp/rosen_map/ichinoseki250401.pdf)
+
+<TransitBookingHub destination="一ノ関" station="一ノ関駅" pref="iwate" ticketType="dokokani" />
+<RelatedCourseCards pref="iwate" currentSlug="iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days" />
+

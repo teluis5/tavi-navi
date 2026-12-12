@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "ueda_okazaki",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AOkazaki_syuzou.jpg"
+  },
+  "subject": {
+    "titleJa": "Okazaki syuzou.jpg",
+    "description": "岡崎酒造(長野県上田市)"
+  },
+  "specs": {
+    "filename": "ueda_okazaki.jpg",
+    "width": 4032,
+    "height": 3024,
+    "fileSizeBytes": 2641920
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "麦茶亭しげちー"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AOkazaki_syuzou.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Okazaki_syuzou.jpg",
+    "retrievedAt": "2026-12-12T17:29:23.8494209Z"
+  },
+  "creator": "麦茶亭しげちー",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOkazaki_syuzou.jpg"
+}

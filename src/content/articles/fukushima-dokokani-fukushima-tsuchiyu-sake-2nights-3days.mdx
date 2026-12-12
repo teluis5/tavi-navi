@@ -1,0 +1,201 @@
+---
+title: "どこかにビューーン！福島駅から土湯温泉の酒BARと郷土食へ2泊3日"
+description: "福島駅周辺の地酒食と土湯温泉のおららの酒BAR醇醸蔵を、路線バスでつなぐ2泊3日モデルコースです。"
+heroImageAsset: "fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days/hero.jpg"
+heroImageAlt: "秋の土湯温泉町。荒川沿いに温泉宿と遊歩道が続く。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年（土湯の店の営業確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["福島市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import FukushimaCityView from '../blog/fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days/route-01.webp';
+import FukushimaCityViewMeta from '../blog/fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days/route-01.webp.source.json';
+import TsuchiyuTownView from '../blog/fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days/route-02.webp';
+import TsuchiyuTownViewMeta from '../blog/fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days/route-02.webp.source.json';
+
+福島市街で地酒と郷土食を味わい、翌日は路線バスで土湯温泉へ。温泉街の酒BARと散策を楽しむ2泊3日です。土湯で夕食を取る店は営業を確認して選びます。
+
+<TrainCondition text="おららの酒BAR醇醸蔵は土湯温泉にあり、観光案内では10〜17時・土日祝営業とされています。福島駅東口から土湯温泉行きの路線バスで約40分が目安ですが、訪問日の便と酒BAR営業を確認してください。山水荘の福島駅西口送迎は14:30・17:00発、前日15時までの予約制、復路は10:00発と公式案内。旅行日・指定列車に合う便が取れる場合のみ利用してください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "福島駅 → 市街の地酒食 → 福島市街泊",
+    "steps": [
+      {
+        "title": "福島駅を含む福島市街の眺望",
+        "image": FukushimaCityView,
+        "imageMetadata": FukushimaCityViewMeta,
+        "points": [
+          "指定列車で福島駅へ。駅周辺の宿に荷物を預け、市街で夕食を取ります。"
+        ]
+      },
+      {
+        "title": "福島の地酒と郷土食",
+        "points": [
+          "市の酒街道情報を参考に、訪問日営業を確認した店舗で地酒と食事を。予約と定休日は各店舗に確認します。"
+        ],
+        "links": [
+          {
+            "label": "あづま山麓ふく酒街道",
+            "href": "https://www.city.fukushima.fukushima.jp/kankounavi/contents/enjoy/11347.html"
+          }
+        ]
+      },
+      {
+        "title": "リッチモンドホテル福島駅前に宿泊",
+        "categoryLabel": "ビジネスホテル",
+        "points": [
+          "福島駅西口から徒歩約1分のビジネスホテル。翌日は駅東口の路線バス乗り場へ移動します。"
+        ],
+        "links": [
+          { "label": "公式サイト・アクセス", "href": "https://richmondhotel.jp/fukushima/access/" },
+          { "label": "公式サイト・宿泊予約", "href": "https://richmondhotel.jp/fukushima/" }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "福島駅 → 土湯温泉の酒BARと街歩き → 温泉泊",
+    "steps": [
+      {
+        "title": "路線バスで土湯温泉へ",
+        "points": [
+          "福島駅東口から土湯温泉行きに乗車。約40分の案内があり、訪問日の運行・乗り場・帰りの最終便を確認します。"
+        ],
+        "transitDetail": {
+          "method": "路線バス",
+          "route": "福島駅東口 → 土湯温泉",
+          "specs": [
+            "運行日・時刻・運賃を確認"
+          ]
+        }
+      },
+      {
+        "title": "土湯温泉街の遠景と酒BAR散策",
+        "image": TsuchiyuTownView,
+        "imageMetadata": TsuchiyuTownViewMeta,
+        "points": [
+          "酒BARで地酒を楽しみ、温泉街を散策。案内上の営業時間は10〜17時ですが、臨時休業や提供内容を出発前に確認します。飲酒後は徒歩で移動。"
+        ],
+        "links": [
+          {
+            "label": "酒BARの案内",
+            "href": "https://www.f-kankou.jp/gourmet/31025/"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩・路線バス停または予約送迎",
+          "route": "酒BAR → 土湯温泉バス停（徒歩経路を要確認）→ 山水荘",
+          "specs": ["山水荘の公式案内では土湯温泉バス停から電話連絡で迎車、所要約5分"]
+        }
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "水織音の宿 山水荘",
+            "alternativeLabel": "温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": [
+          "土湯温泉に泊まる温泉旅館。酒BARから土湯温泉バス停までの徒歩経路を確認し、停留所で宿へ電話すると約5分の送迎で迎車する案があります。徒歩時間、夕食開始時刻・迎車可否を予約時に確認してください。福島駅からの送迎を使う場合は西口14:30または17:00発、前日15時までの予約が必要です。"
+            ],
+            "incomingTransitDetail": {
+              "method": "徒歩・宿の送迎",
+              "route": "おららの酒BAR醇醸蔵 → 土湯温泉バス停 → 山水荘",
+              "specs": [
+                "停留所からの迎車は電話依頼。夕食時刻と予約条件を確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "予約制宿送迎",
+              "route": "山水荘 → 福島駅西口",
+              "specs": [
+                "公式案内は10:00発。指定列車との接続を確認"
+              ]
+            },
+            "links": [
+              { "label": "山水荘公式・アクセスと送迎", "href": "https://www.sansuiso.jp/access" },
+              { "label": "山水荘公式・宿泊予約", "href": "https://booking.sansuiso.jp/" }
+            ]
+          },
+          {
+            "title": "リッチモンドホテル福島駅前",
+            "alternativeLabel": "市街ホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "福島駅西口前のビジネスホテル。土湯温泉からの路線バスが酒BAR終了後にも運行し、福島駅行きの最終便に間に合う場合に限る案です。"
+            ],
+            "incomingTransitDetail": {
+              "method": "路線バス",
+              "route": "土湯温泉 → 福島駅東口"
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "リッチモンドホテル福島駅前 → 福島駅西口",
+              "specs": ["徒歩約1分"]
+            },
+            "links": [
+              { "label": "公式サイト・アクセス", "href": "https://richmondhotel.jp/fukushima/access/" },
+              { "label": "公式サイト・宿泊予約", "href": "https://richmondhotel.jp/fukushima/" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "土湯温泉または福島市街 → 福島駅 → 帰路",
+    "steps": [
+      {
+        "title": "朝の温泉街または市街を散策",
+        "points": [
+          "山水荘泊なら宿の朝食後、10:00発の予約送迎で福島駅西口へ戻ります。市街ホテル泊なら徒歩で福島駅へ。夕食後の路線バスで市街に戻る案を選んだ場合は、帰りの最終便を旅行日別に確認してください。"
+        ],
+        "transitDetail": {
+          "method": "宿の予約送迎・徒歩",
+          "route": "山水荘泊: 10:00送迎 → 福島駅西口／市街泊: ホテル → 福島駅",
+          "specs": [
+            "市街ホテルへ戻る路線バス案は最終便と指定列車接続を確認"
+          ]
+        }
+      },
+      {
+        "title": "福島駅周辺で食事・買い物をして帰路へ",
+        "points": [
+          "土産購入と改札への移動時間を確保。バス遅延も考慮して駅に戻ります。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は施設の営業・蔵見学予約に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続をその都度確認してください。
+- 2泊目は温泉旅館（山水荘）と駅前ビジネスホテル（リッチモンドホテル福島駅前）の比較です。土湯から市街へ戻るバス最終便、宿送迎の予約枠、夕食提供、宿泊条件は旅行日別に確認してください。料金・評価は掲載していません。
+- 酒蔵見学・試飲は予約必須または受入日限定の場合があります。飲酒後は自動車・自転車を運転せず、公共交通・徒歩で移動してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [福島市観光ノート：おららの酒BAR醇醸蔵](https://www.f-kankou.jp/gourmet/31025)
+- [福島市：あづま山麓ふく酒街道](https://www.city.fukushima.fukushima.jp/kankounavi/contents/enjoy/11347.html)
+- [水織音の宿 山水荘：アクセス・送迎](https://www.sansuiso.jp/access)
+- [リッチモンドホテル福島駅前：公式アクセス](https://richmondhotel.jp/fukushima/access/)
+
+<TransitBookingHub destination="福島" station="福島駅" pref="fukushima" ticketType="dokokani" />
+<RelatedCourseCards pref="fukushima" currentSlug="fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days" />
+
+

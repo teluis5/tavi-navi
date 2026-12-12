@@ -1,0 +1,122 @@
+---
+title: "どこかにビューーン！浦佐から魚沼の里へ｜八海山と魚沼の食を楽しむ2泊3日"
+description: "浦佐駅からタクシーで魚沼の里へ。雪室の酒文化とそば・地酒を楽しむ2泊3日案です。宿は駅前ビジネスホテルと六日町の古民家ホテルを比較します。"
+heroImageAsset: "niigata-dokokani-urasa-uonuma-sake-2nights-3days/hero.jpg"
+heroImageAlt: "南魚沼の田んぼと山並み。魚沼産の米と酒の文化を訪ねる旅の風景"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "niigata"
+category: "モデルコース"
+season: "通年（施設・雪室見学の営業条件を要確認）"
+departure: "東京発"
+duration: "2泊3日"
+cities: ["minamiuonuma"]
+tags: ["どこかにビューーン！", "新潟", "浦佐", "魚沼の里", "八海山", "日本酒", "2泊3日", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgUrasaYukimuro from '../blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/uonuma-yukimuro.webp';
+import metaUrasaYukimuro from '../blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/uonuma-yukimuro.webp.source.json';
+import imgUrasaHakkaisan from '../blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/hakkaisan-brewery.webp';
+import metaUrasaHakkaisan from '../blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/hakkaisan-brewery.webp.source.json';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+浦佐駅の近くで魚沼の食と地酒を味わい、2日目は魚沼の里で八海山の雪室・試飲・そばを楽しむ2泊3日案です。一般の酒蔵見学ではなく、雪中貯蔵庫の見学と酒文化の体験が中心です。魚沼の里へは公式案内にタクシー約15分とあり、路線バスは確認できていないため、往復タクシーを手配できる日程で組みます。
+
+<TrainCondition text={"曜日は月〜水の例です。魚沼の里訪問を2日目の火曜に置きます。営業時間や臨時休業は施設ごとに異なります。魚沼の里の雪中貯蔵庫見学ツアーは事前Web予約または当日券の条件を確認してください。魚沼の里の公式アクセスは浦佐駅からタクシー約15分を案内し、公共バスのアクセスは確認できていません。タクシーの往復を先に手配します。"} />
+
+## 1日目：浦佐駅前で魚沼の食と地酒
+
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '浦佐駅に到着し、宿のジャンルを選ぶ',
+    steps: [
+      {
+        leadHeading: '駅前で魚沼の食と地酒を味わう',
+        title: 'ファミリーダイニング 小玉屋',
+        points: ['公式サイトでは魚沼産コシヒカリ、日本海の幸、そば、地酒などを案内しています。営業時間は11:00〜22:00（ラストオーダー21:30）。', '地酒の銘柄や当日の提供、夕食の予約は来店前に確認してください。'],
+        links: [{ label: '小玉屋 公式サイト', href: 'https://fd-kodamaya.com/' }],
+        transitDetail: { method: '徒歩またはJR', route: '小玉屋 → 選んだ宿' }
+      },
+      {
+        leadHeading: '駅前ビジネスホテルか、古民家ホテルか',
+        title: '2泊の拠点を選ぶ',
+        alternatives: [
+          {
+            alternativeLabel: '駅前ビジネスホテル',
+            title: '浦佐ホテルオカベ',
+            categoryLabel: 'ビジネスホテル',
+            points: ['浦佐駅東口から徒歩3分。駅近くで荷物を置きやすく、翌日のタクシーにも乗り継ぎやすい宿です。最上階に展望大浴場があります。', '2泊とも同じ宿に泊まる案。予約・営業・食事の条件は公式サイトで確認してください。'],
+            incomingTransitDetail: { method: '徒歩', route: '浦佐駅東口 → ホテル（約3分）' },
+            transitDetail: { method: '徒歩', route: 'ホテル → 浦佐駅東口' },
+            links: [{ label: '公式サイト・宿泊予約', href: 'https://hotelokabe.com/urasa/' }, { label: '公式アクセス', href: 'https://hotelokabe.com/urasa/access/' }]
+          },
+          {
+            alternativeLabel: '古民家リゾート',
+            title: 'ryugon',
+            categoryLabel: 'リゾートホテル',
+            points: ['雪国の古民家ホテルに2泊する案。浦佐駅からJR上越線で六日町駅へ移動し、駅から徒歩約18分またはタクシー約4分です。列車とタクシーの接続を旅行日で確認してください。', '魚沼の食や酒を宿でも楽しめるか、夕食・日本酒のプランを予約時に確認します。'],
+            incomingTransitDetail: { method: 'JR上越線＋徒歩またはタクシー', route: '浦佐駅 → 六日町駅 → ryugon' },
+            transitDetail: { method: '徒歩またはタクシー＋JR上越線', route: 'ryugon → 六日町駅 → 浦佐駅' },
+            links: [{ label: 'ryugon 公式サイト・宿泊予約', href: 'https://ryugon.co.jp/' }, { label: '公式アクセス', href: 'https://ryugon.co.jp/access/' }]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '魚沼の里で雪室と八海山、そばを味わう',
+    steps: [
+      {
+        leadHeading: '浦佐駅からタクシーで魚沼の里へ',
+        title: '魚沼の里・八海山雪室', image: imgUrasaYukimuro, imageMetadata: metaUrasaYukimuro,
+        points: ['公式アクセスは浦佐駅からタクシー約15分を案内しています。路線バスは確認できていないため、往復のタクシーを確保してから訪問します。', '八海山雪室は10:00〜17:00、元日休み。日本酒の雪中貯蔵庫がある施設で、酒の試飲も案内されています。一般の酒蔵見学とは別の体験です。'],
+        links: [{ label: '魚沼の里 公式アクセス', href: 'https://www.uonuma-no-sato.jp/access/' }, { label: '八海山雪室 公式施設案内', href: 'https://www.uonuma-no-sato.jp/facility/yukimuro/' }, { label: '魚沼の里で八海山を飲める店', href: 'https://www.uonuma-no-sato.jp/shoplist/' }],
+        transitDetail: { method: '予約したタクシー', route: '浦佐駅 → 魚沼の里（公式目安約15分）' }
+      },
+      {
+        leadHeading: '雪中貯蔵庫の見学は予約条件に合わせる',
+        title: '八海醸造の製造施設（雪室とは別施設の写真）', image: imgUrasaHakkaisan, imageMetadata: metaUrasaHakkaisan, isImageSample: true,
+        points: ['雪中貯蔵庫の有料ツアーは開催日の1か月前からWeb予約でき、当日券にも枠があります。希望日の開催時間・予約枠・当日受付の有無を公式ページで確認してください。', 'ツアーに参加しない場合も、施設の展示・売店・試飲を楽しめます。試飲は運転しない旅程のときに利用してください。'],
+        links: [{ label: '雪中貯蔵庫 見学ツアーの申込', href: 'https://www.uonuma-no-sato.jp/cyozouko-kengaku/' }],
+        transitDetail: { method: '徒歩', route: '八海山雪室 → そば屋 長森' }
+      },
+      {
+        leadHeading: 'そばと地酒を一緒に楽しむ昼食',
+        title: 'そば屋 長森',
+        points: ['平日・祝日は11:00〜15:00、土日は11:00〜17:00。そばがなくなり次第終了、定休日は元日のみと公式案内にあります。', '魚沼の旬の野菜を使った天ぷらや一品料理があり、清酒八海山も取り扱います。昼食時の酒提供・品ぞろえは訪問日に確認してください。'],
+        links: [{ label: 'そば屋 長森 公式案内', href: 'https://www.uonuma-no-sato.jp/facility/sobaya/' }],
+        transitDetail: { method: '予約したタクシー', route: '魚沼の里 → 浦佐駅' }
+      },
+      {
+        leadHeading: '宿へ戻り、2泊目',
+        title: '初日と同じ宿へ',
+        points: ['浦佐ホテルオカベを選んだ場合は駅から徒歩。ryugonを選んだ場合は、浦佐駅からJRで六日町駅へ戻り、徒歩またはタクシーで宿へ向かいます。帰りの列車・タクシーを旅行日で確認してください。']
+      }
+    ]
+  },
+  {
+    dayNumber: 3,
+    title: '駅へ戻り、浦佐から帰路へ',
+    steps: [
+      { leadHeading: '宿から駅へ', title: '浦佐駅に戻る', points: ['ホテルオカベ泊は徒歩で浦佐駅へ。ryugon泊は六日町駅まで徒歩約18分またはタクシー約4分、JR上越線で浦佐駅へ移動します。列車時刻を確認し、新幹線への乗換時間を確保してください。'], transitDetail: { method: '徒歩またはタクシー＋JR（宿により異なる）', route: '宿 → 浦佐駅' } },
+      { leadHeading: '指定列車まで駅周辺で過ごす', title: '浦佐駅周辺', points: ['帰路まで時間がある場合は、小玉屋の営業日・営業時間を確認して食事を取ります。指定列車の発車時刻に余裕を持って駅へ戻ります。'], links: [{ label: '小玉屋 公式サイト', href: 'https://fd-kodamaya.com/' }] }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 魚沼の里は浦佐駅からタクシー約15分。公共バスは確認できていないため、往復車両を手配できない場合はこの訪問案を成立扱いにしません。
+- 雪中貯蔵庫見学ツアーは開催日・時間・枠と予約条件が変わる場合があります。公式申込ページで確認してください。
+- 八海醸造は一般向けの酒蔵見学を受け付けていません。この記事の体験は魚沼の里の雪室・試飲で、蔵見学と混同しないでください。
+- そば屋 長森は平日11:00〜15:00、土日11:00〜17:00、そばがなくなり次第終了。予定日に営業することを公式ページで確認してください。
+- ryugonを選ぶ場合、浦佐—六日町間のJR列車と六日町駅からの徒歩・タクシー、2日目・3日目の移動を旅行日で確認してください。
+- 宿の夕食に地酒を合わせる場合は、予約時に銘柄と提供可否を確認してください。
+
+出典： [魚沼の里 公式アクセス](https://www.uonuma-no-sato.jp/access/)、[八海山雪室](https://www.uonuma-no-sato.jp/facility/yukimuro/)、[雪中貯蔵庫ツアー](https://www.uonuma-no-sato.jp/cyozouko-kengaku/)、[浦佐ホテルオカベ公式](https://hotelokabe.com/urasa/)、[ryugon公式アクセス](https://ryugon.co.jp/access/)。
+
+<RelatedCourseCards pref="niigata" currentSlug="niigata-dokokani-urasa-uonuma-sake-2nights-3days" />

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "joetsu_takada_castle",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ATakada_Castle.jpg"
+  },
+  "subject": {
+    "titleJa": "Takada Castle.jpg",
+    "description": "Takada Castle on a hilltop of snow in Takada Park"
+  },
+  "specs": {
+    "filename": "joetsu_takada_castle.jpg",
+    "width": 3240,
+    "height": 4320,
+    "fileSizeBytes": 3275340
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Josh Furr"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ATakada_Castle.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Takada_Castle.jpg",
+    "retrievedAt": "2026-12-12T17:49:01.0456144Z"
+  },
+  "creator": "Josh Furr",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATakada_Castle.jpg"
+}

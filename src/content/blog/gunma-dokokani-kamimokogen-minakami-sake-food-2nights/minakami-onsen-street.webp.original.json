@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "minakami_onsen_source",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AMinakami_Onsen_source_1.jpg"
+  },
+  "subject": {
+    "titleJa": "Minakami Onsen source 1.jpg",
+    "description": "Minakami Onsen source."
+  },
+  "specs": {
+    "filename": "minakami_onsen_source.jpg",
+    "width": 5472,
+    "height": 3648,
+    "fileSizeBytes": 3645990
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "photo: Qurren (talk) Taken with Canon PowerShot G9 X"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AMinakami_Onsen_source_1.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Minakami_Onsen_source_1.jpg",
+    "retrievedAt": "2026-12-12T17:29:21.5436254Z"
+  },
+  "creator": "photo: Qurren (talk) Taken with Canon PowerShot G9 X",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMinakami_Onsen_source_1.jpg"
+}

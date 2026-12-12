@@ -1,0 +1,264 @@
+---
+title: "どこかにビューーン！郡山駅から笹の川酒造と磐梯熱海温泉へ2泊3日"
+description: "郡山駅から市街の酒食と笹の川酒造の予約見学へ。公共交通で市街または磐梯熱海温泉に泊まる2泊3日案です。"
+heroImageAsset: "fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/hero.jpg"
+heroImageAlt: "郡山市の笹の川酒造本社。清酒「笹の川」の看板がある建物。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年（蔵見学日を優先）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["郡山市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import KoriyamaCityView from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-01.webp';
+import KoriyamaCityViewMeta from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-01.webp.source.json';
+import SasanokawaProductSample from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-02.webp';
+import SasanokawaProductSampleMeta from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-02.webp.source.json';
+
+郡山駅から市街の酒食を楽しみ、予約を取った日に笹の川酒造を訪ねます。見学日と宿泊地を決めてから在来線・路線バスの接続を確認する2泊3日です。
+
+<TrainCondition text="笹の川酒造・安積蒸溜所の無料見学は毎週水曜13:30〜14:30、祝日・夏季休業・冬季休業・12月は休止、1週間前までの予約制です。無料コースは蒸溜所見学とショップでの買物で、試飲の有無は予約時に確認してください。安積永盛駅から蔵は徒歩約1kmの地図経路があります。見学後は安積永盛駅から郡山駅へ戻り、市街泊または磐越西線で磐梯熱海駅へ。ホテル華の湯の駅送迎は無料案内がありますが、運行時刻・連絡方法を事前に確認し、列車・夕食に接続できない場合は温泉宿泊を選ばないでください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "郡山駅 → 市街の酒食 → 郡山市街泊",
+    "steps": [
+      {
+        "title": "郡山駅へ向かう新幹線車窓から市街を眺める",
+        "image": KoriyamaCityView,
+        "imageMetadata": KoriyamaCityViewMeta,
+        "points": [
+          "指定列車で到着後、市街へ。荷物を預けられる宿を確認し、駅周辺の飲食店へ向かいます。"
+        ]
+      },
+      {
+        "title": "郡山の地酒と郷土食",
+        "points": [
+          "郡山駅2階の「会津蕎麦と日本料理 湖穂里」は、福島の食材と地酒を扱う駅直結の候補。営業時間、当日の料理・酒の提供、予約の可否を訪問日に確認します。"
+        ],
+        "links": [
+          {
+            "label": "S-PAL郡山公式・会津蕎麦と日本料理 湖穂里",
+            "href": "https://www.s-pal.jp/koriyama/floormap/%E6%B9%96%E7%A9%82%E9%87%8C/"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "郡山駅改札 → S-PAL郡山2F・湖穂里"
+        }
+      },
+      {
+        "title": "ドーミーインEXPRESS郡山に宿泊",
+        "categoryLabel": "ビジネスホテル",
+        "points": [
+          "郡山駅西口から徒歩約5分。市街で夕食を取り、翌朝は郡山駅から安積永盛駅へ向かう行程に便利な候補です。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "郡山駅西口 → ドーミーインEXPRESS郡山"
+        },
+        "links": [
+          {
+            "label": "ドーミーインEXPRESS郡山公式・アクセス",
+            "href": "https://dormy-hotels.com/dormyinn/hotels/koriyama/access/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "郡山 → 笹の川酒造 → 郡山または磐梯熱海温泉",
+    "steps": [
+      {
+        "title": "JR東北本線で安積永盛駅へ",
+        "points": [
+          "見学予約時刻に合わせて郡山駅から安積永盛駅へ。笹の川酒造までは徒歩約1km（地図上の徒歩経路で約13分）です。歩行が難しい場合は蔵に相談し、タクシー等を手配できなければ見学分岐を選ばないでください。"
+        ],
+        "transitDetail": {
+          "method": "JR東北本線・徒歩（または事前手配のタクシー）",
+          "route": "郡山駅 → 安積永盛駅 → 笹の川酒造",
+          "specs": [
+            "JR東日本の旅行日別時刻表を確認。徒歩経路・所要は地図で再確認。蔵は郡山駅から安積永盛駅を経由するアクセスを案内。"
+          ]
+        },
+        "links": [
+          {
+            "label": "JR東日本・郡山駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list0675.html"
+          },
+          {
+            "label": "JR東日本・安積永盛駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list0044.html"
+          },
+          {
+            "label": "安積永盛駅から笹の川酒造への徒歩経路",
+            "href": "https://www.google.com/maps/dir/Asakanagamori+Station/Sasanokawa+Shuzo+Sake+Brewery/"
+          }
+        ]
+      },
+      {
+        "title": "笹の川酒造を見学（同社チェリーウイスキーの写真例）",
+        "image": SasanokawaProductSample,
+        "imageMetadata": SasanokawaProductSampleMeta,
+        "isImageSample": true,
+        "points": [
+          "無料コースは毎週水曜13:30〜14:30（祝日・夏季休業・冬季休業・12月は休止）、先着5名の事前予約制です。1週間前までに予約し、当日の見学可否と試飲条件を確認します。"
+        ],
+        "links": [
+          {
+            "label": "笹の川酒造公式・工場等見学の案内",
+            "href": "https://www.sasanokawa.co.jp/contents/factory_tour.html"
+          },
+          {
+            "label": "笹の川酒造公式・無料コース申込フォーム",
+            "href": "https://www.sasanokawa.co.jp/contents/tour_application01.html"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩または予約タクシー・JR",
+          "route": "笹の川酒造 → 郡山市街",
+          "specs": [
+            "安積永盛駅へ徒歩約1km、または事前手配したタクシーで戻り、JRで郡山駅へ。試飲の有無にかかわらず自動車を運転しない。"
+          ]
+        }
+      },
+      {
+        "title": "2泊目の宿泊先を選ぶ",
+        "alternatives": [
+          {
+            "title": "ドーミーインEXPRESS郡山",
+            "alternativeLabel": "市街ホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "郡山駅西口から徒歩約5分。見学後に安積永盛駅へ戻り、JRで郡山駅へ移動します。宿泊条件は公式案内で確認してください。"
+            ],
+            "incomingTransitDetail": {
+              "method": "徒歩または予約タクシー・JR・徒歩",
+              "route": "笹の川酒造 → 安積永盛駅 → 郡山駅 → ホテル",
+              "specs": [
+                "徒歩区間またはタクシーを事前に確認。郡山駅からホテルは徒歩約5分。"
+              ]
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "ドーミーインEXPRESS郡山 → 郡山駅西口",
+              "specs": [
+                "公式案内は徒歩約5分。帰路の列車に間に合うよう出発。"
+              ]
+            },
+            "links": [
+              {
+                "label": "ドーミーインEXPRESS郡山公式・アクセス",
+                "href": "https://dormy-hotels.com/dormyinn/hotels/koriyama/access/"
+              }
+            ]
+          },
+          {
+            "title": "磐梯熱海温泉 ホテル華の湯",
+            "alternativeLabel": "温泉宿",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "磐梯熱海駅から無料送迎の案内があります。運行時刻・迎えの連絡方法・翌朝の送りは宿へ事前確認し、利用できない場合は駅からのタクシーを手配します。夕食時間と到着後の食事対応も予約時に確認してください。"
+            ],
+            "incomingTransitDetail": {
+              "method": "JR東北本線・磐越西線・宿の無料送迎",
+              "route": "笹の川酒造 → 安積永盛駅 → 郡山駅 → 磐梯熱海駅 → ホテル華の湯",
+              "specs": [
+                "安積永盛駅から郡山駅へ戻り、磐越西線へ乗換。宿の迎えは時刻・連絡方法を事前確認し、接続できない場合はこの宿を選ばない。"
+              ]
+            },
+            "transitDetail": {
+              "method": "宿の無料送迎・JR磐越西線",
+              "route": "ホテル華の湯 → 磐梯熱海駅 → 郡山駅",
+              "specs": [
+                "翌朝の送りの時刻・乗車方法と、指定列車への接続を宿へ確認。送迎が合わない場合はタクシーを手配。"
+              ]
+            },
+            "links": [
+              {
+                "label": "ホテル華の湯公式・交通アクセス",
+                "href": "https://www.hotelhananoyu.jp/access.html"
+              },
+              {
+                "label": "ホテル華の湯公式サイト・無料送迎案内",
+                "href": "https://www.hotelhananoyu.jp/"
+              },
+              {
+                "label": "JR東日本・磐梯熱海駅の時刻表",
+                "href": "https://timetables.jreast.co.jp/timetable/list1263.html"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "郡山市街または磐梯熱海温泉 → 郡山駅 → 帰路",
+    "steps": [
+      {
+        "title": "朝の食・温泉・散策",
+        "points": [
+          "ドーミーインEXPRESS郡山泊なら郡山駅西口まで徒歩約5分。ホテル華の湯泊は、駅への無料送りの時刻・乗り方を事前に確認し、磐梯熱海駅から郡山駅への列車接続に余裕を持たせます。"
+        ],
+        "transitDetail": {
+          "method": "徒歩または宿の無料送迎・JR磐越西線",
+          "route": "市街ホテル → 郡山駅／ホテル華の湯 → 磐梯熱海駅 → 郡山駅",
+          "specs": [
+            "磐梯熱海駅からの送りと列車は旅行日別に確認。接続できない場合は温泉宿泊を選ばない。"
+          ]
+        },
+        "links": [
+          {
+            "label": "JR東日本・郡山駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list0675.html"
+          },
+          {
+            "label": "JR東日本・磐梯熱海駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list1263.html"
+          }
+        ]
+      },
+      {
+        "title": "郡山駅から帰路へ",
+        "points": [
+          "指定列車の出発に合わせて駅へ。遅延時に備え、宿泊地からの移動に余裕を持たせます。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は施設の営業・蔵見学予約に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続をその都度確認してください。
+- 記載の宿は異なる宿泊スタイルの比較候補です。ホテルDBの料金は表示していません。宿の営業、食事、空室、予約先と駅までの移動を確かめてから決めてください。
+- 酒蔵見学・試飲は予約必須または受入日限定の場合があります。飲酒後は自動車・自転車を運転せず、公共交通・徒歩で移動してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [笹の川酒造公式：工場等見学の案内](https://www.sasanokawa.co.jp/contents/factory_tour.html)
+- [笹の川酒造公式：無料コース申込フォーム](https://www.sasanokawa.co.jp/contents/tour_application01.html)
+- [S-PAL郡山公式：湖穂里](https://www.s-pal.jp/koriyama/floormap/%E6%B9%96%E7%A9%82%E9%87%8C/)
+- [ドーミーインEXPRESS郡山公式：アクセス](https://dormy-hotels.com/dormyinn/hotels/koriyama/access/)
+- [ホテル華の湯公式：交通](https://www.hotelhananoyu.jp/access.html)
+- [ホテル華の湯公式：無料送迎案内](https://www.hotelhananoyu.jp/)
+- [JR東日本：郡山駅](https://timetables.jreast.co.jp/timetable/list0675.html)
+- [JR東日本：安積永盛駅](https://timetables.jreast.co.jp/timetable/list0044.html)
+- [JR東日本：磐梯熱海駅](https://timetables.jreast.co.jp/timetable/list1263.html)
+
+<TransitBookingHub destination="郡山" station="郡山駅" pref="fukushima" ticketType="dokokani" />
+<RelatedCourseCards pref="fukushima" currentSlug="fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days" />
+
+

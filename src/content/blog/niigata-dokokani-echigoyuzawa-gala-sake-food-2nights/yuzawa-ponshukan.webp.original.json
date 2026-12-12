@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yuzawa_ponshukan",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3APonshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg"
+  },
+  "subject": {
+    "titleJa": "Ponshu-kan, Echigo-Yuzawa, Niigata, 越後湯沢駅のぽんしゅ館.jpg",
+    "description": "越後湯沢駅のぽんしゅ館"
+  },
+  "specs": {
+    "filename": "yuzawa_ponshukan.jpg",
+    "width": 6000,
+    "height": 4000,
+    "fileSizeBytes": 18768652
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "SLIMHANNYA"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3APonshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ponshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg",
+    "retrievedAt": "2026-12-12T17:29:16.0245095Z"
+  },
+  "creator": "SLIMHANNYA",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APonshu-kan%2C_Echigo-Yuzawa%2C_Niigata%2C_%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E9%A7%85%E3%81%AE%E3%81%BD%E3%82%93%E3%81%97%E3%82%85%E9%A4%A8.jpg"
+}

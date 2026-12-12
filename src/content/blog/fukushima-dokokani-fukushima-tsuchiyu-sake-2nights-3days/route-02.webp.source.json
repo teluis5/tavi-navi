@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-fukushima-dokokani-fukushima-tsuchiyu-sake-2nights-3days-route-02",
+  "creator": "Yauchi",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuchiyu_Onsen_100808.jpg",
+  "originalFile": "Tsuchiyu Onsen 100808.jpg",
+  "license": "Public domain (author release; no conditions)",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/File:Tsuchiyu_Onsen_100808.jpg",
+  "creditText": "写真：Yauchi / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": false
+  },
+  "notes": "土湯温泉街の遠景。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 900,
+    "format": "WebP",
+    "quality": 80
+  }
+}

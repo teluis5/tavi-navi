@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "urasa_yukimuro",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AHakkaisan-Yukimuro.jpg"
+  },
+  "subject": {
+    "titleJa": "Hakkaisan-Yukimuro.jpg",
+    "description": "八海山雪室の外観"
+  },
+  "specs": {
+    "filename": "urasa_yukimuro.jpg",
+    "width": 4618,
+    "height": 3464,
+    "fileSizeBytes": 2970666
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Rebirth10"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AHakkaisan-Yukimuro.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Hakkaisan-Yukimuro.jpg",
+    "retrievedAt": "2026-12-12T17:29:20.2375366Z"
+  },
+  "creator": "Rebirth10",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHakkaisan-Yukimuro.jpg"
+}

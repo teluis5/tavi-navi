@@ -1,0 +1,218 @@
+---
+title: "どこかにビューーン！新白河駅から千駒酒造と白河の城下町へ2泊3日"
+description: "新白河駅から在来線で白河市街へ。千駒酒造の予約見学と白河ラーメン、城下町の散策を楽しむ2泊3日です。"
+heroImageAsset: "fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days/hero.jpg"
+heroImageAlt: "白河小峰城の石垣と松の木。緑に囲まれた城跡の門が見える。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "fukushima"
+category: "モデルコース"
+season: "通年（酒蔵の繁忙期を除く）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["白河市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import ShirakawaKomineCastle from '../blog/fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days/route-01.webp';
+import ShirakawaKomineCastleMeta from '../blog/fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days/route-01.webp.source.json';
+import ShirakawaRamenSample from '../blog/fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days/route-02.webp';
+import ShirakawaRamenSampleMeta from '../blog/fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days/route-02.webp.source.json';
+
+新白河駅を起点に白河市街へ移動し、城下町の食と千駒酒造の見学を組み合わせます。見学を受け付ける季節・曜日に合わせて、連続3日を選んでください。
+
+<TrainCondition text="千駒酒造の見学は予約が必要です。夏季・冬季の繁忙時期は受入れできない場合があるため、蔵の予約可否を先に確認してください。新白河駅から白河市街・蔵への列車やバスは別運賃で、訪問日ごとの接続確認が必要です。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "新白河駅 → 白河市街の食と町歩き → 市街泊",
+    "steps": [
+      {
+        "title": "新白河駅から白河駅へ",
+        "points": [
+          "到着後、東北本線で白河市街へ。列車の接続と荷物の預け先を確認します。"
+        ],
+        "transitDetail": {
+          "method": "JR東北本線",
+          "route": "新白河駅 → 白河駅",
+          "specs": [
+            "旅行日の列車・運賃を確認"
+          ]
+        }
+      },
+      {
+        "title": "白河小峰城と城下町を歩く",
+        "image": ShirakawaKomineCastle,
+        "imageMetadata": ShirakawaKomineCastleMeta,
+        "points": [
+          "白河小峰城周辺を歩き、営業を確認した店で白河ラーメンや地元の食を楽しみます。店舗の定休・営業時間は出発前に確認。"
+        ],
+        "links": [
+          {
+            "label": "白河市観光物産協会",
+            "href": "https://shirakawa315.com/"
+          }
+        ]
+      },
+      {
+        "title": "新白河駅前のビジネスホテルに宿泊",
+        "categoryLabel": "ビジネスホテル",
+        "points": [
+          "1泊目は新白河駅近くを選び、翌日の市街地移動に備えます。"
+        ],
+        "links": [
+          {
+            "label": "東横INN新白河駅前",
+            "href": "https://www.toyoko-inn.com/search/detail/00086/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "白河市街 → 千駒酒造の見学 → 2泊目",
+    "steps": [
+      {
+        "title": "千駒酒造を予約見学",
+        "points": [
+          "蔵元の予約枠が取れた日に訪問。月〜土の案内がある一方、繁忙期は受け入れ不可の場合があります。見学と試飲の実施条件を直接確認してください。"
+        ],
+        "transitDetail": {
+          "method": "路線バス・タクシー・徒歩",
+          "route": "白河駅・市街地 → 千駒酒造",
+          "specs": [
+            "駅からの現行交通を確認して予約"
+          ]
+        },
+        "links": [
+          {
+            "label": "千駒酒造・蔵案内",
+            "href": "https://www.tohoku-sakurakaido.jp/sakagurakaido/sakagura/view/5"
+          }
+        ]
+      },
+      {
+        "title": "白河ラーメン（写真例）と日本酒を楽しむ",
+        "image": ShirakawaRamenSample,
+        "imageMetadata": ShirakawaRamenSampleMeta,
+        "isImageSample": true,
+        "points": [
+          "蔵見学の後は市街へ戻り、営業確認済みの飲食店で地元料理と日本酒を。運転はせず、飲酒後の移動は公共交通・徒歩を選びます。"
+        ],
+        "transitDetail": {
+          "method": "公共交通・徒歩",
+          "route": "千駒酒造 → 白河市街",
+          "specs": [
+            "訪問日ごとの交通を確認"
+          ]
+        }
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "東横INN新白河駅前",
+            "alternativeLabel": "駅前ホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "新白河駅へ戻って泊まる案。翌朝の新幹線利用を優先しやすい立地です。"
+            ],
+            "incomingTransitDetail": {
+              "method": "JR・徒歩",
+              "route": "白河市街 → 新白河駅",
+              "specs": [
+                "列車接続を確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "ホテル → 新白河駅"
+            },
+            "links": [
+              {
+                "label": "ホテル公式",
+                "href": "https://www.toyoko-inn.com/search/detail/00086/"
+              }
+            ]
+          },
+          {
+            "title": "彩つむぎ",
+            "alternativeLabel": "温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "塩原温泉まで移動して泊まる別案。新白河からの鉄道・路線バスの接続、宿の食事・送迎、翌朝の新白河への戻り方を要確認。予約先URLと移動が確定するまで条件付きです。"
+            ],
+            "incomingTransitDetail": {
+              "method": "JR・路線バス（未確認）",
+              "route": "新白河・白河市街 → 塩原温泉",
+              "specs": [
+                "経路・所要時間・運行日を要確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "路線バス・JR（未確認）",
+              "route": "宿 → 新白河駅",
+              "specs": [
+                "帰りの接続を確認"
+              ]
+            },
+            "links": [
+              {
+                "label": "施設案内",
+                "href": "https://www.tochigiji.or.jp/spot/s13480/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "宿泊地 → 新白河駅 → 帰路",
+    "steps": [
+      {
+        "title": "白河市街の朝食・買い物",
+        "points": [
+          "営業を確認できた店や駅売店を利用。温泉宿泊を選んだ場合は、先に新白河駅までの戻り便を確保します。"
+        ],
+        "transitDetail": {
+          "method": "JR・路線バス",
+          "route": "白河・塩原エリア → 新白河駅",
+          "specs": [
+            "帰路の指定列車に接続する便を確認"
+          ]
+        }
+      },
+      {
+        "title": "新白河駅から帰路へ",
+        "points": [
+          "駅到着後に土産や食事をする時間を見込み、改札へ余裕を持って戻ります。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は施設の営業・蔵見学予約に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続をその都度確認してください。
+- 記載の宿は異なる宿泊スタイルの比較候補です。ホテルDBの料金は表示していません。宿の営業、食事、空室、予約先と駅までの移動を確かめてから決めてください。
+- 酒蔵見学・試飲は予約必須または受入日限定の場合があります。飲酒後は自動車・自転車を運転せず、公共交通・徒歩で移動してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [千駒酒造：東北酒蔵街道の蔵案内](https://www.tohoku-sakurakaido.jp/sakagurakaido/sakagura/view/5)
+- [東横INN新白河駅前](https://www.toyoko-inn.com/search/detail/00086/)
+- [彩つむぎ：施設案内](https://www.tochigiji.or.jp/spot/s13480/)
+
+<TransitBookingHub destination="新白河" station="新白河駅" pref="fukushima" ticketType="dokokani" />
+<RelatedCourseCards pref="fukushima" currentSlug="fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days" />
+
+

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-ichinoseki_sekinoichi_warehouse",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Sekinoichi_sake_breweries_warehouse.jpg"
+  },
+  "subject": {
+    "titleJa": "世嬉の一酒造場旧売場倉庫",
+    "description": "Old warehouse at Seki no Ichi sake brewery"
+  },
+  "specs": {
+    "filename": "ichinoseki_sekinoichi_warehouse.jpg",
+    "width": 1600,
+    "height": 1200,
+    "fileSizeBytes": 430306
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "shareAlikeRequired": true,
+    "creditNotice": "Ty19080914 / Wikimedia Commons"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Sekinoichi_sake_breweries_warehouse.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Sekinoichi_sake_breweries_warehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "retrievedAt": "2026-12-12T18:24:42.628975+00:00"
+  },
+  "creator": "Ty19080914",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sekinoichi_sake_breweries_warehouse.jpg"
+}

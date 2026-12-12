@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-jr-east-murayama-station-platform",
+  "creator": "Mister0124",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Murayama_Station_Platform,_Yamagata_Pref.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：Mister0124 / Wikimedia Commons",
+  "derivative": "原本のJPEGをそのまま記事用ヒーローとして使用。切り抜き・色調変更なし。",
+  "provider": {
+    "nameJa": "Mister0124",
+    "organization": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Murayama_Station_Platform,_Yamagata_Pref.jpg"
+  },
+  "rights": {
+    "commercialUse": true,
+    "licenseName": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "2024年3月31日撮影の村山駅ホーム。2026年12月12日にWikimedia Commonsのファイルページを確認し、CC BY-SA 4.0表示を確認。原本をそのまま使用。"
+}

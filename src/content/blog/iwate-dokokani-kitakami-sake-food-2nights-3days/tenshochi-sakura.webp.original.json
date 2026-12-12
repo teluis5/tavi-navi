@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-kitakami_tenshochi_sakura_2014",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Sakura_blossom_at_Tenshochi_Park_20140426-001.JPG"
+  },
+  "subject": {
+    "titleJa": "2014年春、桜が咲く北上展勝地",
+    "description": "Cherry blossoms at Kitakami Tenshochi in April 2014"
+  },
+  "specs": {
+    "filename": "kitakami_tenshochi_sakura_2014.jpg",
+    "width": 3264,
+    "height": 2448,
+    "fileSizeBytes": 4034894
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "shareAlikeRequired": true,
+    "creditNotice": "8-Forest / Wikimedia Commons"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Sakura_blossom_at_Tenshochi_Park_20140426-001.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sakura_blossom_at_Tenshochi_Park_20140426-001.JPG",
+    "retrievedAt": "2026-12-12T18:25:28.312309+00:00"
+  },
+  "creator": "8-Forest",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakura_blossom_at_Tenshochi_Park_20140426-001.JPG"
+}

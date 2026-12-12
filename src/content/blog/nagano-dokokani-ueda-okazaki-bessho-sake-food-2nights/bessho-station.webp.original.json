@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "ueda_bessho_station",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ABessho-Onsen_Station.JPG"
+  },
+  "subject": {
+    "titleJa": "Bessho-Onsen Station.JPG",
+    "description": "長野県上田市にある「別所温泉駅」と観光駅長"
+  },
+  "specs": {
+    "filename": "ueda_bessho_station.jpg",
+    "width": 1024,
+    "height": 768,
+    "fileSizeBytes": 234602
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "User: (WT-shared) NY066 at  wts wikivoyage"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ABessho-Onsen_Station.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Bessho-Onsen_Station.JPG",
+    "retrievedAt": "2026-12-12T17:50:44.3111174Z"
+  },
+  "creator": "User: (WT-shared) NY066 at  wts wikivoyage",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABessho-Onsen_Station.JPG"
+}

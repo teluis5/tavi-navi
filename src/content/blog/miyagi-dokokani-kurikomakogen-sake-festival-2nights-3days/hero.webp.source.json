@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-kurikoma-kogen-station-east-exit-mister0124",
+  "creator": "Mister0124",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Kurikoma-K%C5%8Dgen_Station_East_Exit,_Miyagi_Pref.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "JR East Kurikoma-Kōgen Station East Exit, Miyagi Pref. — Mister0124 (Wikimedia Commons; resized and converted to WebP)",
+  "derivative": "原本を長辺1600px以内に縮小し、WebP（品質82）へ変換。縦横比を維持し、切り抜き・色補正・合成はしていない。派生画像もCC BY-SA 4.0で提供。",
+  "provider": {
+    "nameJa": "Mister0124",
+    "libraryName": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:JR_East_Kurikoma-K%C5%8Dgen_Station_East_Exit,_Miyagi_Pref.jpg"
+  },
+  "subject": {
+    "titleJa": "JR東日本・くりこま高原駅の東口",
+    "prefecture": "宮城県",
+    "city": "栗原市",
+    "photographedAt": "2023-06-04"
+  },
+  "rights": {
+    "licenseId": "CC-BY-SA-4.0",
+    "licenseName": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "Mister0124",
+    "shareAlikeRequired": true
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Kurikoma-K%C5%8Dgen_Station_East_Exit,_Miyagi_Pref.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/JR_East_Kurikoma-K%C5%8Dgen_Station_East_Exit%2C_Miyagi_Pref.jpg",
+    "retrievedAt": "2026-12-13"
+  },
+  "shareAlikeRequirement": "公開する派生画像もCC BY-SA 4.0で提供する。"
+}

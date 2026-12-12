@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yuzawa_gala_alt",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AGala-Yuzawa_%2857247%29.jpg"
+  },
+  "subject": {
+    "titleJa": "Gala-Yuzawa (57247).jpg",
+    "description": "Gala-Yuzawa"
+  },
+  "specs": {
+    "filename": "yuzawa_gala_alt.jpg",
+    "width": 4080,
+    "height": 3072,
+    "fileSizeBytes": 3973908
+  },
+  "rights": {
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": false,
+    "creditNotice": "Syced"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AGala-Yuzawa_%2857247%29.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gala-Yuzawa_%2857247%29.jpg",
+    "retrievedAt": "2026-12-12T17:48:55.3881507Z"
+  },
+  "creator": "Syced",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGala-Yuzawa_%2857247%29.jpg"
+}

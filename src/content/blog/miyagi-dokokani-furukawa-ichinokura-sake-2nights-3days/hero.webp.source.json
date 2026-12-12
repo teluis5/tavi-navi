@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_Il8az",
+  "creator": "T-KIMURA",
+  "sourceUrl": "https://find47.jp/ja/i/Il8az.html",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "derivative": "WebP変換・長辺1600px以内に縮小（縦横比維持、トリミング・色補正・合成なし）。",
+  "creditText": "宮城県 秋の鳴子峡（©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+  "originalPath": "photos/find47/find47_Il8az.jpg",
+  "titleJa": "宮城県 秋の鳴子峡",
+  "rightsEvidence": {
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "requiredAttribution": "宮城県 秋の鳴子峡（©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+    "permissionBasis": "FIND/47掲載条件に基づくCC BY 4.0。出典ページ、権利者、ライセンス、改変表示を維持。"
+  },
+  "subjectLocationEvidence": {
+    "verifiedLocation": "宮城県大崎市鳴子温泉・鳴子峡",
+    "sourceUrl": "https://www.city.osaki.miyagi.jp/kanko/sizen/4/6032.html",
+    "metadataNote": "FIND/47の原本メタデータはprefecture欄に秋田県を記録しているが、写真タイトル・座標・大崎市公式情報で宮城県大崎市の鳴子峡と確認。元メタデータは hero.webp.original.json にそのまま保持。"
+  }
+}

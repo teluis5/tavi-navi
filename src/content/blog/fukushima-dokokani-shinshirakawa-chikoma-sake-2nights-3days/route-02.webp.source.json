@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-fukushima-dokokani-shinshirakawa-chikoma-sake-2nights-3days-route-02",
+  "creator": "Nyfgye",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirakawaramen.JPG",
+  "originalFile": "Shirakawaramen.JPG",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：Nyfgye / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "白河ラーメンの写真例。特定店舗の提供品ではありません。",
+  "derivativeDimensions": {
+    "width": 960,
+    "height": 720,
+    "format": "WebP",
+    "quality": 80
+  }
+}

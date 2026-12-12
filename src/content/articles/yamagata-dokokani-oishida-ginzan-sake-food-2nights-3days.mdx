@@ -1,0 +1,115 @@
+---
+title: "どこかにビューーン！大石田から銀山温泉へ｜そばと地酒の2泊3日"
+description: "大石田のそば街道と銀山温泉の郷土料理・地酒を楽しむ2泊3日案。初日の宿は駅周辺のビジネスホテルか温泉ホテル、2泊目は銀山温泉の旅館を選ぶ条件付きルートです。"
+heroImageAsset: "yamagata-dokokani-oishida-ginzan-sake-2nights-3days/hero.jpg"
+heroImageAlt: "銀山温泉の川沿いに並ぶ旅館の町並み"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "春〜秋を想定（冬季の交通規制・運行条件は要確認）"
+departure: "東京発"
+duration: "2泊3日"
+cities: ["oishida", "obanazawa"]
+tags: ["どこかにビューーン！", "山形", "大石田", "銀山温泉", "そば", "日本酒", "2泊3日", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import imgOishidaTown from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/oishida-town.webp';
+import metaOishidaTown from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/oishida-town.webp.source.json';
+import imgOishidaGinzan from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/oishida-ginzan.webp';
+import metaOishidaGinzan from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/oishida-ginzan.webp.source.json';
+
+大石田でそばを味わったあと、宿の予約送迎で銀山温泉へ向かう2泊3日案です。初日は大石田・尾花沢エリアの宿に泊まり、2泊目は温泉街の旅館へ。レンタカーは使わず、初日の宿と大石田駅の移動はタクシー、銀山温泉へは宿の事前予約送迎を使う計画ですが、交通規制と宿の運行条件が合う場合に限ります。
+
+<TrainCondition text={"月〜水の例です。大石田到着後、町のそば街道参加店から営業を確認した店へ移動。初日の宿から翌朝は大石田駅へタクシーで戻り、予約した銀山温泉旅館の送迎で温泉街へ向かいます。送迎は永澤平八の案内では迎え13:40/15:45、送り10:00、電話で事前予約。銀山温泉の2026年交通案内では入場調整・マイカー規制が案内されているため、送迎の運行可否と当日の指定アクセスを必ず旅館・公式案内で確認してください。"} />
+
+## 1日目：大石田のそばと、初日の宿を選ぶ
+
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '大石田駅に到着し、そば街道へ',
+    steps: [
+      {
+        leadHeading: '町のそばを昼食に',
+        title: '大石田町・小坂からの展望', image: imgOishidaTown, imageMetadata: metaOishidaTown,
+        points: ['大石田町の案内では、そば街道の店は大石田駅から徒歩またはタクシーで訪ねます。町の参加店一覧から、到着日に営業する店を一軒選びます。', '指定列車の到着が遅いと営業時間に間に合わないため、店を決めてから列車と駅からの移動を照合してください。'],
+        links: [{ label: '大石田町・そば街道案内', href: 'https://www.town.oishida.yamagata.jp/kankou/sobakaidou/index.files/oishida_soba_r7_9.pdf' }],
+        transitDetail: { method: 'タクシー（店の場所により徒歩）', route: '大石田駅 → 営業確認済みのそば店' }
+      },
+      {
+        leadHeading: '初日の宿は移動条件とジャンルで選ぶ',
+        title: '大石田・尾花沢の初日宿',
+        alternatives: [
+          {
+            alternativeLabel: '市街地のビジネス宿',
+            title: 'ビジネスホテルおもたか',
+            categoryLabel: 'ビジネスホテル',
+            points: ['尾花沢市街地のビジネスホテルです。山形県観光情報では大石田駅から車で約10分と案内されるため、駅・そば店との往復はタクシーを手配します。', '公式観光案内には電話番号が掲載されています。営業・空室・食事の有無を電話で確認し、夕食を宿で取れない場合は市街地で営業中の店を別途確保してください。'],
+            incomingTransitDetail: { method: 'タクシー（手配・所要を確認）', route: '大石田駅 → ビジネスホテルおもたか' },
+            transitDetail: { method: 'タクシー（翌朝の駅まで予約）', route: '宿 → 大石田駅' },
+            links: [{ label: '山形県観光情報・施設案内', href: 'https://yamagatakanko.com/attractions/detail_5952.html' }, { label: '電話 0237-23-3050', href: 'tel:0237233050' }]
+          },
+          {
+            alternativeLabel: '温泉ホテル',
+            title: 'あったまりランド深堀「虹の館」',
+            categoryLabel: '温泉旅館',
+            points: ['大石田町公式案内に載る温泉施設併設の宿泊施設です。町の古い案内には通年営業・食堂の記載がありますが、現在の宿泊営業、食事、駅との送迎・タクシー手配を必ず確認してください。', '公共交通の接続は確認できていません。大石田駅からの移動手段と翌朝に駅へ戻る車を確保できる場合のみ選びます。'],
+            incomingTransitDetail: { method: 'タクシー（宿泊先に手配を確認）', route: '大石田駅 → 虹の館' },
+            transitDetail: { method: 'タクシー（翌朝の駅まで手配を確認）', route: '虹の館 → 大石田駅' },
+            links: [{ label: '大石田町公式・温泉と宿泊', href: 'https://www.town.oishida.yamagata.jp/kankou/spa.html' }, { label: 'あったまりランド深堀 公式サイト', href: 'https://attamariland-fukabori.jp/' }]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '宿の送迎で銀山温泉へ。夕食は山形の地物と地酒',
+    steps: [
+      {
+        leadHeading: '初日の宿から大石田駅へ戻る',
+        title: '大石田駅で予約送迎に乗り継ぐ',
+        points: ['選んだ宿から駅までのタクシーを前日までに確保。銀山温泉の送迎集合に余裕を持って着く便を予約します。', '予約した旅館の送迎が使えず、銀山温泉の公式アクセス条件にも合わない場合は、この日の移動を成立扱いにしません。'],
+        transitDetail: { method: 'タクシー（手配要）', route: '初日の宿 → 大石田駅' }
+      },
+      {
+        leadHeading: '電話予約した旅館の送迎で山あいの温泉街へ',
+        title: '銀山温泉 旅館 永澤平八',
+        categoryLabel: '温泉旅館',
+        points: ['公式案内の送迎は大石田駅発13:40・15:45、宿発10:00。2日前までの予約が必要です。チェックイン最終18:00、夕食の最終時間18:30。', '尾花沢牛、岩魚、いも煮など地元食材の料理を案内。公式サイト予約特典には2種類から選べる地酒がありますが、これは持ち帰り用の案内です。夕食時の日本酒提供・銘柄は別途確認してください。'],
+        links: [{ label: '公式アクセス・送迎条件', href: 'https://www.nagasawa-heihachi.com/access' }, { label: '公式料理案内', href: 'https://www.nagasawa-heihachi.com/food' }, { label: '公式予約・地酒特典', href: 'https://www.nagasawa-heihachi.com/' }],
+        transitDetail: { method: '予約制の宿送迎', route: '大石田駅 → 永澤平八（13:40または15:45発）', specs: ['2日前までに電話予約。送迎時刻・集合場所・冬季運行を予約時に再確認'] }
+      },
+      {
+        leadHeading: '温泉街を歩き、宿で夕食',
+        title: '銀山温泉の夜の温泉街', image: imgOishidaGinzan, imageMetadata: metaOishidaGinzan,
+        points: ['チェックイン後に温泉街を散策し、夕食の開始時刻に戻ります。周辺の店は季節・交通規制で営業が変わるため、旅館の食事を予約しておく行程です。', '夕食に地酒を合わせたい場合、飲料メニュー・追加注文の可否を予約時に確認してください。']
+      }
+    ]
+  },
+  {
+    dayNumber: 3,
+    title: '朝食後、旅館の送迎で大石田駅へ',
+    steps: [
+      { leadHeading: '銀山温泉の朝を過ごす', title: '温泉街を散策', points: ['朝食後、出発前に温泉街を短く散策します。積雪・凍結時は足元に注意し、宿の集合時刻に遅れない範囲で歩きます。'], transitDetail: { method: '徒歩', route: '永澤平八 → 銀山温泉街' } },
+      { leadHeading: '予約済みの送迎で駅へ', title: '大石田駅から帰路へ', points: ['永澤平八の公式案内では送りは10:00発。9:40にフロント集合と案内されています。指定列車に接続するか、旅行日の列車時刻で確認してください。', '冬季は積雪・交通規制で運行条件が変わります。旅館からの最新案内と銀山温泉公式の交通情報を確認します。'], links: [{ label: '銀山温泉公式・2026年のアクセス案内', href: 'https://www.ginzanonsen.jp/blog/archives/620' }], transitDetail: { method: '予約制の宿送迎', route: '永澤平八（10:00発） → 大石田駅' } },
+      { leadHeading: '駅で食と土産を選ぶ', title: '大石田駅', points: ['帰路の指定列車まで余裕がある場合だけ、駅周辺で買い物・軽食を取ります。駅の店舗営業と列車の発車時刻を確認してください。'] }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 大石田駅から初日の宿は公共交通が確認できていません。ビジネスホテルおもたか・虹の館ともに、往復タクシーを先に手配できる日程だけを候補にしてください。
+- 大石田そば街道は店ごとに場所・定休日が異なります。参加店一覧から一軒を選び、営業時間・予約・駅との往復を確認してください。
+- 永澤平八の大石田駅送迎は迎え13:40/15:45、送り10:00。電話で2日前までに予約。最終チェックイン18:00、最終夕食18:30です。
+- 銀山温泉の入場調整・冬季マイカー規制、送迎や路線バスの変更を公式案内で確認。宿泊者の入場・送迎の扱いを宿へ確認し、公式アクセス案内に合わない移動手段を使わないでください。
+- 旅館の夕食時に日本酒を注文できるか、地酒の銘柄・提供条件を確認。公式サイト予約の地酒特典は持ち帰り用と案内されています。
+
+出典： [大石田町・そば街道](https://www.town.oishida.yamagata.jp/kankou/sobakaidou/index.files/oishida_soba_r7_9.pdf)、[はながさバス・時刻表](https://www.hanagasa-bus-taisei.co.jp/base4.html)、[銀山温泉公式・2026年アクセス](https://www.ginzanonsen.jp/blog/archives/620)、[旅館 永澤平八公式](https://www.nagasawa-heihachi.com/)。
+
+<RelatedCourseCards pref="yamagata" currentSlug="yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days" />

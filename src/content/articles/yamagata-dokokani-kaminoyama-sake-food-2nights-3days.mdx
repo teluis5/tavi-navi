@@ -1,0 +1,120 @@
+---
+title: "どこかにビューーン！かみのやま温泉で山形の食と地酒を楽しむ2泊3日"
+description: "上山城と温泉街を歩き、宿の山形食材の料理に地酒を合わせる条件付きの2泊3日案。宿での日本酒提供・献立と送迎を予約前に確認します。"
+heroImageAsset: "yamagata-dokokani-kaminoyama-sake-2nights-3days/hero.jpg"
+heroImageAlt: "城下町を見渡す上山城。かみのやま温泉で山形の食を楽しむ旅の立ち寄り先"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "yamagata"
+category: "モデルコース"
+season: "通年（宿・施設の営業日を要確認）"
+departure: "東京発"
+duration: "2泊3日"
+cities: ["kaminoyama"]
+tags: ["どこかにビューーン！", "山形", "かみのやま温泉", "日本酒", "郷土料理", "車なし", "2泊3日", "モデルコース"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import imgKaminoyamaFood from '../blog/yamagata-dokokani-kaminoyama-sake-food-2nights-3days/kaminoyama-food.webp';
+import metaKaminoyamaFood from '../blog/yamagata-dokokani-kaminoyama-sake-food-2nights-3days/kaminoyama-food.webp.source.json';
+import imgKaminoyamaCastle from '../blog/yamagata-dokokani-kaminoyama-sake-food-2nights-3days/kaminoyama-castle.webp';
+import metaKaminoyamaCastle from '../blog/yamagata-dokokani-kaminoyama-sake-food-2nights-3days/kaminoyama-castle.webp.source.json';
+
+城下町と温泉街を歩き、山形の食材を使った宿の料理に地酒を合わせる2泊3日の案です。酒蔵見学ではありません。酒の銘柄や夕食での提供が公式案内だけでは確定できないため、宿へ確認できた場合に酒食の旅として成立する条件付きプランです。
+
+<TrainCondition text={"曜日は火〜木の例です。上山城は木曜休館（祝日の場合は直前の平日）なので水曜に訪問します。城の営業時間・臨時休館は出発前に確認してください。葉山舘の駅送迎は予約制で、迎えは14:30〜18:00、送りは8:00〜12:00と案内されています。指定列車と送迎の時間が合わない場合はタクシー等を手配してください。"} />
+
+## 1日目：温泉街を歩き、宿の食を楽しむ
+
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: 'かみのやま温泉駅から温泉街へ',
+    steps: [
+      {
+        leadHeading: '駅前で観光情報を集めて温泉街を散策',
+        title: 'かみのやま温泉駅・城下町エリア',
+        points: ['駅前から徒歩で新湯・湯町方面の町並みを歩く案です。宿へ向かう前に、食事処の営業と地酒の提供を店ごとに確認します。', '温泉街は駅近くの地区と高台の葉山地区で雰囲気が異なります。宿の場所に合わせて、歩く範囲を決めてください。'],
+        links: [{ label: '山形県観光情報・かみのやま温泉', href: 'https://yamagatakanko.com/attractions/detail_12299.html' }],
+        transitDetail: { method: '徒歩または宿の予約制送迎', route: 'かみのやま温泉駅 → 選んだ宿' }
+      },
+      {
+        leadHeading: '宿のタイプで選ぶ2泊の拠点',
+        title: 'ビジネス拠点型か温泉旅館か',
+        alternatives: [
+          {
+            alternativeLabel: '駅徒歩圏',
+            title: 'ステイインホテル材木栄屋',
+            categoryLabel: 'ビジネスホテル',
+            points: ['公式サイトでは、シングル客室もある和風ビジネスホテルとして案内されています。駅から徒歩約15分で、源泉かけ流しの大浴場もあります。', '山形・上山の食材を使った夕朝食の案内があります。日本酒の銘柄・夕食時の提供は予約前に宿へ確認してください。'],
+            incomingTransitDetail: { method: '徒歩約15分またはタクシー約5分', route: 'かみのやま温泉駅 → 材木栄屋' },
+            transitDetail: { method: '徒歩', route: '材木栄屋 → 上山城・温泉街' },
+            links: [{ label: '公式サイト・宿泊予約', href: 'https://zaimokusakaeya.ytbldg.jp/' }, { label: '公式アクセス', href: 'https://zaimokusakaeya.ytbldg.jp/access/' }]
+          },
+          {
+            alternativeLabel: '温泉旅館',
+            title: 'かみのやま温泉 葉山舘',
+            categoryLabel: '温泉旅館',
+            points: ['山形の食材を使った料理を案内する温泉旅館です。地酒の銘柄・食事での提供を宿に確認し、希望に合う場合に選びます。', '駅送迎は事前予約制。迎えは14:30〜18:00、送りは8:00〜12:00の案内です。時間外はタクシーなどを手配してください。'],
+            incomingTransitDetail: { method: '予約制無料送迎またはタクシー', route: 'かみのやま温泉駅 → 葉山舘（駅から約5分）', specs: ['送迎は事前に電話予約。迎え14:30〜18:00、送り8:00〜12:00'] },
+            transitDetail: { method: '予約制無料送迎またはタクシー', route: '葉山舘 → かみのやま温泉駅' },
+            links: [{ label: '公式サイト・宿泊予約', href: 'https://www.hayamakan.com/' }, { label: '公式アクセス・送迎条件', href: 'https://www.hayamakan.com/access/' }]
+          }
+        ]
+      },
+      {
+        leadHeading: '初日の夕食は宿の回答を受けて予約',
+        title: '上山市のこんにゃく料理の一例（イメージ写真）', image: imgKaminoyamaFood, imageMetadata: metaKaminoyamaFood, isImageSample: true,
+        points: ['どちらの宿も山形の食材を使う料理を案内しています。日本酒の銘柄・食事中の提供・夕食開始時刻を予約時に確認し、対応できるプランを選んでください。', '宿で地酒を用意できない場合は、駅周辺で営業する飲食店の席と地酒提供を別途確保できるときだけ旅程を組み替えます。'],
+        links: [{ label: '材木栄屋 料理案内', href: 'https://zaimokusakaeya.ytbldg.jp/dishes/' }, { label: '葉山舘 料理案内', href: 'https://www.hayamakan.com/dining/' }]
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '上山城と城下町を歩き、2泊目も同じ宿へ',
+    steps: [
+      {
+        leadHeading: '開館日に上山の歴史を知る',
+        title: '上山城の外観', image: imgKaminoyamaCastle, imageMetadata: metaKaminoyamaCastle,
+        points: ['公式案内では9:00〜17:15、最終受付16:45。毎週木曜休館で、木曜が祝日の場合は直前の平日が休館です。火〜木の旅程例では水曜に訪問します。', '駅から徒歩約12分。展示を見た後は城下町・温泉街へ歩いて戻れます。'],
+        links: [{ label: '上山城公式・利用案内と休館日', href: 'https://kaminoyama-castle.info/openclose.html' }, { label: '上山城公式・交通アクセス', href: 'https://kaminoyama-castle.info/access.html' }],
+        transitDetail: { method: '徒歩', route: '上山城 → 温泉街・駅周辺' }
+      },
+      {
+        leadHeading: '昼食と甘味は営業中の店を確認して選ぶ',
+        title: '城下町の食べ歩き・昼食',
+        points: ['観光案内マップに掲載された飲食店から、訪問日に営業し、地元料理を提供する店を選びます。店名・営業時間・定休日は旅行日が決まってから公式情報または電話で確認してください。', '地酒の昼提供を旅程の前提にせず、酒を楽しむ場合は宿での夕食にまとめます。'],
+        links: [{ label: 'かみのやま温泉 観光案内マップ', href: 'https://kaminoyama-spa.com/wp-content/uploads/2021/08/4dc6536452b10eb93342ee63b60a2e41.pdf' }],
+        transitDetail: { method: '徒歩', route: '城下町 → 1日目に選んだ宿' }
+      },
+      {
+        leadHeading: '宿へ戻り、予約した食事と温泉',
+        title: '2泊目の夕食',
+        points: ['宿の予約時に確認した山形の料理と地酒を楽しみます。宿の食事がない予約を選ぶ場合は、温泉街の夕食先と帰りの移動を別途確保してください。']
+      }
+    ]
+  },
+  {
+    dayNumber: 3,
+    title: '宿から駅へ戻り、帰路へ',
+    steps: [
+      { leadHeading: '駅への移動と最終の町歩き', title: 'かみのやま温泉駅', points: ['葉山舘は予約した送り便が8:00〜12:00の範囲にあるか確認。材木栄屋は徒歩で駅へ戻れます。', '列車時刻に余裕があれば駅周辺で土産を選びます。店舗の営業は当日確認してください。'], transitDetail: { method: '徒歩または宿の予約制送迎', route: '宿 → かみのやま温泉駅' } },
+      { leadHeading: '指定列車で帰路へ', title: 'かみのやま温泉駅から出発', points: ['どこかにビューーン！の指定列車と宿発時刻を照合し、葉山舘の送迎予約や徒歩移動が間に合う日程にします。'] }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅館で夕食時に日本酒を提供しているか、銘柄・提供方法・食事開始時間を確認。酒食の組み合わせを確約できない場合、この案は酒食特集として未成立です。
+- 葉山舘の送迎は駅発着のみ、事前電話予約制。迎えは14:30〜18:00、送りは8:00〜12:00です。指定列車が範囲外ならタクシーを手配します。
+- 材木栄屋の宿泊営業日・食事付きプラン、駅からの徒歩時間。公式サイト上に臨時休館のお知らせが出ることがあります。
+- 上山城は木曜休館。木曜が祝日の場合の休館日の移動と臨時開館・休館を公式サイトで確認してください。
+- 城下町の飲食店は店名・営業・地酒提供を訪問日で確認し、未確認の店を旅程の必須条件にしないでください。
+
+出典： [上山城の利用案内](https://kaminoyama-castle.info/openclose.html)、[材木栄屋公式](https://zaimokusakaeya.ytbldg.jp/)、[葉山舘公式アクセス](https://www.hayamakan.com/access/)、[かみのやま温泉の観光情報](https://yamagatakanko.com/attractions/detail_12299.html)。
+
+<RelatedCourseCards pref="yamagata" currentSlug="yamagata-dokokani-kaminoyama-sake-food-2nights-3days" />

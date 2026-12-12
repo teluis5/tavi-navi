@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "title": "ハタハタ寿司（秋田市内で撮影）",
+  "creator": "Nesnad",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatahatazushi_in_Akita_2024_Mar_28_02-42PM.jpeg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "creditText": "写真：Nesnad / Wikimedia Commons（長辺1200pxに縮小・WebP化）",
+  "derivative": "原画像を長辺1200px以内・品質82でWebP化。トリミングなし。",
+  "originalFile": "Hatahatazushi in Akita 2024 Mar 28 02-42PM.jpeg",
+  "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Hatahatazushi_in_Akita_2024_Mar_28_02-42PM.jpeg/1280px-Hatahatazushi_in_Akita_2024_Mar_28_02-42PM.jpeg",
+  "originalDimensions": [
+    1280,
+    960
+  ],
+  "notes": "秋田市内で2024年3月28日に撮影されたハタハタ寿司。店舗メニューの再現ではなく、訪問先の実際の料理として示さない。Commonsの1280px縮小版を取得し、長辺1200pxに縮小してWebPへ変換。トリミングなし。"
+}

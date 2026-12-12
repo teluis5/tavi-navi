@@ -1,0 +1,263 @@
+---
+title: "どこかにビューーン！古川駅から一ノ蔵と鳴子温泉へ2泊3日"
+description: "古川駅からJRと予約タクシーで一ノ蔵の蔵見学へ。大崎の地酒食と鳴子温泉を組み合わせる2泊3日です。"
+heroImageAsset: "miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/hero.webp"
+heroImageAlt: "大崎市鳴子温泉にある鳴子峡の紅葉に架かる橋"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "平日（6月上旬〜9月下旬は見学休止）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["大崎市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import localSeafoodPhoto from '../blog/miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/local-seafood-sample.webp';
+import localSeafoodCredit from '../blog/miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/local-seafood-sample.webp.source.json';
+import ichinokuraBreweryPhoto from '../blog/miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/ichinokura-brewery.jpg';
+import ichinokuraBreweryCredit from '../blog/miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/ichinokura-brewery.jpg.source.json';
+
+古川駅周辺で大崎の酒食を楽しみ、2日目は陸羽東線と東北本線、予約タクシーで一ノ蔵を訪ねます。見学後は松山町駅へ戻り、JRを乗り継いで古川または鳴子温泉へ向かう2泊3日です。
+
+<TrainCondition text="一ノ蔵の蔵見学は予約制で、6月上旬〜9月下旬は休止。個人見学は平日9:30〜16:00、1週間前までの予約が必要です。古川駅からは陸羽東線で小牛田駅へ、東北本線に乗り換えて松山町駅へ向かい、駅から蔵までは事前予約したタクシーで約10分。見学後の復路タクシーと、小牛田駅・古川駅での陸羽東線接続を確認してください。鳴子観光ホテルは鳴子温泉駅から徒歩約2分で、送迎は要予約。夕食開始・最終日の帰路接続が取れない場合は鳴子泊を選ばないでください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "古川駅 → 大崎の酒食 → 古川泊",
+    "steps": [
+      {
+        "title": "古川駅に到着",
+        "points": [
+          "指定列車で古川駅へ。初日は駅周辺で荷物を預け、市街を歩きます。"
+        ]
+      },
+      {
+        "title": "大崎の地酒と郷土食",
+        "image": localSeafoodPhoto,
+        "imageMetadata": localSeafoodCredit,
+        "isImageSample": true,
+        "points": [
+          "写真は寿司のイメージで、居酒屋「楽屋」の実際の提供メニューではありません。",
+          "駅から徒歩約5分の居酒屋「楽屋」は宮城の地酒と石巻の魚介を扱う候補です。公式案内は17:00〜23:00、日曜定休。旅行日の営業・提供銘柄を確認してください（店内喫煙可の案内があります）。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "古川駅 → 楽屋"
+        },
+        "links": [
+          {
+            "label": "楽屋公式・店舗案内",
+            "href": "https://izakaya-gakuya.com/"
+          }
+        ]
+      },
+      {
+        "title": "ホテルルートイン古川駅前に宿泊",
+        "categoryLabel": "ビジネスホテル",
+        "points": [
+          "古川駅から徒歩約2分。翌朝は陸羽東線で小牛田へ出て東北本線に乗り換えるため、駅へ戻りやすい宿です。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "古川駅 → ホテルルートイン古川駅前"
+        },
+        "links": [
+          {
+            "label": "ホテルルートイン古川駅前公式",
+            "href": "https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_243/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "古川 → 松山町 → 一ノ蔵 → 古川または鳴子温泉泊",
+    "steps": [
+      {
+        "title": "JRを乗り継ぎ、予約タクシーで一ノ蔵へ",
+        "points": [
+          "古川駅から陸羽東線で小牛田駅へ、東北本線で松山町駅へ向かいます。松山町駅から蔵までは約10分のタクシーで、三本木タクシーへの事前予約が必要です。見学開始に間に合う乗継と、帰りの配車も先に確認してください。"
+        ],
+        "transitDetail": {
+          "method": "JR陸羽東線・東北本線・予約タクシー",
+          "route": "古川駅 → 小牛田駅 → 松山町駅 → 一ノ蔵",
+          "specs": [
+            "JRの乗継とタクシーの往復を予約時に確認。松山町駅からタクシー約10分。"
+          ]
+        },
+        "links": [
+          {
+            "label": "JR東日本・古川駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list1388.html"
+          },
+          {
+            "label": "JR東日本・小牛田駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list0683.html"
+          },
+          {
+            "label": "JR東日本・松山町駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list1445.html"
+          }
+        ]
+      },
+      {
+        "title": "一ノ蔵の予約見学",
+        "image": ichinokuraBreweryPhoto,
+        "imageMetadata": ichinokuraBreweryCredit,
+        "points": [
+          "写真は大崎市にある一ノ蔵の蔵建物です。",
+          "個人の見学は平日9:30〜16:00、1週間前までに予約。6月上旬〜9月下旬は休止、日曜・祝日は休みです。見学は約60分で、受入日と見学言語を公式予約ページで確認してください。"
+        ],
+        "transitDetail": {
+          "method": "予約タクシー・JR東北本線・陸羽東線",
+          "route": "一ノ蔵 → 松山町駅 → 小牛田駅 → 古川駅 → 鳴子温泉駅",
+          "specs": [
+            "見学後のタクシーを事前予約。松山町→小牛田で東北本線から陸羽東線へ乗り継ぎ、古川経由で鳴子温泉へ。旅行日の接続を確認。"
+          ]
+        },
+        "links": [
+          {
+            "label": "一ノ蔵公式・蔵見学とアクセス",
+            "href": "https://ichinokura.co.jp/kurakengaku"
+          },
+          {
+            "label": "JR東日本・小牛田駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list0683.html"
+          },
+          {
+            "label": "JR東日本・鳴子温泉駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list1131.html"
+          }
+        ]
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "ホテルルートイン古川駅前",
+            "alternativeLabel": "駅前ホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "JR古川駅から約200m、徒歩約2分。温泉には泊まらず駅前に戻る案です。"
+            ],
+            "incomingTransitDetail": {
+              "method": "予約タクシー・JR東北本線・陸羽東線・徒歩",
+              "route": "一ノ蔵 → 松山町駅 → 小牛田駅 → 古川駅 → ホテルルートイン古川駅前",
+              "specs": [
+                "松山町駅から小牛田駅へ移動し、陸羽東線で古川駅へ。タクシーは事前予約。"
+              ]
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "ホテルルートイン古川駅前 → 古川駅",
+              "specs": [
+                "公式案内は徒歩約2分。指定列車に合わせて出発。"
+              ]
+            },
+            "links": [
+              {
+                "label": "ホテルルートイン古川駅前公式",
+                "href": "https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_243/"
+              }
+            ]
+          },
+          {
+            "title": "鳴子観光ホテル",
+            "alternativeLabel": "温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "鳴子温泉駅から徒歩約2分。駅送迎もありますが要予約です。宿の夕食開始・最終受付とチェックイン時刻を見学前に確認し、旅行日の列車接続が成立しない場合はこの宿を選ばないでください。"
+            ],
+            "incomingTransitDetail": {
+              "method": "予約タクシー・JR東北本線・陸羽東線・徒歩",
+              "route": "一ノ蔵 → 松山町駅 → 小牛田駅 → 古川駅 → 鳴子温泉駅 → 鳴子観光ホテル",
+              "specs": [
+                "松山町駅から小牛田駅へ、陸羽東線に乗り換え古川経由で鳴子温泉駅へ。宿までは徒歩約2分。予約タクシーと列車接続を確認。"
+              ]
+            },
+            "transitDetail": {
+              "method": "徒歩・JR陸羽東線",
+              "route": "鳴子観光ホテル → 鳴子温泉駅 → 古川駅",
+              "specs": [
+                "駅まで徒歩約2分。鳴子温泉発の列車と古川駅での指定列車接続を旅行日別に確認。"
+              ]
+            },
+            "links": [
+              {
+                "label": "鳴子観光ホテル公式・交通アクセス",
+                "href": "https://www.narukokankouhotel.co.jp/access/"
+              },
+              {
+                "label": "JR東日本・鳴子温泉駅の時刻表",
+                "href": "https://timetables.jreast.co.jp/timetable/list1131.html"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "鳴子温泉または古川 → 古川駅 → 帰路",
+    "steps": [
+      {
+        "title": "温泉街または古川で朝の時間",
+        "points": [
+          "鳴子観光ホテル泊なら駅まで徒歩約2分で、陸羽東線で古川駅へ。ホテルルートイン古川駅前泊なら徒歩約2分で古川駅へ向かいます。いずれも旅行日の列車と指定列車への接続を確認してください。"
+        ],
+        "transitDetail": {
+          "method": "徒歩・JR陸羽東線",
+          "route": "鳴子観光ホテル → 鳴子温泉駅 → 古川駅／ホテルルートイン古川駅前 → 古川駅",
+          "specs": [
+            "鳴子観光ホテルから駅は徒歩約2分、ルートインから古川駅も徒歩約2分。旅行日の時刻・指定列車との接続を確認。"
+          ]
+        },
+        "links": [
+          {
+            "label": "JR東日本・鳴子温泉駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list1131.html"
+          },
+          {
+            "label": "JR東日本・古川駅の時刻表",
+            "href": "https://timetables.jreast.co.jp/timetable/list1388.html"
+          }
+        ]
+      },
+      {
+        "title": "古川駅から帰路へ",
+        "points": [
+          "駅で土産購入の時間を取り、指定列車に乗車。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は蔵の受入日・飲食店営業に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続を確認してください。
+- 宿の候補は宿泊スタイルを比べるためのものです。ホテルDB料金・評価は載せていません。宿の営業、食事、予約先、駅までの移動を旅行日に確認してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [一ノ蔵公式：蔵見学とアクセス](https://ichinokura.co.jp/kurakengaku)
+- [楽屋公式：古川の店舗案内](https://izakaya-gakuya.com/)
+- [ホテルルートイン古川駅前公式](https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_243/)
+- [鳴子観光ホテル公式：交通アクセス](https://www.narukokankouhotel.co.jp/access/)
+- [JR東日本：古川駅](https://timetables.jreast.co.jp/timetable/list1388.html)
+- [JR東日本：小牛田駅](https://timetables.jreast.co.jp/timetable/list0683.html)
+- [JR東日本：松山町駅](https://timetables.jreast.co.jp/timetable/list1445.html)
+- [JR東日本：鳴子温泉駅](https://timetables.jreast.co.jp/timetable/list1131.html)
+
+<TransitBookingHub destination="古川" station="古川駅" pref="miyagi" ticketType="dokokani" />
+<RelatedCourseCards pref="miyagi" currentSlug="miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days" />
+

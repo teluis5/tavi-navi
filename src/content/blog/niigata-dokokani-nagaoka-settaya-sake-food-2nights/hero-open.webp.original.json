@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "nagaoka_yoshinogawa_03",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AYoshinogawa_Sake_Brewing_03.jpg"
+  },
+  "subject": {
+    "titleJa": "Yoshinogawa Sake Brewing 03.jpg",
+    "description": "Warehouse of Yoshinogawa Sake Brewing in Nagaoka, Niigata Prefecture, Japan. Registered Tangible Cultural Property of Japan."
+  },
+  "specs": {
+    "filename": "nagaoka_yoshinogawa_03.jpg",
+    "width": 5760,
+    "height": 3840,
+    "fileSizeBytes": 12064654
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Norio NAKAYAMA"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AYoshinogawa_Sake_Brewing_03.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Yoshinogawa_Sake_Brewing_03.jpg",
+    "retrievedAt": "2026-12-12T17:49:05.9992710Z"
+  },
+  "creator": "Norio NAKAYAMA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AYoshinogawa_Sake_Brewing_03.jpg"
+}

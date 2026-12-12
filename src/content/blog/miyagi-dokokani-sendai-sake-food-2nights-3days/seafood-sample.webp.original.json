@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "photock_sushi-assortment-tuna-ikura-uni",
+  "provider": {
+    "nameJa": "Photock",
+    "libraryName": "フリー写真素材フォトック",
+    "official_url": "https://photock.jp/photo/sushi-assortment-tuna-ikura-uni"
+  },
+  "subject": {
+    "titleJa": "整列した寿司の盛り合わせ（マグロ・イクラ・ウニ）",
+    "prefecture": "",
+    "city": "",
+    "shootingDate": "2015-01-02",
+    "description": "並べられた握り寿司の盛り合わせ。手前右からマグロの赤身、イクラの軍艦巻き、白身魚、奥にはウニやサーモンなど。 商用OK・会員登録やクレジット表記不要で利用可能です。",
+    "detailText": "整列した寿司の盛り合わせ（マグロ・イクラ・ウニ）\n撮影日：2015-01-02\nカテゴリ：飲食・グルメ > 料理・食事\nタグ：寿司, 和食, 日本料理, ネタ, マグロ, イクラ, ウニ, 刺身, ご馳走, グルメ, 食事, 握り寿司",
+    "postId": "5724"
+  },
+  "specs": {
+    "filename": "sushi-assortment-tuna-ikura-uni_original.jpg",
+    "width": 6016,
+    "height": 4000,
+    "fileSizeBytes": 11949181,
+    "sha256": "769ebba9f870fd0cfc707662a5f6b4fb5573ed74bd2307a65380939c6b349ab8"
+  },
+  "rights": {
+    "termsUrl": "https://photock.jp/terms",
+    "purposeRestriction": "なし（個人・法人問わず商用利用可）",
+    "creditRequired": false,
+    "creditNotice": "© Photock",
+    "editingRequiresReview": false,
+    "repeatedUseRequiresRedownload": false,
+    "individualNotice": "個人・法人問わず会員登録不要。商用利用可・加工OK・クレジット表記不要。利用規約に同意の上で利用すること。"
+  },
+  "source": {
+    "detailUrl": "https://photock.jp/photo/sushi-assortment-tuna-ikura-uni",
+    "downloadUrl": "https://cdn.photock.jp/photos/a4070/original.jpg",
+    "retrievedAt": "2026-11-29T03:56:06.533916+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© Photock",
+      "creditShort": "Photock",
+      "credits": [
+        "Photock"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://photock.jp/photo/sushi-assortment-tuna-ikura-uni"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://photock.jp/photo/sushi-assortment-tuna-ikura-uni"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "source",
+    "requiredNotice": "© Photock",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://photock.jp/terms",
+    "termsUrlEn": null,
+    "policyId": "photock",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional",
+    "policyNotes": "クレジット・リンクは任意。写真に写る被写体の権利は別途確認。©表記の権利者は推測しない。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  }
+}

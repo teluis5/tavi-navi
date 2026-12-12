@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "isobe_ashiyu",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AISobe-Onsen-Ashiyu.JPG"
+  },
+  "subject": {
+    "titleJa": "ISobe-Onsen-Ashiyu.JPG",
+    "description": "An Ashiyu of Isobe Onsen (Isobe Spa), Annaka City, Gumma Prefecture, Japan."
+  },
+  "specs": {
+    "filename": "isobe_ashiyu.jpg",
+    "width": 2400,
+    "height": 1800,
+    "fileSizeBytes": 909135
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Nyao148"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AISobe-Onsen-Ashiyu.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/ISobe-Onsen-Ashiyu.JPG",
+    "retrievedAt": "2026-12-12T17:29:20.7497870Z"
+  },
+  "creator": "Nyao148",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AISobe-Onsen-Ashiyu.JPG"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-isobe-onsen-entrance-20150517",
+  "creator": "Abasaa (あばさー)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_Isobe_Onsen.JPG",
+  "license": "Public domain dedication",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "creditText": "写真：Abasaa（あばさー） / Wikimedia Commons（パブリックドメイン）",
+  "derivative": "Wikimedia Commons Special:FilePath width=1600 resize",
+  "provider": {
+    "nameJa": "Abasaa（あばさー）",
+    "organization": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_Isobe_Onsen.JPG"
+  },
+  "rights": {
+    "commercialUse": true,
+    "licenseName": "Public domain dedication by copyright holder",
+    "attributionRequired": false,
+    "shareAlikeRequired": false
+  },
+  "notes": "2026年12月12日にWikimedia Commonsのファイルページで、撮影者Abasaaによるパブリックドメイン公開を確認。磯部温泉入口の写真。Special:FilePathから幅1600pxの派生画像を取得。"
+}

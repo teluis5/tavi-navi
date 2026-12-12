@@ -1,0 +1,58 @@
+---
+title: "どこかにビューーン！長岡・摂田屋で醸造文化と地酒｜車なし2泊3日"
+description: "長岡駅を起点に、宮内駅から徒歩で摂田屋の吉乃川・醸蔵や発酵の町並みを訪ねる2泊3日。休館日と飲食店の営業を確認しながら、長岡の地酒と郷土食を楽しみます。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "niigata"
+category: "モデルコース"
+season: "通年（施設休館日を確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["nagaoka"]
+tags: ["どこかにビューーン！", "長岡駅", "摂田屋", "吉乃川", "新潟の地酒", "発酵食", "2泊3日", "車なし", "モデルコース"]
+heroImageAsset: "niigata-dokokani-nagaoka-settaya-sake-food-2nights/hero-open.webp"
+heroImageAlt: "長岡市摂田屋にある吉乃川の酒蔵建物。"
+draft: false
+---
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgNagaokaYoshinogawa from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/yoshinogawa-brewery.webp';
+import metaNagaokaYoshinogawa from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/yoshinogawa-brewery.webp.source.json';
+import imgNagaokaSettaya from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/settaya-street.webp';
+import metaNagaokaSettaya from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/settaya-street.webp.source.json';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+
+<TrainCondition text="摂田屋の吉乃川・醸蔵は火曜休館です。開館日や試飲条件、長岡駅から宮内駅へのJR接続を旅行日ごとに確認してください。周辺の飲食店は曜日・営業時間が未確定のため、地酒を扱う店を予約前に選びます。酒蔵・施設の見学を含む場合は飲酒後に運転しない計画にしてください。" />
+
+長岡の地酒と発酵文化を、長岡駅周辺と摂田屋で味わう2泊3日です。2日目はJRで宮内駅へ移動し、徒歩で吉乃川「醸蔵」と摂田屋の町並みを訪ねます。火曜休館を避け、昼食・夕食の店は旅行日の営業を確認して組み立ててください。
+
+## 1日目：長岡駅周辺で地酒と郷土食
+
+<TravelTimeline days={[
+  { dayNumber: 1, title: "長岡駅 → 駅周辺の食と地酒 → 長岡泊", steps: [
+    { leadHeading: "初日の夕食は割烹魚仙で長岡の地酒を", areaLabel: "長岡駅・殿町", title: "割烹 魚仙", categoryLabel: "郷土料理・地酒", points: ["長岡観光ナビは地酒の種類が豊富な店として紹介。掲載営業時間は17:00〜23:00、日曜定休", "到着時刻に合わせて予約し、旅行日の営業・提供銘柄を確認。日曜は別の営業店を選ぶ"], links: [{ label: "長岡観光ナビ・駅周辺グルメ（割烹魚仙）", href: "https://nagaoka-navi.or.jp/gourmet/station/area" }, { label: "長岡観光ナビ・長岡の地酒", href: "https://nagaoka-navi.or.jp/feature/SAKE/sake" }] },
+    { leadHeading: "駅への近さとホテルの過ごし方を比べる", areaLabel: "長岡駅周辺", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
+      { alternativeLabel: "シティホテル", title: "ホテルニューオータニ長岡", categoryLabel: "シティホテル", areaLabel: "長岡駅東口側", points: ["長岡駅から徒歩圏。駅周辺の飲食店へ徒歩で移動しやすい", "公式施設案内と宿泊プラン、食事条件を予約時に確認"], links: [{ label: "長岡観光ナビ・施設案内", href: "https://nagaoka-navi.or.jp/reserve/41964" }] },
+      { alternativeLabel: "ビジネスホテル", title: "ホテル法華クラブ新潟長岡", categoryLabel: "ビジネスホテル", areaLabel: "長岡駅大手口から徒歩約1分", points: ["大手口から徒歩約1分。初日・最終日の駅移動を短くしやすい", "公式アクセスで出口・館内案内を確認"], links: [{ label: "ホテル法華クラブ新潟長岡公式アクセス", href: "https://www.hokke.co.jp/niigata-nagaoka/access.html" }] }
+    ] }
+  ]},
+  { dayNumber: 2, title: "長岡駅 → 宮内駅 → 摂田屋 → 長岡駅", steps: [
+    { leadHeading: "JRで宮内駅へ移動し、徒歩で醸蔵へ", areaLabel: "長岡市摂田屋", title: "吉乃川の酒蔵・醸蔵", image: imgNagaokaYoshinogawa, imageMetadata: metaNagaokaYoshinogawa, categoryLabel: "酒蔵・発酵文化", points: ["醸蔵は9:30〜16:30が案内時間、火曜休館。10名未満は予約不要との案内だが、当日の営業・試飲条件を確認", "宮内駅から徒歩約10分。摂田屋の散策コースは徒歩約0.8km・約60分が目安"], links: [{ label: "醸蔵・長岡観光ナビ", href: "https://nagaoka-navi.or.jp/spot/41987" }, { label: "摂田屋徒歩コース", href: "https://nagaoka-navi.or.jp/feature/settaya60/settaya" }] },
+    { leadHeading: "発酵食や長岡の地酒を昼食・夕食に", areaLabel: "摂田屋または長岡駅周辺", title: "摂田屋の町並み（料理や店舗の写真ではありません）", image: imgNagaokaSettaya, imageMetadata: metaNagaokaSettaya, isImageSample: true, categoryLabel: "発酵食", points: ["食事処は営業日・昼夜の営業・酒類提供を確認して選ぶ。醸蔵の試飲後に徒歩またはJRで長岡駅へ戻る", "夕食は駅周辺に戻しておくと、宿までの移動を短くしやすい"], links: [{ label: "長岡観光ナビ・地酒と飲食情報", href: "https://nagaoka-navi.or.jp/feature/SAKE/sake" }] }
+  ]},
+  { dayNumber: 3, title: "長岡駅周辺で食・土産を選び帰路へ", steps: [
+    { leadHeading: "帰りの列車まで駅周辺の食と土産を楽しむ", areaLabel: "長岡駅", title: "長岡の食・地酒土産", categoryLabel: "ご当地グルメ", points: ["駅周辺で営業中の店を選び、列車時刻に合わせて滞在を調整", "2日目の火曜休館を避ける曜日で計画。時刻表・施設情報は旅行日直前に確認"] }
+  ]}
+]} />
+
+<TransitBookingHub destination="長岡・摂田屋" station="長岡駅" pref="niigata" ticketType="dokokani" />
+
+## 交通・営業日の確認先
+
+- [吉乃川・醸蔵](https://nagaoka-navi.or.jp/spot/41987)
+- [摂田屋の徒歩コース](https://nagaoka-navi.or.jp/feature/settaya60/settaya)
+- [長岡の地酒情報](https://nagaoka-navi.or.jp/feature/SAKE/sake)
+
+<RelatedCourseCards pref="niigata" currentSlug="niigata-dokokani-nagaoka-settaya-sake-food-2nights" limit={3} />

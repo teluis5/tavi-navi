@@ -1,0 +1,17 @@
+{
+  "inputFile": "Akita Shurui Seizoh.jpg",
+  "inputUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Akita_Shurui_Seizoh.jpg",
+  "inputSha256": "278bcbf72088a01cbb1d018edacf80f3e3c462300a160f173c2ccf412bc74530",
+  "inputDimensions": [
+    3264,
+    2176
+  ],
+  "maxSize": 1600,
+  "quality": 82,
+  "format": "webp",
+  "outputSha256": "d6c117873eafeb0bdfc1633c0dbc2fea1f89cac041323282c366901fbe3efb23",
+  "outputDimensions": [
+    1600,
+    1067
+  ]
+}

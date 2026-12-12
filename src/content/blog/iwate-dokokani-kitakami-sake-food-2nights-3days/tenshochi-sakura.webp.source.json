@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-kitakami_tenshochi_sakura_2014",
+  "creator": "8-Forest",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakura_blossom_at_Tenshochi_Park_20140426-001.JPG",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "8-Forest / Wikimedia Commons",
+  "derivative": "記事用に長辺1200px以内へ縮小しWebP変換（品質80）。縦横比維持、切り抜き・色調補正・合成なし。派生物は同一ライセンスで公開。",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "organization": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakura_blossom_at_Tenshochi_Park_20140426-001.JPG"
+  },
+  "rights": {
+    "commercialUse": true,
+    "licenseName": "CC BY-SA 4.0",
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "2014年春、桜が咲く北上展勝地。Wikimedia Commonsの個別ファイルページを2026年12月13日に確認。"
+}

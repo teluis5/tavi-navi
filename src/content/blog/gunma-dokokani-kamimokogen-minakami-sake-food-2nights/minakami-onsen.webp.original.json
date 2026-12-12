@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "minakami_onsen",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AMinakami_Onsen_01.jpg"
+  },
+  "subject": {
+    "titleJa": "Minakami Onsen 01.jpg",
+    "description": "Minakami Onsen in Gunma, Japan."
+  },
+  "specs": {
+    "filename": "minakami_onsen.jpg",
+    "width": 2560,
+    "height": 1920,
+    "fileSizeBytes": 5503837
+  },
+  "rights": {
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "David Reilly from Philadelphia, USA"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AMinakami_Onsen_01.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Minakami_Onsen_01.jpg",
+    "retrievedAt": "2026-12-12T17:29:21.2870929Z"
+  },
+  "creator": "David Reilly from Philadelphia, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMinakami_Onsen_01.jpg"
+}

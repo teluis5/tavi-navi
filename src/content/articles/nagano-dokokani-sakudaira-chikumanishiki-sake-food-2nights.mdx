@@ -1,0 +1,58 @@
+---
+title: "どこかにビューーン！佐久平から千曲錦と佐久の食へ｜温泉宿も選べる2泊3日"
+description: "佐久平駅を起点に、千曲錦の売店・有料試飲と佐久の郷土食を楽しむ2泊3日。佐久平駅前のビジネスホテルと、予約制送迎のある春日温泉宿を比べる条件付きコースです。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "nagano"
+category: "モデルコース"
+season: "通年（宿送迎と店舗営業日を確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["saku"]
+tags: ["どこかにビューーン！", "佐久平駅", "千曲錦", "佐久の地酒", "佐久鯉", "2泊3日", "車なし", "条件付き", "モデルコース"]
+heroImageAsset: "nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/hero-open.webp"
+heroImageAlt: "佐久市相生町の交差点。"
+draft: false
+---
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgSakuAerial from '../blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-aerial-1975.webp';
+import metaSakuAerial from '../blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-aerial-1975.webp.source.json';
+import imgSakudairaCarp from '../blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-koi-dish.webp';
+import metaSakudairaCarp from '../blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-koi-dish.webp.source.json';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+
+<TrainCondition text="千曲錦の直売所は曜日で営業時間が異なり、不定休です。蔵見学は行わず、売店・試飲を訪問前に確認します。春日温泉の宿は佐久平駅から予約制送迎が案内されていますが、運行日・空席・発着時刻を宿に再確認してください。市内の飲食店と郷土料理の提供も旅行日ごとに確認が必要です。" />
+
+佐久平駅から徒歩で行ける酒蔵の直売所と、佐久の食をめぐる2泊3日です。千曲錦は直売・有料試飲を目的に訪ね、製造現場の見学とは区別します。2泊とも駅前にするか、2泊目を春日温泉へ移すかで宿の動線が変わるため、送迎の予約を先に確認してください。
+
+## 1日目：佐久平駅周辺で郷土食と地酒
+
+<TravelTimeline days={[
+  { dayNumber: 1, title: "佐久平駅 → 駅周辺の食と散策 → 佐久平泊", steps: [
+    { leadHeading: "佐久鯉を扱う中込駅前の三河屋食堂へ", areaLabel: "佐久平駅 → 中込駅", title: "佐久鯉のあらい（中込駅前の三河屋食堂とは別店舗の写真）", image: imgSakudairaCarp, imageMetadata: metaSakudairaCarp, isImageSample: true, categoryLabel: "郷土料理", points: ["佐久市観光ナビ掲載の佐久鯉・養殖魚の和食店。掲載営業時間は11:30〜14:00、17:15〜20:30、不定休", "佐久平駅からJR小海線で中込駅へ向かう列車を確認。日本酒の提供・銘柄、当日の営業、佐久鯉の提供状況は店へ確認"], transitDetail: { method: "JR小海線", route: "佐久平駅 → 中込駅前", specs: ["旅行日の運行と食事後の宿への戻りを確認。"] }, links: [{ label: "佐久市観光ナビ・中込駅前 三河屋食堂", href: "https://www.sakukankou.jp/spot/1360/" }, { label: "佐久市観光協会・佐久の地酒", href: "https://www.sakukankou.jp/feature/2267/" }] },
+    { leadHeading: "駅近のビジネスホテルか、春日温泉の宿泊を選ぶ", areaLabel: "佐久平駅・春日温泉", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
+      { alternativeLabel: "駅前ホテル", title: "佐久平プラザ21", categoryLabel: "ビジネスホテル", areaLabel: "佐久平駅蓼科口から徒歩約2分", points: ["駅前を拠点にでき、酒蔵の直売所や飲食店への移動を組み立てやすい", "ホテルと健康ランドの利用条件・営業時間を公式案内で確認"], links: [{ label: "佐久平プラザ21公式アクセス", href: "https://sakudaira.ikenotaira-resort.co.jp/sakudaira/access/" }] },
+      { alternativeLabel: "温泉旅館", title: "春日温泉 かすがの森", categoryLabel: "温泉旅館", areaLabel: "春日温泉", points: ["佐久平駅から無料送迎バスの案内あり。前日までに電話予約、満席の場合あり", "公式案内の送迎は佐久平駅14:30発・春日温泉9:45発。現行時刻・運行日を必ず宿に確認"], links: [{ label: "かすがの森公式アクセス・送迎", href: "https://www.kasuganomori.com/access/" }] }
+    ] }
+  ]},
+  { dayNumber: 2, title: "千曲錦の直売・試飲と佐久の食", steps: [
+    { leadHeading: "千曲錦の直売所で日本酒を選ぶ", areaLabel: "佐久市", title: "千曲錦・直売所", categoryLabel: "地酒", points: ["平日9:00〜16:00、土日祝10:00〜16:00が案内時間。不定休のため当日の営業を確認", "有料試飲あり。蔵見学は行わず、試飲受付・販売状況を訪問前に問い合わせる"], links: [{ label: "千曲錦・佐久市観光ナビ", href: "https://www.sakukankou.jp/spot/1447/" }, { label: "佐久市観光協会・佐久の地酒", href: "https://www.sakukankou.jp/feature/2267/" }] },
+    { leadHeading: "酒蔵の後は地元の食を合わせる", areaLabel: "佐久市内", title: "佐久の地酒に合う食事", categoryLabel: "郷土料理", points: ["佐久鯉や地元食材の料理店から、酒類提供・営業時間を確認して選ぶ", "駅前ホテル泊なら佐久平駅周辺へ戻り、春日温泉泊なら予約送迎の復路・宿の夕食条件を確認"] }
+  ]},
+  { dayNumber: 3, title: "佐久平駅へ戻り、食と土産を楽しんで帰路へ", steps: [
+    { leadHeading: "駅前または送迎バスで佐久平駅へ", areaLabel: "佐久市 → 佐久平駅", title: "佐久市中心部周辺の1975年空中写真", image: imgSakuAerial, imageMetadata: metaSakuAerial, isImageSample: true, categoryLabel: "交通", points: ["春日温泉からは予約制送迎を利用する想定。宿発時刻と列車接続を予約前に確認", "佐久平駅周辺で昼食・買物を追加する場合は列車時刻に合わせて調整"] }
+  ]}
+]} />
+
+<TransitBookingHub destination="佐久平・春日温泉" station="佐久平駅" pref="nagano" ticketType="dokokani" />
+
+## 交通・営業日の確認先
+
+- [千曲錦・佐久市観光ナビ](https://www.sakukankou.jp/spot/1447/)
+- [佐久平プラザ21・アクセス](https://sakudaira.ikenotaira-resort.co.jp/sakudaira/access/)
+- [かすがの森・送迎案内](https://www.kasuganomori.com/access/)
+
+<RelatedCourseCards pref="nagano" currentSlug="nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights" limit={3} />

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-tochigi-dokokani-nasushiobara-sake-food-2nights-3days-route-02",
+  "creator": "Kanohara",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hokigawa_river_and_Shiobara_valley_001.jpg",
+  "originalFile": "Hokigawa river and Shiobara valley 001.jpg",
+  "license": "Public domain (author release; no conditions)",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hokigawa_river_and_Shiobara_valley_001.jpg",
+  "creditText": "写真：Kanohara / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": false
+  },
+  "notes": "塩原温泉郷・塩釜温泉付近の箒川と渓谷。七ツ岩吊橋から撮影。",
+  "derivativeDimensions": {
+    "width": 800,
+    "height": 600,
+    "format": "WebP",
+    "quality": 80
+  }
+}

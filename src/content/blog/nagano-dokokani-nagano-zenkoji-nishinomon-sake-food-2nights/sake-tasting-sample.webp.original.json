@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "nagano_sake_tasting_sample",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ATasting_room_at_Cella_Masumi%2C_Miyasaka_Brewery.jpg"
+  },
+  "subject": {
+    "titleJa": "Tasting room at Cella Masumi, Miyasaka Brewery.jpg",
+    "description": "Tasting room at Cella Masumi, Miyasaka Brewery"
+  },
+  "specs": {
+    "filename": "nagano_sake_tasting_sample.jpg",
+    "width": 2448,
+    "height": 3264,
+    "fileSizeBytes": 2155699
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Ina-valley"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ATasting_room_at_Cella_Masumi%2C_Miyasaka_Brewery.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Tasting_room_at_Cella_Masumi%2C_Miyasaka_Brewery.jpg",
+    "retrievedAt": "2026-12-12T17:29:23.1162910Z"
+  },
+  "creator": "Ina-valley",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATasting_room_at_Cella_Masumi%2C_Miyasaka_Brewery.jpg"
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_Il8az",
+  "provider": {
+    "nameJa": "T-KIMURA",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/Il8az.html"
+  },
+  "subject": {
+    "titleJa": "宮城県 秋の鳴子峡",
+    "sourceFields": {
+      "photoNo": "NO.00000828",
+      "h1Raw": "秋田県 宮城県　秋の鳴子峡",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "宮城県北西部、江合川の支流大谷川にある峡谷。山をいれると豪快な峡谷は殆ど見えないが、秋の紅葉は素晴らしく、これまた豪快です。",
+      "photographerUrl": "https://app.find47.jp/ja/u/ugvpk",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS 7D",
+        "レンズ": "EF-S17-85mm f/4-5.6 IS USM",
+        "撮影日時": "2015-10-24 14:20:56 +0900",
+        "ISO感度": "800",
+        "露出時間": "1/250",
+        "露光補正値": "-1/3",
+        "絞り": "11.0",
+        "焦点距離": "17.0mm",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 417,
+      "downloads": 7650,
+      "latitude": 38.971394611326,
+      "longitude": 140.643017190886,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.971394611326,140.643017190886&ll=38.971394611326,140.643017190886&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/828/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/828/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2339 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/828/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "5184 x 3456 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/828/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "秋田県"
+  },
+  "specs": {
+    "filename": "find47_Il8az.jpg",
+    "width": 5184,
+    "height": 3456,
+    "fileSizeBytes": 13241097,
+    "sha256": "512d94791b0f893d7e9f9b027b75e4e090e5a1cd3f61b0c52ee3ee74167ae545"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 宮城県 秋の鳴子峡、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "宮城県 秋の鳴子峡（©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/Il8az.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=3.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/000/828/xl.jpg",
+    "retrievedAt": "2026-11-30T06:51:40.604619+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 宮城県 秋の鳴子峡、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "宮城県 秋の鳴子峡、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "宮城県 秋の鳴子峡、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "宮城県 秋の鳴子峡、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "宮城県 秋の鳴子峡（©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/Il8az.html"
+      },
+      "en": {
+        "text": "宮城県 秋の鳴子峡, ©T-KIMURA, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 宮城県 秋の鳴子峡 (©T-KIMURA, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/Il8az.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 宮城県 秋の鳴子峡、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  }
+}

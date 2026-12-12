@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-commons-hero-shinhanamaki-station-east",
+  "creator": "Yasu",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Shin-Hanamaki_Station_east_side.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "derivative": "WebP変換・長辺1200px以内に縮小（縦横比維持、トリミング・色補正・合成なし）。改変物も元画像と同じライセンスで共有。",
+  "creditText": "Yasu / Wikimedia Commons — JR新花巻駅東側（CC BY-SA 3.0）",
+  "titleJa": "JR新花巻駅東側",
+  "rightsEvidence": {
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:JR_East_Shin-Hanamaki_Station_east_side.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/JR_East_Shin-Hanamaki_Station_east_side.jpg",
+    "licenseEvidence": "Wikimedia Commonsの個別ファイルページにCC BY-SA 3.0と表示。商用利用・改変はライセンス条件に従い可能で、表示と同一ライセンス継承が必要。",
+    "modification": "記事表示用WebP変換、長辺1200px以内への縮小。縦横比維持、クロップ・色補正・合成なし。",
+    "licenseShareAlike": true
+  }
+}

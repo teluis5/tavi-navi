@@ -1,0 +1,17 @@
+{
+  "inputFile": "Kiritanpo in Akita 2024 Mar 27 07-33PM.jpeg",
+  "inputUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Kiritanpo_in_Akita_2024_Mar_27_07-33PM.jpeg",
+  "inputSha256": "7347917b91045f66a93389c2cd6e45d48a1dcdfd14457d6dbb104ebe4f259e41",
+  "inputDimensions": [
+    4032,
+    3024
+  ],
+  "maxSize": 1200,
+  "quality": 82,
+  "format": "webp",
+  "outputSha256": "21ea84869fcd2f5e8912cf4a9708030269255cbfdb9ea5b3e98b383fa4a22b50",
+  "outputDimensions": [
+    1200,
+    900
+  ]
+}

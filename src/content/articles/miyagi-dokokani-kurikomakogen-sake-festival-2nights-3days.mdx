@@ -1,0 +1,165 @@
+---
+title: "どこかにビューーン！くりこま高原駅から栗原の酒フェス・蔵巡りへ2泊3日"
+description: "2026年の初開催は終了し、次回日程は未発表。酒宴の翌日に宿泊者限定の蔵巡りバスがある場合を想定した、日程条件付き2泊3日案です。"
+heroImageAsset: "miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/hero.webp"
+heroImageAlt: "くりこま高原駅の東口に面した駅舎"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "miyagi"
+category: "モデルコース"
+season: "次回イベントの開催日発表後のみ"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["栗原市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import eventMealPhoto from '../blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/event-meal-sample.webp';
+import eventMealCredit from '../blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/event-meal-sample.webp.source.json';
+import kurikomaTownPhoto from '../blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/kurikoma-iwagasaki-townview.jpg';
+import kurikomaTownCredit from '../blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/kurikoma-iwagasaki-townview.jpg.source.json';
+
+2026年の初開催は、9月12日（土）にマルシェ・酒宴、13日（日）に宿泊者限定の蔵巡りバスツアーが別々に行われ、すでに終了しました。次回の日程・内容は未発表です。以下は同じ順序で開催される場合の条件付き案で、1日目に前泊、2日目に酒宴と対象宿泊施設への宿泊、3日目に蔵巡りバスと帰路を組みます。
+
+<TrainCondition text="2026年の初開催は終了済みで、次回日程は未発表です。2026年は9/12にマルシェ・酒宴、9/13に指定宿泊施設の宿泊者限定・事前予約制の蔵巡りバスが別日開催でした。次回も同じ日程構成とは限らないため、開催日・ツアー対象宿・集合解散場所・列車接続を主催者と旅行日別に確認できた場合のみ実施してください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "くりこま高原駅 → ホテルエポカ → 地元食",
+    "steps": [
+      {
+        "title": "くりこま高原駅に到着",
+        "points": [
+          "駅に隣接するホテルへ荷物を預け、開催日の案内・会場受付を確認します。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "くりこま高原駅 → ホテルエポカ"
+        }
+      },
+      {
+        "title": "イベント前日の食事と準備",
+        "image": eventMealPhoto,
+        "imageMetadata": eventMealCredit,
+        "isImageSample": true,
+        "points": [
+          "写真は寿司のイメージで、イベント会場の提供料理ではありません。",
+          "駅周辺で営業を確認できた飲食店を選び、翌日の酒宴に備えて早めに休みます。イベント前日の店舗営業・酒の提供は旅行日が決まってから確認してください。"
+        ],
+        "links": [
+          {
+            "label": "宮城県の酒フェス案内",
+            "href": "https://www.pref.miyagi.jp/soshiki/nh-khsgsin-e/sakefes8.html"
+          }
+        ]
+      },
+      {
+        "title": "ホテルエポカに宿泊",
+        "categoryLabel": "シティホテル",
+        "points": [
+          "1泊目は駅前に宿泊。イベント参加資格や食事付きプランを予約時に確認。"
+        ],
+        "links": [
+          {
+            "label": "ホテル公式",
+            "href": "https://epoca21.co.jp/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "栗原のマルシェ・酒宴、対象宿泊施設に宿泊",
+    "steps": [
+      {
+        "title": "マルシェと事前予約制の酒宴",
+        "points": [
+          "2026年はくりこま高原駅東側ロータリー周辺で12:00〜17:00にマルシェ、駅隣接のホテルエポカ21で18:00〜20:00に事前予約制の酒宴が行われました。次回も同じ会場・時間とは限らないため、案内が出たら予約方法、試飲条件、食事、開催時刻を確認します。"
+        ],
+        "links": [
+          {
+            "label": "宮城県・2026年初開催の案内",
+            "href": "https://www.pref.miyagi.jp/site/nh-khsgsin-e/sakefes.html"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "くりこま高原駅周辺 → マルシェ会場 → ホテルエポカ21",
+          "specs": [
+            "次回の会場・受付場所を確認"
+          ]
+        }
+      },
+      {
+        "title": "3日目の蔵巡りバス対象宿に宿泊",
+        "categoryLabel": "主催者指定の宿泊施設",
+        "points": [
+          "2026年の蔵巡りバスは指定宿泊施設の宿泊者限定でした。ホテルエポカが次回の対象施設になるかは未確認です。次回の対象宿一覧・予約条件を主催者に確認し、対象施設に予約が取れない場合は3日目のバスツアーを旅程に入れません。"
+        ],
+        "links": [
+          {
+            "label": "ホテルエポカ21公式",
+            "href": "https://epoca21.co.jp/"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩または主催者指定の移動",
+          "route": "酒宴会場 → 次回のツアー対象宿",
+          "specs": [
+            "対象宿と酒宴後の移動を確認"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "宿泊者限定の蔵巡りバスと帰路",
+    "steps": [
+      {
+        "title": "栗駒岩ヶ崎の町並みを眺めて、蔵巡りバスへ",
+        "image": kurikomaTownPhoto,
+        "imageMetadata": kurikomaTownCredit,
+        "points": [
+          "写真は2005年撮影の栗原市栗駒・岩ヶ崎の町並み遠景です。栗駒山、イベント会場、蔵巡りバスの車内や経路を写したものではありません。",
+          "2026年は8:00〜13:30のツアーでした。次回の日程・訪問蔵・集合解散場所・食事や試飲の内容・予約方法を主催者の案内で確認してください。ツアー終了後に駅へ戻る公共交通と、指定列車に間に合うかも旅行日別に確認します。"
+        ],
+        "transitDetail": {
+          "method": "主催者手配バス・公共交通",
+          "route": "対象宿 → 参加蔵 → 解散場所 → くりこま高原駅",
+          "specs": [
+            "次回ツアーの経路・解散時刻・駅への接続を確認"
+          ]
+        }
+      },
+      {
+        "title": "くりこま高原駅から帰路へ",
+        "points": [
+          "指定列車の発車時刻に合わせて駅へ戻ります。ツアー終了後に接続できる列車がない日程では、帰路を組める旅行日に変更します。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 2026年の初開催は終了済みです。次回開催日・日程構成は未発表であり、記事の行程は次回プログラムが発表された後に成立条件を再確認するための案です。
+- 2026年は9月12日（土）にマルシェと酒宴、13日（日）に指定宿泊施設宿泊者限定の蔵巡りバスが別日開催でした。DAY2に酒宴と蔵巡りをまとめないでください。
+- 次回の対象宿、宿泊日、酒宴会場、バス集合・解散場所、ツアー終了後の駅への移動は未確定です。指定宿が確認できない場合は、蔵巡りバスを含む行程は保留します。
+- 旅行日が決まったら、どこかにビューーン！の指定列車と会場・ツアー後の公共交通接続を確認してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [宮城県：栗原の酒フェスティバル2026初開催案内](https://www.pref.miyagi.jp/site/nh-khsgsin-e/sakefes.html)
+- [ホテルエポカ公式](https://epoca21.co.jp/)
+
+<TransitBookingHub destination="くりこま高原" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
+<RelatedCourseCards pref="miyagi" currentSlug="miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days" />
+

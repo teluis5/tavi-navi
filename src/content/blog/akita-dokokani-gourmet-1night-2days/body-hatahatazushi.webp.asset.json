@@ -1,0 +1,17 @@
+{
+  "inputFile": "Hatahatazushi in Akita 2024 Mar 28 02-42PM.jpeg",
+  "inputUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Hatahatazushi_in_Akita_2024_Mar_28_02-42PM.jpeg/1280px-Hatahatazushi_in_Akita_2024_Mar_28_02-42PM.jpeg",
+  "inputSha256": "534fc9fc5cf60c9d88887248fef73045ee29e81ae450cc4b4d2ee82a48e8c992",
+  "inputDimensions": [
+    1280,
+    960
+  ],
+  "maxSize": 1200,
+  "quality": 82,
+  "format": "webp",
+  "outputSha256": "0031eeb3615b161cb9a96f7cd444cc87ac9db002ca86a1c3e04bd91706bc5ecb",
+  "outputDimensions": [
+    1200,
+    900
+  ]
+}

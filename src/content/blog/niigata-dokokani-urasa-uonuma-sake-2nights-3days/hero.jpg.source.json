@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-minamiuonuma-paddy",
+  "creator": "Wsj at English Wikipedia (photo credited in file description to S. J. Wong)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minamiuonuma_Paddy.jpg",
+  "license": "Public domain (released by author)",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/File:Minamiuonuma_Paddy.jpg",
+  "creditText": "写真：S. J. Wong / Wikimedia Commons（パブリックドメイン）",
+  "derivative": "原本のJPEGをそのまま記事用ヒーローとして使用。切り抜き・色調変更なし。",
+  "provider": {
+    "nameJa": "Wsj at English Wikipedia",
+    "organization": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minamiuonuma_Paddy.jpg"
+  },
+  "rights": {
+    "commercialUse": true,
+    "licenseName": "Public domain; released by the author",
+    "attributionRequired": false,
+    "shareAlikeRequired": false
+  },
+  "notes": "2026年12月12日にWikimedia Commonsのファイルページで作者によるパブリックドメイン公開を確認。南魚沼市の田んぼと山並みを写した原本を使用。"
+}

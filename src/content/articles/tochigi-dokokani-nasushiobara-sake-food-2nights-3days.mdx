@@ -1,0 +1,214 @@
+---
+title: "どこかにビューーン！那須塩原駅から黒磯の地酒食と塩原温泉へ2泊3日"
+description: "那須塩原駅を起点に黒磯の地酒と料理、塩原温泉を公共交通で巡る2泊3日。店の営業日と路線バスの接続を確認して出発します。"
+heroImageAsset: "tochigi-dokokani-nasushiobara-sake-food-2nights-3days/hero.jpg"
+heroImageAlt: "雪の残る塩原温泉郷の足湯施設「湯っ歩の里」。建物と円形の園地が見える。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "tochigi"
+category: "モデルコース"
+season: "通年（営業・バス要確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["那須塩原市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import TochigiWagyuBentoSample from '../blog/tochigi-dokokani-nasushiobara-sake-food-2nights-3days/route-01.webp';
+import TochigiWagyuBentoSampleMeta from '../blog/tochigi-dokokani-nasushiobara-sake-food-2nights-3days/route-01.webp.source.json';
+import ShiobaraHokigawa from '../blog/tochigi-dokokani-nasushiobara-sake-food-2nights-3days/route-02.webp';
+import ShiobaraHokigawaMeta from '../blog/tochigi-dokokani-nasushiobara-sake-food-2nights-3days/route-02.webp.source.json';
+
+那須塩原駅に着いた後は在来線で黒磯へ。地酒に合う食事を楽しみ、翌日は路線バスで塩原温泉に向かう2泊3日案です。黒磯のペアリング店は現行の営業曜日を確認してから訪れます。
+
+<TrainCondition text="那須塩原駅から黒磯・塩原温泉へは在来線と路線バスを使います。黒磯の酒食店の営業日・予約、塩原線の運行日と帰りの便、温泉宿の送迎を旅行日ごとに確認してください。曜日は固定せず、火曜休館の施設を避ける組み方が基本です。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "那須塩原駅 → 黒磯の町歩きと酒食 → 黒磯泊",
+    "steps": [
+      {
+        "title": "那須塩原駅に到着",
+        "points": [
+          "指定列車で到着後、東北本線で黒磯駅へ。実際の接続・別運賃・荷物預かりは旅行日に確認します。"
+        ],
+        "transitDetail": {
+          "method": "JR東北本線",
+          "route": "那須塩原駅 → 黒磯駅",
+          "specs": [
+            "列車時刻・運賃は旅行日ごとに確認"
+          ]
+        }
+      },
+      {
+        "title": "栃木和牛弁当の写真例（宇都宮駅）",
+        "image": TochigiWagyuBentoSample,
+        "imageMetadata": TochigiWagyuBentoSampleMeta,
+        "isImageSample": true,
+        "points": [
+          "観光局のペアリング資料を参考に、営業を確認できた店で地元の酒と食事を。店名、営業時間、定休日、予約の要否を出発前に確認します。"
+        ],
+        "transitDetail": {
+          "method": "徒歩・在来線",
+          "route": "黒磯駅周辺を散策",
+          "specs": [
+            "掲載資料の店舗情報は現行営業を保証しません"
+          ]
+        }
+      },
+      {
+        "title": "駅前のビジネスホテルに宿泊",
+        "categoryLabel": "ビジネスホテル",
+        "points": [
+          "1泊目は駅近くを拠点にし、翌日のバス移動に備えます。宿名・空室・チェックイン条件を予約時に確認。"
+        ],
+        "links": [
+          {
+            "label": "東横INN那須塩原駅西口",
+            "href": "https://www.toyoko-inn.com/lp/new_open/00372/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "黒磯 → 塩原温泉 → 温泉街泊",
+    "steps": [
+      {
+        "title": "路線バスで塩原温泉へ",
+        "points": [
+          "塩原温泉行きバスの乗り場、運行日、所要時間と帰路便を確認してから乗車。"
+        ],
+        "transitDetail": {
+          "method": "路線バス",
+          "route": "黒磯・那須塩原エリア → 塩原温泉",
+          "specs": [
+            "訪問日の時刻表を確認"
+          ]
+        }
+      },
+      {
+        "title": "塩原温泉郷の箒川と渓谷を歩く",
+        "image": ShiobaraHokigawa,
+        "imageMetadata": ShiobaraHokigawaMeta,
+        "points": [
+          "温泉街を歩き、営業を確認した飲食店で地元料理と日本酒を楽しみます。酒の提供銘柄や夕食の営業は店へ直接確認。"
+        ],
+        "links": [
+          {
+            "label": "塩原温泉ビジターセンター：交通",
+            "href": "https://www.siobara.or.jp/vc/traffic.stm"
+          }
+        ]
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "塩原温泉の彩つむぎ",
+            "alternativeLabel": "温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "温泉街に泊まる案。夕朝食、地酒の提供、バス停からの送迎、チェックイン時刻は宿へ確認。現行の予約先URLは未確認。"
+            ],
+            "incomingTransitDetail": {
+              "method": "路線バス",
+              "route": "塩原温泉バス停 → 彩つむぎ",
+              "specs": [
+                "宿までの徒歩・送迎条件を確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "路線バス・徒歩",
+              "route": "宿 → 塩原温泉バス停 → 那須塩原駅",
+              "specs": [
+                "帰りの便と停留所を宿・バス会社に確認"
+              ]
+            },
+            "links": [
+              {
+                "label": "施設案内",
+                "href": "https://www.tochigiji.or.jp/spot/s13480/"
+              }
+            ]
+          },
+          {
+            "title": "東横INN那須塩原駅西口",
+            "alternativeLabel": "駅前ホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "塩原温泉から駅へ戻って泊まる案。最終バスの時刻と駅までの移動が成立する場合に選びます。"
+            ],
+            "incomingTransitDetail": {
+              "method": "路線バス",
+              "route": "塩原温泉 → 那須塩原駅",
+              "specs": [
+                "旅行日・季節の運行を確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "東横INN → 那須塩原駅"
+            },
+            "links": [
+              {
+                "label": "ホテル公式",
+                "href": "https://www.toyoko-inn.com/lp/new_open/00372/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "塩原温泉または駅前 → 那須塩原駅 → 帰路",
+    "steps": [
+      {
+        "title": "朝の散策と帰りの交通",
+        "points": [
+          "温泉街で朝食・散策をする場合は営業店とバス時刻を確認。駅前泊の場合は荷物をまとめ、指定列車に余裕を持って戻ります。"
+        ],
+        "transitDetail": {
+          "method": "路線バス・JR",
+          "route": "宿泊地 → 那須塩原駅",
+          "specs": [
+            "新幹線への接続は旅行日と指定列車に合わせて確認"
+          ]
+        }
+      },
+      {
+        "title": "那須塩原駅から帰路へ",
+        "points": [
+          "現地交通は新幹線の予約と別に手配します。駅での食事や買い物を含め、改札へ戻る時間を確保。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は施設の営業・蔵見学予約に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続をその都度確認してください。
+- 記載の宿は異なる宿泊スタイルの比較候補です。ホテルDBの料金は表示していません。宿の営業、食事、空室、予約先と駅までの移動を確かめてから決めてください。
+- 酒蔵見学・試飲は予約必須または受入日限定の場合があります。飲酒後は自動車・自転車を運転せず、公共交通・徒歩で移動してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [那須塩原市：交通アクセス](https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/shoko/shinoprofile/2767.html)
+- [塩原温泉ビジターセンター：交通](https://www.siobara.or.jp/vc/traffic.stm)
+- [那須塩原観光局：地酒と食のペアリング資料](https://nasushiobara-kanko.jp/wp-content/uploads/2025/12/%E3%81%A8%E3%81%A8%E3%81%86%E5%B7%A1%E3%82%8A%E6%97%85Vol.3-1.pdf)
+- [東横INN那須塩原駅西口](https://www.toyoko-inn.com/lp/new_open/00372/)
+- [彩つむぎ：施設案内](https://www.tochigiji.or.jp/spot/s13480/)
+
+<TransitBookingHub destination="那須塩原" station="那須塩原駅" pref="tochigi" ticketType="dokokani" />
+<RelatedCourseCards pref="tochigi" currentSlug="tochigi-dokokani-nasushiobara-sake-food-2nights-3days" />
+
+

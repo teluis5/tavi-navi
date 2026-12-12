@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "nagaoka_settaya",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ASettaya_02.jpg"
+  },
+  "subject": {
+    "titleJa": "Settaya 02.jpg",
+    "description": "Settaya, Nagaoka, Niigata Prefecture, Japan"
+  },
+  "specs": {
+    "filename": "nagaoka_settaya.jpg",
+    "width": 4928,
+    "height": 3264,
+    "fileSizeBytes": 6651904
+  },
+  "rights": {
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "nubobo"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ASettaya_02.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Settaya_02.jpg",
+    "retrievedAt": "2026-12-12T17:29:18.6166965Z"
+  },
+  "creator": "nubobo",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASettaya_02.jpg"
+}

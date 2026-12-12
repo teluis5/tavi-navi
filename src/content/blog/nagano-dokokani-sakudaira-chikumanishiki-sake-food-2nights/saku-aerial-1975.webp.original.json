@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "sakudaira_aerial",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ASaku_city_center_area_Aerial_photograph.1975.jpg"
+  },
+  "subject": {
+    "titleJa": "Saku city center area Aerial photograph.1975.jpg",
+    "description": "Saku city center area Aerial photograph.1975"
+  },
+  "specs": {
+    "filename": "sakudaira_aerial.jpg",
+    "width": 5210,
+    "height": 7676,
+    "fileSizeBytes": 29611728
+  },
+  "rights": {
+    "licenseName": "Attribution",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "国土交通省"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ASaku_city_center_area_Aerial_photograph.1975.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Saku_city_center_area_Aerial_photograph.1975.jpg",
+    "retrievedAt": "2026-12-12T17:50:09.3854438Z"
+  },
+  "creator": "国土交通省",
+  "license": "Attribution",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASaku_city_center_area_Aerial_photograph.1975.jpg"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "sakudaira_city_aioi",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ASaku-city_Aioicho.JPG"
+  },
+  "subject": {
+    "titleJa": "Saku-city Aioicho.JPG",
+    "description": "The Aioicho Intersection in Saku City, Nagano Prefecture, Japan"
+  },
+  "specs": {
+    "filename": "sakudaira_city_aioi.jpg",
+    "width": 1024,
+    "height": 768,
+    "fileSizeBytes": 415238
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "ごしたい人"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ASaku-city_Aioicho.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Saku-city_Aioicho.JPG",
+    "retrievedAt": "2026-12-12T17:50:40.0076066Z"
+  },
+  "creator": "ごしたい人",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASaku-city_Aioicho.JPG"
+}

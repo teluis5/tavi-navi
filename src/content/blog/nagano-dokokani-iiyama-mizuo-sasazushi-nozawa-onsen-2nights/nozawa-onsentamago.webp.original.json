@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "nozawa_onsentamago",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ANozawaonsen_onsentamago.jpg"
+  },
+  "subject": {
+    "titleJa": "Nozawaonsen onsentamago.jpg",
+    "description": ""
+  },
+  "specs": {
+    "filename": "nozawa_onsentamago.jpg",
+    "width": 1200,
+    "height": 900,
+    "fileSizeBytes": 454411
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": ""
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ANozawaonsen_onsentamago.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nozawaonsen_onsentamago.jpg",
+    "retrievedAt": "2026-12-12T17:29:22.0639115Z"
+  },
+  "creator": "",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANozawaonsen_onsentamago.jpg"
+}

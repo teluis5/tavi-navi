@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-morioka_asabiraki_2017",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Asabiraki_Co.,Ltd._in_Morioka_city_(38460205792).jpg"
+  },
+  "subject": {
+    "titleJa": "盛岡市のあさ開酒造",
+    "description": "Asabiraki brewery in Morioka"
+  },
+  "specs": {
+    "filename": "morioka_asabiraki_2017.jpg",
+    "width": 4608,
+    "height": 2592,
+    "fileSizeBytes": 2907232
+  },
+  "rights": {
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "shareAlikeRequired": false,
+    "creditNotice": "Satoshi KINOKUNI / Wikimedia Commons"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Asabiraki_Co.,Ltd._in_Morioka_city_(38460205792).jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Asabiraki_Co.%2CLtd._in_Morioka_city_%2838460205792%29.jpg",
+    "retrievedAt": "2026-12-12T18:25:31.267401+00:00"
+  },
+  "creator": "Satoshi KINOKUNI",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asabiraki_Co.,Ltd._in_Morioka_city_(38460205792).jpg"
+}

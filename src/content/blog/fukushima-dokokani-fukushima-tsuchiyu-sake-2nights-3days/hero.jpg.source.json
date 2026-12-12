@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-tsuchiyu-arakawa-river",
+  "creator": "Ka23 13",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukushima_20201101_102539.jpg",
+  "originalFile": "Fukushima_20201101_102539.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：Ka23 13 / Wikimedia Commons",
+  "derivative": "Wikimedia Commons Special:FilePath の width=1600 JPEG派生。",
+  "provider": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukushima_20201101_102539.jpg",
+    "organization": "Wikimedia Commons",
+    "nameJa": "Wikimedia Commons"
+  },
+  "rights": {
+    "shareAlikeRequired": true,
+    "commercialUse": true,
+    "attributionRequired": true
+  },
+  "notes": "土湯温泉の荒川大橋から下流を望む荒川。原本はWikimedia Commonsのファイルページに記載のFukushima 20201101 102539.jpg（4608×2592）。2026-12-13にファイルページのCC BY-SA 4.0表示を確認。Wikimedia Commonsのwidth=1600 JPEG派生を使用し、追加トリミングなし。"
+}

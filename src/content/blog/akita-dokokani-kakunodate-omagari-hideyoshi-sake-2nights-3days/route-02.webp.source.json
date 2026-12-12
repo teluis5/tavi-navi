@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days-route-02",
+  "creator": "掬茶",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suzuki_Brewery_(Hideyoshi)_20260905a.jpg",
+  "originalFile": "Suzuki Brewery (Hideyoshi) 20260905a.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：掬茶 / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "秋田県大仙市中仙地区の鈴木酒造店（秀よし）。",
+  "derivativeDimensions": {
+    "width": 1200,
+    "height": 800,
+    "format": "WebP",
+    "quality": 80
+  }
+}

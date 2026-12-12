@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "tsubame_station_hero",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ATsubane-Sanjo_Station_Tsubame_Entrance_Mar2022.jpg"
+  },
+  "subject": {
+    "titleJa": "Tsubane-Sanjo Station Tsubame Entrance Mar2022.jpg",
+    "description": "燕三条駅燕口（2022年3月）"
+  },
+  "specs": {
+    "filename": "tsubame_station_hero.jpg",
+    "width": 1568,
+    "height": 1044,
+    "fileSizeBytes": 349943
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Drph17"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ATsubane-Sanjo_Station_Tsubame_Entrance_Mar2022.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tsubane-Sanjo_Station_Tsubame_Entrance_Mar2022.jpg",
+    "retrievedAt": "2026-12-12T17:49:35.1637323Z"
+  },
+  "creator": "Drph17",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATsubane-Sanjo_Station_Tsubame_Entrance_Mar2022.jpg"
+}

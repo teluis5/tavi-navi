@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "joetsu_gangi_plaza",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3ATakada_Gangi-dori_Plaza_August2020.jpg"
+  },
+  "subject": {
+    "titleJa": "Takada Gangi-dori Plaza August2020.jpg",
+    "description": "高田本町通りの高田市役所跡に建設された「雁木通りプラザ」（2020年8月）"
+  },
+  "specs": {
+    "filename": "joetsu_gangi_plaza.jpg",
+    "width": 2364,
+    "height": 1773,
+    "fileSizeBytes": 1008375
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Drph17"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3ATakada_Gangi-dori_Plaza_August2020.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Takada_Gangi-dori_Plaza_August2020.jpg",
+    "retrievedAt": "2026-12-12T17:29:18.0227056Z"
+  },
+  "creator": "Drph17",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATakada_Gangi-dori_Plaza_August2020.jpg"
+}

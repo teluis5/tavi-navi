@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "nagano_zenkoji_alt",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AZenkoji-Nagano.JPG"
+  },
+  "subject": {
+    "titleJa": "Zenkoji-Nagano.JPG",
+    "description": "Zenkoji, a Buddhist temple in the city of Nagano, Nagano Prefecture, Japan."
+  },
+  "specs": {
+    "filename": "nagano_zenkoji_alt.jpg",
+    "width": 1595,
+    "height": 1064,
+    "fileSizeBytes": 273955
+  },
+  "rights": {
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Sl-Ziga"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AZenkoji-Nagano.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Zenkoji-Nagano.JPG",
+    "retrievedAt": "2026-12-12T17:50:03.8053686Z"
+  },
+  "creator": "Sl-Ziga",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AZenkoji-Nagano.JPG"
+}

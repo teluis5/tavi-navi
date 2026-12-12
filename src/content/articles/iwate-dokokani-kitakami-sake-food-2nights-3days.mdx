@@ -1,0 +1,202 @@
+---
+title: "どこかにビューーン！北上駅で地酒と北上牛を味わう2泊3日"
+description: "北上駅前の飲食店で地酒・海鮮・北上牛を味わい、市内の自然や文化も訪ねる車なし2泊3日案です。"
+heroImageAsset: "iwate-dokokani-kitakami-sake-food-2nights-3days/hero.webp"
+heroImageAlt: "JR北上駅の西口駅舎"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年（店舗営業を確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["北上市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import kitakamiSeafoodPhoto from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/kitakami-seafood-sample.webp';
+import kitakamiSeafoodCredit from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/kitakami-seafood-sample.webp.source.json';
+import tenshochiSakuraPhoto from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/tenshochi-sakura.webp';
+import tenshochiSakuraCredit from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/tenshochi-sakura.webp.source.json';
+
+北上駅周辺で地酒、海鮮、北上牛を楽しみ、市内の文化・自然スポットにも足を延ばす2泊3日です。飲食店の営業日に合わせ、徒歩や公共交通で巡ります。
+
+<TrainCondition text="巓升郭は北上駅近くで海鮮・北上牛・酒を扱う観光協会掲載店です。和風ダイニング遊彩は公式案内で金・土17:00〜21:30、月〜木は予約で営業としています。瀬美温泉の送迎は北上駅発14:00・17:00、宿発9:45の案内がありますが、宿泊者対象・事前予約制で枠に限りがあるため、予約時に運行と乗車口を確認してください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "北上駅 → 駅前の地酒食または瀬美温泉泊",
+    "steps": [
+      {
+        "title": "北上駅に到着",
+        "points": [
+          "指定列車で北上駅へ。瀬美温泉泊を選ぶ場合は14:00または17:00の予約送迎に間に合うことが条件です。市街泊なら駅前の飲食店へ歩きます。"
+        ]
+      },
+      {
+        "leadHeading": "市街泊なら巓升郭で北上牛・海鮮と地酒",
+        "title": "寿司盛り合わせのイメージ写真（Photock提供）",
+        "image": kitakamiSeafoodPhoto,
+        "imageMetadata": kitakamiSeafoodCredit,
+        "isImageSample": true,
+        "points": [
+          "写真はPhotockの寿司盛り合わせのイメージで、巓升郭の実際のメニューや北上牛ではありません。",
+          "巓升郭は北上観光協会の案内で海鮮・北上牛と多様な酒を扱う店。旅行日の営業、地酒の銘柄、予約を直接確認します。瀬美温泉泊を選ぶ場合は送迎時刻に合わせて先に出発するため、この市街夕食は行程から外し、宿の夕食・日本酒提供を予約時に確認します。"
+        ],
+        "links": [
+          {
+            "label": "巓升郭の案内",
+            "href": "https://kitakami-kanko.jp/location/tourism-8344/"
+          }
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "北上駅 → 駅前飲食店"
+        }
+      },
+      {
+        "title": "1泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "コンフォートホテル北上",
+            "alternativeLabel": "駅前ビジネスホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": ["北上駅東口から徒歩0分。市街の飲食店へ歩いて移動する案です。"],
+            "incomingTransitDetail": { "method": "徒歩", "route": "北上駅東口 → コンフォートホテル北上", "specs": ["ホテル公式案内は徒歩0分"] },
+            "transitDetail": { "method": "徒歩", "route": "ホテル → 北上駅東口" },
+            "links": [
+              { "label": "公式サイト・アクセス", "href": "https://www.choice-hotels.jp/hotel/kitakami/access/" },
+              { "label": "公式サイト・宿泊予約", "href": "https://www.choice-hotels.jp/hotel/kitakami/" }
+            ]
+          },
+          {
+            "title": "瀬美温泉",
+            "alternativeLabel": "山あいの温泉旅館",
+            "categoryLabel": "温泉旅館",
+            "points": ["北上駅から車で約25分の一軒宿。宿泊者向け無料送迎は宿泊予約媒体に駅発14:00・17:00、宿発9:45の記載がありますが、公式ページでは時刻を確認できていません。宿（0197-73-7294）に旅行日の運行・乗車場所・予約枠を直接確認し、便が確保できた場合に限る案です。取れなければ市街泊にします。"],
+            "incomingTransitDetail": { "method": "宿泊者向け予約送迎", "route": "北上駅 → 瀬美温泉", "specs": ["14:00または17:00発の予約可否と駅東西の乗り場を宿へ確認"] },
+            "transitDetail": { "method": "宿泊者向け予約送迎", "route": "瀬美温泉 → 北上駅", "specs": ["案内は9:45発。翌日の接続を確認"] },
+            "links": [
+              { "label": "北上観光協会・施設案内と連絡先", "href": "https://kitakami-kanko.jp/inn/semionsen/" },
+              { "label": "瀬美温泉公式サイト", "href": "https://www.semi-onsen.co.jp/" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "北上市内の文化・自然と地酒食 → 2泊目",
+    "steps": [
+      {
+        "title": "瀬美温泉泊なら送迎で北上駅へ戻る",
+        "points": ["瀬美温泉に泊まった場合は、宿の予約送迎で北上駅へ戻ってから市内を散策します。宿発9:45の便と乗車枠を予約時に確認してください。1泊目が駅前ホテルなら徒歩で北上駅へ。"],
+        "transitDetail": { "method": "宿泊者向け予約送迎・徒歩", "route": "瀬美温泉9:45発 → 北上駅／駅前ホテル泊 → 北上駅", "specs": ["送迎は宿へ事前予約し、行先駅で乗降できるか再確認"] }
+      },
+      {
+        "title": "北上展勝地の桜並木（2014年春の写真）",
+        "image": tenshochiSakuraPhoto,
+        "imageMetadata": tenshochiSakuraCredit,
+        "points": [
+          "写真は2014年4月に撮影された桜並木です。訪問日の開花状況を示すものではありません。",
+          "北上駅東口から桜並木入口（珊瑚橋付近）まで徒歩約20分の北上市立公園・展勝地を散策。公園施設の休業日や季節の開花状況を確認し、園内を歩いたら駅へ戻ります。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "北上駅東口 ⇔ 展勝地・桜並木入口",
+          "specs": [
+            "岩手県観光サイトの案内は桜並木入口まで徒歩約20分。園内の散策距離を見込む"
+          ]
+        },
+        "links": [{ "label": "岩手県観光サイト・展勝地アクセス", "href": "https://iwatetabi.jp/spots/4836/" }]
+      },
+      {
+        "title": "和風ダイニング遊彩で地酒と旬の料理",
+        "points": [
+          "公式案内では岩手の地酒や旬の食材を用意。金・土の17:00〜21:30が営業時間として掲載され、月〜木は予約で営業する場合があります。日曜の営業は公式ページで確認できないため、旅行日に電話で確かめ、予約してから訪問します。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "展勝地散策後、北上駅周辺へ戻る → 和風ダイニング遊彩"
+        },
+        "links": [{ "label": "和風ダイニング遊彩・公式サイト", "href": "https://yusai-kitakami.com/" }]
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "コンフォートホテル北上",
+            "alternativeLabel": "駅前ビジネスホテル",
+            "categoryLabel": "ビジネスホテル",
+            "points": [
+              "2泊目は北上駅東口前のホテルへ。遊彩から徒歩で戻り、翌朝も北上駅まで徒歩0分です。"
+            ],
+            "incomingTransitDetail": {
+              "method": "徒歩",
+              "route": "和風ダイニング遊彩 → コンフォートホテル北上"
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "コンフォートホテル北上 → 北上駅東口",
+              "specs": ["公式案内は徒歩0分"]
+            },
+            "links": [
+              { "label": "公式サイト・アクセス", "href": "https://www.choice-hotels.jp/hotel/kitakami/access/" },
+              { "label": "公式サイト・宿泊予約", "href": "https://www.choice-hotels.jp/hotel/kitakami/" }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "北上駅周辺の朝食・物産 → 北上駅 → 帰路",
+    "steps": [
+      {
+        "title": "北上の朝食と買い物",
+        "points": [
+          "営業を確認できた店や駅の物産を利用。温泉宿泊なら送迎・バスの運行日を先に確認します。"
+        ],
+        "transitDetail": {
+          "method": "徒歩・路線バス",
+          "route": "宿泊地 → 北上駅",
+          "specs": [
+            "指定列車への接続を確保"
+          ]
+        }
+      },
+      {
+        "title": "北上駅から帰路へ",
+        "points": [
+          "駅に余裕を持って戻り、指定列車に乗車します。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は施設と飲食店の営業に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続を確認してください。
+- 宿は駅前ビジネスホテル（コンフォートホテル北上）と山あいの温泉旅館（瀬美温泉）の異なるタイプを比較しています。瀬美温泉は1泊目のみ成立しやすい条件付き案です。公式情報で宿泊予約、送迎便・予約期限・空席を旅行日ごとに確認してください。料金・評価は掲載していません。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [北上市：地酒の紹介](https://www.city.kitakami.iwate.jp/life/kitakamishinoshokai/kitakamishinokanko/10/12684.html)
+- [北上観光コンベンション協会：巓升郭](https://kitakami-kanko.jp/location/tourism-8344/)
+- [北上観光コンベンション協会：瀬美温泉](https://kitakami-kanko.jp/inn/semionsen/)
+- [瀬美温泉：送迎時刻の予約案内参考](https://travel.yahoo.co.jp/00903438/access/)
+- [コンフォートホテル北上：アクセス](https://www.choice-hotels.jp/hotel/kitakami/access/)
+- [和風ダイニング遊彩：公式サイト](https://yusai-kitakami.com/)
+- [岩手県公式観光サイト：展勝地](https://iwatetabi.jp/spots/4836/)
+
+<TransitBookingHub destination="北上" station="北上駅" pref="iwate" ticketType="dokokani" />
+<RelatedCourseCards pref="iwate" currentSlug="iwate-dokokani-kitakami-sake-food-2nights-3days" />
+

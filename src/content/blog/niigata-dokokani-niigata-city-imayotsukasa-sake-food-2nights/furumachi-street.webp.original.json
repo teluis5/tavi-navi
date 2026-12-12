@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "niigata_furumachi",
+  "provider": {
+    "nameJa": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File%3AFurumachi_REFURU%2C_NEXT21%2C_Masaya-koji_Avenue_and_Furumachi-dori_Street%2C_Niigata_City%2C_August2023.jpg"
+  },
+  "subject": {
+    "titleJa": "Furumachi REFURU, NEXT21, Masaya-koji Avenue and Furumachi-dori Street, Niigata City, August2023.jpg",
+    "description": "古町ルフルとNEXT21を古町交差点から望む（柾谷小路・古町通 ふるまちモール7）（2023年8月、新潟市中央区）"
+  },
+  "specs": {
+    "filename": "niigata_furumachi.jpg",
+    "width": 1568,
+    "height": 1046,
+    "fileSizeBytes": 492448
+  },
+  "rights": {
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "commercialUse": true,
+    "derivativesAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "Drph17"
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File%3AFurumachi_REFURU%2C_NEXT21%2C_Masaya-koji_Avenue_and_Furumachi-dori_Street%2C_Niigata_City%2C_August2023.jpg",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Furumachi_REFURU%2C_NEXT21%2C_Masaya-koji_Avenue_and_Furumachi-dori_Street%2C_Niigata_City%2C_August2023.jpg",
+    "retrievedAt": "2026-12-12T17:29:19.6823218Z"
+  },
+  "creator": "Drph17",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFurumachi_REFURU%2C_NEXT21%2C_Masaya-koji_Avenue_and_Furumachi-dori_Street%2C_Niigata_City%2C_August2023.jpg"
+}

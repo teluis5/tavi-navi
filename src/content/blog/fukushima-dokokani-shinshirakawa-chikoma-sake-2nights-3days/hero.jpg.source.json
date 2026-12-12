@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-shirakawa-komine-castle",
+  "creator": "TAKA@P.P.R.S",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komine_Castle,_Shirakawa_City;_August_2010_(10).jpg",
+  "originalFile": "Komine_Castle,_Shirakawa_City;_August_2010_(10).jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "creditText": "写真：TAKA@P.P.R.S / Wikimedia Commons",
+  "derivative": "Wikimedia Commons Special:FilePath の width=1600 JPEG派生。",
+  "provider": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komine_Castle,_Shirakawa_City;_August_2010_(10).jpg",
+    "organization": "Wikimedia Commons",
+    "nameJa": "Wikimedia Commons"
+  },
+  "rights": {
+    "shareAlikeRequired": true,
+    "commercialUse": true,
+    "attributionRequired": true
+  },
+  "notes": "白河小峰城の石垣と門、松の木を含む城跡の景観。原本はWikimedia Commonsのファイルページに記載のKomine Castle, Shirakawa City; August 2010 (10).jpg（4288×2848）。2026-12-13にファイルページのCC BY-SA 2.0表示を確認。Wikimedia Commonsのwidth=1600 JPEG派生を使用し、追加トリミングなし。"
+}

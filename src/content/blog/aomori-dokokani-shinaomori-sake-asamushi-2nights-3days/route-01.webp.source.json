@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "commons-aomori-dokokani-shinaomori-sake-asamushi-2nights-3days-route-01",
+  "creator": "Joli Rumi",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Seafood_bowl.jpg",
+  "originalFile": "Japanese Seafood bowl.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：Joli Rumi / Wikimedia Commons",
+  "derivative": "Wikimedia Commonsの1200px以下の表示用ファイルを使用。長辺1200pxを上限に縮小し、WebP品質80で変換。追加トリミングなし。",
+  "rights": {
+    "commercialUse": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true
+  },
+  "notes": "海鮮丼の写真例。青森魚菜センターの店舗実物ではありません。",
+  "derivativeDimensions": {
+    "width": 675,
+    "height": 1200,
+    "format": "WebP",
+    "quality": 80
+  }
+}

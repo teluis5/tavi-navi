@@ -1,0 +1,240 @@
+---
+title: "どこかにビューーン！盛岡・いわて沼宮内駅からあさ開と岩手の酒食へ2泊3日"
+description: "盛岡駅またはいわて沼宮内駅を入口に、石神の丘・あさ開・盛岡市街・つなぎ温泉を公共交通で巡る2泊3日です。"
+heroImageAsset: "iwate-dokokani-morioka-asabiraki-2nights-3days/hero.webp"
+heroImageAlt: "岩山展望台から望む盛岡市街の景色"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "iwate"
+category: "モデルコース"
+season: "通年（見学予約・月曜休館を確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["盛岡市・岩手町"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+draft: false
+---
+import TrainCondition from '../../components/TrainCondition.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import asabirakiBreweryPhoto from '../blog/iwate-dokokani-morioka-asabiraki-2nights-3days/asabiraki-brewery.webp';
+import asabirakiBreweryCredit from '../blog/iwate-dokokani-morioka-asabiraki-2nights-3days/asabiraki-brewery.webp.source.json';
+import asabirakiNukazukePhoto from '../blog/iwate-dokokani-morioka-asabiraki-2nights-3days/asabiraki-nukazuke-sample.webp';
+import asabirakiNukazukeCredit from '../blog/iwate-dokokani-morioka-asabiraki-2nights-3days/asabiraki-nukazuke-sample.webp.source.json';
+
+盛岡駅起点では市街の地酒食から、いわて沼宮内駅起点では道の駅石神の丘と美術館から旅を始めます。どちらの駅に到着しても盛岡へ移動し、予約したあさ開の見学と市街の食を組み合わせます。
+
+<TrainCondition text="あさ開の見学は予約制で、9〜16時・受付15:30までの案内。予約は1週間前までとされます。いわて沼宮内駅から道の駅石神の丘は徒歩約20分、美術館は月曜休館。ホテル紫苑の駅送迎は3日前17時までの予約が必要ですが、酒蔵見学後の便との接続は別途確認してください。" />
+
+## 2泊3日のモデルコース
+
+<TravelTimeline days={[
+  {
+    "dayNumber": 1,
+    "title": "盛岡駅またはいわて沼宮内駅 → 立ち寄り → 盛岡泊",
+    "steps": [
+      {
+        "title": "到着駅別のスタートを選ぶ",
+        "alternatives": [
+          {
+            "title": "盛岡駅からスタート",
+            "alternativeLabel": "盛岡駅",
+            "points": [
+              "盛岡駅到着後、市街を歩いて地酒や郷土食の店へ。営業を確認した店で初日の食事を楽しみます。"
+            ],
+            "incomingTransitDetail": {
+              "method": "指定列車",
+              "route": "到着駅 → 盛岡駅"
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "盛岡駅 → 盛岡市街の宿"
+            },
+            "links": [
+              {
+                "label": "盛岡駅周辺のアクセス",
+                "href": "https://morioka.metropolitan.jp/access/"
+              }
+            ]
+          },
+          {
+            "title": "いわて沼宮内駅から道の駅石神の丘へ",
+            "alternativeLabel": "いわて沼宮内駅",
+            "points": [
+              "道の駅石神の丘と隣接美術館へ。駅から徒歩約20分、産直9〜18時・レストラン10:30〜18時の案内。美術館は月曜休館です。"
+            ],
+            "incomingTransitDetail": {
+              "method": "指定列車",
+              "route": "到着駅 → いわて沼宮内駅"
+            },
+            "transitDetail": {
+              "method": "IGRいわて銀河鉄道",
+              "route": "いわて沼宮内駅 → 盛岡駅",
+              "specs": [
+                "道の駅から駅へ戻る時間とIGR接続を確認"
+              ]
+            },
+            "links": [
+              {
+                "label": "道の駅施設案内",
+                "href": "https://isigaminooka.jp/guide/guidance/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "盛岡駅周辺のホテルに宿泊",
+        "categoryLabel": "シティホテル",
+        "points": [
+          "どちらの駅を入口にしても、1泊目は盛岡市街に移動。ホテルと飲食店の予約を確認。"
+        ],
+        "links": [
+          {
+            "label": "ホテルメトロポリタン盛岡",
+            "href": "https://morioka.metropolitan.jp/access/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 2,
+    "title": "盛岡市街 → あさ開 → 地酒食 → 2泊目",
+    "steps": [
+      {
+        "leadHeading": "あさ開を予約見学",
+        "title": "盛岡市にあるあさ開の蔵外観",
+        "image": asabirakiBreweryPhoto,
+        "imageMetadata": asabirakiBreweryCredit,
+        "points": [
+          "路線バスで松尾町停留所へ向かい、徒歩約3分で酒蔵へ。9〜16時、受付15:30までの案内。見学予約は1週間前までとされるため、開始時刻と受入れを確定してください。"
+        ],
+        "transitDetail": {
+          "method": "岩手県交通バス・徒歩",
+          "route": "盛岡駅 → 松尾町 → あさ開",
+          "specs": [
+            "訪問日の路線・見学予約を確認"
+          ]
+        },
+        "links": [
+          {
+            "label": "あさ開の予約案内",
+            "href": "https://www.asabiraki-net.jp/contact/"
+          }
+        ]
+      },
+      {
+        "title": "あさ開の米焼酎「鬼之手」と糠漬けの例",
+        "image": asabirakiNukazukePhoto,
+        "imageMetadata": asabirakiNukazukeCredit,
+        "isImageSample": true,
+        "points": [
+          "写真はあさ開製の米焼酎「鬼之手」と糠漬けの例です。訪問店の実際のメニューではなく、米焼酎は日本酒とは別のお酒です。",
+          "市街に戻り、営業確認済みの店で食事。宿の温泉送迎に乗る場合は出発時刻・予約締切に合わせて行程を調整。"
+        ],
+        "transitDetail": {
+          "method": "路線バス・徒歩",
+          "route": "あさ開 → 盛岡市街"
+        }
+      },
+      {
+        "title": "2泊目の宿を選ぶ",
+        "alternatives": [
+          {
+            "title": "ホテルメトロポリタン盛岡",
+            "alternativeLabel": "駅前ホテル",
+            "categoryLabel": "シティホテル",
+            "points": [
+              "盛岡駅近くで泊まる案。翌朝、到着駅がいわて沼宮内の場合もIGRで戻れます。"
+            ],
+            "incomingTransitDetail": {
+              "method": "徒歩・路線バス",
+              "route": "盛岡市街 → 盛岡駅"
+            },
+            "transitDetail": {
+              "method": "徒歩・IGR",
+              "route": "ホテル → 盛岡駅またはいわて沼宮内駅"
+            },
+            "links": [
+              {
+                "label": "アクセス",
+                "href": "https://morioka.metropolitan.jp/access/"
+              }
+            ]
+          },
+          {
+            "title": "ホテル紫苑",
+            "alternativeLabel": "つなぎ温泉",
+            "categoryLabel": "温泉旅館",
+            "points": [
+              "つなぎ温泉に泊まる案。盛岡駅発15時の予約制送迎、ホテル発9:50の案内があり、送迎は3日前17時までに予約。見学後の移動が便に合わない場合は市街泊にします。"
+            ],
+            "incomingTransitDetail": {
+              "method": "予約制送迎・路線バス",
+              "route": "盛岡駅 → ホテル紫苑",
+              "specs": [
+                "送迎予約と見学後の接続を確認"
+              ]
+            },
+            "transitDetail": {
+              "method": "予約制送迎・IGR",
+              "route": "ホテル紫苑 → 盛岡駅 → いわて沼宮内駅",
+              "specs": [
+                "送迎・IGRの接続を確認"
+              ]
+            },
+            "links": [
+              {
+                "label": "送迎案内",
+                "href": "https://www.hotel-shion.com/access/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "dayNumber": 3,
+    "title": "盛岡市街またはつなぎ温泉 → 選択した帰着駅",
+    "steps": [
+      {
+        "title": "朝食と駅までの移動",
+        "points": [
+          "盛岡駅へ戻る場合と、いわて沼宮内駅から帰る場合でIGR接続が異なります。到着駅と同じ駅へ戻る列車・宿送迎を確認します。"
+        ],
+        "transitDetail": {
+          "method": "路線バス・宿送迎・IGR",
+          "route": "宿泊地 → 盛岡駅またはいわて沼宮内駅",
+          "specs": [
+            "選んだ帰着駅への経路を旅行日ごとに確認"
+          ]
+        }
+      },
+      {
+        "title": "指定列車で帰路へ",
+        "points": [
+          "盛岡駅またはいわて沼宮内駅へ余裕を持って戻り、指定列車に乗車します。"
+        ]
+      }
+    ]
+  }
+]} />
+
+## 予約前に確認
+
+- 旅行日は蔵の受入日・飲食店営業に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続を確認してください。
+- 宿の候補は宿泊スタイルを比べるためのものです。ホテルDB料金・評価は載せていません。宿の営業、食事、予約先、駅までの移動を旅行日に確認してください。
+- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
+- [道の駅石神の丘：施設案内](https://isigaminooka.jp/guide/guidance/)
+- [岩手県公式観光サイト：道の駅石神の丘](https://iwatetabi.jp/spots/5938/)
+- [岩手県公式観光サイト：あさ開](https://iwatetabi.jp/spots/5944/)
+- [あさ開：見学予約案内](https://www.asabiraki-net.jp/contact/)
+- [ホテルメトロポリタン盛岡：アクセス](https://morioka.metropolitan.jp/access/)
+- [ホテル紫苑：アクセス・送迎](https://www.hotel-shion.com/access/)
+
+<TransitBookingHub destination="盛岡・いわて沼宮内駅" station="盛岡駅・いわて沼宮内駅" pref="iwate" ticketType="dokokani" />
+<RelatedCourseCards pref="iwate" currentSlug="iwate-dokokani-morioka-asabiraki-2nights-3days" />
+

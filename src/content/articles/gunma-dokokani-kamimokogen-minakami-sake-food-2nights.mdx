@@ -1,0 +1,58 @@
+---
+title: "どこかにビューーン！上毛高原から水上温泉へ｜地酒と山の食を楽しむ2泊3日"
+description: "上毛高原駅から水上温泉方面へ進み、地酒店の試飲と温泉滞在を組み合わせる2泊3日の条件付きモデルコース。送迎・路線バスの運行日と宿の食事条件を確認して計画します。"
+pubDate: 2026-12-12
+lang: "ja"
+pref: "gunma"
+category: "モデルコース"
+season: "通年（交通・宿泊条件は季節ごとに確認）"
+departure: "tokyo"
+duration: "2泊3日"
+cities: ["minakami"]
+tags: ["どこかにビューーン！", "上毛高原駅", "水上温泉", "群馬の地酒", "日本酒に合う食事", "2泊3日", "車なし", "モデルコース"]
+heroImageAsset: "gunma-dokokani-kamimokogen-minakami-sake-food-2nights/hero.webp"
+heroImageAlt: "谷川岳の一ノ倉沢。緑の谷の奥に岩壁が迫る夏の景色。"
+draft: false
+---
+import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgMinakamiOnsen from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/minakami-onsen.webp';
+import metaMinakamiOnsen from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/minakami-onsen.webp.source.json';
+import imgMinakamiSource from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/minakami-onsen-street.webp';
+import metaMinakamiSource from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/minakami-onsen-street.webp.source.json';
+import TrainCondition from '../../components/TrainCondition.astro';
+import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+
+
+<TrainCondition text="水上温泉方面の路線バスは便数が限られ、宿の送迎は予約制・季節別です。旅行日の上毛高原駅到着時刻と送迎便を照合してください。滝澤酒店の営業時間・定休日は2022年版の観光ガイド記載で、現行情報を訪問前に要確認。酒蔵見学ではなく、地酒店での試飲・買物と地元の食を楽しむ案です。" />
+
+上毛高原駅から先も路線バスや宿の送迎を使って水上温泉へ進む、2泊3日の暫定コースです。2日目は水上駅周辺の地酒店「滝澤」を訪ね、群馬の地酒と山の食を組み合わせます。旅館や飲食店で扱う銘柄・献立、当日の交通は予約前に確認してください。
+
+## 1日目：上毛高原駅から水上温泉へ
+
+<TravelTimeline days={[
+  { dayNumber: 1, title: "上毛高原駅 → 水上温泉方面 → 温泉宿泊", steps: [
+    { leadHeading: "到着後は駅周辺で昼食をとり、移動前に交通を確認", areaLabel: "上毛高原駅", title: "駅周辺の食事と乗り継ぎ確認", categoryLabel: "ご当地グルメ", points: ["到着時刻に合わせて食事を取り、宿の送迎または路線バスの発車時刻を確認", "水上方面のバスは旅行日・季節で運行が異なるため、乗車前に公式案内を確認"], links: [{ label: "みなかみ町観光協会・交通アクセス", href: "https://www.enjoy-minakami.jp/access/" }] },
+    { leadHeading: "選んだ宿へ移動し、温泉と地元の夕食を楽しむ", areaLabel: "水上温泉・藤原方面", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
+      { alternativeLabel: "温泉リゾート", title: "ホテルサンバード", categoryLabel: "リゾートホテル", areaLabel: "藤原・奥利根温泉", points: ["上毛高原駅から無料送迎バス約50分。前日までの予約が必要", "送迎時間と運行季節を公式案内で確認。夕食の地酒・料理内容は宿へ確認"], links: [{ label: "ホテルサンバード公式アクセス", href: "https://hotel-sunbird.com/access/" }] },
+      { alternativeLabel: "温泉旅館", title: "KKR水上 水明荘", categoryLabel: "温泉旅館", areaLabel: "水上温泉・大穴", points: ["上毛高原駅から予約制送迎の案内あり。水曜運休の条件や旅行日の運行を確認", "送迎が合わない場合は路線バスを乗り継いで水上駅から移動する案。夕食内容は宿へ確認"], links: [{ label: "KKR水上 水明荘公式アクセス", href: "https://minakami.kkr.or.jp/access/post/" }] }
+    ] }
+  ]},
+  { dayNumber: 2, title: "水上温泉 → 水上駅周辺の地酒店 → 温泉宿へ戻る", steps: [
+    { leadHeading: "水上駅周辺で滝澤酒店の試飲・買物", areaLabel: "水上駅周辺", title: "水上温泉街の一景（滝澤酒店の写真ではありません）", image: imgMinakamiOnsen, imageMetadata: metaMinakamiOnsen, isImageSample: true, categoryLabel: "地酒", points: ["2022年版の観光ガイドには10:00〜18:00、水曜・第2火曜休と記載。現行の営業時間・定休日、臨時休業、試飲条件は訪問前に確認", "宿から水上駅までの往復は路線バス・送迎を優先し、便が合わない場合に限りタクシーを検討"], links: [{ label: "みなかみ観光ガイド（2022年版・酒/買物情報）", href: "https://www.enjoy-minakami.jp/pdf/parfectguide2022.pdf#page=16" }, { label: "みなかみ町観光協会・交通アクセス", href: "https://www.enjoy-minakami.jp/access/" }] },
+    { leadHeading: "予約制の魚信で魚料理を味わう案", areaLabel: "水上温泉街", title: "水上温泉の源泉と温泉街（魚信の店舗・料理写真ではありません）", image: imgMinakamiSource, imageMetadata: metaMinakamiSource, isImageSample: true, categoryLabel: "郷土料理", points: ["みなかみ町観光協会掲載の営業時間は17:30〜22:00（最終入店20:00）、予約制・不定休。予約時に営業日を確認", "群馬の日本酒の提供・銘柄は公開情報で確認できていないため、予約時に問い合わせ。KKR水明荘泊など水上温泉街から往復できる宿向け。遠方のホテルサンバード泊は宿の夕食を選び、地酒提供を確認"], links: [{ label: "みなかみ町観光協会・魚信", href: "https://www.enjoy-minakami.jp/spot/8161/" }, { label: "魚信公式サイト", href: "https://www.minakami-uoshin.jp/" }] }
+  ]},
+  { dayNumber: 3, title: "水上温泉 → 上毛高原駅 → 帰路", steps: [
+    { leadHeading: "宿の送迎または路線バスで上毛高原駅へ", areaLabel: "水上温泉 → 上毛高原駅", title: "駅へ戻る", categoryLabel: "交通", points: ["送迎予約の有無と出発時刻を宿に確認。路線バスを使う場合は旅行日の時刻表を確認", "到着便の遅れや乗継ぎを見込んで駅へ戻り、駅周辺で食事・土産を追加"] }
+  ]}
+]} />
+
+<TransitBookingHub destination="水上温泉・みなかみ" station="上毛高原駅" pref="gunma" ticketType="dokokani" />
+
+## 交通・営業日の確認先
+
+- [みなかみ町観光協会・交通アクセス](https://www.enjoy-minakami.jp/access/)
+- [ホテルサンバード・送迎案内](https://hotel-sunbird.com/access/)
+- [KKR水上 水明荘・アクセス](https://minakami.kkr.or.jp/access/post/)
+
+<RelatedCourseCards pref="gunma" currentSlug="gunma-dokokani-kamimokogen-minakami-sake-food-2nights" limit={3} />
