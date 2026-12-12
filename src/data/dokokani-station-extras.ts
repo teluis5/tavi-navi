@@ -42,7 +42,7 @@ import stationPhoto38 from "../content/blog/iwate-dokokani-shinhanamaki-kenji-1n
 import stationPhoto39 from "../content/blog/iwate-dokokani-shinhanamaki-dowamura-1night-2days/find47_2HOIJ.jpg";
 import stationPhoto40 from "../content/blog/yamagata-dokokani-yonezawa-uesugi-1night-2days/yamagata_1795.jpg";
 import stationPhoto41 from "../content/blog/yamagata-dokokani-yonezawa-sake-1night-2days/yamagata_1793.jpg";
-import stationPhoto42 from "../content/blog/yamagata-dokokani-yonezawa-onogawa-1night-2days/yamagata_1529.jpg";
+import stationPhoto42 from "../content/blog/yamagata-dokokani-yonezawa-onogawa-1night-2days/onogawa-street.jpg";
 import stationPhoto43 from "../content/blog/fukushima-dokokani-koriyama-bandaiatami-1night-2days/find47_oPFGC.jpg";
 import stationPhoto44 from "../content/blog/fukushima-dokokani-koriyama-inawashiro-1night-2days/find47_UbH5J.jpg";
 import stationPhoto45 from "../content/blog/iwate-dokokani-ichinoseki-hiraizumi-1night-2days/find47_j0xeh.jpg";
@@ -104,7 +104,7 @@ export const coursePhotos: Record<string, { image: ImageMetadata; title: string;
   "/iwate/dokokani-shinhanamaki-dowamura-1night-2days/": { image: stationPhoto39, title: "遠野市の宮守川橋梁を走るSL銀河の特別運行（2014年撮影）。この場所は行程外で、列車は2023年に運行を終了しました。", credit: "めがね橋を走るSL銀河ナイトクルーズ、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/2HOIJ.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/yamagata/dokokani-yonezawa-uesugi-1night-2days/": { image: stationPhoto40, title: "上杉神社", credit: "写真提供：山形県", sourceUrl: "https://yamagatakanko.com/photos/detail_1795.html", licenseUrl: "" },
   "/yamagata/dokokani-yonezawa-sake-1night-2days/": { image: stationPhoto41, title: "上杉家御廟所", credit: "写真提供：山形県", sourceUrl: "https://yamagatakanko.com/photos/detail_1793.html", licenseUrl: "" },
-  "/yamagata/dokokani-yonezawa-onogawa-1night-2days/": { image: stationPhoto42, title: "小野川温泉", credit: "写真提供：山形県", sourceUrl: "https://yamagatakanko.com/photos/detail_1529.html", licenseUrl: "" },
+  "/yamagata/dokokani-yonezawa-onogawa-1night-2days/": { image: stationPhoto42, title: "小野川温泉の中心街", credit: "妖精書士 / Wikimedia Commons（CC0 1.0）", sourceUrl: "https://commons.wikimedia.org/wiki/File:Onogawa_onsen_street.jpg", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/" },
   "/fukushima/dokokani-koriyama-bandaiatami-1night-2days/": { image: stationPhoto43, title: "猪苗代町の達沢不動滝（6月撮影）。写真の場所は磐梯熱海のこの行程に含まれません。", credit: "猪苗代町 達沢不動滝、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/oPFGC.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/fukushima/dokokani-koriyama-inawashiro-1night-2days/": { image: stationPhoto44, title: "猪苗代町の観音寺川の春。写真の場所はこの行程に含まれません。", credit: "猪苗代町 観音寺川の桜、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/UbH5J.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/iwate/dokokani-ichinoseki-hiraizumi-1night-2days/": { image: stationPhoto45, title: "一関市にある厳美渓の夏。写真の場所はこの平泉の行程には含まれません。", credit: "岩手県一関市 厳美渓、©T-KIMURA、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/j0xeh.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
@@ -211,7 +211,8 @@ export const stationHotelKeys: Record<string, string[]> = {
   "yonezawa": [
     "hotel31472",
     "hotel84591",
-    "hotel29675"
+    "hotel29675",
+    "hotel109154"
   ],
   "koriyama": [
     "hotel53174",

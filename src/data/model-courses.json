@@ -294,6 +294,28 @@
     "routeIds": []
   },
   {
+    "id": "yamagata-dokokani-yonezawa-onogawa-1night-2days",
+    "stationId": "yonezawa",
+    "nights": 1,
+    "transportModes": [
+      "shinkansen",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "小野川温泉",
+      "温泉街散策",
+      "温泉宿",
+      "車なし"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [
+      "109154"
+    ],
+    "routeIds": []
+  },
+  {
     "id": "akita-dokokani-omagari-yokote-1night-2days",
     "stationId": "omagari",
     "nights": 1,
