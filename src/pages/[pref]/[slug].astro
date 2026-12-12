@@ -207,7 +207,7 @@ if (props.pageType === 'article') {
           <div class="e-hero-img-wrap">
             <img
               src={heroImage}
-              alt={article.data.title}
+              alt={article.data.heroImageAlt || article.data.title}
               width="1200"
               height="630"
             />

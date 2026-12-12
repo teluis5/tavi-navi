@@ -21,6 +21,7 @@ const articles = defineCollection({
       cities: z.array(z.string()).default([]), // e.g. ["furano", "biei"]
       heroImage: z.string().optional(),
       heroImageAsset: z.string().optional(),
+      heroImageAlt: z.string().optional(),
       tags: z.array(z.string()).default([]),
       draft: z.boolean().default(false),
     }),
