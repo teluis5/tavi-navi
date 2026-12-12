@@ -348,6 +348,10 @@
       "hotelEpoca"
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16180/16180.jpg",
+    "localImagePaths": [
+      "src/content/blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/hotel-local-16180-twin-room.jpg"
+    ],
+    "imageLayout": "carousel",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16180%2F16180.html",
     "yahooUrl": "https://travel.yahoo.co.jp/00916577/",
     "jalanUrl": "https://www.jalan.net/yad314663/"
