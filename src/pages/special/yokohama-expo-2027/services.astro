@@ -1,0 +1,136 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { Icon } from 'astro-icon/components';
+import ExpoGuideNav from '../../../components/ExpoGuideNav.astro';
+import '../../../styles/expo-detail.css';
+
+const title = '横浜花博 会場内の食事・手荷物・貸出サービス案内';
+const description =
+  'GREEN×EXPO 2027の会場内で予定されている飲食店・コンビニ・手荷物預かりと、車いす・ベビーカー貸出の公式情報を整理。未確定の項目と来場前に確認することも案内します。';
+---
+
+<Layout title={title} description={description}>
+  <article class="page expo-detail">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <a href="/">トップ</a><span aria-hidden="true"> / </span>
+      <a href="/special/yokohama-expo-2027/">横浜花博特設ガイド</a><span aria-hidden="true"> / </span>
+      <span>会場内サービス</span>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-icon"><Icon name="heroicons:shopping-bag" aria-hidden="true" /></div>
+      <p class="eyebrow">FOOD &amp; VENUE SERVICES</p>
+      <h1>会場内の食事・手荷物・貸出サービス</h1>
+      <p>
+        園内で食事や買い物をする場所、大きな荷物の扱い、車いす・ベビーカーの貸出情報をまとめました。出店計画や利用条件は変更されるため、来場前に公式案内も確認してください。
+      </p>
+    </header>
+
+    <section class="block" aria-labelledby="food-title">
+      <h2 id="food-title">食事や買い物はエリアごとに</h2>
+      <p class="lead">
+        2026年11月30日の第42回理事会資料には、ゲートや複数のビレッジに出店予定の飲食店・売店が掲載されています。以下は計画段階の情報です。営業時間、メニュー、店舗位置は今後変更される場合があります。
+      </p>
+      <div class="service-grid">
+        <section class="service-card">
+          <h3>ゲート周辺</h3>
+          <ul>
+            <li>HIBIYA-KADAN GREEN &amp; CAFÉ</li>
+            <li>くくる＆らぽっぽ GREEN×EXPO 2027 STORE（テラスを含む120席の計画）</li>
+            <li>ローソン GREEN×EXPO 2027 メインゲート店</li>
+          </ul>
+        </section>
+        <section class="service-card">
+          <h3>西GXビレッジ</h3>
+          <ul>
+            <li>The Iris（フランス各地の料理を月替わりで提供する計画）</li>
+            <li>パナフ アフリカン・ダイニング・ホール</li>
+            <li>弁当、パン、しらす天などのテイクアウト店やローソン</li>
+          </ul>
+        </section>
+        <section class="service-card">
+          <h3>農と食ビレッジ</h3>
+          <ul>
+            <li>「ニッポンのれんめぐり～食と農と祭EXPO～」（450席の計画）</li>
+            <li>ワールドフードコート（304席の計画）</li>
+            <li>Bunga Rasa、崎陽軒、Italian Gelato など</li>
+          </ul>
+        </section>
+        <section class="service-card">
+          <h3>キッズビレッジなど</h3>
+          <ul>
+            <li>ハイジカフェ（車いす席を含む店内97席・テラス20席の計画）</li>
+            <li>ファミリーマート GREEN×EXPO 2027店</li>
+            <li>クレープやドーナツなど、休憩中に買いやすい店も予定</li>
+          </ul>
+        </section>
+      </div>
+      <p class="source">
+        出店者と席数の出典：<a href="https://expo2027yokohama.or.jp/assets/docs/news/07_dai42kairijikaisiryouissiki.pdf#page=29" target="_blank" rel="noopener noreferrer">GREEN×EXPO 2027 第42回理事会資料（園内出店者一覧・PDF）</a>。店舗配置図はイメージとして掲載されています。
+      </p>
+      <p class="source">
+        公式FAQでも店舗の場所・営業時間・メニューは調整中と案内されています。最新情報は<a href="https://expo2027yokohama.or.jp/faq/content/" target="_blank" rel="noopener noreferrer">公式FAQ「コンテンツ」</a>でご確認ください。
+      </p>
+    </section>
+
+    <section class="block" aria-labelledby="payment-title">
+      <h2 id="payment-title">会場内の支払い方法</h2>
+      <div class="notice">
+        <p>飲食・物販の支払いはキャッシュレス決済を予定していますが、利用できる決済手段やチャージ方法は調整中です。使う予定の決済方法が会場で使えるか、来場前に公式FAQで確認してください。</p>
+      </div>
+      <p class="source">出典：<a href="https://expo2027yokohama.or.jp/faq/content/" target="_blank" rel="noopener noreferrer">GREEN×EXPO 2027 公式FAQ「会場内のコンテンツ・支払い」</a></p>
+    </section>
+
+    <section class="block" aria-labelledby="baggage-title">
+      <h2 id="baggage-title">大きな荷物は駅で預けてから来場</h2>
+      <ul class="notes">
+        <li>キャリーケース・キャリーカートは大きさにかかわらず会場へ持ち込めません。キャスター付きリュックも持ち込み禁止です。</li>
+        <li>そのほかの荷物も、幅600mm×高さ400mm×奥行900mmを超えるものは入場できません。大型荷物はシャトルバスへの持ち込みも控え、駅のロッカーなどへ預けてから来場するよう公式が案内しています。</li>
+        <li>第42回理事会資料にはゲート周辺のヤマト運輸「宅配・手荷物預かりカウンター」が掲載されています。営業時間・料金・預けられる荷物の条件は未公表のため、利用を当てにせず、出発駅の預け先も確認しておきましょう。</li>
+      </ul>
+      <p class="source">
+        荷物の規則は<a href="https://expo2027yokohama.or.jp/faq/guide/" target="_blank" rel="noopener noreferrer">公式FAQ「運営」</a>、ゲートの宅配・手荷物預かりカウンターは<a href="https://expo2027yokohama.or.jp/assets/docs/news/07_dai42kairijikaisiryouissiki.pdf#page=30" target="_blank" rel="noopener noreferrer">第42回理事会資料（PDF）</a>を確認してください。
+      </p>
+    </section>
+
+    <section class="block" aria-labelledby="rental-title">
+      <h2 id="rental-title">車いす・ベビーカーの貸出</h2>
+      <div class="service-grid rental-grid">
+        <section class="service-card">
+          <h3>車いす</h3>
+          <p>アクセシビリティセンターで当日受付順に貸し出し、同じ場所へ返却する案内です。事前予約はできません。台数や貸出時の手続きは検討中で、利用できない場合があります。</p>
+        </section>
+        <section class="service-card">
+          <h3>ベビーカー</h3>
+          <p>迷子＆ベビーセンターで貸し出し、同じ場所へ返却する案内です。台数に限りがあり、時間帯や日によって利用できない場合があります。</p>
+        </section>
+      </div>
+      <p class="source">台数や手続きは変更されることがあります。来場前に<a href="https://expo2027yokohama.or.jp/faq/guide/" target="_blank" rel="noopener noreferrer">公式FAQ「アクセシビリティ」</a>の最新情報をご確認ください。</p>
+    </section>
+
+    <section class="block" aria-labelledby="check-title">
+      <h2 id="check-title">出発前に確認すること</h2>
+      <ol class="steps">
+        <li><strong>荷物</strong> キャリーケース類を避け、出発駅で預ける必要がある荷物とロッカーの場所を確認。</li>
+        <li><strong>支払い</strong> 会場で使えるキャッシュレス決済の最新案内を確認。</li>
+        <li><strong>飲食・貸出</strong> 店舗の営業時間、車いす・ベビーカーの貸出状況を公式サイトで確認。</li>
+      </ol>
+      <p class="cta-wrap"><a class="cta-link" href="/special/yokohama-expo-2027/access/">シャトルバス・駐車場の予約方法を見る →</a></p>
+    </section>
+
+    <p class="source update-note">情報確認日：2026年12月12日。開幕までに出店者、提供内容、利用条件が変わる可能性があります。</p>
+    <ExpoGuideNav current="services" />
+  </article>
+</Layout>
+
+<style>
+  .service-grid { display: grid; gap: 12px; }
+  .service-card { padding: 18px 20px; border: 1px solid #dce2df; border-left: 4px solid #52766f; border-radius: 10px; background: #fff; }
+  .service-card h3 { margin: 0 0 8px; color: #202b2e; font-size: 18px; line-height: 1.45; }
+  .service-card ul { margin: 0; padding-left: 1.25rem; color: #39484b; font-size: 15px; line-height: 1.75; }
+  .service-card p { margin: 0; color: #39484b; font-size: 15px; line-height: 1.75; }
+  .notice { padding: 16px 18px; border-left: 4px solid #52766f; background: #f4f6f3; }
+  .notice p { margin: 0; color: #303d40; font-size: 15px; line-height: 1.75; }
+  .update-note { margin-top: 32px; }
+  @media (min-width: 680px) { .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>

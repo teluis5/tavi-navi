@@ -69,8 +69,17 @@ const description =
       <h2>シャトルバスの運賃と予約</h2>
       <p class="lead">4駅シャトルバスの一般運賃は、大人200円・小児100円です。障がい者割引は大人100円・小児50円。小児運賃の対象や幼児の無料条件は公式案内をご確認ください。</p>
       <p class="lead">来場日時予約とは別に、利用する往路・復路をそれぞれ予約します。同じ日に予約できるのは往路・復路各1回で、最大40人分です。乗車日の前日17時までは無料でキャンセルできます。前日17時以降から集合時刻5分前までは運賃の50％、集合時刻5分前以降はキャンセルできません。</p>
+      <div class="reservation-window">
+        <h3>予約サイトで選ぶ時間枠</h3>
+        <ul>
+          <li><strong>往路（各駅発）</strong> 8:30〜13:00は30分単位、13:00以降は最終便まで1時間単位。</li>
+          <li><strong>復路（会場発）</strong> 12:00〜15:00は1時間単位、15:00〜21:30は30分単位、21:30以降は最終便まで1時間単位。</li>
+        </ul>
+        <p>これは予約サイトの時間枠です。実際の乗車時刻や利用可能な枠は日付・乗降駅を選んで確認し、往復それぞれの予約を完了してください。</p>
+        <p>予約時の支払いにはクレジットカードとPayPayが使えます。予約画面では空席あり・残りわずか・満席が表示されます。</p>
+      </div>
       <p class="lead"><a href="https://cs.shuttle-bus.expo2027yokohama.or.jp/" target="_blank" rel="noopener noreferrer">4駅シャトルバスを予約する ↗</a></p>
-      <p class="lead">出典・確認先：<a href="https://expo2027yokohama.or.jp/access/" target="_blank" rel="noopener noreferrer">GREEN×EXPO 2027 公式交通アクセス</a>（2026年12月12日確認）</p>
+      <p class="lead">出典・確認先：<a href="https://expo2027yokohama.or.jp/news/detail/001555.html" target="_blank" rel="noopener noreferrer">4駅シャトルバス・駐車場の予約案内</a>、<a href="https://expo2027yokohama.or.jp/news/detail/001685.html" target="_blank" rel="noopener noreferrer">予約サイトの支払い・空席表示の変更案内</a>、<a href="https://expo2027yokohama.or.jp/access/" target="_blank" rel="noopener noreferrer">公式交通アクセス</a>（2026年12月12日確認）</p>
     </section>
 
     <section class="block">
@@ -112,5 +121,9 @@ const description =
   .map-caption { margin: 10px 0 0; color: #4b5a5d; font-size: 14px; line-height: 1.7; }
   .map-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 14px; }
   .map-links a { color: #256157; font-size: 14px; font-weight: 700; }
+  .reservation-window { margin: 18px 0; padding: 18px 20px; border: 1px solid #dce2df; border-left: 4px solid #52766f; border-radius: 10px; background: #f4f6f3; color: #303d40; }
+  .reservation-window h3 { margin: 0 0 8px; font-size: 16px; }
+  .reservation-window ul { margin: 0 0 8px; padding-left: 1.25rem; font-size: 14px; line-height: 1.7; }
+  .reservation-window p { margin: 0; font-size: 13px; line-height: 1.7; }
   @media (min-width: 600px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>

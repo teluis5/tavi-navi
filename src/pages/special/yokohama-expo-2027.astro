@@ -4,7 +4,7 @@ import { Icon } from 'astro-icon/components';
 
 const title = '横浜花博（GREEN×EXPO 2027）特設ガイド｜会期・アクセス・シャトルバス・周辺ホテル';
 const description =
-  '2027年3月19日開幕の横浜花博「GREEN×EXPO 2027（2027年国際園芸博覧会）」特設ページ。会期・開場時間、旧上瀬谷通信施設へのアクセス（瀬谷・三ツ境・南町田・十日市場からのシャトルバス）、目的別おすすめ宿泊エリアをまとめました。';
+  '2027年3月19日開幕の横浜花博「GREEN×EXPO 2027（2027年国際園芸博覧会）」特設ページ。チケット・アクセス・パビリオン・会場内サービス・周辺ホテルをまとめました。';
 
 const ACCESS_STATIONS = [
   {
@@ -78,7 +78,7 @@ const HOTEL_AREAS = [
       <h1>横浜花博<br />GREEN×EXPO 2027 特設ガイド</h1>
       <p>
         2027年3月19日開幕の「2027年国際園芸博覧会（横浜花博）」。<br />
-        会期・会場アクセス・シャトルバス発着駅・おすすめ宿泊エリアをわかりやすくまとめました。
+        チケット・会場アクセス・パビリオン・園内サービス・宿泊先を来場準備の順にまとめました。
       </p>
       <div class="hero-meta">
         <span><Icon name="heroicons:calendar-days" class="meta-icon" aria-hidden="true" /><b>会期</b> 2027.3.19（金）— 9.26（日）</span>
@@ -92,6 +92,7 @@ const HOTEL_AREAS = [
         <a href="/special/yokohama-expo-2027/tickets/"><span class="guide-icon"><Icon name="heroicons:ticket" aria-hidden="true" /></span><span class="guide-copy"><strong>チケット・予約</strong><small>券種や予約の流れを確認</small></span><span class="guide-arrow" aria-hidden="true">→</span></a>
         <a href="/special/yokohama-expo-2027/access/"><span class="guide-icon"><Icon name="heroicons:map-pin" aria-hidden="true" /></span><span class="guide-copy"><strong>アクセス</strong><small>電車・シャトルバスで行く</small></span><span class="guide-arrow" aria-hidden="true">→</span></a>
         <a href="/special/yokohama-expo-2027/pavilions/"><span class="guide-icon"><Icon name="heroicons:sparkles" aria-hidden="true" /></span><span class="guide-copy"><strong>パビリオン・見どころ</strong><small>会場での楽しみを探す</small></span><span class="guide-arrow" aria-hidden="true">→</span></a>
+        <a href="/special/yokohama-expo-2027/services/"><span class="guide-icon"><Icon name="heroicons:shopping-bag" aria-hidden="true" /></span><span class="guide-copy"><strong>園内サービス</strong><small>食事・手荷物・貸出情報</small></span><span class="guide-arrow" aria-hidden="true">→</span></a>
         <a href="/special/yokohama-expo-2027/model-course/"><span class="guide-icon"><Icon name="heroicons:map" aria-hidden="true" /></span><span class="guide-copy"><strong>モデルコース</strong><small>日帰り・宿泊のプランを見る</small></span><span class="guide-arrow" aria-hidden="true">→</span></a>
         <a href="/special/yokohama-expo-2027/hotels/"><span class="guide-icon"><Icon name="heroicons:building-office-2" aria-hidden="true" /></span><span class="guide-copy"><strong>周辺ホテル</strong><small>目的に合う宿泊エリアを探す</small></span><span class="guide-arrow" aria-hidden="true">→</span></a>
       </div>
@@ -120,10 +121,24 @@ const HOTEL_AREAS = [
           </div>
         </li>
         <li class="news-item">
+          <span class="news-tag">12/11資料公開</span>
+          <div>
+            <h3>園内の飲食店・コンビニ・手荷物サービスの計画</h3>
+            <p>ゲートや農と食ビレッジなどの出店予定が公開資料に掲載されました。店舗位置や営業時間、利用条件には未確定の項目があります。<a href="/special/yokohama-expo-2027/services/">食事・手荷物・貸出サービスの案内を見る →</a></p>
+          </div>
+        </li>
+        <li class="news-item">
           <span class="news-tag">12/9発表</span>
           <div>
             <h3>会場内外を巡る公式スタンプラリー</h3>
             <p>会場内に130か所以上、横浜・神奈川・広域関東に39か所のスポットを設置予定。紙のパスポートと専用アプリを連携して楽しむ企画です。<a href="https://expo2027yokohama.or.jp/news/detail/001741.html" target="_blank" rel="noopener noreferrer">公式発表を見る ↗</a></p>
+          </div>
+        </li>
+        <li class="news-item">
+          <span class="news-tag">11/30版</span>
+          <div>
+            <h3>会期中の公式イベントカレンダー</h3>
+            <p>開幕日から会期中の会場別イベント予定を確認できます。内容は変更される場合があるため、来場日が近づいたら最新版もご確認ください。<a href="/special/yokohama-expo-2027/pavilions/">パビリオン・イベント案内を見る →</a></p>
           </div>
         </li>
         <li class="news-item">
