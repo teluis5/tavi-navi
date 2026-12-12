@@ -1,51 +1,131 @@
 ---
-title: "どこかにビューーン！くりこま高原駅から伊豆沼の自然に出会う1泊2日"
-description: "くりこま高原駅前に泊まり、伊豆沼・内沼の自然を紹介する鳥館を訪ねます。"
+title: "どこかにビューーン！くりこま高原駅から伊豆沼で渡り鳥を見る1泊2日"
+description: "伊豆沼のそばに泊まり、夕方のねぐら入りと翌朝の飛び立ちを観察。くりこま高原駅から宿の送迎か予約タクシーで向かいます。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
+heroImageAsset: "miyagi-dokokani-kurikomakogen-izunuma-1night-2days/izunuma-aerial.jpg"
+heroImageAlt: "伊豆沼と内沼、周囲に広がる田んぼの航空写真"
 lang: "ja"
 pref: "miyagi"
 category: "モデルコース"
-season: "通年"
+season: "秋〜冬"
 departure: "tokyo"
 duration: "1泊2日"
-tags: ["どこかにビューーン！", "くりこま高原駅", "伊豆沼", "野鳥"]
+tags: ["どこかにビューーン！", "くりこま高原駅", "伊豆沼", "渡り鳥", "野鳥観察"]
 draft: false
 ---
-import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
-import rakutenHotels from '../../data/hotel-catalog';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import goosePhoto from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1night-2days/izunuma-goose.jpg';
+import goosePhotoMetadata from '../blog/miyagi-dokokani-kurikomakogen-izunuma-1night-2days/izunuma-goose.jpg.source.json';
 
-ラムサール条約登録湿地の伊豆沼・内沼へ。駅前に泊まり、翌日は展示や観察を通して水辺の生き物を知る旅です。
+伊豆沼・内沼で、日没ごろに鳥が戻る「ねぐら入り」と、翌朝の日の出ごろに飛び立つ様子を観察する旅です。観察場所まで何度も往復しないよう、沼のほとりにある伊豆沼ウェットランド交流館に泊まります。
 
-<TrainCondition text="東京〜くりこま高原は指定された直通新幹線。現地へのタクシーは別料金です。サンクチュアリセンターは月曜・祝日の翌日と年末の休館に注意し、帰りの配車と新幹線への接続を事前に確認してください。" />
+この行程は、鳥の観察を目的にした大人2人を想定しています。見られる数や飛び立つ時刻は季節・天候で変わります。宮城県の公式モデルコースも、伊豆沼の夕方と早朝の観察を1泊2日で組んでいます。
 
-宮城県とホテルの公式案内をもとにしています（2026年12月5日確認）。
+<TrainCondition text="伊豆沼交流センターは毎週水曜と12月29日〜1月3日が休館です。チェックインは16:00〜22:00、チェックアウトは10:00。くりこま高原駅からの宿送迎は迎え15:00〜17:00、送り8:30〜10:00で、予約時に発着時刻を確定します。指定新幹線が送迎に合わない場合は、タクシーを事前予約し、料金と迎車時刻を確認してください。" />
 
-## 1日目：駅前に泊まる
+施設の開館・送迎・予約条件、野鳥観察の季節情報を2026年12月13日に確認しました。列車の時刻は旅行日が決まったらJR東日本で確認してください。
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → くりこま高原駅 → 駅前泊', steps: [
-  { title: '指定新幹線でくりこま高原駅へ', points: ['翌日の開館とタクシーの手配を確認します。'], transitDetail: { method: '徒歩', route: 'くりこま高原駅 → ホテルエポカ', specs: ['駅から徒歩約1分。'] }, links: [{ label: 'ホテルエポカ公式', href: 'https://epoca21.co.jp/' }] },
-  { title: 'ホテルエポカに宿泊', image: rakutenHotels.hotelEpoca.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotelEpoca, points: ['駅前の宿を拠点に、食事や宿泊の条件を予約時に確認。'] }
-]}]} />
+## 1日目：くりこま高原駅から伊豆沼へ
 
-<DokokaniHotelChoices hotels={[
-  { ...rakutenHotels.hotel11371, note: 'くりこま高原駅からタクシー約10〜15分。移動手段を事前に確認しましょう。' },
-  { ...rakutenHotels.hotel15409, note: 'くりこま高原駅からタクシー約10分。宿泊後の移動も確認しましょう。' }
-]} />
+<TravelTimeline days={[{
+  dayNumber: 1,
+  title: '東京駅 → くりこま高原駅 → 伊豆沼ウェットランド交流館',
+  steps: [
+    {
+      title: '指定新幹線でくりこま高原駅へ',
+      points: [
+        '発券された指定新幹線の駅着時刻を、宿の迎え時間と照合します。送迎は15:00〜17:00の枠内で時刻を決める方式です。',
+        '列車が送迎時間に合わない場合は、宿の送迎を当てにせず、栗原観光タクシーなどへ事前に連絡。乗車場所・迎車時刻・片道運賃を確認しておきます。'
+      ],
+      transitDetail: {
+        method: '宿の予約送迎、または予約タクシー',
+        route: 'くりこま高原駅 → 伊豆沼ウェットランド交流館',
+        specs: ['車で約10分。タクシー料金と利用可否は予約時に確認。'],
+        links: [
+          { label: '伊豆沼交流センター：予約・送迎条件', href: 'https://reserva.be/yaei/reserve' },
+          { label: '栗原観光タクシー：連絡先・営業案内', href: 'https://www.kurihara-kanko-taxi.com/' },
+          { label: 'JR東日本：くりこま高原駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0632.html' }
+        ]
+      }
+    },
+    {
+      title: '伊豆沼ウェットランド交流館にチェックイン',
+      duration: 'チェックイン 16:00〜22:00',
+      points: [
+        '伊豆沼のほとりにある公共の宿です。予約ページには素泊まりプランがあり、1人1泊3,660円〜（2026年12月確認）。部屋や日程で料金は変わります。',
+        '食堂は併設されていますが、夕食・朝食の提供時間や当日の営業は予約前に施設へ確認します。食事を現地調達するつもりで出発せず、持ち込みの可否も聞いて準備します。'
+      ],
+      links: [
+        { label: '伊豆沼交流センター：宿泊予約', href: 'https://reserva.be/yaei/reserve' },
+        { label: 'くりはらツーリズムネットワーク：施設・食堂の案内', href: 'https://ktnpr.com/' }
+      ]
+    },
+    {
+      title: '日没ごろに鳥の「ねぐら入り」を観察',
+      points: [
+        '渡り鳥は日中に周辺の田んぼで過ごし、夕方に伊豆沼・内沼へ戻ります。施設からも観察できます。日没時刻に合わせ、宿が案内する場所で静かに待ちます。',
+        'ガイド付きの「ねぐら入り」プランは予約ページに10月16日〜1月31日、2名以上、1人1泊6,160円〜と掲載（2026年12月確認）。申込は2週間前まで。実施日・集合時刻は予約時に確認してください。'
+      ],
+      links: [
+        { label: '宮城県：1泊2日 伊豆沼・内沼で野鳥観察コース', href: 'https://www.pref.miyagi.jp/documents/37083/847852.pdf' },
+        { label: '登米市：伊豆沼・内沼の渡り鳥', href: 'https://www.city.tome.miyagi.jp/kanko/kanko/tagengo/migratorybirds.html' },
+        { label: '伊豆沼交流センター：ガイド付きプラン', href: 'https://reserva.be/yaei/reserve' }
+      ]
+    }
+  ]
+}]} />
 
-## 2日目：伊豆沼の自然を知る
+## 2日目：朝の飛び立ちを見て駅へ
 
-<TravelTimeline days={[{ dayNumber: 2, title: 'くりこま高原駅 → サンクチュアリセンター → くりこま高原駅', steps: [
-  { title: '駅から伊豆沼へ', points: ['帰りの配車時刻も決めてタクシーで向かいます。'], transitDetail: { method: 'タクシー', route: 'くりこま高原駅 → 宮城県伊豆沼・内沼サンクチュアリセンター', specs: ['車で約10分。往復の料金を事前確認。'] }, links: [{ label: '宮城県：施設への交通', href: 'https://www.pref.miyagi.jp/soshiki/sizenhogo/sanc.html' }] },
-  { title: 'サンクチュアリセンター鳥館', duration: '見学の目安 90分', points: ['沼の生き物や人との関わりを展示で学び、設置されたスコープで観察します。9〜16時30分、入館無料。'], transitDetail: { method: 'タクシー', route: 'サンクチュアリセンター → くりこま高原駅', specs: ['帰りの車を事前手配し、新幹線に余裕を持って駅へ。'] }, links: [{ label: '宮城県：開館・休館情報', href: 'https://www.pref.miyagi.jp/soshiki/sizenhogo/sanc.html' }] },
-  { title: 'くりこま高原駅から指定列車で帰る', points: ['宿に預けた荷物は観光前に受け取るか、駅に戻ってから受け取ります。'] }
-]}]} />
+<TravelTimeline days={[{
+  dayNumber: 2,
+  title: '伊豆沼 → くりこま高原駅 → 東京駅',
+  steps: [
+    {
+      title: '日の出ごろに鳥の飛び立ちを観察',
+      image: goosePhoto,
+      imageCredit: '写真：renshuchu / iNaturalist（伊豆沼のオオヒシクイ）',
+      imageMetadata: goosePhotoMetadata,
+      points: [
+        '飛び立ちは日の出ごろが目安ですが、天候によって遅れることがあります。防寒着を重ね、観察場所と終了時刻を前夜に宿へ確認します。',
+        '朝の観察ガイドも2名以上・中学生以上で、2週間前までの申込が必要です。申し込まない場合も、宿の案内に従って敷地内や指定された場所から観察します。'
+      ],
+      links: [
+        { label: '伊豆沼交流センター：朝の観察・送迎条件', href: 'https://reserva.be/yaei/reserve' },
+        { label: '栗原市観光サイト：伊豆沼ウェットランド交流館', href: 'https://visit-kurihara.travel/spots/17' }
+      ]
+    },
+    {
+      title: '予約した送迎かタクシーでくりこま高原駅へ',
+      duration: 'チェックアウト 10:00まで',
+      points: [
+        '宿の送りは8:30〜10:00の間で、予約時に発車時刻を確定します。指定新幹線に間に合う接続かを確認し、時間が合わない場合はタクシーを事前に手配します。',
+        '鳥の飛び立ちが遅れたときも列車に乗れるよう、駅到着から乗車まで余裕を取ります。帰りの列車を決めてから宿の送迎時刻を予約してください。'
+      ],
+      transitDetail: {
+        method: '宿の予約送迎、または予約タクシー',
+        route: '伊豆沼ウェットランド交流館 → くりこま高原駅 → 東京駅',
+        specs: ['宿の送りは8:30〜10:00。タクシー利用時は前日までに配車時刻と料金を確認。'],
+        links: [
+          { label: '伊豆沼交流センター：宿泊予約・送迎', href: 'https://reserva.be/yaei/reserve' },
+          { label: '栗原観光タクシー：連絡先・営業案内', href: 'https://www.kurihara-kanko-taxi.com/' },
+          { label: 'JR東日本：くりこま高原駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0632.html' }
+        ]
+      }
+    }
+  ]
+}]} />
 
-## 費用と条件
+## 予約前に確認すること
 
-新幹線のJRE POINTのほか、宿泊・食事・タクシー代が必要です。鳥の見られ方は季節や天候で変わります。水辺では施設の案内に従って静かに観察します。
+- **宿の休館日**：毎週水曜と12月29日〜1月3日は休館です。冬の観察期でも年末年始は宿泊できない日があります。
+- **送迎と列車**：駅送迎は迎え15:00〜17:00、送り8:30〜10:00。予約時に発着時刻を指定します。新幹線の指定時刻に合わない場合は、往復ともタクシーを事前予約し、運賃を確認してください。
+- **食事**：素泊まりプランを選ぶ場合は、夕食・朝食を別に用意します。食堂の営業日・提供時間を施設へ確認し、必要なら食事の持ち込み可否も相談します。
+- **鳥の観察**：マガンなどの飛来数や飛び立つ時刻は毎日同じではありません。ガイドを使う場合は、予約ページにある対象日・人数・年齢・申込期限を確かめます。
+- **旅の組み立て**：沼のそばに泊まるため、夕方と翌朝の観察だけなら1泊で成立します。鳥館や温泉もゆっくり巡るなら、移動日を分けて2泊3日に延ばしてください。
 
 <TransitBookingHub destination="栗原" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
 

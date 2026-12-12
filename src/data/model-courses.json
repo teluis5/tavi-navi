@@ -224,6 +224,28 @@
     "routeIds": []
   },
   {
+    "id": "miyagi-dokokani-kurikomakogen-izunuma-1night-2days",
+    "stationId": "kurikomakogen",
+    "nights": 1,
+    "transportModes": [
+      "shinkansen",
+      "taxi",
+      "walk"
+    ],
+    "themes": [
+      "渡り鳥",
+      "野鳥観察",
+      "伊豆沼",
+      "車なし"
+    ],
+    "facilityIds": [
+      "izunuma-wetland-exchange-center"
+    ],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
+  },
+  {
     "id": "yamagata-dokokani-tendo-yamadera-1night-2days",
     "stationId": "tendo",
     "nights": 1,

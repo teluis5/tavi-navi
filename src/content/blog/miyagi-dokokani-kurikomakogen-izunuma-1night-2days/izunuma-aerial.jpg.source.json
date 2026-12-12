@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "izunuma-uchinuma-aerial-2021",
+  "creator": "国土地理院",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Izu_and_Lake_Uchi_Aerial_photograph.2021.jpg",
+  "originalFile": "Lake Izu and Lake Uchi Aerial photograph.2021.jpg",
+  "license": "出典表示（国土交通省）",
+  "licenseUrl": "https://service.gsi.go.jp/map-photos/",
+  "creditText": "国土地理院・国土交通省（国土情報ウェブマッピングシステムを基に作成）",
+  "derivative": "Wikimedia Commonsの1280px縮小版を使用。表示枠に合わせてトリミングされる場合があります。",
+  "rights": {
+    "attributionRequired": true,
+    "commercialUse": true,
+    "derivativesAllowed": true
+  },
+  "notes": "伊豆沼・内沼周辺の2021年10月4日撮影航空写真。",
+  "specs": {
+    "width": 1280,
+    "height": 691,
+    "fileSizeBytes": 387924,
+    "sha256": "AC65268DDE43760C9757C67C5EA4BD8F2650D42827A131F8D010E7F198D3C305"
+  }
+}

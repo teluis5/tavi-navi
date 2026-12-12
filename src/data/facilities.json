@@ -90,6 +90,20 @@
       "sourceUrl": "https://www.korekawa-jomon.jp/guide/",
       "checkedAt": "2026-12-08",
       "feeNote": "個人の常設展は一般250円、特別展は別料金"
+    },
+    {
+      "id": "izunuma-wetland-exchange-center",
+      "name": "伊豆沼交流センター（伊豆沼ウェットランド交流館）",
+      "prefecture": "宮城県",
+      "locality": "栗原市",
+      "category": "宿泊施設・野鳥観察",
+      "seasonNote": "伊豆沼・内沼の渡り鳥観察の拠点。ねぐら入りは日没ごろ、飛び立ちは日の出ごろが目安で、時刻や飛来数は季節・天候で変わる",
+      "sourceUrl": "https://visit-kurihara.travel/spots/17",
+      "checkedAt": "2026-12-13",
+      "highlights": [
+        "伊豆沼のほとりにあり、施設から渡り鳥のねぐら入りや朝の飛び立ちを観察できる",
+        "くりこま高原駅から車で約10分。駅送迎は事前予約制"
+      ]
     }
   ]
 }

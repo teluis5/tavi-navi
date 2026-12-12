@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "izunuma-oohishikui-2025-renshuchu",
+  "creator": "renshuchu",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anser_fabalis_middendorffii,_Izunuma,_Miyagi,_Japan_1.jpg",
+  "originalFile": "Anser fabalis middendorffii, Izunuma, Miyagi, Japan 1.jpg",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "creditText": "写真：renshuchu / iNaturalist（伊豆沼のオオヒシクイ）",
+  "derivative": "Wikimedia Commonsの原寸画像を使用。記事表示時にサイズ調整・トリミングされる場合があります。",
+  "rights": {
+    "attributionRequired": false,
+    "commercialUse": true,
+    "derivativesAllowed": true
+  },
+  "notes": "2025年1月16日に伊豆沼で撮影されたオオヒシクイ。写真の出典表記は任意ですが、出典情報として記録しています。",
+  "specs": {
+    "width": 2048,
+    "height": 1536,
+    "fileSizeBytes": 1590779,
+    "sha256": "1D534183AE4754913B118265BE264A0EEA38265C7C5EBBDD5D0B0BCEA4ED2C83"
+  }
+}
