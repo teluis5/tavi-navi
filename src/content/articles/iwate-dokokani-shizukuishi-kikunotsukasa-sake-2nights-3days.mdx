@@ -1,10 +1,10 @@
 ---
 title: "どこかにビューーン！雫石の酒蔵ショップと盛岡泊・温泉リゾートを比べる2泊3日"
-description: "雫石駅から菊の司酒造の直営ショップへ。夜は盛岡駅前のビジネスホテルか、季節送迎を予約した雫石プリンスホテルを選ぶ条件付きコースです。"
+description: "雫石駅から菊の司酒造の直営ショップへ。夜は盛岡駅前のシティホテルか、季節送迎を予約した雫石プリンスホテルを選ぶ条件付きコースです。"
 heroImageAsset: "iwate-dokokani-shizukuishi-kikunotsukasa-sake-2nights-3days/hero.webp"
 heroImageAlt: "岩手山の山容（写真は盛岡市玉山区から撮影）"
 pubDate: 2026-12-12
-updatedDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
@@ -20,8 +20,6 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import wankoSobaPhoto from '../blog/iwate-dokokani-shizukuishi-kikunotsukasa-sake-2nights-3days/morioka-wanko-soba.webp';
 import wankoSobaCredit from '../blog/iwate-dokokani-shizukuishi-kikunotsukasa-sake-2nights-3days/morioka-wanko-soba.webp.source.json';
-import shizukuishiSkiPhoto from '../blog/iwate-dokokani-shizukuishi-kikunotsukasa-sake-2nights-3days/shizukuishi-ski-area.webp';
-import shizukuishiSkiCredit from '../blog/iwate-dokokani-shizukuishi-kikunotsukasa-sake-2nights-3days/shizukuishi-ski-area.webp.source.json';
 
 雫石駅を起点に、菊の司酒造の雫石工場直営ショップを訪ね、盛岡駅前か高原の温泉リゾートに泊まる条件付き2泊3日です。ショップは雫石町長山にあり、駅からの公共交通は確認できていないため、旅行日に営業とタクシー配車を確保できる場合に組み立てます。酒蔵見学は予定に含めません。
 
@@ -41,22 +39,23 @@ import shizukuishiSkiCredit from '../blog/iwate-dokokani-shizukuishi-kikunotsuka
         "transitDetail": { "method": "JR田沢湖線", "route": "雫石駅 → 盛岡駅", "specs": ["時刻・乗車方法・指定列車からの接続を確認"] }
       },
       {
-        "title": "盛岡駅前で夕食（写真はわんこそばの料理例）",
+        "title": "盛岡駅前でじゃじゃ麺と地酒（写真はわんこそばの例）",
         "image": wankoSobaPhoto,
         "imageMetadata": wankoSobaCredit,
         "isImageSample": true,
         "points": [
-          "写真はわんこそば料理の一例で、写真の撮影場所や訪問候補店の実際のメニューを示すものではありません。","盛岡駅周辺で岩手の食材や地酒を扱う店を選びます。店の営業日、日本酒の提供、予約を旅行日が決まってから確認してください。"],
-        "transitDetail": { "method": "徒歩", "route": "盛岡駅周辺の飲食店 → リッチモンドホテル盛岡駅前" }
+          "写真はわんこそば料理の一例で、訪問候補店の実際のメニューを示すものではありません。","盛岡駅から徒歩約3分のHOT JaJaで、じゃじゃ麺と岩手の地酒を楽しむ案です。店の営業日と地酒の提供内容を旅行日に確認します。"],
+        "links": [{ "label": "盛岡観光：じゃじゃ麺と地酒の案内", "href": "https://morioka-kankou.com/じゃじゃ麺を堪能できるお店/" }],
+        "transitDetail": { "method": "徒歩", "route": "HOT JaJa → ホテルメトロポリタン盛岡" }
       },
       {
-        "title": "リッチモンドホテル盛岡駅前に宿泊",
-        "categoryLabel": "ビジネスホテル",
-        "points": ["盛岡駅北口から徒歩約3分。駅を起点にする市街ホテル案です。"],
-        "transitDetail": { "method": "徒歩", "route": "盛岡駅北口 → リッチモンドホテル盛岡駅前", "specs": ["公式案内は徒歩約3分"] },
+        "title": "ホテルメトロポリタン盛岡に宿泊",
+        "categoryLabel": "シティホテル",
+        "hotelData": { "hotelNo": "395" },
+        "points": ["盛岡駅直結のシティホテルを1泊目の拠点にします。翌日はJR田沢湖線で雫石駅へ戻る接続を確認します。"],
+        "transitDetail": { "method": "徒歩", "route": "盛岡駅 → ホテルメトロポリタン盛岡", "specs": ["ホテル公式案内は駅直結"] },
         "links": [
-          { "label": "公式サイト・アクセス", "href": "https://richmondhotel.jp/morioka/access/" },
-          { "label": "公式サイト・宿泊予約", "href": "https://richmondhotel.jp/morioka/" }
+          { "label": "ホテル公式・アクセス", "href": "https://morioka.metropolitan.jp/access/" }
         ]
       }
     ]
@@ -78,26 +77,24 @@ import shizukuishiSkiCredit from '../blog/iwate-dokokani-shizukuishi-kikunotsuka
         "title": "ショップから駅へ戻り、2泊目を選ぶ",
         "alternatives": [
           {
-            "title": "リッチモンドホテル盛岡駅前",
-            "alternativeLabel": "駅前ビジネスホテル",
-            "categoryLabel": "ビジネスホテル",
-            "points": ["タクシーで雫石駅へ戻り、JR田沢湖線で盛岡へ。駅前に泊まるため、最終日はJRで雫石駅へ戻れます。"],
-            "incomingTransitDetail": { "method": "予約タクシー・JR田沢湖線", "route": "菊の司酒造直営ショップ → 雫石駅 → 盛岡駅 → ホテル", "specs": ["予約タクシーとJRの乗継を確認"] },
-            "transitDetail": { "method": "徒歩・JR田沢湖線", "route": "ホテル → 盛岡駅 → 雫石駅", "specs": ["最終日の指定列車に接続する便を確認。ホテルは駅北口から徒歩約3分"] },
+            "title": "ホテルメトロポリタン盛岡",
+            "alternativeLabel": "駅前シティホテル",
+            "categoryLabel": "シティホテル",
+            "hotelData": { "hotelNo": "395" },
+            "points": ["タクシーで雫石駅へ戻り、JR田沢湖線で盛岡へ。駅直結のシティホテルに泊まり、最終日はJRで雫石駅へ戻ります。"],
+            "incomingTransitDetail": { "method": "予約タクシー・JR田沢湖線・徒歩", "route": "菊の司酒造直営ショップ → 雫石駅 → 盛岡駅 → ホテルメトロポリタン盛岡", "specs": ["予約タクシーとJRの乗継を確認"] },
+            "transitDetail": { "method": "徒歩・JR田沢湖線", "route": "ホテルメトロポリタン盛岡 → 盛岡駅 → 雫石駅", "specs": ["指定列車に接続する便を確認。ホテルは盛岡駅直結"] },
             "links": [
-              { "label": "公式サイト・アクセス", "href": "https://richmondhotel.jp/morioka/access/" },
-              { "label": "公式サイト・宿泊予約", "href": "https://richmondhotel.jp/morioka/" }
+              { "label": "ホテル公式・アクセス", "href": "https://morioka.metropolitan.jp/access/" }
             ]
           },
           {
-            "title": "雫石プリンスホテル（雫石スキー場から望む山景色）",
-            "image": shizukuishiSkiPhoto,
-            "imageMetadata": shizukuishiSkiCredit,
-            "isImageSample": true,
+            "title": "雫石プリンスホテル",
             "alternativeLabel": "温泉リゾート",
             "categoryLabel": "リゾートホテル",
+            "hotelData": { "hotelNo": "30801" },
             "points": [
-              "写真は2013年撮影の雫石スキー場から見た岩手山と鞍掛山で、ホテル外観や現在のゲレンデ状況を示すものではありません。","雫石駅周辺から宿へ行く公共交通は季節便のみです。2026年12月18日〜2027年3月28日は盛岡駅発17:45便が18:35着の案内。3日前までの宿泊者予約が必要で、予約がない日は運行しません。直営ショップを出てタクシーとJRで盛岡駅へ17:45までに戻れる場合だけ選べます。"],
+              "","雫石駅周辺から宿へ行く公共交通は季節便のみです。2026年12月18日〜2027年3月28日は盛岡駅発17:45便が18:35着の案内。3日前までの宿泊者予約が必要で、予約がない日は運行しません。直営ショップを出てタクシーとJRで盛岡駅へ17:45までに戻れる場合だけ選べます。"],
             "incomingTransitDetail": { "method": "予約タクシー・JR・宿の予約送迎", "route": "菊の司酒造直営ショップ → 雫石駅 → 盛岡駅西口 → 雫石プリンスホテル", "specs": ["2026年12月18日〜2027年3月28日の冬期案内では盛岡駅17:45発・ホテル18:35着。3日前までに要予約"] },
             "transitDetail": { "method": "宿の予約送迎", "route": "雫石プリンスホテル → 雫石駅", "specs": ["冬期案内の16:30発は雫石駅16:50着。指定列車が16:50以降に出発する場合に限る。予約がない便は運行しない"] },
             "links": [
@@ -117,16 +114,18 @@ import shizukuishiSkiCredit from '../blog/iwate-dokokani-shizukuishi-kikunotsuka
         "title": "宿泊地から雫石駅へ戻る",
         "alternatives": [
           {
-            "title": "リッチモンドホテル盛岡駅前泊",
-            "alternativeLabel": "市街ホテル",
-            "categoryLabel": "ビジネスホテル",
-            "points": ["ホテルから盛岡駅北口まで徒歩約3分。JR田沢湖線の運行時刻を確かめ、指定列車に余裕を持って雫石駅へ戻ります。"],
-            "transitDetail": { "method": "徒歩・JR田沢湖線", "route": "ホテル → 盛岡駅 → 雫石駅", "specs": ["指定列車との接続を確認"] }
+            "title": "ホテルメトロポリタン盛岡泊",
+            "alternativeLabel": "駅前シティホテル",
+            "categoryLabel": "シティホテル",
+            "hotelData": { "hotelNo": "395" },
+            "points": ["駅直結のホテルからJR田沢湖線に乗り、指定列車に余裕を持って雫石駅へ戻ります。"],
+            "transitDetail": { "method": "徒歩・JR田沢湖線", "route": "ホテルメトロポリタン盛岡 → 盛岡駅 → 雫石駅", "specs": ["指定列車との接続を確認"] }
           },
           {
             "title": "雫石プリンスホテル泊",
             "alternativeLabel": "温泉リゾート",
             "categoryLabel": "リゾートホテル",
+            "hotelData": { "hotelNo": "30801" },
             "points": ["2026年12月18日〜2027年3月28日の公式冬期案内では、ホテル発16:30便が雫石駅16:50着。宿泊者の事前予約が必要です。指定列車が16:50より前ならこの宿泊案は選ばず、盛岡駅前泊にしてください。別季節は送迎時刻・運行日が異なるため、旅行日をまたいで流用しません。"],
             "transitDetail": { "method": "宿の予約送迎", "route": "雫石プリンスホテル → 雫石駅", "specs": ["冬期期間・便・予約可否を公式ページで再確認"] }
           }
@@ -148,7 +147,8 @@ import shizukuishiSkiCredit from '../blog/iwate-dokokani-shizukuishi-kikunotsuka
 - 雫石プリンスホテル泊から指定列車へ戻る条件は、冬期16:30発・雫石駅16:50着便に間に合う列車であること。時刻が合わない場合は盛岡駅前泊を選びます。
 - [菊の司酒造：公式サイト](https://kikunotsukasa.jp/)
 - [雫石町観光協会：菊の司酒造案内](https://www.shizukuishi-kanko.gr.jp/spot/article.php?p=143)
-- [リッチモンドホテル盛岡駅前：アクセス](https://richmondhotel.jp/morioka/access/)
+- [ホテルメトロポリタン盛岡：アクセス](https://morioka.metropolitan.jp/access/)
+- [盛岡観光：じゃじゃ麺と地酒の案内](https://morioka-kankou.com/じゃじゃ麺を堪能できるお店/)
 - [雫石プリンスホテル：アクセス・送迎案内](https://www.princehotels.co.jp/shizukuishi/access/)
 
 <TransitBookingHub destination="雫石・盛岡" station="雫石駅" pref="iwate" ticketType="dokokani" />

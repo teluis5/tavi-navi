@@ -2,6 +2,7 @@
 title: "どこかにビューーン！佐久平から千曲錦と佐久の食へ｜温泉宿も選べる2泊3日"
 description: "佐久平駅を起点に、千曲錦の売店・有料試飲と佐久の郷土食を楽しむ2泊3日。佐久平駅前のビジネスホテルと、予約制送迎のある春日温泉宿を比べる条件付きコースです。"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "nagano"
 category: "モデルコース"
@@ -24,7 +25,7 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 
 
-<TrainCondition text="千曲錦の直売所は曜日で営業時間が異なり、不定休です。蔵見学は行わず、売店・試飲を訪問前に確認します。春日温泉の宿は佐久平駅から予約制送迎が案内されていますが、運行日・空席・発着時刻を宿に再確認してください。市内の飲食店と郷土料理の提供も旅行日ごとに確認が必要です。" />
+<TrainCondition text="千曲錦の直売所は曜日で営業時間が異なり、不定休です。蔵見学は行わず、売店・試飲を訪問前に確認します。春日温泉のかすがの森は、対象日の宿泊プランが販売され、予約制送迎の往復も確定した場合だけ選べる条件付き分岐です。宿泊予約または送迎が取れない場合はこの分岐を選ばず、佐久平駅前の宿に2泊します。市内の飲食店と郷土料理の提供も旅行日ごとに確認が必要です。" />
 
 佐久平駅から徒歩で行ける酒蔵の直売所と、佐久の食をめぐる2泊3日です。千曲錦は直売・有料試飲を目的に訪ね、製造現場の見学とは区別します。2泊とも駅前にするか、2泊目を春日温泉へ移すかで宿の動線が変わるため、送迎の予約を先に確認してください。
 
@@ -34,8 +35,8 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
   { dayNumber: 1, title: "佐久平駅 → 駅周辺の食と散策 → 佐久平泊", steps: [
     { leadHeading: "佐久鯉を扱う中込駅前の三河屋食堂へ", areaLabel: "佐久平駅 → 中込駅", title: "佐久鯉のあらい（中込駅前の三河屋食堂とは別店舗の写真）", image: imgSakudairaCarp, imageMetadata: metaSakudairaCarp, isImageSample: true, categoryLabel: "郷土料理", points: ["佐久市観光ナビ掲載の佐久鯉・養殖魚の和食店。掲載営業時間は11:30〜14:00、17:15〜20:30、不定休", "佐久平駅からJR小海線で中込駅へ向かう列車を確認。日本酒の提供・銘柄、当日の営業、佐久鯉の提供状況は店へ確認"], transitDetail: { method: "JR小海線", route: "佐久平駅 → 中込駅前", specs: ["旅行日の運行と食事後の宿への戻りを確認。"] }, links: [{ label: "佐久市観光ナビ・中込駅前 三河屋食堂", href: "https://www.sakukankou.jp/spot/1360/" }, { label: "佐久市観光協会・佐久の地酒", href: "https://www.sakukankou.jp/feature/2267/" }] },
     { leadHeading: "駅近のビジネスホテルか、春日温泉の宿泊を選ぶ", areaLabel: "佐久平駅・春日温泉", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
-      { alternativeLabel: "駅前ホテル", title: "佐久平プラザ21", categoryLabel: "ビジネスホテル", areaLabel: "佐久平駅蓼科口から徒歩約2分", points: ["駅前を拠点にでき、酒蔵の直売所や飲食店への移動を組み立てやすい", "ホテルと健康ランドの利用条件・営業時間を公式案内で確認"], links: [{ label: "佐久平プラザ21公式アクセス", href: "https://sakudaira.ikenotaira-resort.co.jp/sakudaira/access/" }] },
-      { alternativeLabel: "温泉旅館", title: "春日温泉 かすがの森", categoryLabel: "温泉旅館", areaLabel: "春日温泉", points: ["佐久平駅から無料送迎バスの案内あり。前日までに電話予約、満席の場合あり", "公式案内の送迎は佐久平駅14:30発・春日温泉9:45発。現行時刻・運行日を必ず宿に確認"], links: [{ label: "かすがの森公式アクセス・送迎", href: "https://www.kasuganomori.com/access/" }] }
+      { alternativeLabel: "駅前ホテル", title: "佐久平プラザ21", image: "https://img.travel.rakuten.co.jp/share/HOTEL/4792/4792.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "4792" }, categoryLabel: "ビジネスホテル", areaLabel: "佐久平駅蓼科口から徒歩約2分", points: ["駅前を拠点にでき、酒蔵の直売所や飲食店への移動を組み立てやすい", "ホテルと健康ランドの利用条件・営業時間を公式案内で確認"], links: [{ label: "佐久平プラザ21公式アクセス", href: "https://sakudaira.ikenotaira-resort.co.jp/sakudaira/access/" }] },
+      { alternativeLabel: "温泉旅館", title: "春日温泉 かすがの森", image: "https://img.travel.rakuten.co.jp/share/HOTEL/135454/135454.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "135454" }, categoryLabel: "温泉旅館", areaLabel: "春日温泉", points: ["佐久平駅から無料送迎バスの案内あり。前日までに電話予約、満席の場合あり", "公式案内の送迎は佐久平駅14:30発・春日温泉9:45発。現行時刻・運行日を必ず宿に確認"], links: [{ label: "かすがの森公式アクセス・送迎", href: "https://www.kasuganomori.com/access/" }] }
     ] }
   ]},
   { dayNumber: 2, title: "千曲錦の直売・試飲と佐久の食", steps: [
@@ -48,6 +49,12 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 ]} />
 
 <TransitBookingHub destination="佐久平・春日温泉" station="佐久平駅" pref="nagano" ticketType="dokokani" />
+
+## 予約前に確認
+
+- 千曲錦の直売所は営業日・時間が曜日で異なり、不定休です。酒蔵見学は行わず、売店と有料試飲の営業・受付を確認してから向かいます。
+- 春日温泉 かすがの森は、旅行日の宿泊プランが実際に予約できること、送迎の運行・空席・佐久平駅の往復時刻を確認できた場合だけ候補です。宿泊または交通のどちらかが確保できない場合は、佐久平プラザ21に2泊する行程にしてください。
+- 三河屋食堂を含む市内の食事先は、旅行日の営業・佐久鯉・日本酒の提供と予約可否を確認します。
 
 ## 交通・営業日の確認先
 

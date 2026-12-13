@@ -4,6 +4,7 @@ description: "男山酒造の予約見学、山形市街の郷土料理、蔵王
 heroImageAsset: "yamagata-dokokani-castle-city-1night-2days/hero.webp"
 heroImageAlt: "山形市の文翔館。時計塔のある石造りの建物が青空の下に建つ。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "yamagata"
 category: "モデルコース"
@@ -32,20 +33,20 @@ import yamaderaMeta from '../blog/yamagata-dokokani-castle-city-1night-2days/cou
 
 <TravelTimeline days={[
   { dayNumber: 1, title: '東京駅 → 山形駅 → 市街地', steps: [
-    { title: '霞城公園を歩いて山形の郷土料理', image: kajoPark, imageMetadata: kajoParkMeta, points: ['昼食は芋煮や山形の郷土食を扱う店から選び、到着日の営業・ラストオーダーを確認。', '食後は霞城公園や最上義光歴史館へ。開館日・開館時間を訪問日に確認します。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → 山形駅' }, transitDetail: { method: '徒歩または路線バス', route: '霞城公園・歴史館 → 山形駅周辺' }, links: [{ label: '山形市・山形城跡案内', href: 'https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/003/675/2024yamagatajyo.pdf' }] },
+    { leadHeading: '到着後は山形城跡と郷土料理から旅を始める', title: '霞城公園・最上義光歴史館', image: kajoPark, imageMetadata: kajoParkMeta, points: ['山形駅から徒歩で霞城公園へ。最上義光歴史館は無料で、9:00〜17:00（入館16:30まで）、月曜と年末年始は休館。到着日の開館を確認して立ち寄ります。', '昼食は駅周辺か城跡から歩ける店で、芋煮・そばなど山形の料理を選びます。営業時間に合わせて歴史館との順序を決めてください。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → 山形駅' }, transitDetail: { method: '徒歩・路線バス', route: '霞城公園 → 選んだ宿' }, links: [{ label: '山形市・最上義光歴史館の利用案内', href: 'https://www.city.yamagata-yamagata.lg.jp/bunkasports/geijyutsu/1006706/1008028.html' }] },
     { title: '駅前泊または蔵王温泉泊を選ぶ', alternatives: [
-      { alternativeLabel: '駅前シティホテル', title: 'ホテルメトロポリタン山形', categoryLabel: 'シティホテル', points: ['駅直結で到着日・帰路日の荷物移動を抑えやすい宿。', '2泊し、市街地の飲食と男山酒造への往復を組み立てます。'], incomingTransitDetail: { method: '駅直結', route: '山形駅 → ホテルメトロポリタン山形' }, transitDetail: { method: '徒歩または路線バス', route: 'ホテル → 山形市街' }, links: [{ label: 'ホテル公式・アクセス', href: 'https://yamagata.metropolitan.jp/access/' }] },
-      { alternativeLabel: '蔵王温泉', title: '蔵王温泉 おおみや旅館', categoryLabel: '温泉旅館', points: ['山形駅から路線バスで約40分、蔵王温泉バスターミナルから徒歩約5分。', '山形駅から宿の無料送迎は3日前までの完全予約制と案内。見学後に宿へ移る日の便・予約可否を確認します。'], incomingTransitDetail: { method: '路線バスまたは予約送迎', route: '山形駅 → 蔵王温泉バスターミナル → おおみや旅館' }, transitDetail: { method: '路線バスまたは予約送迎', route: 'おおみや旅館 → 山形駅・男山酒造方面', specs: ['路線バスの時刻、送迎予約条件と運行期間を確認。'] }, links: [{ label: 'おおみや旅館公式・アクセス', href: 'https://www.oomiyaryokan.jp/access/' }] }
+      { alternativeLabel: '駅直結シティホテル', title: 'ホテルメトロポリタン山形', categoryLabel: 'シティホテル', hotelData: { hotelNo: '1701' }, points: ['山形駅直結で、初日・帰路日の荷物移動が短いシティホテル。市街地で外食を組みやすく、酒蔵見学の前後にも戻りやすい立地です。', '宿の夕食は旅程に含めず、山形の郷土料理と地酒を扱う店を予約して夜の食事を楽しみます。'], incomingTransitDetail: { method: '駅直結', route: '山形駅 → ホテルメトロポリタン山形' }, transitDetail: { method: '徒歩・路線バス', route: 'ホテル → 男山酒造・山形市街' }, links: [{ label: 'ホテル公式・アクセス', href: 'https://yamagata.metropolitan.jp/access/' }] },
+      { alternativeLabel: '蔵王温泉の老舗旅館', title: '蔵王温泉 おおみや旅館', categoryLabel: '温泉旅館', hotelData: { hotelNo: '5722' }, points: ['山形駅から山交バスで蔵王温泉バスターミナルへ。宿は温泉街にあり、街歩きと源泉かけ流しの湯を楽しむ選択肢です。', '駅と宿の送迎は予約条件・運行日を確認し、酒蔵訪問後に山形駅から蔵王へ向かう便が取れる場合に選びます。夕食時の地酒メニューも宿に確認。'], incomingTransitDetail: { method: '山交バスまたは宿の予約送迎', route: '山形駅 → 蔵王温泉バスターミナル → おおみや旅館' }, transitDetail: { method: '山交バスまたは宿の予約送迎', route: 'おおみや旅館 → 山形駅' }, links: [{ label: 'おおみや旅館公式・アクセス', href: 'https://www.oomiyaryokan.jp/access/' }] }
     ] },
     { title: '花膳で山形の地酒と郷土料理', points: ['山形駅東口から徒歩約5分。17:00〜23:00、日曜休の案内があります。予約時に営業日・地酒・郷土料理の提供を確認。'], links: [{ label: '山形名物 花膳公式', href: 'https://www.yamagata-hanazen.com/' }] }
   ]},
   { dayNumber: 2, title: '男山酒造の予約見学と市街地の食', steps: [
-    { title: '予約した男山酒造の蔵見学', points: ['見学開始時刻と所要時間は申込時に決定。受入可否の返事を受けてから当日の路線バス・徒歩区間を決めます。', '試飲の有無・内容を事前確認し、飲酒後は公共交通で移動。'], transitDetail: { method: '徒歩または路線バス', route: '山形駅周辺 → 男山酒造 → 山形市街' }, links: [{ label: '山形県観光情報・男山酒造', href: 'https://yamagatakanko.com/attractions/detail_10513.html' }] },
-    { title: '市街地の昼食と発酵・郷土食', points: ['昼食店は予約見学終了後の営業に合う候補を選びます。郷土料理と山形の酒の提供を店に確認。'], transitDetail: { method: '徒歩・路線バス', route: '市街地 → 山形駅または蔵王温泉方面' } },
-    { title: '2泊目は選んだ宿へ戻る', points: ['駅前泊は徒歩で戻り、蔵王温泉泊は訪問日の路線バスまたは事前確約した送迎で移動します。夕食時の地酒提供は宿に確認。'] }
+    { leadHeading: '予約枠に合わせて男山酒造へ', title: '男山酒造の予約見学', points: ['見学を申し込み、蔵から受入日時の回答を得てから訪問。酒造りの仕事で案内できない日があるため、見学時間と集合場所を確認します。', '山形駅から蔵までは徒歩または路線バス。試飲する場合は運転せず、帰りも徒歩・公共交通にします。'], transitDetail: { method: '徒歩・路線バス', route: '山形駅 → 男山酒造 → 市街地' }, links: [{ label: '山形県観光情報・男山酒造', href: 'https://yamagatakanko.com/attractions/detail_10513.html' }] },
+    { leadHeading: '蔵の町で昼食と山形の地酒を探す', title: '紅の蔵で昼食・地場産品', points: ['山形まるごと館 紅の蔵の「そば処 三百坊」は11:00〜20:00、月曜休（祝日の場合は火曜休）と案内されています。営業日を確かめ、板そばなどを昼食に。', '物産館「あがらっしゃい」では地酒や季節の食品を販売。試飲ではなく持ち帰りの一本を選び、夕食に合わせる場合はホテルへの持ち込み条件を確認します。'], transitDetail: { method: '徒歩・路線バス', route: '男山酒造 → 紅の蔵 → 山形駅周辺' }, links: [{ label: '紅の蔵・店舗営業時間', href: 'https://beninokura.com/stores' }, { label: '紅の蔵・施設情報', href: 'https://www.city.yamagata-yamagata.lg.jp/shisetsu/kanko/1003986.html' }] },
+    { leadHeading: '見学後は駅前か蔵王温泉で夕食', title: '2泊目の夕食と宿へ戻る', points: ['駅前泊は山形駅周辺の郷土料理店を予約し、地酒の銘柄を選んで料理と合わせます。蔵王温泉泊は宿の夕食時間と路線バス・送迎を先に確保し、公共交通で戻れる前提を作ってから選択。'] }
   ]},
   { dayNumber: 3, title: '山寺または市街地で食と土産', steps: [
-    { title: '山寺（宝珠山立石寺）へ列車で往復', image: yamadera, imageMetadata: yamaderaMeta, points: ['山寺を選ぶ場合はJR仙山線の往復時刻、参拝所要時間、階段歩行を確認。接続が難しい日は山形駅周辺の市場・買い物に変更します。'], transitDetail: { method: 'JR仙山線または徒歩', route: '山形駅 → 山寺 → 山形駅' } },
+    { leadHeading: '列車の時間が合えば仙山線で山寺へ', title: '山寺・立石寺の参道と門前の食', image: yamadera, imageMetadata: yamaderaMeta, points: ['JR仙山線で山寺駅へ。参拝は階段を登るため、体力・天候・帰路の列車時刻に合わせて計画します。駅周辺で営業する門前のそば店は当日営業を確かめ、立ち寄る場合は昼の営業時間に合わせます。', '蔵王温泉泊は山寺から宿へ直接向かわず、山形駅経由で列車・バスの接続を確認。乗継が合わない日や帰路が早い日は山形市内で過ごします。'], transitDetail: { method: 'JR仙山線', route: '山形駅 → 山寺駅 → 山形駅' } },
     { title: '山形駅から指定列車で帰路へ', points: ['宿から荷物を受け取り、駅到着から乗換までの余裕を確保します。'] }
   ]}
 ]} />

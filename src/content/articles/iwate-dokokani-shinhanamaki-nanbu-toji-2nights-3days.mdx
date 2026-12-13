@@ -1,9 +1,10 @@
 ---
 title: "どこかにビューーン！新花巻から南部杜氏伝承館と温泉宿を比べる2泊3日"
-description: "新花巻駅から花巻駅前のビジネスホテルに泊まり、石鳥谷の南部杜氏伝承館へ。2泊目は市街ホテルか送迎予約制の山の神温泉・優香苑を選びます。"
+description: "新花巻駅から花巻駅前のビジネスホテルに泊まり、石鳥谷の南部杜氏伝承館へ。2泊目は駅前ホテルか完全予約制送迎の花巻温泉ホテル紅葉館を選ぶ2泊3日です。"
 heroImageAsset: "iwate-dokokani-shinhanamaki-nanbu-toji-2nights-3days/hero.webp"
 heroImageAlt: "花巻市にあるJR新花巻駅の東側"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
@@ -23,9 +24,9 @@ import hanamakiMealCredit from '../blog/iwate-dokokani-shinhanamaki-nanbu-toji-2
 import nanbuTojiKaikanPhoto from '../blog/iwate-dokokani-shinhanamaki-nanbu-toji-2nights-3days/nanbu-toji-kaikan-exterior.webp';
 import nanbuTojiKaikanCredit from '../blog/iwate-dokokani-shinhanamaki-nanbu-toji-2nights-3days/nanbu-toji-kaikan-exterior.webp.source.json';
 
-新花巻駅から花巻駅前に移動して1泊し、石鳥谷の南部杜氏伝承館と酒匠館を訪ねる2泊3日です。2泊目は花巻駅前のビジネスホテルか、送迎予約制の山の神温泉・優香苑を選べます。列車と送迎の接続が合う日だけ温泉宿泊を組み込みます。
+新花巻駅から花巻駅前に移動して1泊し、石鳥谷の南部杜氏伝承館と酒匠館を訪ねる2泊3日です。2泊目は花巻駅前のビジネスホテルか、花巻駅から完全予約制送迎を利用する花巻温泉ホテル紅葉館を選べます。見学を早めに切り上げて送迎に接続できる場合だけ温泉宿泊を組み込みます。
 
-<TrainCondition text="南部杜氏伝承館は9:00〜16:30、試飲は16:00まで、12月29日〜1月1日休館。石鳥谷駅から徒歩約20分です。ホテルグランシェール花巻は花巻駅東口から徒歩約2分。山の神温泉 優香苑は花巻駅東口17:25発・宿18:00着の送迎便を公式掲載し、往復とも4日前までの予約が必要。宿発9:50便は花巻駅10:30・新花巻駅10:45着。2026年9月1日以降、送迎協力金は3歳以上片道100円と案内されています。施設営業と列車接続は旅行日ごとに確認してください。" />
+<TrainCondition text="南部杜氏伝承館は9:00〜16:30、試飲は16:00まで、12月29日〜1月1日休館。石鳥谷駅から徒歩約20分です。ホテルグランシェール花巻は花巻駅東口から徒歩約2分。花巻温泉ホテル紅葉館泊は、伝承館を早めに出て花巻駅16:15発の完全予約制送迎に接続できる場合のみ。迎えの予約、夕食時刻、翌朝の送迎と指定列車接続を確認してください。" />
 
 ## 2泊3日のモデルコース
 
@@ -55,6 +56,7 @@ import nanbuTojiKaikanCredit from '../blog/iwate-dokokani-shinhanamaki-nanbu-toj
       {
         "title": "ホテルグランシェール花巻に宿泊",
         "categoryLabel": "駅前ビジネスホテル",
+        "hotelData": { "hotelNo": "8533" },
         "points": ["花巻駅東口から徒歩約2分。翌朝は花巻駅から石鳥谷へ向かいます。"],
         "transitDetail": { "method": "徒歩", "route": "花巻駅東口 → ホテルグランシェール花巻", "specs": ["ホテル公式案内は徒歩約2分"] },
         "links": [
@@ -92,6 +94,7 @@ import nanbuTojiKaikanCredit from '../blog/iwate-dokokani-shinhanamaki-nanbu-toj
             "title": "ホテルグランシェール花巻",
             "alternativeLabel": "花巻駅前",
             "categoryLabel": "ビジネスホテル",
+            "hotelData": { "hotelNo": "8533" },
             "points": ["伝承館から石鳥谷駅へ徒歩で戻り、JR東北本線で花巻駅へ。駅東口から徒歩約2分の市街ホテルです。翌朝もJR釜石線で新花巻駅へ向かう案です。"],
             "incomingTransitDetail": { "method": "徒歩・JR東北本線", "route": "南部杜氏伝承館 → 石鳥谷駅 → 花巻駅 → ホテルグランシェール花巻", "specs": ["石鳥谷駅から伝承館まで徒歩約20分。JR接続は旅行日ごとに確認"] },
             "transitDetail": { "method": "徒歩・JR釜石線", "route": "ホテル → 花巻駅 → 新花巻駅", "specs": ["ホテルから花巻駅東口へ徒歩約2分。指定列車に合う便を確認"] },
@@ -101,16 +104,14 @@ import nanbuTojiKaikanCredit from '../blog/iwate-dokokani-shinhanamaki-nanbu-toj
             ]
           },
           {
-            "title": "山の神温泉 優香苑",
-            "alternativeLabel": "山あいの温泉旅館",
+            "title": "花巻温泉 ホテル紅葉館",
+            "alternativeLabel": "花巻温泉の温泉リゾート",
             "categoryLabel": "温泉旅館",
-            "points": ["館を16:30までに出て徒歩で石鳥谷駅へ戻り、JRで花巻駅へ。公式送迎は花巻駅東口17:25発・優香苑18:00着です。この列車接続と宿の送迎予約が成立する場合に限ります。往復とも4日前までに予約し、2026年9月1日以降は3歳以上片道100円の協力金が案内されています。夕食の開始時間も確認してください。"],
-            "incomingTransitDetail": { "method": "徒歩・JR東北本線・宿の予約送迎", "route": "南部杜氏伝承館 → 石鳥谷駅 → 花巻駅東口17:25発 → 優香苑18:00着", "specs": ["列車接続と送迎空席が確認できる日だけ成立。送迎は4日前までに予約"] },
-            "transitDetail": { "method": "宿の予約送迎", "route": "優香苑9:50発 → 花巻駅10:30着・新花巻駅10:45着", "specs": ["指定列車が新花巻駅10:45以降に出発する場合に限る。送迎を4日前までに予約"] },
-            "links": [
-              { "label": "優香苑公式・アクセスと送迎時刻", "href": "https://yuukaen.jp/access/" },
-              { "label": "優香苑公式・宿泊予約", "href": "https://yuukaen.jp/access/?tripla_booking_widget_open=search" }
-            ]
+            "hotelData": { "hotelNo": "13483" },
+            "points": ["伝承館を早めに出て石鳥谷駅から花巻駅へ戻り、花巻駅東口16:15発の完全予約制送迎に乗れる場合の案です。迎えの予約と夕食時刻を確定できる場合だけ選びます。接続が合わない場合は花巻駅前に泊まります。"],
+            "incomingTransitDetail": { "method": "徒歩・JR東北本線・完全予約制の宿送迎", "route": "南部杜氏伝承館 → 石鳥谷駅 → 花巻駅東口 → 花巻温泉 ホテル紅葉館", "specs": ["花巻駅発16:15の送迎を予約。見学を早めに終えて列車接続が成立する日だけ"] },
+            "transitDetail": { "method": "完全予約制の宿送迎", "route": "ホテル紅葉館8:16発 → 新花巻駅8:50着", "specs": ["指定列車が8:50以降に出発し、宿の送迎を予約できる場合のみ"] },
+            "links": [{ "label": "花巻温泉公式・アクセスと送迎", "href": "https://www.hanamakionsen.co.jp/access/" }]
           }
         ]
       }
@@ -118,7 +119,7 @@ import nanbuTojiKaikanCredit from '../blog/iwate-dokokani-shinhanamaki-nanbu-toj
   },
   {
     "dayNumber": 3,
-    "title": "花巻駅前または山の神温泉 → 新花巻駅 → 帰路",
+    "title": "花巻駅前または花巻温泉 → 新花巻駅 → 帰路",
     "steps": [
       {
         "title": "宿泊地から新花巻駅へ",
@@ -127,15 +128,17 @@ import nanbuTojiKaikanCredit from '../blog/iwate-dokokani-shinhanamaki-nanbu-toj
             "title": "ホテルグランシェール花巻泊",
             "alternativeLabel": "市街ホテル",
             "categoryLabel": "ビジネスホテル",
+            "hotelData": { "hotelNo": "8533" },
             "points": ["花巻駅東口へ徒歩約2分。JR釜石線の列車を確認し、新花巻駅へ余裕をもって移動します。"],
             "transitDetail": { "method": "徒歩・JR釜石線", "route": "ホテルグランシェール花巻 → 花巻駅 → 新花巻駅", "specs": ["指定列車との接続を旅行日ごとに確認"] }
           },
           {
-            "title": "山の神温泉 優香苑泊",
-            "alternativeLabel": "温泉旅館",
+            "title": "花巻温泉 ホテル紅葉館泊",
+            "alternativeLabel": "花巻温泉",
             "categoryLabel": "温泉旅館",
-            "points": ["予約した9:50発の送迎で新花巻駅に10:45到着。指定列車が10:45より前の場合は温泉宿案を選ばず、花巻駅前に宿泊します。"],
-            "transitDetail": { "method": "宿の予約送迎", "route": "優香苑9:50発 → 新花巻駅10:45着", "specs": ["4日前までの予約が必要。協力金・指定列車接続を確認"] }
+            "hotelData": { "hotelNo": "13483" },
+            "points": ["公式送迎のホテル発8:16便を予約し、新花巻駅8:50着で帰路へ。指定列車が8:50より前の場合、または送迎予約が取れない場合は花巻駅前泊を選びます。"],
+            "transitDetail": { "method": "完全予約制の宿送迎", "route": "花巻温泉 ホテル紅葉館 → 新花巻駅", "specs": ["便の運行日と指定列車接続を確認"] }
           }
         ]
       },
@@ -151,12 +154,11 @@ import nanbuTojiKaikanCredit from '../blog/iwate-dokokani-shinhanamaki-nanbu-toj
 
 - 旅行日は南部杜氏伝承館の開館日に合わせます。休館は12月29日〜1月1日、試飲終了は16:00です。
 - 花巻駅・新花巻駅・石鳥谷駅間のJR接続と、伝承館まで徒歩約20分の移動時間を旅行日ごとに確認してください。
-- 優香苑泊は、花巻駅17:25発の送迎に間に合うJR接続と4日前までの予約が成立する場合に限ります。翌朝の新花巻駅10:45着と指定列車の時間も照合してください。
-- 2026年9月1日以降、優香苑の送迎協力金は3歳以上片道100円と公式に案内されています。予約時に最新条件を確認してください。
+- ホテル紅葉館泊は、伝承館を早く出て花巻駅16:15発の完全予約制送迎に乗れるJR接続が成立する場合に限ります。迎えの予約、夕食開始時刻、翌朝の新花巻駅8:50着便と指定列車の時間を照合してください。
 - [花巻市：南部杜氏伝承館](https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/sonotashisetsu/1002031.html)
 - [花巻市：伝承館の徒歩アクセス](https://www.city.hanamaki.iwate.jp/shisetsu/bunka/1004127/1004140.html)
 - [ホテルグランシェール花巻：公式アクセス・宿泊予約](https://www.rio-hotels.co.jp/hanamaki/details.html)
-- [山の神温泉 優香苑：公式アクセス・送迎](https://yuukaen.jp/access/)
+- [花巻温泉：駅送迎と時刻表](https://www.hanamakionsen.co.jp/access/)
 
 ホテル料金・評価は掲載していません。送迎・列車・施設営業は旅行日別に公式情報で確認してください。
 

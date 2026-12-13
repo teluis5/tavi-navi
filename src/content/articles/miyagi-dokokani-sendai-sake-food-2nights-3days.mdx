@@ -68,6 +68,7 @@ import sendaiStationCredit from '../blog/miyagi-dokokani-sendai-sake-food-2night
       {
         "title": "ホテルメトロポリタン仙台に宿泊",
         "categoryLabel": "シティホテル",
+        "hotelData": { "hotelNo": "389" },
         "points": [
           "1泊目は仙台駅近くを拠点にします。予約プランと宿泊当日のチェックイン時刻を確認してください。"
         ],
@@ -85,12 +86,27 @@ import sendaiStationCredit from '../blog/miyagi-dokokani-sendai-sake-food-2night
     "title": "仙台駅で試飲 → 市街または秋保温泉泊",
     "steps": [
       {
+        "title": "仙台朝市で三陸の魚介や惣菜を選ぶ",
+        "points": [
+          "仙台駅西口から徒歩約5分。鮮魚や野菜の店、惣菜店が並ぶ商店街で、店頭の魚介や宮城の食材を見ながら朝食を探します。営業は店舗ごとに異なり、日曜・祝日は休む店が多いため、目当ての店の営業を確認します。"
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "ホテルメトロポリタン仙台 → 仙台朝市 → 仙台駅",
+          "specs": ["仙台駅西口から徒歩約5分。朝市の開店前に駅店で試飲を始めないよう、営業時間を照合。"]
+        },
+        "links": [
+          { "label": "仙台朝市・営業時間と店舗案内", "href": "https://sendaiasaichi.com/" },
+          { "label": "仙台朝市商店街（宮城県観光情報）", "href": "https://www.miyagi-kankou.or.jp/theme/detail.php?id=11530" }
+        ]
+      },
+      {
         "title": "むとう屋 仙台駅店で宮城の地酒を有料試飲",
         "image": sendaiStationPhoto,
         "imageMetadata": sendaiStationCredit,
         "points": [
           "写真は仙台駅西口の外観で、むとう屋の店内や試飲カウンターではありません。店舗は駅1階にあります。",
-          "公式案内の営業時間は10:00〜20:00、試飲ラストオーダーは19:30。50mlの有料試飲や飲み比べセットを楽しめます。年末年始には試飲休止期間があるため、当日の営業・試飲受付を確認してください。"
+          "公式案内の営業時間は10:00〜20:00、試飲ラストオーダーは19:30。50mlの有料試飲や飲み比べセットを楽しめます。試飲は食事と一緒に楽しむため、仙台朝市で軽く食べてから立ち寄ります。年末年始には試飲休止期間があるため、当日の営業・試飲受付を確認してください。"
         ],
         "links": [
           {
@@ -116,6 +132,7 @@ import sendaiStationCredit from '../blog/miyagi-dokokani-sendai-sake-food-2night
             "title": "ホテルメトロポリタン仙台",
             "alternativeLabel": "仙台駅近くのシティホテル",
             "categoryLabel": "シティホテル",
+            "hotelData": { "hotelNo": "389" },
             "points": [
               "市街に連泊する案。仙台駅周辺の夕食・買い物に便利です。宿泊プランと朝食時間は予約時に確認してください。"
             ],
@@ -138,6 +155,9 @@ import sendaiStationCredit from '../blog/miyagi-dokokani-sendai-sake-food-2night
             "title": "秋保温泉 佐勘",
             "alternativeLabel": "温泉旅館",
             "categoryLabel": "温泉旅館",
+            "image": "https://img.travel.rakuten.co.jp/share/HOTEL/63615/63615.jpg",
+            "imageCredit": "楽天トラベル",
+            "hotelData": { "hotelNo": "63615" },
             "points": [
               "試飲後に仙台駅から秋保温泉へ移動して泊まる案です。路線バス・宿送迎の運行日、乗り場、夕食時刻を予約時に確定してください。"
             ],
@@ -173,7 +193,7 @@ import sendaiStationCredit from '../blog/miyagi-dokokani-sendai-sake-food-2night
       {
         "title": "宿泊地から仙台駅へ",
         "points": [
-          "市街泊は徒歩や公共交通で、秋保泊は宿の送迎または路線バスで仙台駅へ戻ります。指定列車に間に合う便を旅行日ごとに確認してください。"
+          "市街泊で帰路まで時間がある場合は、仙台朝市で魚介や惣菜を見て軽食を。秋保泊は宿の朝食後、予約した送迎または路線バスで仙台駅へ戻ります。指定列車に間に合う便を旅行日ごとに確認し、余裕がある場合だけ駅到着後に朝市へ立ち寄ってください。"
         ],
         "transitDetail": {
           "method": "徒歩・路線バス・宿送迎",
@@ -186,7 +206,7 @@ import sendaiStationCredit from '../blog/miyagi-dokokani-sendai-sake-food-2night
       {
         "title": "仙台駅から帰路へ",
         "points": [
-          "土産や昼食の時間を確保して、指定列車に乗車します。"
+          "仙台駅で笹かまぼこやずんだ菓子など宮城の食品を選び、指定列車に乗車します。駅ビルの営業と乗車時刻に合わせて買い物・昼食時間を取ってください。"
         ]
       }
     ]

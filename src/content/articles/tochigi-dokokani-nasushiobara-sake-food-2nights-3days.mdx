@@ -4,6 +4,7 @@ description: "那須塩原駅を起点に黒磯の地酒と料理、塩原温泉
 heroImageAsset: "tochigi-dokokani-nasushiobara-sake-food-2nights-3days/hero.jpg"
 heroImageAlt: "雪の残る塩原温泉郷の足湯施設「湯っ歩の里」。建物と円形の園地が見える。"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "tochigi"
 category: "モデルコース"
@@ -18,8 +19,6 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import TochigiWagyuBentoSample from '../blog/tochigi-dokokani-nasushiobara-sake-food-2nights-3days/route-01.webp';
-import TochigiWagyuBentoSampleMeta from '../blog/tochigi-dokokani-nasushiobara-sake-food-2nights-3days/route-01.webp.source.json';
 import ShiobaraHokigawa from '../blog/tochigi-dokokani-nasushiobara-sake-food-2nights-3days/route-02.webp';
 import ShiobaraHokigawaMeta from '../blog/tochigi-dokokani-nasushiobara-sake-food-2nights-3days/route-02.webp.source.json';
 
@@ -32,7 +31,7 @@ import ShiobaraHokigawaMeta from '../blog/tochigi-dokokani-nasushiobara-sake-foo
 <TravelTimeline days={[
   {
     "dayNumber": 1,
-    "title": "那須塩原駅 → 黒磯の町歩きと酒食 → 黒磯泊",
+        "title": "那須塩原駅 → 黒磯の町歩きと酒食 → 那須塩原駅前泊",
     "steps": [
       {
         "title": "那須塩原駅に到着",
@@ -48,27 +47,34 @@ import ShiobaraHokigawaMeta from '../blog/tochigi-dokokani-nasushiobara-sake-foo
         }
       },
       {
-        "title": "栃木和牛弁当の写真例（宇都宮駅）",
-        "image": TochigiWagyuBentoSample,
-        "imageMetadata": TochigiWagyuBentoSampleMeta,
-        "isImageSample": true,
+        "title": "割烹石山で黒磯名物・巻狩鍋と日本酒",
         "points": [
-          "観光局のペアリング資料を参考に、営業を確認できた店で地元の酒と食事を。店名、営業時間、定休日、予約の要否を出発前に確認します。"
+          "黒磯駅西口近くの割烹石山で、猪豚・合鴨・地元野菜やきのこを使う黒磯名物の巻狩鍋と日本酒を楽しむ案です。観光局の案内は完全予約制のため、営業日、料理、地酒の提供、予約を確定してから向かいます。"
+        ],
+        "links": [
+          { "label": "那須塩原観光局：割烹石山", "href": "https://nasushiobara-kanko.jp/gourmet-list/1616/" },
+          { "label": "市内事業者情報：日本酒・巻狩鍋", "href": "https://nasushiobara-portal.jp/shop/00000349692/" }
         ],
         "transitDetail": {
-          "method": "徒歩・在来線",
-          "route": "黒磯駅周辺を散策",
+          "method": "徒歩",
+          "route": "黒磯駅西口 → 割烹石山",
           "specs": [
-            "掲載資料の店舗情報は現行営業を保証しません"
+            "駅西口徒歩圏。完全予約制のため、食事時間と現行アクセスを確認"
           ]
         }
       },
       {
-        "title": "駅前のビジネスホテルに宿泊",
+        "title": "東横INN那須塩原駅西口に宿泊",
         "categoryLabel": "ビジネスホテル",
+        "hotelData": { "hotelNo": "198329" },
         "points": [
-          "1泊目は駅近くを拠点にし、翌日のバス移動に備えます。宿名・空室・チェックイン条件を予約時に確認。"
+          "黒磯駅から東北本線で那須塩原駅へ戻り、西口から徒歩1分の宿に泊まる案です。翌日は駅西口から塩原温泉行きのバスへ。チェックイン条件と列車接続を確認します。"
         ],
+        "transitDetail": {
+          "method": "徒歩・JR東北本線",
+          "route": "割烹石山 → 黒磯駅 → 那須塩原駅 → 東横INN那須塩原駅西口",
+          "specs": ["ホテル公式案内は西口から徒歩1分。黒磯駅からの列車接続を旅行日に確認"]
+        },
         "links": [
           {
             "label": "東横INN那須塩原駅西口",
@@ -80,63 +86,77 @@ import ShiobaraHokigawaMeta from '../blog/tochigi-dokokani-nasushiobara-sake-foo
   },
   {
     "dayNumber": 2,
-    "title": "黒磯 → 塩原温泉 → 温泉街泊",
+    "title": "那須塩原駅 → 塩原温泉 → 2泊目を選ぶ",
     "steps": [
       {
         "title": "路線バスで塩原温泉へ",
         "points": [
-          "塩原温泉行きバスの乗り場、運行日、所要時間と帰路便を確認してから乗車。"
+          "那須塩原駅西口から塩原温泉行きのJRバス関東に乗る案です。運行日、乗り場、所要時間と、翌朝に戻る便を旅行日別に確認してから乗車します。"
         ],
         "transitDetail": {
           "method": "路線バス",
-          "route": "黒磯・那須塩原エリア → 塩原温泉",
+          "route": "那須塩原駅西口 → 塩原温泉バスターミナル",
           "specs": [
             "訪問日の時刻表を確認"
           ]
         }
       },
       {
-        "title": "塩原温泉郷の箒川と渓谷を歩く",
+        "title": "塩原温泉の足湯と、とて焼・地酒を楽しむ",
         "image": ShiobaraHokigawa,
         "imageMetadata": ShiobaraHokigawaMeta,
         "points": [
-          "温泉街を歩き、営業を確認した飲食店で地元料理と日本酒を楽しみます。酒の提供銘柄や夕食の営業は店へ直接確認。"
+          "箒川沿いの温泉街を歩き、湯っ歩の里の足湯と、塩原温泉のご当地食「とて焼」を楽しみます。温泉街の飲食店・酒処は営業日とメニューが店ごとに異なるため、営業時間と帰りのバスを旅行日別に確認してください。"
         ],
         "links": [
+          {
+            "label": "塩原温泉観光協会：とて焼と店舗案内",
+            "href": "https://www.siobara.or.jp/gourmet/toteyaki/"
+          },
           {
             "label": "塩原温泉ビジターセンター：交通",
             "href": "https://www.siobara.or.jp/vc/traffic.stm"
           }
-        ]
+        ],
+        "transitDetail": {
+          "method": "徒歩",
+          "route": "塩原温泉バスターミナル → 湯っ歩の里・箒川沿いの温泉街 → 塩原門前",
+          "specs": ["足湯施設・飲食店の営業日と徒歩経路を確認"]
+        }
       },
       {
         "title": "2泊目の宿を選ぶ",
         "alternatives": [
           {
-            "title": "塩原温泉の彩つむぎ",
-            "alternativeLabel": "温泉旅館",
+            "title": "塩原温泉 常盤ホテル",
+            "alternativeLabel": "源泉かけ流しの温泉宿",
             "categoryLabel": "温泉旅館",
+            "hotelData": { "hotelNo": "5884" },
             "points": [
-              "温泉街に泊まる案。夕朝食、地酒の提供、バス停からの送迎、チェックイン時刻は宿へ確認。現行の予約先URLは未確認。"
+              "塩原温泉の源泉かけ流し湯に泊まる案です。宿の夕食では霧降高原牛の会席や栃木の地酒三種飲み比べが案内されています。塩原門前バス停から徒歩約1分。夕食付きプラン、提供内容と夕食開始時間を予約時に確認してください。"
             ],
             "incomingTransitDetail": {
-              "method": "路線バス",
-              "route": "塩原温泉バス停 → 彩つむぎ",
+              "method": "JRバス関東・徒歩",
+              "route": "那須塩原駅西口 → 塩原門前 → 常盤ホテル",
               "specs": [
-                "宿までの徒歩・送迎条件を確認"
+                "JRバス関東の塩原線で約50分の案内。塩原門前から徒歩約1分"
               ]
             },
             "transitDetail": {
-              "method": "路線バス・徒歩",
-              "route": "宿 → 塩原温泉バス停 → 那須塩原駅",
+              "method": "徒歩・JRバス関東",
+              "route": "常盤ホテル → 塩原門前 → 那須塩原駅西口",
               "specs": [
-                "帰りの便と停留所を宿・バス会社に確認"
+                "旅行日ダイヤを確認し、指定列車に接続する便を選ぶ"
               ]
             },
             "links": [
               {
-                "label": "施設案内",
-                "href": "https://www.tochigiji.or.jp/spot/s13480/"
+                "label": "常盤ホテル公式・アクセス",
+                "href": "https://www.tokiwahotel.biz/access/"
+              },
+              {
+                "label": "常盤ホテル公式・食事と栃木の地酒",
+                "href": "https://www.tokiwahotel.biz/osyokuji/"
               }
             ]
           },
@@ -144,6 +164,7 @@ import ShiobaraHokigawaMeta from '../blog/tochigi-dokokani-nasushiobara-sake-foo
             "title": "東横INN那須塩原駅西口",
             "alternativeLabel": "駅前ホテル",
             "categoryLabel": "ビジネスホテル",
+            "hotelData": { "hotelNo": "198329" },
             "points": [
               "塩原温泉から駅へ戻って泊まる案。最終バスの時刻と駅までの移動が成立する場合に選びます。"
             ],
@@ -204,9 +225,12 @@ import ShiobaraHokigawaMeta from '../blog/tochigi-dokokani-nasushiobara-sake-foo
 - 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
 - [那須塩原市：交通アクセス](https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/shoko/shinoprofile/2767.html)
 - [塩原温泉ビジターセンター：交通](https://www.siobara.or.jp/vc/traffic.stm)
-- [那須塩原観光局：地酒と食のペアリング資料](https://nasushiobara-kanko.jp/wp-content/uploads/2025/12/%E3%81%A8%E3%81%A8%E3%81%86%E5%B7%A1%E3%82%8A%E6%97%85Vol.3-1.pdf)
+- [那須塩原観光局：割烹石山](https://nasushiobara-kanko.jp/gourmet-list/1616/)
+- [塩原温泉観光協会：とて焼と店舗案内](https://www.siobara.or.jp/gourmet/toteyaki/)
 - [東横INN那須塩原駅西口](https://www.toyoko-inn.com/lp/new_open/00372/)
-- [彩つむぎ：施設案内](https://www.tochigiji.or.jp/spot/s13480/)
+- [JRバス関東：那須塩原駅〜塩原温泉線時刻表](https://www.jrbuskanto.co.jp/bus_etc/cntimep01.cfm?pa=1&pb=1&pc=j0360111&pd=0&st=1)
+- [常盤ホテル：公共交通アクセス](https://www.tokiwahotel.biz/access/)
+- [常盤ホテル：夕食と栃木の地酒](https://www.tokiwahotel.biz/osyokuji/)
 
 <TransitBookingHub destination="那須塩原" station="那須塩原駅" pref="tochigi" ticketType="dokokani" />
 <RelatedCourseCards pref="tochigi" currentSlug="tochigi-dokokani-nasushiobara-sake-food-2nights-3days" />

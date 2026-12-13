@@ -4,6 +4,7 @@ description: "5月〜10月初旬の平日に予約見学する小屋酒造と肘
 heroImageAsset: "yamagata-dokokani-shinjo-hijiori-1night-2days/hero.webp"
 heroImageAlt: "肘折温泉の丸屋旅館。木造旅館が並ぶ温泉街の通り。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "yamagata"
 category: "モデルコース"
@@ -26,32 +27,34 @@ import hijioriOnsenMeta from '../blog/yamagata-dokokani-shinjo-hijiori-1night-2d
 
 新庄の小屋酒造を予約見学し、肘折温泉の湯治場に泊まる2泊3日です。酒蔵の公開期間と村営バスの接続が限られるため、訪問日を決めてから宿を予約します。
 
-<TrainCondition text="小屋酒造の見学は要予約で、5月〜10月初旬の候補。仕込み期は見学できません。新庄駅から蔵付近までの村営バスは所要約30分の案内がありますが、最寄り停留所・運行日・帰り便は旅行日確認が必要です。肘折ゆけむりラインは新幹線遅延を待たず定刻発車と案内されています。" />
+<TrainCondition text="小屋酒造の見学は要予約で、5月〜10月初旬の候補。仕込み期は見学できません。蔵の営業時間は8:00〜17:00、土日祝休です。新庄駅と蔵のある清水を結ぶ大蔵村営バスは平日と土日祝で本数が異なり、新幹線が遅れても待たずに発車します。見学枠・清水停留所から蔵までの歩行経路・帰り便を宿の予約前に照合してください。" />
 
-## 1日目：新庄の食と宿選び
+## 1日目：新庄の名物を味わい、城下町を歩く
 
 <TravelTimeline days={[
-  { dayNumber: 1, title: '東京駅 → 新庄駅 → 新庄市街または肘折温泉', steps: [
-    { title: '新庄城址・最上公園と駅周辺の食', image: shinjoPark, imageMetadata: shinjoParkMeta, points: ['新庄の郷土料理・地酒を扱う店を選び、営業日と地酒の提供を確認。', '新庄城址・最上公園を散策し、ふるさと歴史センターなどを訪ねる場合は開館日・時間を確認します。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → 新庄駅' }, transitDetail: { method: '徒歩または村営バス', route: '新庄駅 → 選択した宿' } },
-    { title: '駅前ホテルまたは肘折温泉の宿に2連泊', alternatives: [
-      { alternativeLabel: '駅前ビジネスホテル', title: 'ホテルルートイン新庄駅前', categoryLabel: 'ビジネスホテル', points: ['新庄駅前の拠点。小屋酒造訪問は新庄駅から村営バス等を確認して往復。', '2泊し、3日目は新庄市街で食事・買い物を楽しめます。'], incomingTransitDetail: { method: '徒歩', route: '新庄駅 → ホテルルートイン新庄駅前' }, transitDetail: { method: '徒歩・村営バス', route: 'ホテル → 小屋酒造方面' }, links: [{ label: 'ホテルルートイン新庄駅前公式', href: 'https://www.route-inn.co.jp/hotel_list/yamagata/index_hotel_id_44176/' }] },
-      { alternativeLabel: '肘折温泉', title: '肘折温泉 丸屋旅館', categoryLabel: '温泉旅館', points: ['新庄駅から肘折温泉行きの村営バスで約1時間、終点から徒歩約1分。', '小屋酒造へ出る日は村営バスの往復接続が必須。取れない場合は駅前ホテルを選びます。'], incomingTransitDetail: { method: '大蔵村営バス', route: '新庄駅前 → 肘折温泉' }, transitDetail: { method: '大蔵村営バス（要確認）', route: '肘折温泉 → 新庄駅 → 小屋酒造方面', specs: ['予約見学に間に合う往復便は旅行日ごとに確認。'] }, links: [{ label: '丸屋旅館公式・交通案内', href: 'https://www.maruya-ryokan.com/access' }] }
-    ] }
+  { dayNumber: 1, title: '東京駅 → 新庄駅。駅前で昼食と城下町散策', steps: [
+    { leadHeading: 'まずは新庄名物のとりもつラーメン', title: '急行食堂で昼食', points: ['新庄市が紹介する名物「とりもつラーメン」は、店ごとに麺・醤油スープ・もつの煮込み方が異なります。新庄駅西口近くの急行食堂を候補にし、到着日に営業しているか電話で確認。', '昼食後に酒蔵見学の予約電話を入れ、希望時刻と人数、試飲・購入の可否を確認します。見学枠が確定してから翌日のバスを合わせます。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → 新庄駅' }, transitDetail: { method: '徒歩', route: '新庄駅 → 急行食堂 → 新庄駅周辺' }, links: [{ label: '新庄市・とりもつラーメン提供店', href: 'https://www.city.shinjo.yamagata.jp/k001/020/030/010/20150225112902.html' }] },
+    { leadHeading: '新庄藩の歴史と祭りの山車を見る', title: '新庄城址・最上公園とふるさと歴史センター', image: shinjoPark, imageMetadata: shinjoParkMeta, points: ['最上公園では新庄城址と戸澤神社を歩き、隣接するふるさと歴史センターで新庄まつりの山車や地域の歴史資料を見学。センターは9:00〜16:30（入場16:00まで）、火曜・祝日の翌日・年末年始休館です。', '火曜など休館日は公園散策に切り替えます。駅から公園までは徒歩約15分の目安。大きな荷物は駅または宿に預けてから歩きます。'], transitDetail: { method: '徒歩', route: '新庄駅 → 最上公園・ふるさと歴史センター → 新庄駅' }, links: [{ label: '新庄市・ふるさと歴史センターの開館案内', href: 'https://www.city.shinjo.yamagata.jp/li/030/020/040/' }] },
+    { leadHeading: '初日は駅前を拠点にする', title: 'ホテルルートイン新庄駅前', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '44176' }, points: ['新庄駅前に荷物を置ける拠点。初日は城下町と夕食を楽しみ、翌朝は徒歩で駅前の村営バス乗り場へ向かいます。', '公式案内では朝食を提供。翌朝の小屋酒造見学バスに間に合う時間か、朝食の開始時刻を予約時に確認してください。'], incomingTransitDetail: { method: '徒歩', route: '新庄駅 → ホテルルートイン新庄駅前' }, transitDetail: { method: '徒歩', route: 'ホテル → 新庄駅前' }, links: [{ label: 'ホテルルートイン新庄駅前 公式', href: 'https://www.route-inn.co.jp/hotel_list/yamagata/index_hotel_id_44176/' }] },
+    { leadHeading: '夕食は最上の旬の食材と地酒を合わせる', title: '旬彩ダイニング喰う太', points: ['新庄駅西口から徒歩約5分。公式サイトでは旬の食材と日本海・太平洋の魚を扱う居酒屋として案内されています。季節料理や地酒の銘柄・提供状況を予約時に聞き、飲酒後は徒歩で宿へ戻ります。', '肘折温泉泊を選んだ場合は夕食時間に間に合うバスがないため、新庄到着後に町で食事をしてから向かう計画にせず、旅館の夕食付きプランを予約してください。'], transitDetail: { method: '徒歩', route: '新庄駅西口 → 喰う太 → 選んだ宿' }, links: [{ label: '旬彩ダイニング喰う太 公式', href: 'https://kuuta7739.com/' }] }
   ]},
-  { dayNumber: 2, title: '小屋酒造を予約見学', steps: [
-    { title: '新庄駅から村営バスで大蔵村へ', points: ['最寄り停留所・蔵までの徒歩区間・便の運行日を確認してから出発。見学は電話予約が必要です。', '小屋酒造は土日祝休、案内時間8:00〜17:00。酒蔵見学は5月〜10月初旬の候補で、仕込み期間は不可。'], transitDetail: { method: '大蔵村営バス・徒歩', route: '新庄駅 → 小屋酒造', specs: ['バス時刻と停留所からの徒歩経路を要確認。'] }, links: [{ label: '小屋酒造・山形県観光情報', href: 'https://yamagatakanko.com/attractions/detail_12984.html' }] },
-    { title: '新庄または肘折で昼食', points: ['見学後の昼食場所と営業日を先に確認。肘折温泉泊は新庄駅からの乗継便と宿のチェックイン時間を照合します。'], transitDetail: { method: '村営バス', route: '大蔵村 → 選択した宿' } },
-    { title: '2泊目は選んだ宿へ', points: ['駅前ホテル泊は新庄市街で地酒・郷土料理。肘折泊は宿の夕食に地酒があるか、銘柄と食事時間を予約時に確認。'] }
+  { dayNumber: 2, title: '村営バスで清水へ。小屋酒造を予約見学', steps: [
+    { leadHeading: '帰りのバスを確認して、2泊目を選ぶ', title: '駅前ホテルを続けるか、肘折温泉へ移る', alternatives: [
+      { alternativeLabel: '村営バスに縛られず駅前泊', title: 'ホテルルートイン新庄駅前', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '44176' }, points: ['見学後は新庄駅へ戻り、駅前で夕食。荷物を置いた宿へ徒歩で帰れます。新幹線や村営バスの接続に余裕を残せる基本案です。'], incomingTransitDetail: { method: '大蔵村営バス・徒歩', route: '小屋酒造 → 新庄駅前 → ホテル' }, transitDetail: { method: '徒歩', route: 'ホテル → 新庄駅' }, links: [{ label: 'ホテルルートイン新庄駅前 公式', href: 'https://www.route-inn.co.jp/hotel_list/yamagata/index_hotel_id_44176/' }] },
+      { alternativeLabel: '湯治場の温泉街へ移る', title: '肘折温泉 丸屋旅館', categoryLabel: '温泉旅館', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/109376/109376.jpg', imageCredit: '楽天トラベル', hotelData: { hotelNo: '109376' }, points: ['見学後に清水から肘折温泉へ向かう便があり、旅館の夕食・最終チェックインに間に合う場合に選べる温泉泊。木造旅館が並ぶ通りと宿の湯で一晩を過ごせます。', '時刻と所要時間が予約見学に合うかを確認し、乗り遅れた場合の代替交通は前提にしません。接続が成立しない日は駅前泊を続けます。'], incomingTransitDetail: { method: '大蔵村営バス・徒歩', route: '小屋酒造 → 清水 → 肘折温泉' }, transitDetail: { method: '大蔵村営バス', route: '肘折温泉待合所 → 新庄駅前' }, links: [{ label: '丸屋旅館 公式・アクセス', href: 'https://www.maruya-ryokan.com/access' }, { label: '大蔵村・肘折ゆけむりライン運行案内', href: 'https://www.vill.ohkura.yamagata.jp/kurashi_tetsuzuki/doro_kotsu/kokyokotsu/1/bus.html' }] }
+    ] },
+    { leadHeading: '街泊なら新庄の料理と地酒で夕食', title: '新庄市街の予約店', points: ['新庄の郷土料理「あがらしゃれ」や最上地方の旬の食材を扱う店を選び、予約時に日本酒の銘柄を確認します。丸屋旅館泊は旅館の夕食時間と、最上の地酒を注文できるかを予約時に確認してください。', '試飲した日は移動も徒歩・路線バスのみ。宿までの帰路を先に確保してから夕食で飲みます。'], links: [{ label: '新庄市・郷土料理「あがらしゃれ」提供店', href: 'https://www.city.shinjo.yamagata.jp/k001/020/030/030/20150225101008.html' }] }
   ]},
-  { dayNumber: 3, title: '市街地または肘折温泉を散策して帰路', steps: [
-    { title: '肘折温泉泊なら朝の温泉街へ', image: hijioriOnsen, imageMetadata: hijioriOnsenMeta, points: ['朝市は季節・天候・出店状況が変わります。開催日を確認し、便に間に合う範囲で散策。駅前泊なら新庄市街で朝食・買い物。'], transitDetail: { method: '大蔵村営バスまたは徒歩', route: '肘折温泉・新庄市街 → 新庄駅' } },
-    { title: '新庄駅から指定列車で帰路へ', points: ['バス遅延時の代替交通を事前に確認。指定列車の発車時刻に余裕を持って駅へ戻ります。'] }
+  { dayNumber: 3, title: '帰路前に歴史と土産をもう一度', steps: [
+    { leadHeading: '駅前泊なら開館日にふるさと歴史センターへ', title: '新庄まつりの山車と城下町の資料', points: ['1日目に休館日で入れなかった場合、ふるさと歴史センターを見学。開館は9:00〜16:30、最終入館16:00。火曜と祝日の翌日など休館日を確認し、帰りの列車時刻から逆算して公園散策を短縮します。', '肘折泊なら朝市の開催日・季節を確認して温泉街を歩き、村営バスの便に合わせて新庄駅へ戻ります。朝市に出る場合もバスの発車を優先。'], transitDetail: { method: '徒歩または大蔵村営バス', route: '選んだ宿 → ふるさと歴史センター／肘折温泉待合所 → 新庄駅' }, links: [{ label: '新庄市・ふるさと歴史センター', href: 'https://www.city.shinjo.yamagata.jp/li/030/020/040/' }, { label: '大蔵村・肘折ゆけむりライン時刻表', href: 'https://www.vill.ohkura.yamagata.jp/kurashi_tetsuzuki/doro_kotsu/kokyokotsu/1/bus.html' }] },
+    { leadHeading: 'くぢらもちと地酒を買い足す', title: 'ゆめりあ・もがみ物産館', points: ['帰路の前に駅直結の物産館へ。新庄・最上の地酒や「くぢらもち」を選べます。重い土産は駅ロッカーや宿の預かり条件を確認し、列車に間に合うよう早めに改札へ。'], transitDetail: { method: '徒歩', route: '新庄駅 → ゆめりあ → 新庄駅' }, links: [{ label: 'ゆめりあ公式施設案内', href: 'https://yumearea.com/facility/' }] },
+    { title: '新庄駅から指定列車で帰路へ', points: ['肘折温泉から戻る場合は新幹線遅延を待たない村営バスの性質を踏まえ、乗車予定便の運行日と到着時刻を旅行日で照合。接続が取れない宿泊案は選ばず、新庄駅前泊に切り替えます。'] }
   ]}
 ]} />
 
 ## 予約前に確認
 
-小屋酒造の受入日・見学枠、村営バスの最寄り停留所と往復便、肘折温泉の朝市・宿の夕食と地酒を確認します。運行便が成立しない場合、肘折泊は選ばず新庄駅前に2泊してください。
+まず小屋酒造の見学枠を予約し、訪問日の曜日が土日祝に当たらないことを確認します。その後、大蔵村営バスの最新時刻表と清水停留所から蔵までの道、肘折温泉の朝市・旅館の夕食時刻を宿泊日に合わせます。肘折温泉の宿を選ぶ場合、バスが新幹線遅延を待たないことを踏まえ、行き帰りの便を確定できないときは新庄駅前泊を選んでください。
 
 [新庄駅ガイドへ戻る](/special/dokokanibyun/station/shinjo/)
 

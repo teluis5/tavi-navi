@@ -4,6 +4,7 @@ description: "白石蔵王駅から白石市街へ。蔵王酒造の予約見学
 heroImageAsset: "miyagi-dokokani-shiroishizao-zaoshuzo-2nights-3days/hero.webp"
 heroImageAlt: "蔵王の山並み"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "miyagi"
 category: "モデルコース"
@@ -74,6 +75,7 @@ import zaoshuTenjikanCredit from '../blog/miyagi-dokokani-shiroishizao-zaoshuzo-
             "title": "湯主一條",
             "alternativeLabel": "温泉旅館",
             "categoryLabel": "温泉旅館",
+            "hotelData": { "hotelNo": "27978" },
             "points": [
               "鎌先温泉に泊まる案。白石蔵王駅または白石駅からの無料送迎は前日までに予約。初日の指定列車が14:15または14:30発の送迎に合う場合のみ選択。"
             ],
@@ -102,6 +104,9 @@ import zaoshuTenjikanCredit from '../blog/miyagi-dokokani-shiroishizao-zaoshuzo-
             "title": "パシフィックホテル白石",
             "alternativeLabel": "駅近ホテル",
             "categoryLabel": "ビジネスホテル",
+            "image": "https://img.travel.rakuten.co.jp/share/HOTEL/9301/9301.jpg",
+            "imageCredit": "楽天トラベル",
+            "hotelData": { "hotelNo": "9301" },
             "points": [
               "白石駅から徒歩1分の市街拠点。蔵王酒造や白石温麺へ歩く案。"
             ],
@@ -169,18 +174,55 @@ import zaoshuTenjikanCredit from '../blog/miyagi-dokokani-shiroishizao-zaoshuzo-
       {
         "title": "2泊目は白石市街のホテル",
         "categoryLabel": "ビジネスホテル",
-        "points": [
-          "予約タクシーで湯主一條へ向かう案は、蔵見学後の配車を確保できた場合のみ。成立しなければ市街泊を選びます。夕食は営業確認済みの店で温麺や日本酒を。"
-        ],
-        "links": [
+        "alternatives": [
           {
-            "label": "パシフィックホテル白石",
-            "href": "https://www.pacific-hotel-shiroishi.com/access/index.html"
+            "title": "パシフィックホテル白石",
+            "alternativeLabel": "白石駅前",
+            "categoryLabel": "ビジネスホテル",
+            "image": "https://img.travel.rakuten.co.jp/share/HOTEL/9301/9301.jpg",
+            "imageCredit": "楽天トラベル",
+            "hotelData": { "hotelNo": "9301" },
+            "points": [
+              "白石駅から徒歩約1分。蔵王酒造の見学後も市街で夕食をとり、翌朝の白石城や温麺店へ歩いて出られる拠点。"
+            ],
+            "incomingTransitDetail": {
+              "method": "徒歩",
+              "route": "蔵王酒造 → パシフィックホテル白石",
+              "specs": ["白石駅周辺の市街地を徒歩で移動"]
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "パシフィックホテル白石 → 白石城・白石駅"
+            },
+            "links": [
+              { "label": "ホテル公式：アクセス", "href": "https://www.pacific-hotel-shiroishi.com/access/index.html" }
+            ]
           },
           {
-            "label": "ベネシアンホテル白石蔵王",
-            "href": "https://www.venezian.jp/access/"
+            "title": "ベネシアンホテル白石蔵王",
+            "alternativeLabel": "新幹線駅前",
+            "categoryLabel": "シティホテル",
+            "hotelData": { "hotelNo": "20502" },
+            "points": [
+              "白石蔵王駅前のホテル。蔵王酒造からは白石駅まで徒歩で戻り、白石蔵王駅へ移動して宿泊する動線。駅前に泊まり、翌日の新幹線利用を優先したい場合に選択。"
+            ],
+            "incomingTransitDetail": {
+              "method": "徒歩・白石市民バス・徒歩",
+              "route": "蔵王酒造 → 白石駅 → 白石市民バス → 白石蔵王駅 → ベネシアンホテル白石蔵王",
+              "specs": ["白石駅と白石蔵王駅を結ぶ市民バスの運行曜日・時刻を旅行日別に確認"]
+            },
+            "transitDetail": {
+              "method": "徒歩",
+              "route": "ベネシアンホテル白石蔵王 → 白石蔵王駅"
+            },
+            "links": [
+              { "label": "ホテル公式：アクセス", "href": "https://www.venezian.jp/access/" },
+              { "label": "白石市：市民バス時刻表", "href": "https://www.city.shiroishi.miyagi.jp/soshiki/17/883.html" }
+            ]
           }
+        ],
+        "points": [
+          "基本は市街泊。蔵見学後に湯主一條へ向かう案は、予約タクシーを事前に確保できた場合のみ。市街泊なら営業を確認した店で温麺や日本酒を楽しみます。"
         ]
       }
     ]

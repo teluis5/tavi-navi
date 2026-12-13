@@ -4,6 +4,7 @@ description: "一ノ関駅から徒歩で世嬉の一の酒造文化施設を訪
 heroImageAsset: "iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days/hero.webp"
 heroImageAlt: "一関市にある世嬉の一酒造場の事務所棟"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
@@ -55,17 +56,22 @@ import chusonjiCredit from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2n
         }
       },
       {
-        "title": "駅周辺のホテルに宿泊",
+        "title": "東横INN一ノ関駅前に宿泊",
         "categoryLabel": "ビジネスホテル",
+        "hotelData": { "hotelNo": "70882" },
         "points": [
-          "1泊目は一ノ関駅近くを拠点に。翌日の世嬉の一へは徒歩圏の案内です。"
+          "駅前を拠点にし、夕食は徒歩圏の飲食店で一関のもち料理や地酒を。店の営業・提供内容を旅行日に確かめます。"
+        ],
+        "transitDetail": { "method": "徒歩", "route": "一ノ関駅 → 東横INN一ノ関駅前" },
+        "links": [
+          { "label": "東横INN一ノ関駅前・公式", "href": "https://www.toyoko-inn.com/search/detail/00114/" }
         ]
       }
     ]
   },
   {
     "dayNumber": 2,
-    "title": "世嬉の一 → 平泉 → 2泊目",
+    "title": "世嬉の一の酒造文化と蔵元料理 → 一ノ関泊",
     "steps": [
       {
         "title": "世嬉の一酒造場の旧売場倉庫・酒造文化施設",
@@ -81,71 +87,63 @@ import chusonjiCredit from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2n
           }
         ],
         "transitDetail": {
-          "method": "徒歩・JRまたは路線バス",
-          "route": "世嬉の一 → 平泉",
-          "specs": [
-            "訪問日の平泉方面の接続を確認"
-          ]
+          "method": "徒歩",
+          "route": "酒造文化施設 → 蔵元レストラン世嬉の一",
+          "specs": ["同じ敷地内の施設を見学後、昼食へ"]
         }
       },
       {
-        "title": "レストランで昼食",
+        "title": "蔵元レストラン世嬉の一で昼食",
         "points": [
-          "レストランの営業案内は11〜15時。予約は2営業日前までが目安で、受付後に予約成立を必ず確認します。"
+          "酒造文化施設の見学後、同じ敷地内の蔵元レストランへ。営業案内は11〜15時で、予約は2営業日前までが目安です。フォーム送信後に予約成立を確認し、地元料理と蔵の酒を注文できるかも予約時に問い合わせます。"
         ],
         "links": [
           {
             "label": "レストラン予約案内",
             "href": "https://sekinoichi.co.jp/cuisine/reservation/"
           }
-        ]
+        ],
+        "transitDetail": { "method": "徒歩", "route": "蔵元レストラン世嬉の一 → 一ノ関駅周辺の宿", "specs": ["飲酒後は車を使わず徒歩・公共交通で移動"] }
       },
       {
         "title": "2泊目の宿を選ぶ",
         "alternatives": [
           {
-            "title": "一ノ関駅周辺のホテル",
-            "alternativeLabel": "駅前ホテル",
+            "title": "東横INN一ノ関駅前",
+            "alternativeLabel": "駅前ビジネスホテル",
             "categoryLabel": "ビジネスホテル",
+            "hotelData": { "hotelNo": "70882" },
             "points": [
-              "一ノ関に戻って泊まる案。翌日の帰路に合わせやすい一方、平泉を巡る時間は日中に確保します。"
+              "一ノ関駅前へ戻って泊まる案。翌朝の指定列車に合わせやすく、平泉は3日目に日帰りで訪ねます。"
             ],
             "incomingTransitDetail": {
-              "method": "JR・徒歩",
-              "route": "平泉 → 一ノ関駅"
+              "method": "徒歩",
+              "route": "蔵元レストラン世嬉の一 → 一ノ関駅 → 東横INN一ノ関駅前"
             },
             "transitDetail": {
               "method": "徒歩",
-              "route": "ホテル → 一ノ関駅"
-            }
+              "route": "東横INN一ノ関駅前 → 一ノ関駅"
+            },
+            "links": [{ "label": "ホテル公式", "href": "https://www.toyoko-inn.com/search/detail/00114/" }]
           },
           {
-            "title": "平泉温泉旅館 ITSUMU",
-            "alternativeLabel": "温泉旅館",
-            "categoryLabel": "温泉旅館",
+            "title": "ホテル松の薫一関",
+            "alternativeLabel": "一ノ関駅前ホテル",
+            "categoryLabel": "ビジネスホテル",
+            "hotelData": { "hotelNo": "72754" },
             "points": [
-              "平泉で温泉宿泊。公式アクセス案内では一ノ関駅から路線バス約35分、最寄り停留所から徒歩約8分。訪問日のバスと夕食時間を宿に確認。"
+              "一ノ関駅西口近くに泊まり、平泉観光は翌日に列車で往復する案です。夕食は駅周辺で一関の地酒と郷土料理を選びます。"
             ],
             "incomingTransitDetail": {
-              "method": "岩手県交通バス・徒歩",
-              "route": "一ノ関駅 → ITSUMU",
-              "specs": [
-                "所要時間・停留所は公式案内と当日ダイヤで確認"
-              ]
+              "method": "徒歩",
+              "route": "蔵元レストラン世嬉の一 → ホテル松の薫一関",
+              "specs": ["徒歩経路とチェックイン条件を確認"]
             },
             "transitDetail": {
-              "method": "路線バス・徒歩",
-              "route": "ITSUMU → 一ノ関駅",
-              "specs": [
-                "指定列車に接続する便を確認"
-              ]
+              "method": "徒歩",
+              "route": "ホテル松の薫一関 → 一ノ関駅"
             },
-            "links": [
-              {
-                "label": "アクセス",
-                "href": "https://itsumu.com/access/"
-              }
-            ]
+            "links": [{ "label": "ホテル公式・アクセス", "href": "https://matsunoka.jp/access/" }]
           }
         ]
       }
@@ -156,17 +154,21 @@ import chusonjiCredit from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2n
     "title": "平泉または一ノ関 → 一ノ関駅 → 帰路",
     "steps": [
       {
-        "title": "平泉の中尊寺など文化施設・郷土食",
+        "title": "中尊寺・月見坂を歩き、平泉もち膳を味わう",
         "image": chusonjiPhoto,
         "imageMetadata": chusonjiCredit,
         "points": [
-          "写真は平泉の中尊寺です。営業を確認した文化施設や飲食店を訪ね、施設の休館日・昼食営業は訪問日前に確認します。"
+          "写真は平泉の中尊寺です。一ノ関駅から東北本線で平泉駅へ移動し、路線バスで中尊寺方面へ。月見坂を歩いて参拝した後、門前の平泉レストハウスで、昼営業日に平泉もち膳や弁慶ちからもちセットを選ぶ案です。"
+        ],
+        "links": [
+          { "label": "平泉レストハウス・郷土料理と営業時間", "href": "https://iwatetabi.jp/spots/16749/" },
+          { "label": "JR東日本・平泉駅時刻表", "href": "https://timetables.jreast.co.jp/timetable/list1348.html" }
         ],
         "transitDetail": {
-          "method": "JR・路線バス",
-          "route": "平泉 → 一ノ関駅",
+          "method": "JR東北本線・路線バス・徒歩",
+          "route": "一ノ関駅 → 平泉駅 → 中尊寺・平泉レストハウス → 平泉駅 → 一ノ関駅",
           "specs": [
-            "宿泊地から駅までの経路を確認"
+            "列車・バスの接続と門前の徒歩区間を確認。レストハウスの昼食は11〜14時の案内があるため、到着時刻に合う場合に利用"
           ]
         }
       },
@@ -183,11 +185,12 @@ import chusonjiCredit from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2n
 ## 予約前に確認
 
 - 旅行日は蔵の受入日・飲食店営業に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続を確認してください。
-- 宿の候補は宿泊スタイルを比べるためのものです。ホテルDB料金・評価は載せていません。宿の営業、食事、予約先、駅までの移動を旅行日に確認してください。
+- 2泊目は一ノ関駅前の宿から選びます。いずれも平泉まで列車移動して日帰りする前提です。宿の営業、食事、予約条件を確認してください。料金・評価は掲載していません。
 - 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
 - [世嬉の一：酒造文化施設](https://sekinoichi.co.jp/museum/)
 - [世嬉の一：レストラン予約](https://sekinoichi.co.jp/cuisine/reservation/)
-- [平泉温泉旅館 ITSUMU：アクセス](https://itsumu.com/access/)
+- [ホテル松の薫一関：アクセス](https://matsunoka.jp/access/)
+- [平泉レストハウス：郷土料理・営業時間](https://iwatetabi.jp/spots/16749/)
 - [岩手県交通：一関周辺路線図](https://www.iwatekenkotsu.co.jp/rosen_map/ichinoseki250401.pdf)
 
 <TransitBookingHub destination="一ノ関" station="一ノ関駅" pref="iwate" ticketType="dokokani" />

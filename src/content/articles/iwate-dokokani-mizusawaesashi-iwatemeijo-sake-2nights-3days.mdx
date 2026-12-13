@@ -19,14 +19,12 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import maesawaBeefPhoto from '../blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/maezawa-beef-sample.webp';
-import maesawaBeefCredit from '../blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/maezawa-beef-sample.webp.source.json';
 import maesawaStationGatePhoto from '../blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/maesawa-station-gate.webp';
 import maesawaStationGateCredit from '../blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/maesawa-station-gate.webp.source.json';
 
-水沢江刺駅から奥州市街と前沢へ移動し、岩手銘醸の予約見学と前沢牛を楽しみます。2泊目は水沢駅近くのビジネスホテルか、前沢駅から予約タクシーで向かう温泉旅館を選びます。翌朝の路線バスは平日運行の便に合わせます。
+水沢江刺駅から奥州市街と前沢へ移動し、岩手銘醸の予約見学、奥州はっと、前沢牛を楽しみます。宿は水沢駅周辺にまとめ、翌朝の路線バスが動く平日行程にします。
 
-<TrainCondition text="岩手銘醸は予約制で土日祝は原則休み、予約は3日前18時まで。酒造りを見られるのは冬季です。前沢駅から蔵は徒歩約10分。ホテルルートイン奥州は水沢駅から徒歩約6分、ITSUMUは前沢駅からタクシー約10分で送迎はありません。水沢駅通り6:48発→水沢江刺駅7:03着のバスは平日便です。土日祝は朝の便がないため、2泊目の宿と帰路列車の組み合わせは曜日・旅行日を確認してください。" />
+<TrainCondition text="岩手銘醸は予約制で土日祝は原則休み、予約は3日前18時まで。酒造りを見られるのは冬季です。前沢駅から蔵は徒歩約10分。水沢駅通り6:48発→水沢江刺駅7:03着のバスは平日便です。2泊目は水沢駅周辺の宿に戻り、平日運行日に指定列車との接続が成立する場合に限るコースです。" />
 
 ## 2泊3日のモデルコース
 
@@ -49,14 +47,14 @@ import maesawaStationGateCredit from '../blog/iwate-dokokani-mizusawaesashi-iwat
         }
       },
       {
-        "title": "前沢牛の生肉写真と奥州の地酒・郷土食",
+        "title": "奥州はっとと地酒で夕食",
         "image": maesawaBeefPhoto,
         "imageMetadata": maesawaBeefCredit,
         "isImageSample": true,
         "points": [
-          "写真は千葉県の飲食店「大興」で撮影された前沢牛リブの生肉で、奥州市の訪問店や提供メニューを示すものではありません。",
-          "営業を確認した店で奥州市の料理と地酒を。店舗名・定休・日本酒の提供を確認してから訪れます。"
+          "店舗営業を確認した水沢の飲食店で、奥州市の郷土料理「はっと」と地酒を味わう初日の夕食案です。店名、営業日、はっとと日本酒の提供を旅行日に確認してから向かいます。"
         ],
+        "links": [{ "label": "奥州はっと・店舗情報", "href": "https://oshu.mypl.net/map_contents/?map_id=12" }],
         "transitDetail": {
           "method": "徒歩",
           "route": "市街の宿 → 飲食店"
@@ -65,6 +63,7 @@ import maesawaStationGateCredit from '../blog/iwate-dokokani-mizusawaesashi-iwat
       {
         "title": "ホテルルートイン奥州に宿泊",
         "categoryLabel": "ビジネスホテル",
+        "hotelData": { "hotelNo": "147636" },
         "points": [
           "水沢駅から徒歩約6分のホテルを1泊目の拠点にします。翌朝はJRで前沢駅へ向かう接続を確認。"
         ],
@@ -125,6 +124,7 @@ import maesawaStationGateCredit from '../blog/iwate-dokokani-mizusawaesashi-iwat
             "title": "ホテルルートイン奥州",
             "alternativeLabel": "水沢駅近くのビジネスホテル",
             "categoryLabel": "ビジネスホテル",
+            "hotelData": { "hotelNo": "147636" },
             "points": [
               "前沢駅からJR東北本線で水沢駅へ戻り、駅から徒歩約6分のホテルに泊まる案です。"
             ],
@@ -145,36 +145,24 @@ import maesawaStationGateCredit from '../blog/iwate-dokokani-mizusawaesashi-iwat
             ]
           },
           {
-            "title": "平泉温泉旅館 ITSUMU",
-            "alternativeLabel": "温泉旅館",
-            "categoryLabel": "温泉旅館",
+            "title": "水沢グリーンホテル",
+            "alternativeLabel": "水沢駅周辺のホテル",
+            "categoryLabel": "ビジネスホテル",
+            "hotelData": { "hotelNo": "5574" },
             "points": [
-              "温泉旅館に泊まる案です。前沢駅から宿までタクシーで約10分、宿の送迎はありません。翌朝はタクシーを事前に手配し、前沢駅6:16発→水沢駅6:24着のJRと、水沢駅通り6:48発→水沢江刺駅7:03着の平日バスを使います。土日祝・運休日や指定列車が7:03より前の場合は選べません。"
+              "水沢駅周辺に泊まり、翌朝の平日バスに備える案です。前沢から水沢へはJR東北本線で戻り、宿の位置とチェックイン条件を確認してください。"
             ],
             "incomingTransitDetail": {
-              "method": "JR・事前予約タクシー",
-              "route": "岩手銘醸 → 前沢駅 → ITSUMU",
-              "specs": [
-                "前沢駅からタクシー約10分。送迎なしのため往路の配車を予約"
-              ]
+              "method": "徒歩・JR東北本線",
+              "route": "岩手銘醸 → 前沢駅 → 水沢駅 → 水沢グリーンホテル",
+              "specs": ["列車接続と駅から宿までの徒歩経路を旅行日に確認"]
             },
             "transitDetail": {
-              "method": "事前予約タクシー・JR・路線バス",
-              "route": "ITSUMU → 前沢駅6:16発 → 水沢駅6:24着 → 水沢駅通り6:48発 → 水沢江刺駅7:03着",
-              "specs": [
-                "平日運行便の接続。休日・運休日は朝のバスがないため選ばない。指定列車は7:03以降の発車が条件"
-              ]
+              "method": "徒歩・路線バス",
+              "route": "水沢グリーンホテル → 水沢駅通り → 水沢江刺駅",
+              "specs": ["6:48発→7:03着の平日便と指定列車への接続を確認。休日・運休日は選ばない"]
             },
-            "links": [
-              {
-                "label": "ITSUMU公式・アクセス",
-                "href": "https://itsumu.com/access/"
-              },
-              {
-                "label": "ITSUMU公式・宿泊予約",
-                "href": "https://www.489pro-x.com/ja/s/itsumu/search/"
-              }
-            ]
+            "links": [{ "label": "水沢グリーンホテル公式・アクセス", "href": "https://mizusawa-greenhotel.com/access/" }]
           }
         ]
       }
@@ -182,18 +170,18 @@ import maesawaStationGateCredit from '../blog/iwate-dokokani-mizusawaesashi-iwat
   },
   {
     "dayNumber": 3,
-    "title": "水沢駅または前沢温泉 → 水沢江刺駅 → 帰路",
+    "title": "水沢駅周辺 → 水沢江刺駅 → 帰路",
     "steps": [
       {
         "title": "平日朝の公共交通で水沢江刺駅へ",
         "points": [
-          "2泊目がホテルルートイン奥州なら水沢駅通り6:48発→水沢江刺駅7:03着の平日バスを確認。ITSUMUなら宿から前沢駅までの早朝タクシーを予約し、前沢6:16発→水沢6:24着のJRから同じ6:48発バスへ接続します。土日祝・運休日は朝の便がないため、この宿比較は平日行程に限ります。"
+          "ホテルルートイン奥州または水沢グリーンホテルから水沢駅通りの乗り場へ歩き、6:48発→水沢江刺駅7:03着の平日バスを利用する案です。土日祝・運休日はこの朝便がないため、指定列車に合う別便がなければこの宿比較は成立しません。"
         ],
         "transitDetail": {
-          "method": "徒歩・路線バス／タクシー・JR・路線バス",
-          "route": "ホテルルートイン奥州 → 水沢駅通り6:48発／ITSUMU → 前沢駅6:16発 → 水沢駅6:24着 → 水沢駅通り6:48発 → 水沢江刺駅7:03着",
+          "method": "徒歩・平日路線バス",
+          "route": "ホテルルートイン奥州または水沢グリーンホテル → 水沢駅通り6:48発 → 水沢江刺駅7:03着",
           "specs": [
-            "運行日と指定新幹線への接続を確認。7:03より早い列車の場合は別の宿泊案を選ぶ"
+            "平日便の運行日と指定新幹線への接続を確認。7:03より早い列車の場合は別の宿泊案を選ぶ"
           ]
         }
       },
@@ -210,15 +198,15 @@ import maesawaStationGateCredit from '../blog/iwate-dokokani-mizusawaesashi-iwat
 ## 予約前に確認
 
 - 旅行日は蔵の受入日・飲食店営業に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続を確認してください。
-- 宿は水沢駅近くのビジネスホテルと、前沢駅から予約タクシーで向かう温泉旅館の比較です。ホテルDB料金・評価は載せていません。ITSUMUの送迎はなく、タクシーは前沢駅への往復を予約してください。
+- 2泊目は水沢駅周辺の宿から選びます。ホテルルートイン奥州と水沢グリーンホテルのいずれも、3日目朝の平日バスへ接続する位置関係を確認して予約してください。料金・評価は掲載していません。
 - 水沢駅通り6:48発→水沢江刺駅7:03着のバスは平日便です。土日祝の朝は運行がないため、2日目を月〜木曜にして3日目を平日とする場合のみ成立します。運休日・臨時変更と、指定列車への接続を旅行日ごとに確認してください。
 - 計画根拠（2026年12月13日確認。営業時間・交通・予約枠は旅行日に再確認）：
 - [岩手銘醸：見学予約](https://iwate-meijo.stores.jp/reserve/iwatemeijo/2326034)
 - [岩手銘醸公式](https://www.iwate-meijo.com/)
 - [和風れすとらん牛の里・営業時間と前沢駅からのアクセス](https://ushinosato.oshushi.com/shop.php)
 - [ホテルルートイン奥州：アクセス・宿泊予約](https://www.route-inn.co.jp/hotel_list/iwate/index_hotel_id_622/)
-- [奥州・平泉温泉旅館 ITSUMU：アクセス](https://itsumu.com/access/)
-- [奥州・平泉温泉旅館 ITSUMU：宿泊予約](https://www.489pro-x.com/ja/s/itsumu/search/)
+- [水沢グリーンホテル：公式アクセス](https://mizusawa-greenhotel.com/access/)
+- [奥州はっと・店舗情報](https://oshu.mypl.net/map_contents/?map_id=12)
 - [岩手県交通：奥州地区の路線・時刻表](https://www.iwatekenkotsu.co.jp/oshuu.html)
 - [岩手県交通：水沢江刺駅線 平日時刻表](https://www.iwatekenkotsu.co.jp/pdf/timetable/35_tanko/35150_mizusawa-esashieki_w_20251001.pdf)
 

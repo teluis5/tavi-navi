@@ -2,6 +2,7 @@
 title: "どこかにビューーン！上田で岡崎酒造と城下町の食｜別所温泉も選べる2泊3日"
 description: "上田駅から城下町を歩き、岡崎酒造の直営店で信州の地酒を選ぶ2泊3日。上田駅前のシティホテルと、上田電鉄で向かう別所温泉の旅館を比較します。"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "nagano"
 category: "モデルコース"
@@ -34,20 +35,27 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
   { dayNumber: 1, title: "上田駅 → 柳町・城下町散策 → 上田泊", steps: [
     { leadHeading: "上田駅周辺で郷土料理と地元の酒を探す", areaLabel: "上田駅・柳町", title: "上田の食と地酒", categoryLabel: "ご当地グルメ", points: ["美味だれ焼き鳥や信州の食材を扱う店を選び、営業日・地酒の提供を確認", "柳町や城下町は徒歩で散策し、昼・夜の店を旅行日前に選定"], links: [{ label: "上田観光協会・上田の食", href: "https://ueda-kanko.or.jp/spot/koinishi/" }] },
     { leadHeading: "駅前泊か、上田電鉄で別所温泉へ移動する宿泊を選ぶ", areaLabel: "上田駅・別所温泉", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
-      { alternativeLabel: "駅前シティホテル", title: "上田東急REIホテル", categoryLabel: "シティホテル", areaLabel: "上田駅温泉口から徒歩約1分", points: ["駅前に泊まり、岡崎酒造や城下町へ徒歩で出かけやすい", "列車到着後の荷物預けやチェックイン条件は公式案内で確認"], links: [{ label: "上田東急REIホテル公式アクセス", href: "https://www.tokyuhotels.co.jp/ueda-r/access/index.html" }] },
-      { alternativeLabel: "温泉旅館", title: "別所温泉 緑屋", categoryLabel: "温泉旅館", areaLabel: "上田電鉄別所線・別所温泉駅周辺", points: ["上田駅から別所線で別所温泉駅へ。駅から宿までの徒歩ルートと列車接続を確認", "宿の夕食・地元酒の提供、チェックイン時刻を予約時に確認"], links: [{ label: "別所温泉 緑屋公式アクセス", href: "https://jinya-inn.com/bessho/access/" }, { label: "上田観光協会・別所温泉アクセス", href: "https://go.ueda-kanko.or.jp/access" }] }
+      { alternativeLabel: "駅前シティホテル", title: "上田東急REIホテル", image: "https://img.travel.rakuten.co.jp/share/HOTEL/516/516.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "516" }, categoryLabel: "シティホテル", areaLabel: "上田駅温泉口から徒歩約1分", points: ["駅前に泊まり、岡崎酒造や城下町へ徒歩で出かけやすい", "列車到着後の荷物預けやチェックイン条件は公式案内で確認"], links: [{ label: "上田東急REIホテル公式アクセス", href: "https://www.tokyuhotels.co.jp/ueda-r/access/index.html" }] },
+      { alternativeLabel: "温泉旅館", title: "別所温泉 緑屋", image: "https://img.travel.rakuten.co.jp/share/HOTEL/187968/187968.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "187968" }, categoryLabel: "温泉旅館", areaLabel: "上田電鉄別所線・別所温泉駅周辺", points: ["上田駅から別所線で別所温泉駅へ。駅から宿までの徒歩ルートと列車接続を確認", "宿の夕食・地元酒の提供、チェックイン時刻を予約時に確認"], links: [{ label: "別所温泉 緑屋公式アクセス", href: "https://jinya-inn.com/bessho/access/" }, { label: "上田観光協会・別所温泉アクセス", href: "https://go.ueda-kanko.or.jp/access" }] }
     ] }
   ]},
   { dayNumber: 2, title: "岡崎酒造と上田の地酒・食", steps: [
     { leadHeading: "岡崎酒造の直営店で日本酒を選ぶ", areaLabel: "上田市中央", title: "岡崎酒造の蔵元直営店", image: imgUedaOkazaki, imageMetadata: metaUedaOkazaki, categoryLabel: "地酒", points: ["営業時間は9:00〜16:00の案内。定休日は固定でないが、販売状況・臨時休業のお知らせを確認", "酒蔵見学は実施していません。試飲の可否も当日の案内に従う"], transitDetail: { method: "徒歩", route: "岡崎酒造 → 上田市街の食事先", specs: ["選ぶ店舗の位置・営業日を確認。"] }, links: [{ label: "岡崎酒造公式・店舗情報", href: "https://shinshu-kirei.com/shop/" }] },
     { leadHeading: "地酒に合う川魚料理や信州の食を楽しむ", areaLabel: "上田市街", title: "上田の酒食", categoryLabel: "郷土料理", points: ["鯉料理や地元食材の店を候補にし、営業・予約・日本酒の取扱いを確認", "別所温泉泊の場合は夕方の別所線に間に合うよう、夕食場所と宿への移動を調整"], links: [{ label: "上田観光協会・鯉西", href: "https://ueda-kanko.or.jp/spot/koinishi/" }] }
   ]},
-  { dayNumber: 3, title: "別所温泉または上田駅周辺で過ごし帰路へ", steps: [
-    { leadHeading: "宿泊地に応じて上田駅へ戻る", areaLabel: "別所温泉・上田駅", title: "別所温泉駅（上田電鉄別所線）", image: imgBesshoStation, imageMetadata: metaBesshoStation, categoryLabel: "ご当地グルメ", points: ["別所温泉泊なら上田電鉄別所線で上田駅へ。列車時刻と駅での乗換時間を確認", "駅周辺泊なら、帰りの列車まで城下町の食・土産を追加"] }
+  { dayNumber: 3, title: "別所温泉の寺社と地元の甘味を歩いて帰路へ", steps: [
+    { leadHeading: "上田電鉄で別所温泉へ行き、徒歩で古刹を巡る", areaLabel: "別所温泉", title: "別所温泉駅から始める寺社散策", image: imgBesshoStation, imageMetadata: metaBesshoStation, isImageSample: true, categoryLabel: "歴史・文化", points: ["別所温泉駅を起点にした信州上田観光協会の徒歩コースは約2.5km・約120分、4〜11月の案内です。常楽寺、安楽寺の八角三重塔、北向観音を訪ね、別所温泉の町並みを歩きます", "帰路前に別所線で上田駅へ戻る列車を確認。4〜11月以外や時間が足りない日は北向観音と温泉街の短い散策に絞る"], transitDetail: { method: "上田電鉄別所線・徒歩", route: "上田駅 → 別所温泉駅 → 寺社散策 → 上田駅", specs: ["徒歩コースの所要と帰りの列車を旅行日で確認。"] }, links: [{ label: "信州上田観光協会・別所温泉ガイドコース", href: "https://ueda-kanko.or.jp/guide/" }, { label: "信州上田観光協会・別所温泉アクセス", href: "https://ueda-kanko.or.jp/special/gokaicho_ryomairi/" }] },
+    { leadHeading: "駅へ戻る前に地元の甘味を選ぶ", areaLabel: "別所温泉・上田駅", title: "温泉街の厄除招福まんぢゅう", categoryLabel: "ご当地グルメ", points: ["別所温泉の散策後、営業中の店で厄除招福まんぢゅうや土産を選びます。店舗の営業・販売状況を旅行日前に確認", "上田東急REIホテル泊は別所線で上田駅へ戻って荷物を受け取り、指定列車の発車時刻までに駅へ向かう"] }
   ]}
 ]} />
 
 <TransitBookingHub destination="上田・別所温泉" station="上田駅" pref="nagano" ticketType="dokokani" />
+
+## 予約前に確認
+
+- 岡崎酒造は直営店での販売を目的に訪問し、酒蔵見学は行いません。営業時間、販売状況、試飲の可否を公式のお知らせで確認します。
+- 別所温泉 緑屋泊は上田電鉄別所線の往復接続、チェックイン・夕食時刻を予約時に確認します。列車接続と宿の受入時間が合わない日は上田駅前の宿を選びます。
+- 別所温泉の徒歩2.5kmコースは4〜11月の観光協会案内です。季節、寺社の受付、帰りの列車に合わせ、時間がなければ散策範囲を短縮してください。
 
 ## 交通・営業日の確認先
 

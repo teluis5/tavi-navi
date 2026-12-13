@@ -4,6 +4,7 @@ description: "事前予約の出羽桜酒造見学と天童そば、温泉街を
 heroImageAsset: "yamagata-dokokani-tendo-sake-2nights/hero.webp"
 heroImageAlt: "山形名物の肉そば。蕎麦の上に鶏肉とねぎが盛られている。"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "yamagata"
 category: "モデルコース"
@@ -32,20 +33,20 @@ import tendoOnsenTownMeta from '../blog/yamagata-dokokani-tendo-sake-2nights/cou
 
 <TravelTimeline days={[
   { dayNumber: 1, title: '東京駅 → 天童駅 → 天童温泉・市街地', steps: [
-    { title: '到着後、天童そばの昼食', points: ['天童駅周辺または温泉街のそば店を選び、到着日の営業・昼休み・地酒の提供を確認。', '食後は将棋関連施設や駅周辺を散策。施設の開館日を旅行日に照合します。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → 天童駅' }, transitDetail: { method: '徒歩または路線バス', route: '天童駅 → 市街地・温泉街' } },
+    { leadHeading: '駅に着いたら天童そばと将棋の町へ', title: '天童駅前・天童そばの昼食', points: ['天童駅から徒歩で市街地のそば店へ。店の昼営業と定休日を確認し、板そばや鳥中華などの食を楽しみます。', '食後は駅前の将棋駒モニュメントを見て宿へ。温泉街泊は宿の送迎を予約し、駅前泊は荷物を置いてから歩きます。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → 天童駅' }, transitDetail: { method: '徒歩または宿の予約送迎', route: '天童駅 → 選んだ宿' }, links: [{ label: '天童市観光情報・将棋駒体験', href: 'https://www.city.tendo.yamagata.jp/tourism/event/taiken.html' }] },
     { title: '天童温泉の街並みと宿を選んで2連泊', image: tendoOnsenHotel, imageMetadata: tendoOnsenHotelMeta, alternatives: [
-      { alternativeLabel: '駅前ホテル', title: 'コンフォートホテル天童', categoryLabel: 'ビジネスホテル', points: ['JR天童駅から徒歩約1分。見学・食事の時間を調整しやすい駅前立地。', '2泊し、酒蔵や温泉街へは徒歩・路線バス・必要に応じタクシーで移動。'], incomingTransitDetail: { method: '徒歩約1分', route: '天童駅 → コンフォートホテル天童' }, transitDetail: { method: '徒歩・路線バス', route: 'ホテル → 出羽桜酒造方面' }, links: [{ label: 'コンフォートホテル天童公式・アクセス', href: 'https://www.choice-hotels.jp/hotel/tendo/access/' }] },
-      { alternativeLabel: '天童温泉', title: '天童温泉 天童ホテル', categoryLabel: '温泉旅館', points: ['天童駅から徒歩約15分、または無料送迎。送迎は前日までの予約が必要です。', '2泊とも温泉街に泊まる場合、見学・駅への移動に使える便を宿へ確認。'], incomingTransitDetail: { method: '徒歩または予約送迎', route: '天童駅 → 天童ホテル' }, transitDetail: { method: '予約送迎・路線バス', route: '天童ホテル → 出羽桜酒造方面', specs: ['送迎可能時間と予約条件を確認。'] }, links: [{ label: '天童ホテル公式・アクセス', href: 'https://www.tendohotel.co.jp/access/' }] }
+      { alternativeLabel: '駅前ビジネスホテル', title: 'コンフォートホテル天童', categoryLabel: 'ビジネスホテル', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/29932/29932.jpg', imageCredit: '楽天トラベル', hotelData: { hotelNo: '29932' }, points: ['天童駅から徒歩約1分。無料朝食があり、朝の食事を済ませてから見学や市内散策へ出やすい宿です。', '大浴場はありません。夕食は駅周辺の店を予約し、地酒と天童の食を外で楽しみたい人向け。'], incomingTransitDetail: { method: '徒歩約1分', route: '天童駅 → コンフォートホテル天童' }, transitDetail: { method: '徒歩', route: 'ホテル → 出羽桜酒造・天童駅周辺' }, links: [{ label: 'コンフォートホテル天童公式・アクセス', href: 'https://www.choice-hotels.jp/hotel/tendo/access/' }] },
+      { alternativeLabel: '天童温泉の大型旅館', title: '天童温泉 天童ホテル', categoryLabel: '温泉旅館', hotelData: { hotelNo: '5954' }, points: ['温泉街の旅館で、湯と宿の夕食を旅の中心にする案。駅前ホテルよりも館内滞在を楽しみたい人向けです。', '駅送迎の予約条件と時間を事前に確認し、出羽桜酒造の見学枠に合う往復移動を宿と相談。夕食時に山形の地酒を注文できるかも尋ねます。'], incomingTransitDetail: { method: '徒歩または宿の予約送迎', route: '天童駅 → 天童ホテル' }, transitDetail: { method: '宿の予約送迎・徒歩', route: '天童ホテル → 出羽桜酒造・天童駅' }, links: [{ label: '天童ホテル公式・アクセス', href: 'https://www.tendohotel.co.jp/access/' }] }
     ] },
-    { title: '天童温泉街を散策して夕食に地酒と郷土食', image: tendoOnsenHotel, imageMetadata: tendoOnsenHotelMeta, points: ['温泉街を歩いてから、宿の夕食または市内の店を選びます。出羽桜を含む地酒の銘柄・提供時間・予約要否を確認。'] }
+    { leadHeading: '温泉街を歩いてから、地酒と夕食', title: '天童温泉の宿または駅前の居酒屋', image: tendoOnsenHotel, imageMetadata: tendoOnsenHotelMeta, points: ['温泉宿泊は夕食プランを確認し、出羽桜など山形県産酒の銘柄・注文方法・追加料金を予約時に相談します。ホテル泊は駅周辺の営業店を予約し、料理と酒の取り扱いを確認。', '翌日の蔵見学に備え、前夜から納豆などの発酵食品を控える公式条件も確認します。'] }
   ]},
   { dayNumber: 2, title: '出羽桜酒造を予約見学', steps: [
-    { title: '予約した酒蔵プライベートツアー', points: ['酒造りの説明・試飲を含む約120分の案内。冬季の醸造繁忙期は受入不可の日があるため、予約成立後に訪問します。', '前夜から納豆など発酵食品を控える条件が案内されています。最新の注意事項を参加者全員で確認。'], transitDetail: { method: '徒歩またはタクシー', route: '天童駅・天童温泉 → 出羽桜酒造' }, links: [{ label: '出羽桜酒造公式・酒蔵見学', href: 'https://www.dewazakura.co.jp/contact/tour-private.html' }] },
-    { title: '併設の出羽桜美術館と昼食', points: ['見学の前後に入館できる案内があります。美術館の開館日と見学枠を確認し、昼食は天童そばなどから営業中の店を選びます。'], transitDetail: { method: '徒歩・路線バス', route: '出羽桜酒造 → 天童市街' } },
-    { title: '夕食に天童の地酒・郷土食', points: ['店の定休日と酒の取り扱いを確認し、見学後に飲酒する場合は徒歩・公共交通で宿へ戻ります。'] }
+    { leadHeading: '平日の予約枠で蔵人の説明を聞き、試飲', title: '出羽桜酒造プライベートツアー', points: ['平日9:00・13:00・13:30・14:00開始の事前予約制。酒蔵見学と試飲で約120分、1グループ30,000円（税込）。希望日に開催できるか回答を受けてから旅程を確定します。', '20歳以上対象、日本語案内、階段あり。試飲者は車・自転車を運転しません。前夜から納豆などの発酵食品を避け、靴下着用や香水・装飾品の注意も確認。'], transitDetail: { method: '徒歩・タクシー', route: '天童駅・天童温泉 → 出羽桜酒造' }, links: [{ label: '出羽桜酒造公式・見学条件と予約', href: 'https://www.dewazakura.co.jp/contact/tour-private.html' }] },
+    { leadHeading: '酒造りを知った後は美術館と隣の酒販店へ', title: '出羽桜美術館・丸十仲野酒店', points: ['見学特典で出羽桜美術館に入館できますが、月曜定休、年末年始・展示替え休館があります。開館カレンダーを見学日と照合。', '隣接する丸十仲野酒店で酒を選べる日もあります。月曜日は美術館・酒店とも定休なので、見学を予約する曜日を決める前に営業日を確認します。'], transitDetail: { method: '徒歩', route: '出羽桜酒造 → 出羽桜美術館・丸十仲野酒店' }, links: [{ label: '出羽桜美術館・開館情報', href: 'https://www.dewazakura.co.jp/museum/' }, { label: '出羽桜酒造・見学条件', href: 'https://www.dewazakura.co.jp/contact/tour-private.html' }] },
+    { leadHeading: '市街地へ戻り、試飲後は公共交通で宿へ', title: '天童そばと夕食', points: ['昼食に天童そばを取り、店の昼営業に間に合うよう見学を午前枠にするか、午後枠なら昼食を先に済ませます。', '夕食は予約店で山形の郷土料理と地酒を。温泉街泊は帰りのバス・宿送迎を事前に確保。'] }
   ]},
   { dayNumber: 3, title: '温泉街と駅周辺を楽しんで帰路', steps: [
-    { title: '天童温泉街または将棋の町を散策', image: tendoOnsenTown, imageMetadata: tendoOnsenTownMeta, points: ['足湯や文化施設の営業・利用条件を確認。お土産を買う時間を確保します。'], transitDetail: { method: '徒歩・路線バス・予約送迎', route: '温泉街・市街地 → 天童駅' } },
+    { leadHeading: '帰路列車に合わせて将棋の町を散策', title: '天童駅前の将棋駒と文化施設', image: tendoOnsenTown, imageMetadata: tendoOnsenTownMeta, points: ['駅前の将棋駒モニュメントと商店街を歩き、時間が合えば将棋関連施設へ。施設ごとの開館日・最終入館を確認し、帰路に遅れそうなら駅周辺だけにします。', '温泉宿泊はチェックアウト後に荷物を預け、宿の送迎・路線バス・徒歩で駅へ。列車前に地酒や菓子を買う時間を残します。'], transitDetail: { method: '徒歩・宿の予約送迎・路線バス', route: '天童温泉・市街地 → 天童駅' }, links: [{ label: '天童市観光情報・将棋駒製作体験', href: 'https://www.city.tendo.yamagata.jp/tourism/event/taiken.html' }] },
     { title: '天童駅から指定列車で帰路へ', points: ['宿の荷物受取と駅までの移動を含め、旅行日の列車接続に合わせて出発。'] }
   ]}
 ]} />

@@ -2,6 +2,7 @@
 title: "どこかにビューーン！長岡・摂田屋で醸造文化と地酒｜車なし2泊3日"
 description: "長岡駅を起点に、宮内駅から徒歩で摂田屋の吉乃川・醸蔵や発酵の町並みを訪ねる2泊3日。休館日と飲食店の営業を確認しながら、長岡の地酒と郷土食を楽しみます。"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "niigata"
 category: "モデルコース"
@@ -34,8 +35,8 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
   { dayNumber: 1, title: "長岡駅 → 駅周辺の食と地酒 → 長岡泊", steps: [
     { leadHeading: "初日の夕食は割烹魚仙で長岡の地酒を", areaLabel: "長岡駅・殿町", title: "割烹 魚仙", categoryLabel: "郷土料理・地酒", points: ["長岡観光ナビは地酒の種類が豊富な店として紹介。掲載営業時間は17:00〜23:00、日曜定休", "到着時刻に合わせて予約し、旅行日の営業・提供銘柄を確認。日曜は別の営業店を選ぶ"], links: [{ label: "長岡観光ナビ・駅周辺グルメ（割烹魚仙）", href: "https://nagaoka-navi.or.jp/gourmet/station/area" }, { label: "長岡観光ナビ・長岡の地酒", href: "https://nagaoka-navi.or.jp/feature/SAKE/sake" }] },
     { leadHeading: "駅への近さとホテルの過ごし方を比べる", areaLabel: "長岡駅周辺", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
-      { alternativeLabel: "シティホテル", title: "ホテルニューオータニ長岡", categoryLabel: "シティホテル", areaLabel: "長岡駅東口側", points: ["長岡駅から徒歩圏。駅周辺の飲食店へ徒歩で移動しやすい", "公式施設案内と宿泊プラン、食事条件を予約時に確認"], links: [{ label: "長岡観光ナビ・施設案内", href: "https://nagaoka-navi.or.jp/reserve/41964" }] },
-      { alternativeLabel: "ビジネスホテル", title: "ホテル法華クラブ新潟長岡", categoryLabel: "ビジネスホテル", areaLabel: "長岡駅大手口から徒歩約1分", points: ["大手口から徒歩約1分。初日・最終日の駅移動を短くしやすい", "公式アクセスで出口・館内案内を確認"], links: [{ label: "ホテル法華クラブ新潟長岡公式アクセス", href: "https://www.hokke.co.jp/niigata-nagaoka/access.html" }] }
+      { alternativeLabel: "シティホテル", title: "ホテルニューオータニ長岡", image: "https://img.travel.rakuten.co.jp/share/HOTEL/2104/2104.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "2104" }, categoryLabel: "シティホテル", areaLabel: "長岡駅東口側", points: ["長岡駅から徒歩圏。駅周辺の飲食店へ徒歩で移動しやすい", "公式施設案内と宿泊プラン、食事条件を予約時に確認"], links: [{ label: "長岡観光ナビ・施設案内", href: "https://nagaoka-navi.or.jp/reserve/41964" }] },
+      { alternativeLabel: "ビジネスホテル", title: "ホテル法華クラブ新潟長岡", image: "https://img.travel.rakuten.co.jp/share/HOTEL/67349/67349.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "67349" }, categoryLabel: "ビジネスホテル", areaLabel: "長岡駅大手口から徒歩約1分", points: ["大手口から徒歩約1分。初日・最終日の駅移動を短くしやすい", "公式アクセスで出口・館内案内を確認"], links: [{ label: "ホテル法華クラブ新潟長岡公式アクセス", href: "https://www.hokke.co.jp/niigata-nagaoka/access.html" }] }
     ] }
   ]},
   { dayNumber: 2, title: "長岡駅 → 宮内駅 → 摂田屋 → 長岡駅", steps: [
@@ -43,11 +44,17 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
     { leadHeading: "発酵食や長岡の地酒を昼食・夕食に", areaLabel: "摂田屋または長岡駅周辺", title: "摂田屋の町並み（料理や店舗の写真ではありません）", image: imgNagaokaSettaya, imageMetadata: metaNagaokaSettaya, isImageSample: true, categoryLabel: "発酵食", points: ["食事処は営業日・昼夜の営業・酒類提供を確認して選ぶ。醸蔵の試飲後に徒歩またはJRで長岡駅へ戻る", "夕食は駅周辺に戻しておくと、宿までの移動を短くしやすい"], links: [{ label: "長岡観光ナビ・地酒と飲食情報", href: "https://nagaoka-navi.or.jp/feature/SAKE/sake" }] }
   ]},
   { dayNumber: 3, title: "長岡駅周辺で食・土産を選び帰路へ", steps: [
-    { leadHeading: "帰りの列車まで駅周辺の食と土産を楽しむ", areaLabel: "長岡駅", title: "長岡の食・地酒土産", categoryLabel: "ご当地グルメ", points: ["駅周辺で営業中の店を選び、列車時刻に合わせて滞在を調整", "2日目の火曜休館を避ける曜日で計画。時刻表・施設情報は旅行日直前に確認"] }
+    { leadHeading: "長岡駅ビルで地酒と郷土料理を買い、帰路へ", areaLabel: "長岡駅", title: "ぽんしゅ館 長岡驛店・CoCoLo長岡", categoryLabel: "地酒・ご当地グルメ", points: ["CoCoLo長岡2階のぽんしゅ館で県内酒蔵の日本酒・米菓・発酵調味料を見て、唎酒番所の営業時間内なら試飲も選べます", "改札前で食事を取る場合は営業中の店を選び、指定列車の発車時刻に合わせて買物を切り上げる"], links: [{ label: "ぽんしゅ館 長岡驛店", href: "https://shop.ponshukan.com/view/page/nagaoka" }, { label: "長岡観光ナビ・地酒と郷土料理", href: "https://nagaoka-navi.or.jp/gourmet/sake/top" }] }
   ]}
 ]} />
 
 <TransitBookingHub destination="長岡・摂田屋" station="長岡駅" pref="niigata" ticketType="dokokani" />
+
+## 予約前に確認
+
+- 吉乃川・醸蔵は火曜休館の案内です。2日目を営業日に合わせ、見学・試飲・売店の対応と宮内駅からの徒歩経路を旅行日前に確認してください。
+- 割烹魚仙は日曜定休の案内があるため、夕食日を営業日に合わせて予約します。休業日と重なる場合は長岡観光ナビ掲載の別店舗を選び、地酒の提供を確認してください。
+- 宿泊プラン・夕食・チェックイン時刻、長岡駅の店とぽんしゅ館の営業時間は予約時に確認します。
 
 ## 交通・営業日の確認先
 

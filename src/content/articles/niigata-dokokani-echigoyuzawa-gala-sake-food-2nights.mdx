@@ -2,6 +2,7 @@
 title: "どこかにビューーン！越後湯沢でぽんしゅ館と雪国の食｜GALA湯沢も選べる2泊3日"
 description: "越後湯沢駅構内のぽんしゅ館を起点に、地酒と雪国の食、温泉を楽しむ2泊3日。GALA湯沢駅は営業期間中だけ加える季節分岐として紹介します。"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "niigata"
 category: "モデルコース"
@@ -34,20 +35,26 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
   { dayNumber: 1, title: "越後湯沢駅 → ぽんしゅ館 → 越後湯沢泊", steps: [
     { leadHeading: "駅構内で新潟の地酒と米どころの食に出会う", areaLabel: "越後湯沢駅", title: "ぽんしゅ館 越後湯沢驛店", image: imgYuzawaPonshukan, imageMetadata: metaYuzawaPonshukan, categoryLabel: "地酒・食", points: ["試飲・販売・食事ができる駅ナカ施設。酒蔵見学ではありません", "営業時間や利用条件は変更されるため、当日の公式情報を確認"], links: [{ label: "ぽんしゅ館 越後湯沢驛店", href: "https://shop.ponshukan.com/view/page/yuzawa" }, { label: "新潟県観光協会の施設案内", href: "https://niigata-kankou.or.jp/spot/detail_7110.html" }] },
     { leadHeading: "駅からの距離と宿の過ごし方で選ぶ", areaLabel: "越後湯沢駅周辺", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
-      { alternativeLabel: "温泉旅館", title: "越後湯澤 HATAGO 井仙", categoryLabel: "温泉旅館", areaLabel: "越後湯沢駅西口正面", points: ["駅西口から徒歩約1分。初日・最終日の移動が短い", "食事・夕食プランや地酒の提供内容は予約時に確認"], links: [{ label: "HATAGO井仙公式アクセス", href: "https://hatago-isen.jp/access/" }] },
-      { alternativeLabel: "リゾートホテル", title: "NASPAニューオータニ", categoryLabel: "リゾートホテル", areaLabel: "越後湯沢駅から送迎バス", points: ["宿泊者専用シャトルバスで駅から約3分。運行期間・時刻を確認", "駅前滞在とは異なり、宿で温泉・食事を楽しむ滞在型の選択肢"], links: [{ label: "NASPAニューオータニ公式アクセス", href: "https://www.naspa.co.jp/access/" }] }
+      { alternativeLabel: "温泉旅館", title: "越後湯澤 HATAGO 井仙", image: "https://img.travel.rakuten.co.jp/share/HOTEL/1460/1460.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "1460" }, categoryLabel: "温泉旅館", areaLabel: "越後湯沢駅西口正面", points: ["駅西口から徒歩約1分。初日・最終日の移動が短い", "食事・夕食プランや地酒の提供内容は予約時に確認"], links: [{ label: "HATAGO井仙公式アクセス", href: "https://hatago-isen.jp/access/" }] },
+      { alternativeLabel: "リゾートホテル", title: "NASPAニューオータニ", image: "https://img.travel.rakuten.co.jp/share/HOTEL/6011/6011.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "6011" }, categoryLabel: "リゾートホテル", areaLabel: "越後湯沢駅から送迎バス", points: ["宿泊者専用シャトルバスで駅から約3分。運行期間・時刻を確認", "駅前滞在とは異なり、宿で温泉・食事を楽しむ滞在型の選択肢"], links: [{ label: "NASPAニューオータニ公式アクセス", href: "https://www.naspa.co.jp/access/" }] }
     ] }
   ]},
   { dayNumber: 2, title: "季節の湯沢観光と地酒の夕食", steps: [
-    { leadHeading: "GALA湯沢の営業期間なら季節の立ち寄りを追加", areaLabel: "越後湯沢・GALA湯沢", title: "GALA湯沢（営業期間限定）", image: imgGalaYuzawa, imageMetadata: metaGalaYuzawa, categoryLabel: "季節の観光", points: ["GALA湯沢駅は営業期間中だけ利用できる季節駅。営業日、施設、駅間移動は訪問前に確認", "営業期間外は湯沢高原や温泉街の散策など、当日営業中の場所へ切替"], transitDetail: { method: "上越新幹線（季節営業日）", route: "GALA湯沢駅 → 越後湯沢駅", specs: ["営業期間・運行時刻を旅行日で確認。"] }, links: [{ label: "GALA湯沢公式サイト", href: "https://gala.co.jp/" }, { label: "新潟県酒造組合・雪国酒旅", href: "https://www.niigata-sake.or.jp/sake-topics/4198/" }] },
-    { leadHeading: "雪国の食と地酒を予約して味わう", areaLabel: "越後湯沢駅周辺", title: "雪国の食と新潟の酒", categoryLabel: "郷土料理", points: ["地元食材・発酵食と日本酒を楽しめる店を選び、営業日と予約条件を確認", "HATAGO井仙の食事処を利用する場合も、予約可否・営業時間・提供内容を事前に確認"], links: [{ label: "新潟県酒造組合・雪国酒旅", href: "https://www.niigata-sake.or.jp/sake-topics/4198/" }] }
+    { leadHeading: "営業日に合わせてGALA湯沢か湯沢高原へ", areaLabel: "越後湯沢・GALA湯沢", title: "GALA湯沢（営業期間限定）", image: imgGalaYuzawa, imageMetadata: metaGalaYuzawa, categoryLabel: "季節の観光", points: ["GALA湯沢駅は営業期間中だけ利用できる季節駅。営業日・施設・越後湯沢駅への列車接続を訪問前に確認", "GALA休業期は湯沢高原ロープウェイを候補にし、営業期間中なら越後湯沢駅西口から山麓駅まで徒歩約8分。ロープウェイ休止期は駅周辺の温泉街散策へ切替"], transitDetail: { method: "季節営業の列車・徒歩", route: "GALA湯沢駅または湯沢高原ロープウェイ → 越後湯沢駅", specs: ["施設ごとの営業日と駅間移動を旅行日で確認。"] }, links: [{ label: "GALA湯沢公式サイト", href: "https://gala.co.jp/" }, { label: "湯沢高原ロープウェイ・越後湯沢観光ナビ", href: "https://www.e-yuzawa.gr.jp/sightseeing_p/yuzawakogen_ropeway/" }, { label: "新潟県酒造組合・雪国酒旅", href: "https://www.niigata-sake.or.jp/sake-topics/4198/" }] },
+    { leadHeading: "魚沼の食材と新潟の酒を予約して味わう", areaLabel: "越後湯沢駅周辺", title: "魚沼キュイジーヌ むらんごっつぉなどで夕食", categoryLabel: "郷土料理・地酒", points: ["HATAGO井仙の食事処『むらんごっつぉ』は魚沼産コシヒカリや雪国の食を味わう候補。営業日・席・夕食プランを予約時に確認", "NASPA泊は送迎バスで宿へ戻る時刻に合う駅周辺の店を選ぶか、宿の夕食を予約。銘柄や料理は季節・プランで変わるため事前に問い合わせる"], links: [{ label: "HATAGO井仙・宿泊と食事", href: "https://hatago-isen.jp/" }, { label: "新潟県酒造組合・雪国酒旅", href: "https://www.niigata-sake.or.jp/sake-topics/4198/" }] }
   ]},
   { dayNumber: 3, title: "越後湯沢駅で食と土産を選び帰路へ", steps: [
-    { leadHeading: "帰りの列車まで駅構内で食事・買物", areaLabel: "越後湯沢駅", title: "駅ナカの酒・食・土産", categoryLabel: "ご当地グルメ", points: ["ぽんしゅ館や駅構内の店舗で、営業中の売店・食事処を選ぶ", "リゾートホテル泊の場合は送迎バスの時刻を確認し、駅に余裕を持って戻る"] }
+    { leadHeading: "チェックアウト後は駅ナカで魚沼の米・酒・土産を選ぶ", areaLabel: "越後湯沢駅", title: "ぽんしゅ館 越後湯沢驛店とCoCoLo", categoryLabel: "地酒・ご当地グルメ", points: ["出発前の食事は、ぽんしゅ館の食事処や駅構内の営業店から選ぶ。酒米・酒肴・魚沼産コシヒカリなど、持ち帰る品は帰りの列車に合わせて購入", "NASPA泊は宿泊者シャトルの時刻と駅到着の余裕を確保。試飲後は運転せず、指定列車の発車時刻を優先"], transitDetail: { method: "徒歩または宿泊者送迎バス", route: "選んだ宿 → 越後湯沢駅" }, links: [{ label: "ぽんしゅ館 越後湯沢驛店", href: "https://shop.ponshukan.com/view/page/yuzawa" }] }
   ]}
 ]} />
 
 <TransitBookingHub destination="越後湯沢・GALA湯沢" station="越後湯沢駅" pref="niigata" ticketType="dokokani" />
+
+## 予約前に確認
+
+- GALA湯沢駅・GALAの施設と湯沢高原ロープウェイは季節営業です。旅行日の営業期間・休業日・乗車方法を各公式案内で確認し、両方が休業する期間は温泉街散策に切り替えます。
+- HATAGO井仙は食事プラン・むらんごっつぉの営業と席を、NASPAニューオータニはシャトルの予約・運行と夕食を確認してから選びます。
+- ぽんしゅ館の試飲・食事の営業時間、指定列車に間に合う駅への戻り方を旅行日で確認してください。
 
 ## 交通・営業日の確認先
 

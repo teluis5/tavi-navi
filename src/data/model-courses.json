@@ -194,11 +194,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [
-      "184477",
-      "162796",
-      "84786"
-    ],
+    "hotelIds": ["8656", "162796"],
     "routeIds": []
   },
   {
@@ -443,7 +439,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["70848", "40434"],
     "routeIds": []
   },
   {
@@ -465,7 +461,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["1482", "32383"],
     "routeIds": []
   },
   {
@@ -487,7 +483,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["70882", "72754"],
     "routeIds": []
   },
   {
@@ -510,7 +506,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["76399", "1668"],
     "routeIds": []
   },
   {
@@ -533,7 +529,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["147636", "5574"],
     "routeIds": []
   },
   {
@@ -555,7 +551,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["395", "10629"],
     "routeIds": []
   },
   {
@@ -577,7 +573,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["8533", "13483"],
     "routeIds": []
   },
   {
@@ -601,7 +597,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["395", "30801"],
     "routeIds": []
   },
   {
@@ -624,7 +620,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["67980", "9300"],
     "routeIds": []
   },
   {
@@ -646,7 +642,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["16180"],
     "routeIds": []
   },
   {
@@ -668,7 +664,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["389", "63615"],
     "routeIds": []
   },
   {
@@ -691,7 +687,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["27978", "9301", "20502"],
     "routeIds": []
   },
   {
@@ -713,7 +709,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["1476", "50775", "73983"],
     "routeIds": []
   },
   {
@@ -735,7 +731,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["1720", "141336"],
     "routeIds": []
   },
   {
@@ -757,7 +753,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["1720", "72803"],
     "routeIds": []
   },
   {
@@ -779,7 +775,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["67908", "5431"],
     "routeIds": []
   },
   {
@@ -802,7 +798,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["53174", "15988"],
     "routeIds": []
   },
   {
@@ -826,7 +822,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["78228", "5884"],
     "routeIds": []
   },
   {
@@ -848,7 +844,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["198329", "5884"],
     "routeIds": []
   },
   {
@@ -870,7 +866,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["18448", "1721"],
     "routeIds": []
   },
   {
@@ -891,7 +887,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["1701", "5722"],
     "routeIds": []
   },
   {
@@ -913,7 +909,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["53094", "147604"],
     "routeIds": []
   },
   {
@@ -937,7 +933,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["181081", "31208"],
     "routeIds": []
   },
   {
@@ -960,7 +956,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["165978", "38446"],
     "routeIds": []
   },
   {
@@ -1004,7 +1000,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["128307", "19279", "148966"],
     "routeIds": []
   },
   {
@@ -1025,7 +1021,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["44176", "109376"],
     "routeIds": []
   },
   {
@@ -1047,7 +1043,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["29932", "5954"],
     "routeIds": []
   },
   {
@@ -1071,7 +1067,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["31472", "109154"],
     "routeIds": []
   },
   {
@@ -1093,7 +1089,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["1460", "6011"],
     "routeIds": []
   },
   {
@@ -1115,7 +1111,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["1033", "11307"],
     "routeIds": []
   },
   {
@@ -1135,7 +1131,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["2104", "67349"],
     "routeIds": []
   },
   {
@@ -1157,7 +1153,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["141308", "16683"],
     "routeIds": []
   },
   {
@@ -1179,7 +1175,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["67849", "5284"],
     "routeIds": []
   },
   {
@@ -1201,7 +1197,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["5342", "176999"],
     "routeIds": []
   },
   {
@@ -1224,7 +1220,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["29194", "28283"],
     "routeIds": []
   },
   {
@@ -1246,7 +1242,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["9340", "108787"],
     "routeIds": []
   },
   {
@@ -1268,7 +1264,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["67856", "108127"],
     "routeIds": []
   },
   {
@@ -1291,7 +1287,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["109519", "172989"],
     "routeIds": []
   },
   {
@@ -1312,7 +1308,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["806", "19337"],
     "routeIds": []
   },
   {
@@ -1335,7 +1331,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["4792", "135454"],
     "routeIds": []
   },
   {
@@ -1356,7 +1352,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["516", "187968"],
     "routeIds": []
   },
   {

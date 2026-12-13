@@ -4,6 +4,7 @@ description: "米沢駅・高畠駅のどちらに着いても楽しめる、東
 heroImageAsset: "yamagata-dokokani-yonezawa-sake-1night-2days/hero.webp"
 heroImageAlt: "米沢市の上杉神社。杉木立に囲まれた参道の鳥居と石灯籠。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "yamagata"
 category: "モデルコース"
@@ -38,14 +39,13 @@ import onogawaFootbathMeta from '../blog/yamagata-dokokani-yonezawa-sake-1night-
     ] },
     { leadHeading: '高畠駅に到着した場合は、見学後にJRで米沢へ移動', areaLabel: '高畠駅 → 米沢駅', title: '高畠発の宿泊地移動（条件付き）', categoryLabel: '鉄道', points: ['米鶴酒造から高畠駅へ戻った後、JR奥羽本線（山形線）で米沢駅へ移動し、選んだ宿へ向かう行程です。', '米鶴酒造の予約枠に合う列車接続と、米沢到着後の宿までのバス・徒歩を旅行日ごとに確認。成立しない場合は高畠の見学枝を選ばないでください。'], transitDetail: { method: 'JR奥羽本線（山形線）', route: '高畠駅 → 米沢駅', specs: ['JR東日本の旅行日別時刻表で運行・接続を確認。'] }, links: [{ label: 'JR東日本・高畠駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0942.html' }] },
     { title: '米沢市内または小野川温泉の宿を選ぶ', alternatives: [
-      { alternativeLabel: '駅前ホテル', title: '東横INN米沢駅前', categoryLabel: 'ビジネスホテル', points: ['米沢駅西口から徒歩約3分。市内観光と翌日の循環バスに動きやすい立地です。', '2泊し、最終日に米沢駅から帰路へ。料金・朝食は予約時に確認。'], incomingTransitDetail: { method: '徒歩', route: '米沢駅 → 東横INN米沢駅前' }, transitDetail: { method: '徒歩・循環バス', route: 'ホテル → 米沢市街' }, links: [{ label: '東横INN公式・米沢駅前', href: 'https://www.toyoko-inn.com/search/detail/00052/' }] },
-      { alternativeLabel: '温泉宿', title: '小野川温泉 うめや旅館', categoryLabel: '温泉旅館', points: ['米沢駅から山形交通バスで約25分。バス停は宿の近くですが、便数と帰りの接続は旅行日確認。', '2泊とも温泉街に泊まり、米沢市街へ出る日は往復のバスを確保します。'], incomingTransitDetail: { method: '山形交通バス', route: '米沢駅 → 小野川温泉', specs: ['送迎は中止中。現行時刻・運賃を確認。'] }, transitDetail: { method: '山形交通バス', route: '小野川温泉 → 米沢市街', specs: ['酒蔵訪問後に戻れる便があるか確認。'] }, links: [{ label: 'うめや旅館公式・交通案内', href: 'https://onsentamago.com/access.html' }] }
+      { alternativeLabel: '駅前ビジネスホテル', title: '東横INN米沢駅前', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '31472' }, points: ['米沢駅西口から徒歩約3分。移動の起点を駅に置き、城下町や東光の酒蔵へ市営循環バス・徒歩で動きやすい宿です。', '朝食と夕食の条件は宿泊プランで確認。外食を選べば、米沢牛や地酒を扱う市内店を時間に合わせて予約できます。'], incomingTransitDetail: { method: '徒歩', route: '米沢駅 → 東横INN米沢駅前' }, transitDetail: { method: '徒歩・市営循環バス', route: 'ホテル → 米沢市街' }, links: [{ label: '東横INN公式・米沢駅前', href: 'https://www.toyoko-inn.com/search/detail/00052/' }] },
+      { alternativeLabel: '小野川温泉の旅館', title: '小野川温泉 うめや旅館', categoryLabel: '温泉旅館', hotelData: { hotelNo: '109154' }, points: ['米沢駅から山形交通バスで小野川温泉へ。温泉街に2泊し、宿の湯と夕食を中心にしたい人向けです。', 'バス便は市街地に出る日と帰る便の両方を確認。送迎の運行状況、夕食時に注文できる山形の地酒、チェックイン締切を予約時に宿へ尋ねます。'], incomingTransitDetail: { method: '山形交通バス', route: '米沢駅 → 小野川温泉' }, transitDetail: { method: '山形交通バス', route: '小野川温泉 → 米沢駅・市街地', specs: ['酒蔵訪問後に戻る便、運賃、停留所から宿までを旅行日で確認。'] }, links: [{ label: 'うめや旅館公式・交通案内', href: 'https://onsentamago.com/access.html' }] }
     ] }
   ]},
   { dayNumber: 2, title: '米沢の酒造文化と郷土食', steps: [
-    { title: '東光の酒蔵へ', points: ['通常の案内時間は9:00〜16:30。年末年始は休館し、1〜3月は火曜休館のため水曜以降に設定します。', '大町四丁目から徒歩約7分。展示・試飲・物販の内容、入館条件と試飲の有無を公式ページで再確認。'], transitDetail: { method: '市営循環バスまたは徒歩', route: '米沢市内 → 東光の酒蔵', specs: ['発着停留所と訪問日の循環バスを確認。'] }, links: [{ label: '東光の酒蔵公式・アクセスと開館日', href: 'https://www.sake-toko.co.jp/access/' }] },
-    { title: '米沢牛と地酒の昼食', points: ['米沢観光NAVIの飲食店案内から、東光の酒蔵から移動しやすい店を選びます。酒の提供、曜日営業、昼営業を予約時に確認。'], transitDetail: { method: '徒歩または循環バス', route: '昼食場所 → 米沢市街' }, links: [{ label: '米沢観光NAVI・米沢牛の飲食店', href: 'https://www.yonezawa-kankou-navi.com/restaurant/beef.html' }] },
-    { title: '夕食は地酒と郷土料理の店へ', points: ['「まるぶん」などを候補に、地酒の銘柄と当日の営業を確認して予約。未確認のまま営業中とは扱いません。'] }
+    { leadHeading: '開館時間に合わせて東光の酒蔵へ', title: '酒造資料館 東光の酒蔵', points: ['明治期の酒造場を復元した資料館で、古い道具や仕込み蔵の展示を見ます。9:00〜16:30、最終入館16:00。1〜3月は火曜休館、年末年始の休館日もあるため公式カレンダーを確認。', '米沢駅から市営循環バスで大町四丁目へ。展示後、併設の酒販売処で試飲・購入する場合は、飲酒後の移動を徒歩・バスにします。'], transitDetail: { method: '市営循環バス・徒歩', route: '米沢駅 → 東光の酒蔵' }, links: [{ label: '東光の酒蔵公式・開館日とアクセス', href: 'https://www.sake-toko.co.jp/shop/' }] },
+    { leadHeading: '昼は米沢牛、夜は地酒と郷土料理', title: '米沢牛の昼食・市内の地酒店', points: ['米沢観光NAVIの飲食店案内から、酒蔵と駅・上杉神社の間で昼営業する米沢牛料理店を選び、定休日・予約・地酒の提供を確認。', '夕食は市街地の居酒屋・郷土料理店を予約し、銘柄を選んで料理に合わせます。温泉宿泊は米沢駅発の最終バスを調べ、夕食の場所を宿近くにするか宿の食事を選びます。'], transitDetail: { method: '徒歩・市営循環バス', route: '東光の酒蔵 → 米沢市街・宿' }, links: [{ label: '米沢観光NAVI・米沢牛の飲食店', href: 'https://www.yonezawa-kankou-navi.com/restaurant/beef.html' }] }
   ]},
   { dayNumber: 3, title: '駅前の買い物と帰路', steps: [
     { title: '小野川温泉泊なら足湯、米沢の食・土産を楽しむ', image: onogawaFootbath, imageMetadata: onogawaFootbathMeta, points: ['宿のチェックアウト後、荷物預けの可否を確認して駅周辺で買い物。小野川温泉泊は朝の足湯利用が可能か宿に確認し、バスに間に合う範囲で散策。高畠駅着の人は帰路列車に合わせて高畠駅まで戻る接続を組みます。'], transitDetail: { method: '市街地循環バス・JR奥羽本線など', route: '米沢市内 → 帰路の出発駅', specs: ['駅間の運行本数と指定列車への乗換余裕を旅行日ごとに確認。'] } },

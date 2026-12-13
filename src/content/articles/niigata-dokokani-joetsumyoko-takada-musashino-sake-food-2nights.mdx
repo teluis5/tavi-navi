@@ -2,6 +2,7 @@
 title: "どこかにビューーン！上越妙高から高田の酒蔵と地魚へ｜温泉リゾートも選べる2泊3日"
 description: "上越妙高駅からえちごトキめき鉄道で高田へ移動し、予約制の武蔵野酒造見学と地魚・地酒を楽しむ2泊3日。高田駅前のホテルと、送迎予約が必要な妙高の温泉リゾートを比較します。"
 pubDate: 2026-12-12
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "niigata"
 category: "モデルコース"
@@ -34,8 +35,8 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
   { dayNumber: 1, title: "上越妙高駅 → 高田駅 → 城下町の食と散策", steps: [
     { leadHeading: "在来線で高田へ移動し、町家や城址公園を散策", areaLabel: "上越妙高駅 → 高田", title: "高田本町の雁木通り（高田の町並み）", image: imgJoetsuGangi, imageMetadata: metaJoetsuGangi, categoryLabel: "鉄道・歴史", points: ["妙高はねうまラインの列車で高田方面へ。列車時刻と乗換を旅行日ごとに確認", "高田城址公園や町家の散策は季節・天候に合わせて調整"] },
     { leadHeading: "駅前ホテルか、予約送迎のある温泉リゾートを選ぶ", areaLabel: "高田駅・妙高", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
-      { alternativeLabel: "駅前ホテル", title: "アートホテル上越", categoryLabel: "シティホテル", areaLabel: "高田駅から徒歩約3分", points: ["高田の町と地魚・地酒の飲食店へ徒歩で出かけやすい", "上越妙高駅へ戻る際はえちごトキめき鉄道で高田駅から移動"], links: [{ label: "アートホテル上越公式アクセス", href: "https://www.art-joetsu.com/access/" }] },
-      { alternativeLabel: "温泉リゾート", title: "アパホテル＆リゾート〈上越妙高〉", categoryLabel: "リゾートホテル", areaLabel: "妙高市・山間部", points: ["上越妙高駅から宿泊者用の無料シャトルで約45分。前日までの予約が必要", "冬季休館。高田へ向かう往復のシャトルと鉄道接続、宿の営業期間を確認"], links: [{ label: "アパホテル＆リゾート〈上越妙高〉公式アクセス", href: "https://www.apahotel.com/resort/myoko/access/" }] }
+      { alternativeLabel: "駅前ホテル", title: "アートホテル上越", image: "https://img.travel.rakuten.co.jp/share/HOTEL/1033/1033.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "1033" }, categoryLabel: "シティホテル", areaLabel: "高田駅から徒歩約3分", points: ["高田の町と地魚・地酒の飲食店へ徒歩で出かけやすい", "上越妙高駅へ戻る際はえちごトキめき鉄道で高田駅から移動"], links: [{ label: "アートホテル上越公式アクセス", href: "https://www.art-joetsu.com/access/" }] },
+      { alternativeLabel: "温泉リゾート", title: "アパホテル＆リゾート〈上越妙高〉", image: "https://img.travel.rakuten.co.jp/share/HOTEL/11307/11307.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "11307" }, categoryLabel: "リゾートホテル", areaLabel: "妙高市・山間部", points: ["上越妙高駅から宿泊者用の無料シャトルで約45分。前日までの予約が必要", "冬季休館。高田へ向かう往復のシャトルと鉄道接続、宿の営業期間を確認"], links: [{ label: "アパホテル＆リゾート〈上越妙高〉公式アクセス", href: "https://www.apahotel.com/resort/myoko/access/" }] }
     ] },
     { leadHeading: "初日の夕食は大黒屋で日本海の魚と越後の地酒", areaLabel: "高田駅周辺", title: "高田雁木通り広場（大黒屋の店内・料理写真ではありません）", image: imgJoetsuPlaza, imageMetadata: metaJoetsuPlaza, isImageSample: true, categoryLabel: "地魚・地酒", points: ["上越市観光Naviには、日本海の魚介・旬の食材と越後の地酒を常時10種類以上そろえる店として掲載", "現行の観光Navi掲載時間は11:30〜22:00。旅行日の営業・提供内容を店へ再確認。APAリゾート泊は高田で食事後のシャトル接続が取れる場合だけ利用し、難しければ宿の食事を選ぶ"], links: [{ label: "上越市観光Navi・旬魚料理と地酒の店 大黒屋", href: "https://joetsukankonavi.jp/restaurant/detail.php?id=25" }, { label: "上越観光Navi・地酒と飲食店案内", href: "https://joetsukankonavi.jp/files/pamphlet/shippo03.pdf" }] },
   ]},
@@ -44,11 +45,17 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
     { leadHeading: "酒蔵見学後も高田で大黒屋の酒食を", areaLabel: "高田駅周辺", title: "旬魚料理と地酒の店 大黒屋", categoryLabel: "地魚・地酒", points: ["日本海の魚介料理と越後の地酒を扱う店として掲載。営業時間・予約・銘柄は旅行日前に確認", "APAリゾート泊は夕食後に予約したシャトルで戻れることを確認。便が合わない場合は高田で夕食を取らず、宿の食事を選択"], links: [{ label: "上越市観光Navi・旬魚料理と地酒の店 大黒屋", href: "https://joetsukankonavi.jp/restaurant/detail.php?id=25" }] }
   ]},
   { dayNumber: 3, title: "高田から上越妙高駅へ戻り帰路へ", steps: [
-    { leadHeading: "宿の場所に合わせて駅へ移動", areaLabel: "高田・妙高 → 上越妙高駅", title: "上越妙高駅への帰路", categoryLabel: "交通", points: ["アートホテル上越泊は高田駅から鉄道で上越妙高駅へ。列車接続を確認", "APAリゾート泊は予約制シャトルの運行期間・乗車時刻を確認し、帰りの新幹線に余裕を持つ"] }
+    { leadHeading: "宿の場所に合わせて駅へ移動", areaLabel: "高田・妙高 → 上越妙高駅", title: "高田駅から上越妙高駅へ戻る", categoryLabel: "交通", points: ["アートホテル上越泊は高田駅まで徒歩約3分、妙高はねうまラインで上越妙高駅へ。乗車後は新幹線改札までの乗換時間を確保", "APAリゾート泊は予約した送迎バスで上越妙高駅へ戻る案。季節運休や予約便が合わない場合はこの宿泊分岐を選ばず、帰りの指定列車に余裕のある宿へ切り替える"] }
   ]}
 ]} />
 
 <TransitBookingHub destination="高田・上越妙高・妙高" station="上越妙高駅" pref="niigata" ticketType="dokokani" />
+
+## 予約前に確認
+
+- 武蔵野酒造の酒蔵見学は要予約で、土日祝休の案内です。平日の受入日・見学時間・集合場所を酒造元に確認してから旅行日を決めます。
+- APAホテル＆リゾート〈上越妙高〉は冬季休館があり、上越妙高駅との送迎も事前予約制です。訪問日・往復便・夕食を宿に確認し、列車とつながらなければアートホテル上越を選びます。
+- 高田の大黒屋は旅行日の営業、席、地酒の提供を確認します。APAリゾート泊で夕食後の送迎に間に合わない日は、高田で夕食を取らず宿の食事を予約してください。
 
 ## 交通・営業日の確認先
 
