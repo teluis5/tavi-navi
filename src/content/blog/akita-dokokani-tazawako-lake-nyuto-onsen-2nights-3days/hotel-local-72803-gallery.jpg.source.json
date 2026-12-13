@@ -1,0 +1,43 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "rakuten_hotel_72803_gallery",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/72803/gallery.html",
+  "imageSourceUrl": "https://trvimg.r10s.jp/share/image_up/72803/origin/a9112242ded0584fc9476921e990a0b4c5ab7e6e.47.9.26.3.jpg?fit=inside%7C888:498",
+  "retrievedAt": "2026-12-13",
+  "provider": {
+    "nameJa": "楽天トラベル",
+    "official_url": "https://travel.rakuten.co.jp/HOTEL/72803/gallery.html"
+  },
+  "subject": {
+    "titleJa": "休暇村　乳頭温泉郷：由利牛と山菜のすき焼き（料理の一例。提供内容はプラン・時期によって異なります）"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーの明示指示：楽天トラベルの写真はすべて許諾済み"
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "対象宿泊施設の紹介",
+    "terms_url": "https://travel.rakuten.co.jp/HOTEL/72803/gallery.html"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false,
+    "policyVerifiedAt": "2026-12-13",
+    "policyNotes": "ユーザーの明示指示による楽天トラベル写真の利用許諾"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "休暇村　乳頭温泉郷：由利牛と山菜のすき焼き（料理の一例。提供内容はプラン・時期によって異なります）",
+      "caption": "休暇村　乳頭温泉郷：由利牛と山菜のすき焼き（料理の一例。提供内容はプラン・時期によって異なります）（写真提供：楽天トラベル）",
+      "credit": "楽天トラベル"
+    }
+  }
+}

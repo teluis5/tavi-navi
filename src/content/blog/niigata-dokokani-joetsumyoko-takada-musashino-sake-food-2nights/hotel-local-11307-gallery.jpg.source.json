@@ -1,0 +1,43 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "rakuten_hotel_11307_gallery",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/11307/gallery.html",
+  "imageSourceUrl": "https://trvimg.r10s.jp/share/image_up/11307/origin/277dcf908a5f86bc28428b97e0a2b475471d1147.47.9.26.3.jpg?fit=inside%7C888:498",
+  "retrievedAt": "2026-12-13",
+  "provider": {
+    "nameJa": "楽天トラベル",
+    "official_url": "https://travel.rakuten.co.jp/HOTEL/11307/gallery.html"
+  },
+  "subject": {
+    "titleJa": "アパホテル＆リゾート〈上越妙高〉：【本館：29㎡】ツインルーム　ベッド数：2台"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーの明示指示：楽天トラベルの写真はすべて許諾済み"
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "対象宿泊施設の紹介",
+    "terms_url": "https://travel.rakuten.co.jp/HOTEL/11307/gallery.html"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false,
+    "policyVerifiedAt": "2026-12-13",
+    "policyNotes": "ユーザーの明示指示による楽天トラベル写真の利用許諾"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "アパホテル＆リゾート〈上越妙高〉：【本館：29㎡】ツインルーム　ベッド数：2台",
+      "caption": "アパホテル＆リゾート〈上越妙高〉：【本館：29㎡】ツインルーム　ベッド数：2台（写真提供：楽天トラベル）",
+      "credit": "楽天トラベル"
+    }
+  }
+}
