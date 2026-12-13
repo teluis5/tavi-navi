@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1406",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1406",
+    "titleJa": "玉川温泉の源泉（大噴）と自然研究路",
+    "titleEn": "Tamagawa Onsen Geothermal Field and Nature Trail",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "summer",
+    "genre": "温泉・宿泊施設",
+    "rawTitleJa": "08玉川温泉",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "onsen",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "玉川温泉源泉",
+      "湯けむり",
+      "木製湯樋",
+      "自然研究路"
+    ],
+    "tags": [
+      "玉川温泉",
+      "仙北市",
+      "秋田観光",
+      "湯治場",
+      "地熱地帯",
+      "源泉かけ流し",
+      "自然研究路",
+      "岩盤浴",
+      "十和田八幡平国立公園"
+    ],
+    "tagsEn": [
+      "Tamagawa Onsen",
+      "Semboku",
+      "Akita",
+      "Hot Spring",
+      "Geothermal Field",
+      "Towada Hachimantai National Park"
+    ]
+  },
+  "specs": {
+    "width": 5054,
+    "height": 3369,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 2263105,
+    "sha256": "5028872d3394343969e90ccae5660433a55a71d7f6adc22fb9f123d149e99993",
+    "filename": "08玉川温泉.jpg",
+    "originalFilename": "08玉川温泉.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "玉川温泉の源泉（大噴）と自然研究路（秋田県）- 日本屈指の強酸性泉を誇る玉川温泉。もうもうと立ち上る白煙と黄硫の湯樋、荒涼とした山肌を巡る遊歩道が広がる圧巻の源泉風景です。",
+      "caption": "日本屈指の強酸性泉を誇る玉川温泉。もうもうと立ち上る白煙と黄硫の湯樋、荒涼とした山肌を巡る遊歩道が広がる圧巻の源泉風景です。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "© 秋田県観光連盟",
+      "creditShort": "秋田県観光連盟",
+      "credits": [
+        "秋田県観光連盟"
+      ]
+    },
+    "en": {
+      "alt": "Tamagawa Onsen Geothermal Field and Nature Trail - Steam billows from the potent acidic springs of Tamagawa Onsen, flowing through wooden flumes amidst the rugged, volcanic landscape and surrounding green mountains.",
+      "caption": "Steam billows from the potent acidic springs of Tamagawa Onsen, flowing through wooden flumes amidst the rugged, volcanic landscape and surrounding green mountains. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "© Akita Prefecture Tourism Federation",
+      "creditShort": "Akita Prefecture Tourism Federation",
+      "credits": [
+        "Akita Prefecture Tourism Federation"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-09T18:23:30+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/08玉川温泉.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 66772,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "日本屈指の強酸性泉を誇る玉川温泉。もうもうと立ち上る白煙と黄硫の湯樋、荒涼とした山肌を巡る遊歩道が広がる圧巻の源泉風景です。",
+    "descriptionEn": "Steam billows from the potent acidic springs of Tamagawa Onsen, flowing through wooden flumes amidst the rugged, volcanic landscape and surrounding green mountains.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "left"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": true,
+    "peopleStyle": "silhouette_or_back",
+    "dominantColor": "green",
+    "mood": [
+      "majestic",
+      "dynamic",
+      "serene"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "玉川温泉の効能や湯治文化の紹介",
+      "八幡平・仙北市の大自然ドライブルート",
+      "日本有数の秘湯・名湯特集"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": null,
+    "requiredNoticeOrigin": null,
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "クレジットは任意だが、表記する場合は規約の指定名称を使用。使用目的ごとの申請が必要。完成後の制作過程デジタルデータの消去条件も確認。©の追加は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/08玉川温泉.jpg",
+    "sizeBytes": 2263105,
+    "modifiedTimeNs": 1794216207435000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  }
+}

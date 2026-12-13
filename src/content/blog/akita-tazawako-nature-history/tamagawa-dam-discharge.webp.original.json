@@ -1,0 +1,187 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "akita_tazawako_357",
+  "provider": {
+    "id": "tazawako_kakunodate_tourism",
+    "nameJa": "一般社団法人 田沢湖・角館観光協会",
+    "nameEn": "Tazawako-Kakunodate Tourism Association",
+    "libraryName": "田沢湖・角館観光協会 写真ライブラリ",
+    "sourceUrl": "https://tazawako-kakunodate.com/",
+    "official_url": "https://tazawako-kakunodate.com/"
+  },
+  "subject": {
+    "photoId": "357",
+    "titleJa": "玉川ダムの放流風景",
+    "titleEn": "Tamagawa Dam Water Discharge in Akita",
+    "rawTitleJa": "357",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "Semboku City",
+    "region": "田沢湖・角館",
+    "area": "田沢湖・角館",
+    "season": "summer",
+    "months": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "seasonalHighlight": "summer_nature",
+    "sceneType": "facility",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "玉川ダム",
+      "放流",
+      "ダム湖",
+      "コンクリート構造物"
+    ],
+    "tags": [
+      "玉川ダム",
+      "仙北市",
+      "秋田県",
+      "ダム観光",
+      "放流",
+      "ダムカード",
+      "絶景スポット",
+      "土木遺産"
+    ],
+    "tagsEn": [
+      "Tamagawa Dam",
+      "Senboku",
+      "Akita",
+      "Dam discharge",
+      "Sightseeing"
+    ]
+  },
+  "specs": {
+    "width": 1500,
+    "height": 1000,
+    "orientation": "landscape",
+    "aspectRatio": "1.50:1",
+    "fileSizeBytes": 444179,
+    "sha256": "6d52bc0c63d37f558d35d1381cf7c701375d48390f4761ffc47534ad323d1d93",
+    "filename": "357.jpg",
+    "originalFilename": "357.jpg"
+  },
+  "rights": {
+    "licenseType": "approved_with_application",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 田沢湖・角館観光協会",
+    "termsUrl": "https://tazawako-kakunodate.com/photopolicy/",
+    "applicationApproved": true,
+    "applicationNote": "アフィリエイトを含むWebメディアでの利用を事前申請し、協会より利用許可を取得済み"
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "観光旅行情報メディア「タビナビ」（https://tavi-navi.net、アフィリエイト利用含む）の観光記事に掲載するため（事前申請・許可取得済み）",
+    "purposeConstraint": "tourism_pr_and_affiliate_approved",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "credit_notice": "写真提供：一般社団法人 田沢湖・角館観光協会",
+    "terms_url": "https://tazawako-kakunodate.com/photopolicy/",
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "玉川ダムの放流風景（秋田県）- 青空の下、勢いよく水を放流する雄大な玉川ダムの姿。人工の造形美と豊かな自然が調和するスポット。",
+      "caption": "青空の下、勢いよく水を放流する雄大な玉川ダムの姿。人工の造形美と豊かな自然が調和するスポット。（写真提供：一般社団法人 田沢湖・角館観光協会）",
+      "credit": "© 田沢湖・角館観光協会",
+      "creditShort": "田沢湖・角館観光協会",
+      "credits": [
+        "田沢湖・角館観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Tamagawa Dam Water Discharge in Akita - The magnificent Tamagawa Dam releasing water dynamically under a clear blue sky, showing a striking contrast between concrete architecture and nature.",
+      "caption": "The magnificent Tamagawa Dam releasing water dynamically under a clear blue sky, showing a striking contrast between concrete architecture and nature. (Photo courtesy of Tazawako-Kakunodate Tourism Association)",
+      "credit": "© Tazawako-Kakunodate Tourism Association",
+      "creditShort": "Tazawako-Kakunodate Tourism Association",
+      "credits": [
+        "Tazawako-Kakunodate Tourism Association"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-14T12:25:08+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/357.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 44876,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青空の下、勢いよく水を放流する雄大な玉川ダムの姿。人工の造形美と豊かな自然が調和するスポット。",
+    "descriptionEn": "The magnificent Tamagawa Dam releasing water dynamically under a clear blue sky, showing a striking contrast between concrete architecture and nature.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "majestic",
+      "vibrant"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "ダム観光の魅力紹介",
+      "秋田県のインフラツーリズム",
+      "仙北市の見どころ"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://tazawako-kakunodate.com/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://tazawako-kakunodate.com/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：一般社団法人 田沢湖・角館観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://tazawako-kakunodate.com/photopolicy/",
+    "termsUrlEn": null,
+    "policyId": "tazawako_kakunodate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "申請・承認と個別条件を確認。規約には商業利用に関する禁止条項があり、広告付きブログを含む用途の可否は協会に確認。写真申請フォームでは色調変更など元のイメージを変える加工を許可しない。©および英語の指定表記は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "original": "photos/akita/semboku/357.jpg",
+  "original_root": "13_Assets",
+  "original_size": 444179,
+  "original_mtime_ns": 1794490939883000000,
+  "max_size": 1200,
+  "quality": 80,
+  "format": "webp",
+  "authorization": {
+    "checkedOn": "2026-12-13",
+    "scope": "tavi-navi commercial website publication",
+    "basis": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認",
+    "ledger": "10_teluis/data/photo-authorization/tavi-navi-existing-2026-12-13.json",
+    "ledgerResult": "対象（原本パス・ファイルサイズ・更新日時が一致）"
+  }
+}
