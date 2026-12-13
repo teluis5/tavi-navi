@@ -1,275 +1,86 @@
 ---
-title: "どこかにビューーン！郡山駅から笹の川酒造と磐梯熱海温泉へ2泊3日"
-description: "郡山駅から市街の酒食と笹の川酒造の予約見学へ。公共交通で市街または磐梯熱海温泉に泊まる2泊3日案です。"
+title: "どこかにビューーン！郡山から笹の川の直売と磐梯熱海を楽しむ2泊3日"
+description: "笹の川酒造の直売店と郡山の地酒、磐梯熱海の温泉、鯉料理を列車で巡る2泊3日。駅前連泊と温泉旅館を比較します。"
 heroImageAsset: "fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/hero.jpg"
-heroImageAlt: "郡山市の笹の川酒造本社。清酒「笹の川」の看板がある建物。"
+heroImageAlt: "郡山市の笹の川酒造本社と清酒の看板"
 pubDate: 2026-12-12
-updatedDate: 2026-12-13
+updatedDate: 2026-12-14
 lang: "ja"
 pref: "fukushima"
 category: "モデルコース"
-season: "通年（蔵見学日を優先）"
+season: "冬（2026年12月21日〜23日の例）"
 departure: "tokyo"
 duration: "2泊3日"
 cities: ["郡山市"]
-tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "温泉", "車なし"]
 draft: false
 ---
-import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
-import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import KoriyamaCityView from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-01.webp';
-import KoriyamaCityViewMeta from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-01.webp.source.json';
-import SasanokawaProductSample from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-02.webp';
-import SasanokawaProductSampleMeta from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-02.webp.source.json';
+import brewery from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/hero.jpg';
+import breweryMeta from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/hero.jpg.source.json';
+import city from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-01.webp';
+import cityMeta from '../blog/fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-01.webp.source.json';
 
 ※この記事には宿泊予約の広告リンクを含みます。
 
-郡山駅から市街の酒食を楽しみ、予約を取った日に笹の川酒造を訪ねます。見学日と宿泊地を決めてから在来線・路線バスの接続を確認する2泊3日です。
+郡山から在来線で笹の川酒造の直売店へ。夜は同じ蔵の純米酒を扱う店ですき焼を楽しみ、翌日は磐梯熱海温泉へ向かいます。**12月は工場見学が休止**のため、訪れるのは直売店のみ。製造場・蒸溜所の見学や試飲は含みません。
 
-<TrainCondition text="笹の川酒造・安積蒸溜所の無料見学は毎週水曜13:30〜14:30、祝日・夏季休業・冬季休業・12月は休止、1週間前までの予約制です。無料コースは蒸溜所見学とショップでの買物で、試飲の有無は予約時に確認してください。安積永盛駅から蔵は徒歩約1kmの地図経路があります。見学後は安積永盛駅から郡山駅へ戻り、市街泊または磐越西線で磐梯熱海駅へ。ホテル華の湯の駅送迎は無料案内がありますが、運行時刻・連絡方法を事前に確認し、列車・夕食に接続できない場合は温泉宿泊を選ばないでください。" />
+2026年12月21日（月）〜23日（水）、東京発の20歳以上65歳未満2人1室、小型リュックと冬靴を想定した行程例。情報確認は12月14日です。どこかにビューーン！の対象列車は選べず、**郡山10:05まで着、帰りは16:06以降発**が条件。東京発通常1人往復6,000 JRE POINT、12月21日出発の申込期限は12月15日23:59。期限後は当選済みの方向けの例です。
 
-## 2泊3日のモデルコース
+列車決定後、笹の川売店の営業と京香の12月21日18時・2人個室・純米酒を電話で確認。Bの華の湯は、**予約前に翌朝7:15までに着席でき、朝食60分と荷物整理・精算40分を取り8:55に出発できると宿が確認した場合のみ**採用します。当日まで割当が不明、返答なし、間に合わない場合もBは選べません。積雪・凍結時に歩けない区間は必要なタクシーの事前確保が条件。確保できなければ該当案を見送ります。予約・手配はしていません。
+
+## 2泊3日の行程
 
 <TravelTimeline days={[
-  {
-    "dayNumber": 1,
-    "title": "郡山駅 → 市街の酒食 → 郡山市街泊",
-    "steps": [
-      {
-        "title": "郡山駅へ向かう新幹線車窓から市街を眺める",
-        "image": KoriyamaCityView,
-        "imageMetadata": KoriyamaCityViewMeta,
-        "points": [
-          "指定列車で到着後、市街へ。荷物を預けられる宿を確認し、駅周辺の飲食店へ向かいます。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "郡山駅新幹線ホーム → S-PAL郡山2F・もりっしゅ"
-        }
-      },
-      {
-        "title": "食と地酒 もりっしゅで鯉料理と福島の酒",
-        "points": [
-          "郡山駅2階の駅ナカ店。福島県内の日本酒と食材を扱い、郡山の鯉料理も候補です。営業時間、当日の鯉料理と銘柄、予約可否を確認して利用します。"
-        ],
-        "links": [
-          {
-            "label": "S-PAL郡山公式・食と地酒 もりっしゅ",
-            "href": "https://www.s-pal.jp/koriyama/floormap/%E3%82%82%E3%82%8A%E3%81%A3%E3%81%97%E3%82%85/"
-          }
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "もりっしゅ → ホテルグローバルビュー郡山"
-        }
-      },
-      {
-        "title": "ホテルグローバルビュー郡山に宿泊",
-        "categoryLabel": "ビジネスホテル",
-        "hotelData": { "hotelNo": "53174" },
-        "points": [
-          "郡山駅西口から徒歩約4分。初日の食事後に休み、翌朝は郡山駅から安積永盛駅へ向かいます。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "郡山駅西口 → ホテルグローバルビュー郡山",
-          "specs": ["ホテル公式案内は徒歩約4分"]
-        },
-        "links": [
-          {
-            "label": "ホテルグローバルビュー郡山公式・アクセス",
-            "href": "https://www.rio-hotels.co.jp/koriyama/details.html"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "dayNumber": 2,
-    "title": "郡山 → 笹の川酒造 → 郡山または磐梯熱海温泉",
-    "steps": [
-      {
-        "title": "JR東北本線で安積永盛駅へ",
-        "points": [
-          "見学予約時刻に合わせて郡山駅から安積永盛駅へ。笹の川酒造までは徒歩約1km（地図上の徒歩経路で約13分）です。歩行が難しい場合は蔵に相談し、タクシー等を手配できなければ見学分岐を選ばないでください。"
-        ],
-        "transitDetail": {
-          "method": "JR東北本線・徒歩（または事前手配のタクシー）",
-          "route": "郡山駅 → 安積永盛駅 → 笹の川酒造",
-          "specs": [
-            "JR東日本の旅行日別時刻表を確認。徒歩経路・所要は地図で再確認。蔵は郡山駅から安積永盛駅を経由するアクセスを案内。"
-          ]
-        },
-        "links": [
-          {
-            "label": "JR東日本・郡山駅の時刻表",
-            "href": "https://timetables.jreast.co.jp/timetable/list0675.html"
-          },
-          {
-            "label": "JR東日本・安積永盛駅の時刻表",
-            "href": "https://timetables.jreast.co.jp/timetable/list0044.html"
-          },
-          {
-            "label": "安積永盛駅から笹の川酒造への徒歩経路",
-            "href": "https://www.google.com/maps/dir/Asakanagamori+Station/Sasanokawa+Shuzo+Sake+Brewery/"
-          }
-        ]
-      },
-      {
-        "title": "笹の川酒造を見学（同社チェリーウイスキーの写真例）",
-        "image": SasanokawaProductSample,
-        "imageMetadata": SasanokawaProductSampleMeta,
-        "isImageSample": true,
-        "points": [
-          "無料コースは毎週水曜13:30〜14:30（祝日・夏季休業・冬季休業・12月は休止）、先着5名の事前予約制です。1週間前までに予約し、当日の見学可否と試飲条件を確認します。"
-        ],
-        "links": [
-          {
-            "label": "笹の川酒造公式・工場等見学の案内",
-            "href": "https://www.sasanokawa.co.jp/contents/factory_tour.html"
-          },
-          {
-            "label": "笹の川酒造公式・無料コース申込フォーム",
-            "href": "https://www.sasanokawa.co.jp/contents/tour_application01.html"
-          }
-        ],
-        "transitDetail": {
-          "method": "徒歩または予約タクシー・JR",
-          "route": "笹の川酒造 → 郡山市街",
-          "specs": [
-            "安積永盛駅へ徒歩約1km、または事前手配したタクシーで戻り、JRで郡山駅へ。試飲の有無にかかわらず自動車を運転しない。"
-          ]
-        }
-      },
-      {
-        "title": "2泊目の宿泊先を選ぶ",
-        "alternatives": [
-          {
-            "title": "ホテルグローバルビュー郡山",
-            "alternativeLabel": "駅前ホテル",
-            "categoryLabel": "ビジネスホテル",
-            "hotelData": { "hotelNo": "53174" },
-            "points": [
-              "郡山駅西口から徒歩約4分。見学後に安積永盛駅へ戻り、JRで郡山駅へ移動します。宿泊条件は公式案内で確認してください。"
-            ],
-            "incomingTransitDetail": {
-              "method": "徒歩または予約タクシー・JR・徒歩",
-              "route": "笹の川酒造 → 安積永盛駅 → 郡山駅 → ホテルグローバルビュー郡山",
-              "specs": [
-                "徒歩区間またはタクシーを事前に確認。郡山駅からホテルは徒歩約4分。"
-              ]
-            },
-            "transitDetail": {
-              "method": "徒歩",
-              "route": "ホテルグローバルビュー郡山 → 郡山駅西口",
-              "specs": [
-                "公式案内は徒歩約4分。帰路の列車に間に合うよう出発。"
-              ]
-            },
-            "links": [
-              {
-                "label": "ホテルグローバルビュー郡山公式・アクセス",
-                "href": "https://www.rio-hotels.co.jp/koriyama/details.html"
-              }
-            ]
-          },
-          {
-            "title": "磐梯熱海温泉 ホテル華の湯",
-            "alternativeLabel": "温泉宿",
-            "categoryLabel": "温泉旅館",
-            "hotelData": { "hotelNo": "15988" },
-            "points": [
-              "磐梯熱海駅から無料送迎の案内があります。運行時刻・迎えの連絡方法・翌朝の送りは宿へ事前確認し、利用できない場合は駅からのタクシーを手配します。夕食時間と到着後の食事対応も予約時に確認してください。"
-            ],
-            "incomingTransitDetail": {
-              "method": "JR東北本線・磐越西線・宿の無料送迎",
-              "route": "笹の川酒造 → 安積永盛駅 → 郡山駅 → 磐梯熱海駅 → ホテル華の湯",
-              "specs": [
-                "安積永盛駅から郡山駅へ戻り、磐越西線へ乗換。宿の迎えは時刻・連絡方法を事前確認し、接続できない場合はこの宿を選ばない。"
-              ]
-            },
-            "transitDetail": {
-              "method": "宿の無料送迎・JR磐越西線",
-              "route": "ホテル華の湯 → 磐梯熱海駅 → 郡山駅",
-              "specs": [
-                "翌朝の送りの時刻・乗車方法と、指定列車への接続を宿へ確認。送迎が合わない場合はタクシーを手配。"
-              ]
-            },
-            "links": [
-              {
-                "label": "ホテル華の湯公式・交通アクセス",
-                "href": "https://www.hotelhananoyu.jp/access.html"
-              },
-              {
-                "label": "ホテル華の湯公式サイト・無料送迎案内",
-                "href": "https://www.hotelhananoyu.jp/"
-              },
-              {
-                "label": "JR東日本・磐梯熱海駅の時刻表",
-                "href": "https://timetables.jreast.co.jp/timetable/list1263.html"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "dayNumber": 3,
-    "title": "郡山市街または磐梯熱海温泉 → 郡山駅 → 帰路",
-    "steps": [
-      {
-        "title": "朝の食・温泉・散策",
-        "points": [
-          "ホテルグローバルビュー郡山泊なら郡山駅西口まで徒歩約4分。ホテル華の湯泊は、駅への無料送りの時刻・乗り方を事前に確認し、磐梯熱海駅から郡山駅への列車接続に余裕を持たせます。"
-        ],
-        "transitDetail": {
-          "method": "徒歩または宿の無料送迎・JR磐越西線",
-          "route": "ホテルグローバルビュー郡山 → 郡山駅／ホテル華の湯 → 磐梯熱海駅 → 郡山駅",
-          "specs": [
-            "磐梯熱海駅からの送りと列車は旅行日別に確認。接続できない場合は温泉宿泊を選ばない。"
-          ]
-        },
-        "links": [
-          {
-            "label": "JR東日本・郡山駅の時刻表",
-            "href": "https://timetables.jreast.co.jp/timetable/list0675.html"
-          },
-          {
-            "label": "JR東日本・磐梯熱海駅の時刻表",
-            "href": "https://timetables.jreast.co.jp/timetable/list1263.html"
-          }
-        ]
-      },
-      {
-        "title": "郡山駅から帰路へ",
-        "points": [
-          "指定列車の出発に合わせて駅へ。遅延時に備え、宿泊地からの移動に余裕を持たせます。"
-        ]
-      }
-    ]
-  }
+  { dayNumber: 1, title: '12月21日（月）｜直売店と笹の川の純米酒', steps: [
+    { leadHeading: '8:45〜11:00｜東京から郡山へ', title: '郡山駅に到着', points: ['やまびこ53号の例は東京8:45発→郡山10:05着。駅構内を確認し、チェックイン前の荷物は携行して駅2階へ。'], transitDetail: { method: '駅構内移動', route: '郡山駅改札 → 駅2階 湖穂里' }, links: [{ label: 'JR東日本・やまびこ53号', href: 'https://timetables.jreast.co.jp/2612/train/010/013351.html' }] },
+    { leadHeading: '11:00〜12:05｜会津蕎麦の昼食', title: '湖穂里', points: ['自家製の十割「会津蕎麦」を選びます。公式のランチ1,000円〜は価格帯であり、この料理の価格ではないため実費を確認。品切れなら駅1階の天つるりで天丼・そばを実費で。'], transitDetail: { method: 'JR東北本線・徒歩', route: '郡山12:50 → 安積永盛12:55 → 笹の川酒造13:20', specs: ['片道200円。駅から約985m、徒歩25分枠。'] }, links: [{ label: '湖穂里', href: 'https://www.s-pal.jp/koriyama/floormap/湖穂里/' }, { label: 'JR東日本・東北本線', href: 'https://timetables.jreast.co.jp/2612/train/050/050931.html' }] },
+    { leadHeading: '13:20〜13:50｜瓶とラベルを見て選ぶ', title: '笹の川酒造の直売店', image: brewery, imageMetadata: breweryMeta, points: ['事務所横の売店で清酒「笹の川」のラベルや容量を見て、夜に頼む純米酒との違いを尋ねます。月〜金9:00〜16:00の営業案内ですが、臨時休業があるため024-945-0261へ事前確認。品ぞろえは当日次第。', '12月は工場見学休止。直売店での買物に試飲や製造場への立入りを含めません。'], transitDetail: { method: '徒歩・JR東北本線', route: '売店13:50 → 安積永盛14:15 → 14:29発 → 郡山14:36着', specs: ['駅まで約985m、25分。片道200円。'] }, links: [{ label: '笹の川・ショップ', href: 'https://www.sasanokawa.co.jp/contents/shop_infomation.html' }, { label: '笹の川・工場見学', href: 'https://www.sasanokawa.co.jp/contents/factory_tour.html' }] },
+    { leadHeading: '15:00〜17:10｜初泊は共通の駅前ホテル', title: 'ホテルグローバルビュー郡山', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '53174' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/53174/LARGE/2082cfa8b301b12b0ccdf999f31a1da03c6a732f.47.9.26.3.jpg', alt: 'ホテルグローバルビュー郡山の禁煙ツイン客室例', imageCredit: '楽天トラベル' }], points: ['郡山駅西口から約370m。15:00にチェックインして休憩、17:10に夕食へ。地下浴場は人工温泉です。'], transitDetail: { method: '徒歩', route: 'ホテル17:10 → 京香17:50頃', specs: ['約1.48km、冬道・信号を含む40分枠。'] } },
+    { leadHeading: '18:00〜20:00｜すき焼と同じ蔵の酒', title: '京香', points: ['極上和牛140gのすき焼は1人7,480円にサービス料10％を加え8,228円。燗酒の笹の川純米酒1合880円を2人で分ける場合はサービス料込み1人484円の参考例ですが、酒の税込区分は未確認で小計には含めません。', '全室個室、2人から電話予約。18時の席と純米酒を事前確認し、靴下を着用。予約が取れない場合は「同じ蔵の酒とすき焼」の体験は成立しません。20:00〜20:40に宿へ戻ります。雪や夜道に不安があれば往復のタクシーを事前確保し実費。'], transitDetail: { method: '徒歩または事前確保のタクシー', route: '京香 → ホテルグローバルビュー郡山' }, links: [{ label: '京香・すき焼', href: 'https://www.kyo-ka.jp/menu/sukiyaki/' }, { label: '京香・飲物', href: 'https://www.kyo-ka.jp/menu/drink/' }, { label: '京香・予約案内', href: 'https://www.kyo-ka.jp/reserve/' }] }
+  ] },
+  { dayNumber: 2, title: '12月22日（火）｜中町の菓子と磐梯熱海', steps: [
+    { leadHeading: '7:30〜10:40｜朝食と中町散歩', title: '安積国造神社・柏屋本店', points: ['7:30〜8:25にホテルの朝食。Aは荷物を客室へ、Bは8:50までに精算して携行。9:15〜9:45は安積国造神社の境内、10:00〜10:40は柏屋本店で薄皮饅頭を一つ。菓子代は実費です。'], transitDetail: { method: '徒歩', route: '柏屋本店10:40 → 三松会館11:10', specs: ['駅方面経由で約620m。'] }, links: [{ label: '安積国造神社', href: 'https://www.asakakunituko.jp/html/page01.html' }, { label: '柏屋本店', href: 'https://www.usukawa.co.jp/shop/honten/' }] },
+    { leadHeading: '11:10〜12:15｜手ごねハンバーグ', title: '三松会館', points: ['鉄板ハンバーグ定食1,000円の表示例。税込区分は未確認で実費を加えます。前日に営業を確認し、休みなら駅1階の天つるりへ。'], transitDetail: { method: '徒歩', route: '三松会館 → 郡山駅1階 地酒の森' }, links: [{ label: '三松会館', href: 'https://miru.co.jp/sanmatsu/' }] },
+    { leadHeading: '12:30〜14:32｜地酒を選び磐梯熱海へ', title: '地酒の森・郡山駅', points: ['12:30〜13:15に前夜と別の蔵の酒を贈答候補に選び、13:15〜13:55休憩と切符購入。磐越西線の郡山14:15発→磐梯熱海14:32着、片道350円。買物は最終日に回します。'], links: [{ label: '地酒の森', href: 'https://www.s-pal.jp/koriyama/floormap/地酒の森/' }, { label: 'JR東日本・磐越西線', href: 'https://timetables.jreast.co.jp/2612/train/040/041191.html' }] },
+    { leadHeading: '14:32以降｜2泊目を選ぶ', syncGroup: 'koriyama-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A 入浴後に郡山へ連泊', title: '紅葉館きらくや・駅前ホテル', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '53174' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/53174/LARGE/2082cfa8b301b12b0ccdf999f31a1da03c6a732f.47.9.26.3.jpg', alt: 'ホテルグローバルビュー郡山の禁煙ツイン客室例', imageCredit: '楽天トラベル' }], points: ['14:40〜15:50に駅近くの紅葉館きらくやで日帰り入浴。平日800円、タオルは持参。16:00までに駅へ戻り16:17発→郡山16:35着、16:50頃にホテルへ。', '休止時は駅前足湯の現地掲示を確認し、使える場合のみ立寄り。'], incomingTransitDetail: { method: '徒歩・JR', route: '磐梯熱海駅 → きらくや → 磐梯熱海16:17 → 郡山16:35' }, links: [{ label: '紅葉館きらくや・日帰り', href: 'https://www.kirakuya.jp/day/' }] },
+      { syncKey: 'onsen', alternativeLabel: 'B 磐梯熱海に泊まる', title: '磐梯熱海温泉 ホテル華の湯', categoryLabel: '温泉旅館', hotelData: { hotelNo: '15988' }, images: [{ image: 'https://img.travel.rakuten.co.jp/share/HOTEL/15988/15988.jpg', alt: 'ホテル華の湯の外観', imageCredit: '楽天トラベル' }, { image: 'https://trvimg.r10s.jp/share/image_up/15988/LARGE/2e4dfef5f4cf830025346b7a5055016ad641509f.47.9.26.3.jpg', alt: 'ホテル華の湯のプランに掲載された牛肉料理の例', imageCredit: '楽天トラベル' }], imageLayout: 'carousel', points: ['14:35〜15:20に駅から約1.68kmを徒歩。積雪・凍結時は歩かず、駅〜宿の往復タクシーを事前確保し、料金は実費。宿送迎は時刻・無料条件・定員を往復確認できた場合だけ利用します。', '15:20入館、15:40〜17:15は利用できる浴場と客室で休憩。禁煙の部屋おまかせプランで、間取りや眺望は指定できません。翌朝の食事開始・8:55出発と移動手段が予約前に確認できなければB不採用。'], incomingTransitDetail: { method: '徒歩または事前確保のタクシー', route: '磐梯熱海駅14:35 → ホテル華の湯15:20頃' }, links: [{ label: 'ホテル華の湯・アクセス', href: 'https://www.hotelhananoyu.jp/access.html' }] }
+    ] },
+    { leadHeading: '夕食｜宿に合わせて選ぶ', syncGroup: 'koriyama-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A 郡山で地酒', title: '夢一膳', points: ['17:45に宿を出て18:00〜19:45に夕食。いか人参700円と刺身盛り合わせ3,000円を2人で分け、焼きおにぎり500円を各自、さらに大七純米生酛1合800円を分ける例で2人5,500円。お通し等は別です。', '席と在庫を予約時に確認し、19:55までに宿へ戻ります。'], incomingTransitDetail: { method: '徒歩', route: 'ホテル17:45 → 夢一膳 → ホテル19:55' }, links: [{ label: '夢一膳・料理', href: 'https://www.yumeichizen.com/menu.html' }, { label: '夢一膳・地酒', href: 'https://www.yumeichizen.com/sake.html' }] },
+      { syncKey: 'onsen', alternativeLabel: 'B 宿でビュッフェ', title: 'ホテル華の湯の夕食', points: ['常磐ものの魚介と福島県産牛ステーキが特徴の対象プラン。夕食は17:30〜21:00の提供枠内で宿に指定された時刻に取ります。混雑時は開始時刻や利用時間が変わる場合があります。', '地酒の銘柄・料金・提供を確認し別払い。郡山の夢一膳へは戻りません。'], incomingTransitDetail: { method: '館内移動', route: '客室・浴場 → ビュッフェ会場' }, links: [{ label: '華の湯・ビュッフェ', href: 'https://www.hotelhananoyu.jp/cuisine-buffet.html' }] }
+    ] }
+  ] },
+  { dayNumber: 3, title: '12月23日（水）｜展望と鯉料理、郡山から東京へ', steps: [
+    { leadHeading: '朝〜10:55｜科学館へ', syncGroup: 'koriyama-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A 郡山駅前', title: 'ホテルからビッグアイへ', points: ['7:45〜8:40に朝食、9:40までに精算。チェックアウト後に使える3階ラウンジで休憩し、10:25〜10:50に約560mを徒歩。'], transitDetail: { method: '徒歩', route: 'ホテル10:25 → ビッグアイ10:50' } },
+      { syncKey: 'onsen', alternativeLabel: 'B 磐梯熱海温泉', title: '華の湯から郡山へ', points: ['予約前に宿から7:15までの着席と8:55出発の可否を確認できた場合の例。7:15〜8:15に朝食、8:15〜8:55に荷物整理と精算。割当が当日まで不明でもBは採用しません。', '8:55〜9:40に駅まで約1.68km。積雪・凍結時は歩かず、8:55宿発・9:40までの駅着を満たすタクシーを前日までに確保。送迎は時刻未確認で、手段を確保できなければB不採用。10:18発→郡山10:36着、科学館へ10:55。'], transitDetail: { method: '徒歩または事前確保のタクシー・JR', route: '華の湯8:55 → 磐梯熱海駅9:40 → 10:18発 → 郡山10:36' }, links: [{ label: 'JR東日本・磐越西線', href: 'https://timetables.jreast.co.jp/2612/train/010/010201.html' }] }
+    ] },
+    { leadHeading: '10:55〜13:00｜街並みと宇宙の展示', title: '高柳電設工業スペースパーク', image: city, imageMetadata: cityMeta, points: ['ビッグアイの22階展望ロビーと展示ゾーンへ。展示は65歳未満400円。写真は東北新幹線の車内から撮影した郡山市街で、展望ロビーからの写真ではありません。当日の眺望も保証するものではありません。', '時間指定の宇宙劇場や別料金の体験、個別機器の稼働は前提にしません。'], transitDetail: { method: '徒歩', route: 'ビッグアイ13:00 → 郡山駅2階13:20' }, links: [{ label: 'スペースパーク・利用案内', href: 'https://space-park.jp/guide/' }] },
+    { leadHeading: '13:20〜14:35｜郡山の鯉と地酒', title: '食と地酒 もりっしゅ', points: ['鯉の甘露煮またはカルパッチョを2人で分け、県産酒を相談。主食は会津ソースカツ丼を候補に、提供と金額は024-933-5105へ確認して実費で。', '鯉がなければ地酒と店の郷土料理、丼がなければ別の主食を店で確認。'], transitDetail: { method: '駅構内移動', route: 'もりっしゅ → 地酒の森 → 郡山駅改札' }, links: [{ label: 'もりっしゅ・店舗案内', href: 'https://www.s-pal.jp/koriyama/floormap/もりっしゅ/' }, { label: '郡山市・鯉料理の紹介', href: 'https://www.city.koriyama.lg.jp/uploaded/attachment/110640.pdf' }] },
+    { leadHeading: '14:35〜17:24｜土産を選び帰路へ', title: '郡山駅', points: ['14:35〜15:20に地酒の森で前日選んだ酒や菓子を購入し、15:20〜15:45に休憩・改札へ。やまびこ60号は郡山16:06発→東京17:24着の例。'], links: [{ label: 'JR東日本・やまびこ60号', href: 'https://timetables.jreast.co.jp/2612/train/020/021871.html' }] }
+  ] }
 ]} />
 
-## 予約前に確認
+## 移動と予約の条件
 
-- 旅行日は施設の営業・蔵見学予約に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続をその都度確認してください。
-- 記載の宿は異なる宿泊スタイルの比較候補です。ホテルDBの料金は表示していません。宿の営業、食事、空室、予約先と駅までの移動を確かめてから決めてください。
-- 酒蔵見学・試飲は予約必須または受入日限定の場合があります。飲酒後は自動車・自転車を運転せず、公共交通・徒歩で移動してください。
-- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
-- [笹の川酒造公式：工場等見学の案内](https://www.sasanokawa.co.jp/contents/factory_tour.html)
-- [笹の川酒造公式：無料コース申込フォーム](https://www.sasanokawa.co.jp/contents/tour_application01.html)
-- [S-PAL郡山公式：食と地酒 もりっしゅ](https://www.s-pal.jp/koriyama/floormap/%E3%82%82%E3%82%8A%E3%81%A3%E3%81%97%E3%82%85/)
-- [ホテルグローバルビュー郡山：公式アクセス](https://www.rio-hotels.co.jp/koriyama/details.html)
-- [ホテル華の湯公式：交通](https://www.hotelhananoyu.jp/access.html)
-- [ホテル華の湯公式：無料送迎案内](https://www.hotelhananoyu.jp/)
-- [JR東日本：郡山駅](https://timetables.jreast.co.jp/timetable/list0675.html)
-- [JR東日本：安積永盛駅](https://timetables.jreast.co.jp/timetable/list0044.html)
-- [JR東日本：磐梯熱海駅](https://timetables.jreast.co.jp/timetable/list1263.html)
+笹の川が臨時休業なら駅1階の地酒の森へ変更しますが、酒蔵訪問を達成した扱いにはなりません。安積永盛14:29発に乗り遅れた場合、確認した後続の例は16:24発→郡山16:31着。雪で歩行困難なら必要なタクシーを事前確保し、運休時は駅で運行を確認します。
 
-<TransitBookingHub destination="郡山" station="郡山駅" pref="fukushima" ticketType="dokokani" />
+Bの華の湯は024-984-2222に、予約前に12月23日の具体的な朝食開始、7:15までの着席・食事60分・精算40分・8:55出発の可否、駅までの移動手段を確認します。宿全体の朝食提供枠7〜9時は個別の着席時間を保証しません。回答なしや当日まで割当不明ならBは不採用です。積雪・凍結時は必要な往復タクシーを前もって確保し、料金は実費。送迎は往復時刻・乗車地点・料金・定員を宿に確認できた場合のみ。移動手段を確保できなければBは選びません。華の湯の取消期限・取消料はプランごとに予約前に確認し、指定列車の決定と朝食条件の確認前に、取消料が発生し得る予約を確定しないでください。
+
+## 宿泊条件と費用
+
+2026年12月14日に楽天トラベルで大人2人1室の対象日を検索した、条件付き割引適用前の税込例です。空室・料金は変動し、予約はしていません。宿カードの一般的な宿泊料金目安とは対象日・部屋・食事の条件が異なります。
+
+- **A 駅前2泊**：ホテルグローバルビュー郡山、禁煙ツイン18.2㎡・幅120cmのベッド2台、朝食2回付き。2人2泊35,000円。[12月21〜23日のプラン](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/53174?f_nen1=2026&f_tuki1=12&f_hi1=21&f_nen2=2026&f_tuki2=12&f_hi2=23&f_otona_su=2&f_heya_su=1&f_page_no=2)
+- **B 駅前1泊＋温泉1泊**：初泊グローバルビュー2人17,700円、2泊目華の湯「華割」禁煙お部屋おまかせ・夕朝食付き2人46,200円、入湯税2人300円別。華割はプラン価格に反映済みです。[初泊12月21〜22日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/53174?f_nen1=2026&f_tuki1=12&f_hi1=21&f_nen2=2026&f_tuki2=12&f_hi2=22&f_otona_su=2&f_heya_su=1&f_page_no=2)／[華の湯12月22〜23日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/15988?f_nen1=2026&f_tuki1=12&f_hi1=22&f_nen2=2026&f_tuki2=12&f_hi2=23&f_otona_su=2&f_heya_su=1&f_page_no=1)
+
+確認できた小計は**A 1人30,778円・2人61,556円、B 1人41,828円・2人83,656円**。宿2泊、Bの入湯税、在来線往復1人1,100円、初日すき焼8,228円、科学館400円、Aの日帰り湯800円と夢一膳2,750円を含みます。
+
+小計には3日分の昼食、柏屋の菓子、京香の笹の川、最終日の県産酒、夢一膳のお通し、B夕食時の飲物、買物、ロッカー、タクシー、入浴用具、自宅〜東京駅の交通や往復ポイント、初日朝・最終日夜を含みません。京香の酒を1人484円、三松会館の定食を1,000円と仮置きした参考額はA 32,262円・B 43,312円／人ですが、昼食2回等が残るため総額ではありません。
+
+[郡山駅ガイドへ戻る](/special/dokokanibyun/station/koriyama/)
+
 <RelatedCourseCards pref="fukushima" currentSlug="fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days" />
-
-
