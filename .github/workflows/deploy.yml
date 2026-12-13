@@ -488,11 +488,12 @@ jobs:
           python3 - <<'PY'
           import pathlib,re,shutil
           root=pathlib.Path('dist')
-          page='akita/dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/index.html'
+          pages=['aomori/dokokani-hachinohe-sake-market-2nights/index.html','fukushima/dokokani-fukushima-tsuchiyu-sake-2nights-3days/index.html','fukushima/dokokani-shinshirakawa-chikoma-sake-2nights-3days/index.html','iwate/dokokani-shinhanamaki-nanbu-toji-2nights-3days/index.html','tochigi/dokokani-nasushiobara-sake-food-2nights-3days/index.html','niigata/dokokani-urasa-uonuma-sake-2nights-3days/index.html']
           target=pathlib.Path('compact-preview')
-          html=(root/page).read_text(encoding='utf-8')
-          paths={page}
-          paths.update(re.findall(r'/(?:_astro|_optimized|assets)/[^\s"\'<>?,]+',html))
+          paths=set(pages)
+          for page in pages:
+              html=(root/page).read_text(encoding='utf-8')
+              paths.update(re.findall(r'/(?:_astro|_optimized|assets)/[^\s"\'<>?,]+',html))
           for path in paths:
               src=root/path.lstrip('/')
               if src.is_file():
@@ -505,7 +506,7 @@ jobs:
         if: ${{ github.ref != 'refs/heads/main' }}
         uses: actions/upload-artifact@v4
         with:
-          name: compact-kakunodate-preview
+          name: compact-six-sake-preview
           path: compact-preview
           retention-days: 1
 
