@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1510",
+  "creator": "山形県観光物産協会",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_1510.html"
+  },
+  "sourceUrl": "https://yamagatakanko.com/photos/detail_1510.html",
+  "license": "山形県観光物産協会 写真利用規約（観光出版物への利用・編集加工可）",
+  "licenseUrl": "https://yamagatakanko.com/photos/detail_1510.html#terms",
+  "derivative": "記事掲載用に縮小・WebP変換（最大1200px、品質80）。規約で観光出版物としての利用と編集・加工が可能。",
+  "creditText": "© 山形県観光物産協会",
+  "subject": "かみのやま温泉",
+  "caption": "夏のかみのやま温泉街。通りの脇に屋根付きの足湯がある。",
+  "season": "夏",
+  "originalPath": "photos/yamagata/yamagata_1510.jpg",
+  "specs": {
+    "width": 1200,
+    "height": 800,
+    "fileSizeBytes": 179114,
+    "sha256": "a1eaddb2ecb78470517838ee854c5a1f992e0b5d0e26009391691d05945de41b"
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "yamagata/yamagata_1510.jpg",
+    "sizeBytes": 13325736,
+    "modifiedTimeNs": 1795574427912000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "usageAuthorizationVerified": true,
+  "rightsNote": "山形県と写真提供者が著作権を保持。写真自体の賃貸・製造販売をせず、観光記事に掲載。",
+  "rightsEvidence": {
+    "checkedAt": "2026-12-14",
+    "sourceFilePage": "https://yamagatakanko.com/photos/detail_1510.html",
+    "downloadUrl": "https://yamagatakanko.com/lsc/api/photo/download.php?id=1510&type=5",
+    "sourceSha256": "d6a2b1907daaa67a9c9cd1ba4eb267b8e486ae9b8812585b5195d8657e55a1eb",
+    "usageScope": "tavi-naviの上山市を紹介する観光記事への掲載。",
+    "verification": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認。個別JSON・固定台帳・派生記録と原本の相対パス、バイト数、更新時刻を照合し、一致を確認。"
+  },
+  "notes": "夏撮影の温泉街の風景。前川足湯や特定の宿、冬の訪問日の写真とはしない。"
+}
