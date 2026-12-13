@@ -7,7 +7,8 @@ export function normalizeHotelBookingUrl<T extends { hotelNo: string; rakutenUrl
   try {
     const url = new URL(hotel.rakutenUrl);
     const target = url.searchParams.get('pc') || hotel.rakutenUrl;
-    if (new URL(target).hostname.toLowerCase() !== 'img.travel.rakuten.co.jp') return hotel;
+    const targetUrl = new URL(target);
+    if (targetUrl.hostname.toLowerCase() !== 'img.travel.rakuten.co.jp' || !targetUrl.pathname.startsWith('/image/tr/api/')) return hotel;
     return { ...hotel, rakutenUrl: buildUrl({ hotelNo: String(hotel.hotelNo) }) };
   } catch {
     return hotel;
