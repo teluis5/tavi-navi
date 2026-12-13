@@ -1027,6 +1027,96 @@
         "weekday": 12980,
         "weekend": 11550
       }
+    },
+    "188079": {
+      "twoMeals": {
+        "weekday": 13320,
+        "weekend": 15480
+      },
+      "noMeals": {
+        "weekday": 5950,
+        "weekend": 7990
+      },
+      "sampledAt": "2026-12-13T19:17:02.291313+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
+    },
+    "31846": {
+      "twoMeals": {
+        "weekday": 16500,
+        "weekend": 14300
+      },
+      "noMeals": {
+        "weekday": 10000,
+        "weekend": 8000
+      },
+      "sampledAt": "2026-12-13T19:17:02.291313+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
+    },
+    "4792": {
+      "twoMeals": {
+        "weekday": 8500,
+        "weekend": 9000
+      },
+      "noMeals": {
+        "weekday": 4500,
+        "weekend": 5000
+      },
+      "sampledAt": "2026-12-13T19:17:02.291313+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
+    },
+    "5284": {
+      "twoMeals": {
+        "weekday": 19250,
+        "weekend": 20700
+      },
+      "noMeals": {
+        "weekday": 7700,
+        "weekend": 13200
+      },
+      "sampledAt": "2026-12-13T19:17:02.291313+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
+    },
+    "5766": {
+      "twoMeals": {
+        "weekday": 23000,
+        "weekend": 33500
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": 30000
+      },
+      "sampledAt": "2026-12-13T19:17:02.291313+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
+    },
+    "8673": {
+      "twoMeals": {
+        "weekday": 6950,
+        "weekend": 6950
+      },
+      "noMeals": {
+        "weekday": 5600,
+        "weekend": 5600
+      },
+      "sampledAt": "2026-12-13T19:17:02.291313+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
     }
   }
 }
