@@ -1943,5 +1943,26 @@
       "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-178360-breakfast.jpg"
     ],
     "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "19282",
+    "name": "【３種の異なる泉質と四季の郷土料理】美人の湯　瀬美温泉",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00903438/",
+    "jalanUrl": "https://www.jalan.net/yad314662/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/iwate-dokokani-kitakami-sake-food-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19282/19282.jpg",
+    "localImagePaths": [
+      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-kirinohana.jpg",
+      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-bath.jpg",
+      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-iwategyu.jpg",
+      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-sake.jpg"
+    ],
+    "imageLayout": "carousel"
   }
 ]

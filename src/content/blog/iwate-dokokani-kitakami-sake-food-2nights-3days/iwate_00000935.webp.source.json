@@ -1,0 +1,215 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00000935",
+  "asset_id": "iwate_00000935",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00000935",
+    "photoId": "00000935"
+  },
+  "subject": {
+    "photoId": "00000935",
+    "titleJa": "南部杜氏伝承館の内部と酒造り道具",
+    "titleEn": "Inside the Nanbu Toji Heritage Museum showcasing sake brewing tools",
+    "title_ja": "南部杜氏伝承館３",
+    "title_en": "南部杜氏伝承館３",
+    "prefecture": "岩手県",
+    "city": "花巻市",
+    "cityEn": "花巻 City",
+    "region": "県南エリア",
+    "area": "県南エリア",
+    "categories": [
+      "観光スポット",
+      "歴史・文化"
+    ],
+    "category": "観光スポット",
+    "declared_size": "jpg:469.84 KB",
+    "rawTitleJa": "南部杜氏伝承館３",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "historic",
+    "environment": "indoor",
+    "primaryEntities": [
+      "木桶",
+      "酒造り道具",
+      "南部杜氏伝承館",
+      "酒樽"
+    ],
+    "tags": [
+      "南部杜氏",
+      "酒造り",
+      "伝承館",
+      "日本酒",
+      "花巻市",
+      "岩手県",
+      "伝統文化",
+      "ミュージアム"
+    ],
+    "tagsEn": [
+      "Nanbu Toji",
+      "sake brewing",
+      "heritage museum",
+      "Hanamaki",
+      "Iwate",
+      "tradition"
+    ]
+  },
+  "specs": {
+    "width": 1280,
+    "height": 853,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 481112,
+    "sha256": "36976cdbd98defccdb147d49ea5370ba069d3178829fb5c1d23ff54f2326431c",
+    "filename": "iwate_00000935.jpg",
+    "originalFilename": "00000935.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "南部杜氏伝承館の内部と酒造り道具（岩手県）- 岩手県花巻市の南部杜氏伝承館内。歴史的な酒造り道具や大きな木桶が展示され、伝統の技と文化を伝えています。",
+      "caption": "岩手県花巻市の南部杜氏伝承館内。歴史的な酒造り道具や大きな木桶が展示され、伝統の技と文化を伝えています。（写真提供：公益財団法人 岩手県観光協会）",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Inside the Nanbu Toji Heritage Museum showcasing sake brewing tools - Inside the Nanbu Toji Heritage Museum in Hanamaki, Iwate, displaying historical sake brewing tools and large wooden vats.",
+      "caption": "Inside the Nanbu Toji Heritage Museum in Hanamaki, Iwate, displaying historical sake brewing tools and large wooden vats.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00000935.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 52984,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "岩手県花巻市の南部杜氏伝承館内。歴史的な酒造り道具や大きな木桶が展示され、伝統の技と文化を伝えています。",
+    "descriptionEn": "Inside the Nanbu Toji Heritage Museum in Hanamaki, Iwate, displaying historical sake brewing tools and large wooden vats.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "wide_landscape",
+    "focalPosition": "left",
+    "textSafeArea": [
+      "right",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "dark",
+    "mood": [
+      "nostalgic",
+      "serene"
+    ],
+    "appealScore": 3,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "酒造りの歴史や伝統文化を紹介するセクション",
+      "岩手県・花巻市の観光スポット紹介"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "公開規約に指定クレジットの記載を確認できない。著作権は協会または提供者に帰属するため個別に確認。登録・用途・加工条件も別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "iwate/iwate_00000935.jpg",
+    "sizeBytes": 481112,
+    "modifiedTimeNs": 1794239421785000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "© 岩手県観光協会",
+  "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+  "caption": "南部杜氏伝承館に展示された仕込み桶",
+  "derivative": "共有原本から長辺1600px以下に縮小しWebPに変換。",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象既存写真の tavi-navi 商用掲載の承認取得済みと確認。固定台帳で原本のパス・サイズ・更新日時が対象と照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\iwate\\iwate_00000935.jpg"
+}
