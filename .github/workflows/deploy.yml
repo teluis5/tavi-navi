@@ -488,7 +488,7 @@ jobs:
           python3 - <<'PY'
           import pathlib,re,shutil
           root=pathlib.Path('dist')
-          page='akita/dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/index.html'
+          page='iwate/dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/index.html'
           target=pathlib.Path('compact-preview')
           html=(root/page).read_text(encoding='utf-8')
           paths={page}
@@ -505,7 +505,7 @@ jobs:
         if: ${{ github.ref != 'refs/heads/main' }}
         uses: actions/upload-artifact@v4
         with:
-          name: compact-kakunodate-preview
+          name: compact-mizusawa-preview
           path: compact-preview
           retention-days: 1
 
