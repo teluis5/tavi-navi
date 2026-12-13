@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "miyagi_030028-2",
+  "creator": "宮城県観光戦略課",
+  "creditText": "写真提供：宮城県観光戦略課",
+  "sourceUrl": "https://digi-photo.pref.miyagi.jp/photo/030028-2/",
+  "provider": {
+    "nameJa": "宮城県観光戦略課",
+    "libraryName": "みやぎデジタルフォトライブラリー",
+    "official_url": "https://digi-photo.pref.miyagi.jp/photo/030028-2/"
+  },
+  "license": "みやぎデジタルフォトライブラリー利用規約",
+  "licenseUrl": "https://digi-photo.pref.miyagi.jp/privacypolicy/",
+  "derivative": "公式原本のJPEGを無加工で掲載。リサイズ・切り抜き・色調補正・再圧縮なし。",
+  "caption": "浦霞の看板とのれんを掲げた醸造元・佐浦の建物",
+  "subjectTitle": "No.030028 浦霞醸造元株式会社佐浦",
+  "originalPath": "photos/miyagi/miyagi_030028-2.jpg",
+  "specs": {
+    "filename": "miyagi_030028-2.jpg",
+    "width": 1920,
+    "height": 1080,
+    "fileSizeBytes": 692933,
+    "sha256": "dbc3a96a9053a96d23d591aceafd1b219653699f00b828fe516f5a1643df3a9d"
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "miyagi/miyagi_030028-2.jpg",
+    "sizeBytes": 692933,
+    "modifiedTimeNs": 1795579675528000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "usageAuthorizationVerified": true,
+  "rights": {
+    "termsUrl": "https://digi-photo.pref.miyagi.jp/privacypolicy/",
+    "purposeRestriction": "宮城県の観光PR目的のみ",
+    "creditRequired": true,
+    "editingRequiresReview": true,
+    "repeatedUseRequiresRedownload": true,
+    "creditNotice": "写真提供：宮城県観光戦略課"
+  },
+  "rightsEvidence": {
+    "checkedAt": "2026-12-14",
+    "sourceFilePage": "https://digi-photo.pref.miyagi.jp/photo/030028-2/",
+    "downloadUrl": "https://digi-photo.pref.miyagi.jp/wp-content/uploads/2023/03/030028.jpg",
+    "downloadedOn": "2026-12-14",
+    "sourceSha256": "dbc3a96a9053a96d23d591aceafd1b219653699f00b828fe516f5a1643df3a9d",
+    "usageScope": "tavi-naviの仙台駅から塩竈・仙台の観光を紹介する記事での各1回の掲載。",
+    "reuse": "再使用はその都度ダウンロード。加工時は事前に宮城県観光戦略課の掲載内容確認が必要。",
+    "verification": "2026-12-13の利用承認の個別JSONと固定台帳で原本の相対パス・バイト数・更新日時が一致。記事掲載用に再ダウンロードし、利用承認済みの原本とのバイト単位の同一性、SHA-256、個別詳細、出典表記を確認。"
+  },
+  "notes": "塩竈市。蔵内の見学や試飲中の写真ではない。 画像の直下に「写真提供：宮城県観光戦略課」と表示すること。"
+}
