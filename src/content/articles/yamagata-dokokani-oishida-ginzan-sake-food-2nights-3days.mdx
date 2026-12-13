@@ -20,6 +20,8 @@ import TravelTimeline from '../../components/TravelTimeline.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import imgOishidaTown from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/oishida-town.webp';
 import metaOishidaTown from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/oishida-town.webp.source.json';
+import ginzanNight from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/find47_24xc6.webp';
+import ginzanNightMeta from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/find47_24xc6.webp.source.json';
 import imgOishidaGinzan from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/oishida-ginzan.webp';
 import metaOishidaGinzan from '../blog/yamagata-dokokani-oishida-ginzan-sake-food-2nights-3days/oishida-ginzan.webp.source.json';
 
@@ -90,7 +92,7 @@ import metaOishidaGinzan from '../blog/yamagata-dokokani-oishida-ginzan-sake-foo
       },
       {
         leadHeading: '温泉街を歩き、宿で夕食',
-        title: '銀山温泉の夜の温泉街', image: imgOishidaGinzan, imageMetadata: metaOishidaGinzan,
+        title: '銀山温泉の夜の温泉街', images: [{ image: imgOishidaGinzan, alt: '銀山温泉の川沿いの街並み', caption: '銀山温泉の街並み', imageMetadata: metaOishidaGinzan }, { image: ginzanNight, alt: '灯りがともる夜の銀山温泉街', caption: '夜の銀山温泉街', imageMetadata: ginzanNightMeta }], imageLayout: 'carousel',
         points: ['チェックイン後に温泉街を散策し、夕食の開始時刻に戻ります。周辺の店は季節・交通規制で営業が変わるため、旅館の食事を予約しておく行程です。', '夕食に地酒を合わせたい場合、飲料メニュー・追加注文の可否を予約時に確認してください。']
       }
     ]

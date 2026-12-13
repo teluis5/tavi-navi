@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "niigata_2267",
+  "provider": {
+    "nameJa": "公益社団法人 新潟県観光協会",
+    "libraryName": "写真ライブラリー",
+    "official_url": "https://niigata-kankou.or.jp/photo/detail_2267.html"
+  },
+  "subject": {
+    "titleJa": "八海山雪室",
+    "prefecture": "新潟県",
+    "sourceDetail": "写真ライブラリー\n\nPhoto\n\n新潟県の観光写真・画像素材をダウンロードできるフォトライブラリーです。\nエリア・カテゴリー・季節・縦横・キーワードから目的の写真を探せます。\n\n画像検索\nご利用ガイド\nダウンロードリスト\n八海山雪室\nID\n2267\n撮影場所\n南魚沼市\n撮影年月日\n2018年12月６日\n画像サイズ\n2100px×1403px (4MB)\n向き\n横\nエリア\n湯沢・魚沼エリア 南魚沼市\nカテゴリ\n観光・産業・物産施設 食・郷土料理 新潟美食旅（ガストロノミー）\nキーワード\n新潟地酒 雪国の知恵\nリストに追加\nリストを見る"
+  },
+  "specs": {
+    "filename": "niigata_2267.jpg",
+    "width": 2100,
+    "height": 1403,
+    "fileSizeBytes": 4376783,
+    "sha256": "c76521dc088be6b459e119ff13f13c99b60c7882ac402e7fd70c08c469210193"
+  },
+  "rights": {
+    "termsUrl": "https://niigata-kankou.or.jp/photo/guide.html",
+    "creditRequired": false,
+    "creditNotice": "公益社団法人 新潟県観光協会",
+    "purposeRestriction": "新潟県の観光振興を目的とした広報活動",
+    "postPublicationReporting": "WEB掲載時は掲載日・URLを協会へ連絡",
+    "retention": "制作上不要となった写真データは速やかに消去",
+    "multipleMedia": "同一目的なら複数媒体で再申請不要"
+  },
+  "source": {
+    "applicationStatus": "submitted",
+    "mailMessageId": "<20261211104516.B161D900228E5@travelzip37.lsx.jp>",
+    "retrievedAt": "2026-12-11T11:14:34.843339+00:00",
+    "originalFilename": "2267_八海山雪室.jpg",
+    "purpose": "ウェブサイトによる新潟県の観光情報の紹介"
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "公益社団法人 新潟県観光協会",
+        "modifiedText": null,
+        "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_2267.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_2267.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "公益社団法人 新潟県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://niigata-kankou.or.jp/photo/guide.html",
+    "termsUrlEn": null,
+    "policyId": "niigata_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_name",
+    "policyNotes": "表記は不要だが必要な場合の指定名称あり。申請時の目的と掲載後の連絡等を確認。©への置換と英語表記は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "creditText": "写真提供：公益社団法人 新潟県観光協会",
+  "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_2267.html",
+  "caption": "八海山雪室に蓄えられた雪",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認。共有承認台帳で原本を照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\niigata\\niigata_2267.jpg",
+  "derivative": "原本を長辺1600px以下に縮小しWebPに変換。"
+}

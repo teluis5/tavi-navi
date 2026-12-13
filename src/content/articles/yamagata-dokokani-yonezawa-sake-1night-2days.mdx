@@ -19,6 +19,8 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import uesugiSummer from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/yamagata_1795.webp';
+import uesugiSummerMeta from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/yamagata_1795.webp.source.json';
 import uesugiShrine from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/course-03.webp';
 import uesugiShrineMeta from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/course-03.webp.source.json';
 import onogawaFootbath from '../blog/yamagata-dokokani-yonezawa-sake-1night-2days/course-02.webp';
@@ -34,7 +36,7 @@ import onogawaFootbathMeta from '../blog/yamagata-dokokani-yonezawa-sake-1night-
 <TravelTimeline days={[
   { dayNumber: 1, title: '東京駅 → 米沢駅または高畠駅 → 米沢市内に2連泊', steps: [
     { title: '到着駅別に、最初の食と散策を選ぶ', alternatives: [
-      { alternativeLabel: '米沢駅', title: '米沢駅に到着｜米沢牛ランチと上杉神社', image: uesugiShrine, imageMetadata: uesugiShrineMeta, points: ['米沢駅から市街地へ移動し、まずは米沢牛を楽しみます。店の定休日と昼の営業は訪問日に確認。', '食後は上杉神社や松が岬公園を散策。開館施設の休館日も確認します。'], incomingTransitDetail: { method: '指定された新幹線', route: '東京駅 → 米沢駅' }, transitDetail: { method: '市街地循環バスまたは徒歩', route: '市街地 → 米沢駅周辺の宿', specs: ['乗る停留所と便は旅行日・季節に合わせて確認。'] } },
+      { alternativeLabel: '米沢駅', title: '米沢駅に到着｜米沢牛ランチと上杉神社', images: [{ image: uesugiShrine, alt: '上杉神社', caption: '上杉神社', imageMetadata: uesugiShrineMeta }, { image: uesugiSummer, alt: '夏の上杉神社の鳥居', caption: '夏の上杉神社の鳥居', imageMetadata: uesugiSummerMeta }], imageLayout: 'carousel', points: ['米沢駅から市街地へ移動し、まずは米沢牛を楽しみます。店の定休日と昼の営業は訪問日に確認。', '食後は上杉神社や松が岬公園を散策。開館施設の休館日も確認します。'], incomingTransitDetail: { method: '指定された新幹線', route: '東京駅 → 米沢駅' }, transitDetail: { method: '市街地循環バスまたは徒歩', route: '市街地 → 米沢駅周辺の宿', specs: ['乗る停留所と便は旅行日・季節に合わせて確認。'] } },
       { alternativeLabel: '高畠駅', title: '高畠駅に到着｜米鶴酒造の予約見学を組む案', points: ['米鶴酒造の見学は4〜9月の平日が候補です。午前・午後の枠、所要時間、受入可否を蔵へ予約確認。', '駅から蔵は車で約15分との案内が中心です。予約したタクシー等が確保できない場合は、見学を旅程に入れないでください。'], incomingTransitDetail: { method: '指定された新幹線', route: '東京駅 → 高畠駅' }, transitDetail: { method: '予約したタクシー等（要確認）', route: '高畠駅 → 米鶴酒造 → 高畠駅', specs: ['駅からの公共交通と蔵元送迎は未確認。訪問日を決める前に確認。'] }, links: [{ label: '米鶴酒造の紹介（旅東北）', href: 'https://www.tohokukanko.jp/attractions/detail_1009343.html' }] }
     ] },
     { leadHeading: '高畠駅に到着した場合は、見学後にJRで米沢へ移動', areaLabel: '高畠駅 → 米沢駅', title: '高畠発の宿泊地移動（条件付き）', categoryLabel: '鉄道', points: ['米鶴酒造から高畠駅へ戻った後、JR奥羽本線（山形線）で米沢駅へ移動し、選んだ宿へ向かう行程です。', '米鶴酒造の予約枠に合う列車接続と、米沢到着後の宿までのバス・徒歩を旅行日ごとに確認。成立しない場合は高畠の見学枝を選ばないでください。'], transitDetail: { method: 'JR奥羽本線（山形線）', route: '高畠駅 → 米沢駅', specs: ['JR東日本の旅行日別時刻表で運行・接続を確認。'] }, links: [{ label: 'JR東日本・高畠駅の時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0942.html' }] },

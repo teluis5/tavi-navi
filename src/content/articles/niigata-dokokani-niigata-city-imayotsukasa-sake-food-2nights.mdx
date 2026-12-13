@@ -16,6 +16,8 @@ heroImageAlt: "新潟駅構内にあるぽんしゅ館の店内。"
 draft: false
 ---
 import TravelTimeline from '../../components/TravelTimeline.astro';
+import imgImayotsukasa from '../blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/niigata_3688.webp';
+import metaImayotsukasa from '../blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/niigata_3688.webp.source.json';
 import imgNiigataPonshukan from '../blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/niigata-ponshukan.webp';
 import metaNiigataPonshukan from '../blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/niigata-ponshukan.webp.source.json';
 import imgNiigataFurumachi from '../blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/furumachi-street.webp';
@@ -40,7 +42,7 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
     ] }
   ]},
   { dayNumber: 2, title: "今代司酒造 → 沼垂・古町で酒食", steps: [
-    { leadHeading: "予約した時間に今代司酒造を見学", areaLabel: "沼垂エリア", title: "今代司酒造・酒蔵見学", categoryLabel: "酒蔵見学", points: ["見学は予約制で約30分。受付時間・営業日・年末年始休業を予約時に確認", "新潟駅から徒歩約15分の案内。酒造見学後の移動は徒歩または路線バスを選ぶ"], transitDetail: { method: "徒歩・路線バス", route: "今代司酒造 → 沼垂・古町の飲食店", specs: ["選ぶ店舗の場所に応じて移動方法・時間を確認。"] }, links: [{ label: "今代司酒造・見学案内", href: "https://imayotsukasa.co.jp/brewery/" }, { label: "新潟県観光協会・施設案内", href: "https://niigata-kankou.or.jp/spot/detail_5599.html" }] },
+    { leadHeading: "予約した時間に今代司酒造を見学", areaLabel: "沼垂エリア", title: "今代司酒造・酒蔵見学", image: imgImayotsukasa, imageMetadata: metaImayotsukasa, categoryLabel: "酒蔵見学", points: ["見学は予約制で約30分。受付時間・営業日・年末年始休業を予約時に確認", "新潟駅から徒歩約15分の案内。酒造見学後の移動は徒歩または路線バスを選ぶ"], transitDetail: { method: "徒歩・路線バス", route: "今代司酒造 → 沼垂・古町の飲食店", specs: ["選ぶ店舗の場所に応じて移動方法・時間を確認。"] }, links: [{ label: "今代司酒造・見学案内", href: "https://imayotsukasa.co.jp/brewery/" }, { label: "新潟県観光協会・施設案内", href: "https://niigata-kankou.or.jp/spot/detail_5599.html" }] },
     { leadHeading: "沼垂または古町で地酒と新潟の食を味わう", areaLabel: "沼垂・古町", title: "新潟市・古町の街路の景観（店や料理の写真ではありません）", image: imgNiigataFurumachi, imageMetadata: metaNiigataFurumachi, isImageSample: true, categoryLabel: "郷土料理", points: ["昼食は沼垂周辺、夕食は古町などから、酒類提供と営業日を確認して選ぶ", "市場や店は曜日営業の場合があるため、休業日・ラストオーダーを旅行日前に確認"] }
   ]},
   { dayNumber: 3, title: "ピアBandaiで魚介と土産を見て新潟駅へ", steps: [

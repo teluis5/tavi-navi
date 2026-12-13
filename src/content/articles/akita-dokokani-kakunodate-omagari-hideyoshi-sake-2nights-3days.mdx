@@ -20,6 +20,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import KakunodateOdanoHouse from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/route-01.webp';
 import KakunodateOdanoHouseMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/route-01.webp.source.json';
+import kakunodateAutumn from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/find47_6LUbk.webp';
+import kakunodateAutumnMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/find47_6LUbk.webp.source.json';
 import HideyoshiBrewery from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/route-02.webp';
 import HideyoshiBreweryMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/route-02.webp.source.json';
 
@@ -33,7 +35,7 @@ import HideyoshiBreweryMeta from '../blog/akita-dokokani-kakunodate-omagari-hide
 <TravelTimeline days={[{ dayNumber: 1, title: '角館駅または大曲駅 → 角館の街並み → 市街泊', steps: [
   { title: '指定列車で角館駅または大曲駅へ', points: ['角館到着なら駅から徒歩で市街へ。大曲到着の場合はJRで角館へ移動する案です。到着列車と在来線の接続、荷物預けを確認してください。'], transitDetail: { method: '徒歩・JR田沢湖線', route: '角館駅 → 武家屋敷通り／大曲駅 → 角館駅 → 武家屋敷通り', specs: ['到着駅に応じて歩行経路または列車接続を確認。'] } },
   { title: '桜の里で比内地鶏と稲庭うどん', points: ['武家屋敷通りの「桜の里」は比内地鶏の親子丼や稲庭うどんを提供する食事処。掲載営業時間は10:00〜16:30、不定休なので、到着時刻と当日の営業を確認します。遅い到着なら無理に立ち寄らず、夕食の郷土料理と日本酒を楽しむ時間に回してください。'], transitDetail: { method: '徒歩', route: '角館駅 → 武家屋敷通り・桜の里', specs: ['到着駅が大曲の場合はJR田沢湖線で角館へ移動してから徒歩。'] }, links: [{ label: '仙北市・角館町内飲食店一覧', href: 'https://www.city.semboku.akita.jp/sightseeing/travel/spot/documents/insyokuitiran_kakunodate.pdf' }] },
-  { title: '小田野家住宅と武家屋敷通りを歩く', image: KakunodateOdanoHouse, imageMetadata: KakunodateOdanoHouseMeta, points: ['小田野家住宅は公開時期が限られます。開館中なら武家屋敷の造りを見学し、閉館期は黒板塀の通りと公開中の施設を散策します。季節ごとの公開期間・開館時間を確認してください。'], transitDetail: { method: '徒歩', route: '武家屋敷通り → ホテルB4T角館' }, links: [{ label: '仙北市・武家屋敷の公開情報', href: 'https://www.city.semboku.akita.jp/sightseeing/spot/07_buke.html' }] },
+  { title: '小田野家住宅と武家屋敷通りを歩く', images: [{ image: KakunodateOdanoHouse, alt: '小田野家住宅', caption: '小田野家住宅', imageMetadata: KakunodateOdanoHouseMeta }, { image: kakunodateAutumn, alt: '紅葉の時期の角館の武家屋敷通り', caption: '紅葉の時期の角館武家屋敷通り', imageMetadata: kakunodateAutumnMeta }], imageLayout: 'carousel', points: ['小田野家住宅は公開時期が限られます。開館中なら武家屋敷の造りを見学し、閉館期は黒板塀の通りと公開中の施設を散策します。季節ごとの公開期間・開館時間を確認してください。'], transitDetail: { method: '徒歩', route: '武家屋敷通り → ホテルB4T角館' }, links: [{ label: '仙北市・武家屋敷の公開情報', href: 'https://www.city.semboku.akita.jp/sightseeing/spot/07_buke.html' }] },
   { title: 'ホテルB4T角館に宿泊', categoryLabel: 'シティホテル', hotelData: { hotelNo: '1720' }, points: ['角館駅近くを拠点にする案。大曲到着の場合も、初日に角館まで移動する行程です。列車の接続と宿泊条件を確認。'], links: [{ label: 'JR東日本・ホテルB4T角館案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] }
 ]}]} />
 

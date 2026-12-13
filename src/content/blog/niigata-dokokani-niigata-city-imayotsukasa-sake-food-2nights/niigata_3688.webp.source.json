@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "niigata_3688",
+  "provider": {
+    "nameJa": "公益社団法人 新潟県観光協会",
+    "libraryName": "写真ライブラリー",
+    "official_url": "https://niigata-kankou.or.jp/photo/detail_3688.html"
+  },
+  "subject": {
+    "titleJa": "今代司",
+    "prefecture": "新潟県",
+    "sourceDetail": "写真ライブラリー\n\nPhoto\n\n新潟県の観光写真・画像素材をダウンロードできるフォトライブラリーです。\nエリア・カテゴリー・季節・縦横・キーワードから目的の写真を探せます。\n\n画像検索\nご利用ガイド\nダウンロードリスト\n今代司\nID\n3688\n撮影場所\n新潟市中央区\n撮影年月日\n2021年11月15日\n画像サイズ\n5472px×3648px (13MB)\n向き\n横\nリストに追加\nリストを見る"
+  },
+  "specs": {
+    "filename": "niigata_3688.jpg",
+    "width": 5472,
+    "height": 3648,
+    "fileSizeBytes": 13477328,
+    "sha256": "883c0252c567fb12bc880be2a7d850f00d69e2e04f4f8b7a5956da6cdf39ef9b"
+  },
+  "rights": {
+    "termsUrl": "https://niigata-kankou.or.jp/photo/guide.html",
+    "creditRequired": false,
+    "creditNotice": "公益社団法人 新潟県観光協会",
+    "purposeRestriction": "新潟県の観光振興を目的とした広報活動",
+    "postPublicationReporting": "WEB掲載時は掲載日・URLを協会へ連絡",
+    "retention": "制作上不要となった写真データは速やかに消去",
+    "multipleMedia": "同一目的なら複数媒体で再申請不要"
+  },
+  "source": {
+    "applicationStatus": "submitted",
+    "mailMessageId": "<20261211061048.02E989001B940@travelzip37.lsx.jp>",
+    "retrievedAt": "2026-12-11T06:56:30.538672+00:00",
+    "originalFilename": "3688_今代司.jpg",
+    "purpose": "ウェブサイトによる新潟県の観光情報の紹介"
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "公益社団法人 新潟県観光協会",
+        "modifiedText": null,
+        "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_3688.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_3688.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "公益社団法人 新潟県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://niigata-kankou.or.jp/photo/guide.html",
+    "termsUrlEn": null,
+    "policyId": "niigata_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_name",
+    "policyNotes": "表記は不要だが必要な場合の指定名称あり。申請時の目的と掲載後の連絡等を確認。©への置換と英語表記は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "creditText": "写真提供：公益社団法人 新潟県観光協会",
+  "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_3688.html",
+  "caption": "今代司酒造の館内に並ぶ日本酒",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認。共有承認台帳で原本を照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\niigata\\niigata_3688.jpg",
+  "derivative": "原本を長辺1600px以下に縮小しWebPに変換。"
+}

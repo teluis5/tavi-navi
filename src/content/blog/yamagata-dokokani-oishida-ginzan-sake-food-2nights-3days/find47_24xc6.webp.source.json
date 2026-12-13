@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_24xc6",
+  "provider": {
+    "nameJa": "LIKEWORKS",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/24xc6.html"
+  },
+  "subject": {
+    "titleJa": "銀山温泉",
+    "sourceFields": {
+      "photoNo": "NO.00004456",
+      "h1Raw": "山形県 銀山温泉",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "",
+      "photographerUrl": "https://app.find47.jp/ja/u/lvNwu",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS R6",
+        "レンズ": "RF35mm F1.8 MACRO IS STM",
+        "撮影日時": "2022-06-04 19:43",
+        "ISO感度": "100",
+        "露出時間": "6",
+        "露光補正値": "0",
+        "絞り": "8.0",
+        "焦点距離": "35mm",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 288,
+      "downloads": 2517,
+      "latitude": 38.573637401083,
+      "longitude": 140.527691300616,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=38.573637401083,140.527691300616&ll=38.573637401083,140.527691300616&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/456/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/456/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2338 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/456/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "5000 x 3333 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/456/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "山形県"
+  },
+  "specs": {
+    "filename": "find47_24xc6.jpg",
+    "width": 5000,
+    "height": 3333,
+    "fileSizeBytes": 10169759,
+    "sha256": "0ef132dfac2cafda4fc3d00eb82d2d888bcb932c7870b915f6ab410b07bb581d"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 銀山温泉、©LIKEWORKS、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "銀山温泉（©LIKEWORKS、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/24xc6.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=15.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/004/456/xl.jpg",
+    "retrievedAt": "2026-11-30T07:00:53.251494+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 銀山温泉、©LIKEWORKS、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "銀山温泉、©LIKEWORKS、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "銀山温泉、©LIKEWORKS、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "銀山温泉、©LIKEWORKS、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "銀山温泉（©LIKEWORKS、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/24xc6.html"
+      },
+      "en": {
+        "text": "銀山温泉, ©LIKEWORKS, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 銀山温泉 (©LIKEWORKS, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/24xc6.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 銀山温泉、©LIKEWORKS、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "creditText": "写真：LIKEWORKS／FIND/47",
+  "sourceUrl": "https://find47.jp/ja/i/24xc6.html",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "caption": "夜の銀山温泉街",
+  "derivative": "原本を長辺1600px以下に縮小しWebPに変換。",
+  "authorizationConfirmation": "2026-12-13 ユーザーが既存写真についてtavi-navi商用掲載の利用承認取得済みと確認。原本の固定台帳照合で対象。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\find47\\find47_24xc6.jpg"
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_6LUbk",
+  "provider": {
+    "nameJa": "Ken_Lee",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/6LUbk.html"
+  },
+  "subject": {
+    "titleJa": "角館、みちのくの紅葉",
+    "sourceFields": {
+      "photoNo": "NO.00004920",
+      "h1Raw": "秋田県 角館、みちのくの紅葉",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "「みちのく小京都」と呼ばれた歴史の町並み「角館」\nここの武家屋敷通りは紅葉の名所であり",
+      "photographerUrl": "https://app.find47.jp/ja/u/D4E4y",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS Kiss X9",
+        "レンズ": "EF-S18-55mm f/4-5.6 IS STM",
+        "撮影日時": "2018-11-11 14:22:24 +0900",
+        "ISO感度": "200",
+        "露出時間": "1/15",
+        "露光補正値": "0",
+        "絞り": "10.0",
+        "ホワイトバランス": "Manual"
+      },
+      "views": 0,
+      "downloads": 2420,
+      "latitude": 39.597447222222,
+      "longitude": 140.562197222222,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=39.597447222222,140.562197222222&ll=39.597447222222,140.562197222222&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/920/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/920/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2338 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/920/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "4898 x 3265 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/004/920/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "秋田県"
+  },
+  "specs": {
+    "filename": "find47_6LUbk.jpg",
+    "width": 4898,
+    "height": 3265,
+    "fileSizeBytes": 6048964,
+    "sha256": "85d0f4c9dad33d7b0a0b1d24b2ea205fb0a3a42f04200b8a24c19831667b134e"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 角館、みちのくの紅葉、©Ken_Lee、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "角館、みちのくの紅葉（©Ken_Lee、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/6LUbk.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=17.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/004/920/xl.jpg",
+    "retrievedAt": "2026-11-30T07:01:50.004050+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 角館、みちのくの紅葉、©Ken_Lee、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "角館、みちのくの紅葉、©Ken_Lee、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "角館、みちのくの紅葉、©Ken_Lee、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "角館、みちのくの紅葉、©Ken_Lee、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "角館、みちのくの紅葉（©Ken_Lee、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/6LUbk.html"
+      },
+      "en": {
+        "text": "角館、みちのくの紅葉, ©Ken_Lee, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 角館、みちのくの紅葉 (©Ken_Lee, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/6LUbk.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 角館、みちのくの紅葉、©Ken_Lee、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "creditText": "写真：Ken_Lee／FIND/47",
+  "sourceUrl": "https://find47.jp/ja/i/6LUbk.html",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "caption": "角館の武家屋敷通り、紅葉の時期",
+  "derivative": "原本を長辺1600px以下に縮小しWebPに変換。",
+  "authorizationConfirmation": "2026-12-13 ユーザーが既存写真についてtavi-navi商用掲載の利用承認取得済みと確認。原本の固定台帳照合で対象。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\find47\\find47_6LUbk.jpg"
+}

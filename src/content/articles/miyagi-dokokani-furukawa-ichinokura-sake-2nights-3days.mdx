@@ -15,6 +15,10 @@ cities: ["大崎市"]
 tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
 draft: false
 ---
+import narukoKokeshi from '../blog/miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/miyagi_130052-2.jpg';
+import narukoKokeshiMeta from '../blog/miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/miyagi_130052-2.jpg.source.json';
+import narukoKuridango from '../blog/miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/miyagi_130056-2.jpg';
+import narukoKuridangoMeta from '../blog/miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/miyagi_130056-2.jpg.source.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
@@ -221,6 +225,11 @@ import ichinokuraBreweryCredit from '../blog/miyagi-dokokani-furukawa-ichinokura
     "steps": [
       {
         "title": "温泉街のこけし店・栗だんご、または古川で朝食",
+        "images": [
+          { image: narukoKokeshi, alt: "鳴子温泉のこけし店に並ぶこけし", caption: "鳴子温泉のこけし店の一例", imageMetadata: narukoKokeshiMeta },
+          { image: narukoKuridango, alt: "鳴子温泉名物の栗だんご", caption: "鳴子温泉の栗だんごの一例", imageMetadata: narukoKuridangoMeta }
+        ],
+        "imageLayout": "carousel",
         "points": [
           "鳴子観光ホテル泊なら朝食後、列車まで時間がある場合に温泉街のこけし店や栗だんご店を散策。駅周辺の手湯・足湯は2026年9月から源泉整備で当面休止中のため、再開情報を確認します。ホテルルートイン古川駅前泊なら駅前で朝食を取り、陸羽東線の発車時刻に合わせます。"
         ],
