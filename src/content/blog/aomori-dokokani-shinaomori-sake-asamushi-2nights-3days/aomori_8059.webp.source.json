@@ -1,0 +1,210 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_8059",
+  "asset_id": "aomori_8059",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_8059.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_8059.html",
+    "raw_id": "8059",
+    "photoId": "8059"
+  },
+  "subject": {
+    "photoId": "8059",
+    "titleJa": "青森県観光物産館アスパム展望台からの景色",
+    "titleEn": "View from ASPAM Observation Deck in Aomori",
+    "title_ja": "アスパム展望台",
+    "title_en": "アスパム展望台",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "cityEn": "青森 City",
+    "region": "津軽",
+    "area": "津軽",
+    "categories": [
+      "自然・景観"
+    ],
+    "category": "自然・景観",
+    "description": "",
+    "orientation": "横",
+    "rawTitleJa": "アスパム展望台",
+    "season": "all_year",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "facility",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "青森港",
+      "陸奥湾",
+      "市街地",
+      "アスパム周辺広場"
+    ],
+    "tags": [
+      "青森県",
+      "青森市",
+      "アスパム",
+      "展望台",
+      "青森港",
+      "陸奥湾",
+      "景色",
+      "港町"
+    ],
+    "tagsEn": [
+      "Aomori",
+      "ASPAM",
+      "observation deck",
+      "Aomori port",
+      "Mutsu Bay",
+      "scenery"
+    ]
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 4592843,
+    "sha256": "f29a69d4653554046d8f91224754c9fad41ae984069bf2df3f79d44d1d7dd938",
+    "filename": "aomori_8059.jpg",
+    "originalFilename": "8059_アスパム展望台.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "青森県観光物産館アスパム展望台からの景色（青森県）- 青森県観光物産館アスパムの展望台から望む、青森港とどこまでも広がる陸奥湾の壮大な景色。",
+      "caption": "青森県観光物産館アスパムの展望台から望む、青森港とどこまでも広がる陸奥湾の壮大な景色。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "View from ASPAM Observation Deck in Aomori - A magnificent view of Aomori Port and the endless Mutsu Bay seen from the observation deck of ASPAM.",
+      "caption": "A magnificent view of Aomori Port and the endless Mutsu Bay seen from the observation deck of ASPAM.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_8059.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 63762,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青森県観光物産館アスパムの展望台から望む、青森港とどこまでも広がる陸奥湾の壮大な景色。",
+    "descriptionEn": "A magnificent view of Aomori Port and the endless Mutsu Bay seen from the observation deck of ASPAM.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "aerial",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "right"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "majestic",
+      "serene"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森観光のハイライト",
+      "港町の景色を紹介する見出し",
+      "アスパムの魅力紹介"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://aomori-tourism.com/photos/detail_8059.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://aomori-tourism.com/photos/detail_8059.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://aomori-tourism.com/terms/index.html",
+    "termsUrlEn": null,
+    "policyId": "aomori_amazing",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_required",
+    "policyNotes": "サイト規約上クレジットは不要。©による権利者の断定はしない。被写体・第三者の権利は別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "aomori/aomori_8059.jpg",
+    "sizeBytes": 4592843,
+    "modifiedTimeNs": 1794237851072000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_8059.html",
+  "caption": "アスパム展望台から見た青森港（撮影時の景色）",
+  "derivative": "共有原本から長辺1600px以下に縮小しWebPに変換。",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認。固定台帳で原本のパス・サイズ・更新日時が対象と照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\aomori\\aomori_8059.jpg"
+}
