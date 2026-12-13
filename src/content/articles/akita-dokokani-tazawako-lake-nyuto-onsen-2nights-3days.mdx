@@ -1,73 +1,58 @@
 ---
-title: "どこかにビューーン！田沢湖と乳頭温泉で秋田の地酒食を楽しむ2泊3日"
-description: "田沢湖駅から湖畔と乳頭温泉郷へ。角館の駅前ホテルと乳頭温泉の宿を比べ、秋田の食と地酒を味わう車なし旅です。"
+title: "どこかにビューーン！田沢湖と秀よしの酒蔵見学｜角館・田沢湖高原温泉2泊3日"
+description: "田沢湖の湖畔を巡り、角館から秀よしの蔵見学へ。角館駅前連泊と田沢湖高原温泉泊を比較します。"
 heroImageAsset: "akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/hero.webp"
 heroImageAlt: "秋の田沢湖と秋田駒ケ岳。湖面の青と紅葉の山並みが広がる。"
 pubDate: 2026-12-12
-updatedDate: 2026-12-13
+updatedDate: 2026-12-14
 lang: "ja"
 pref: "akita"
 category: "モデルコース"
-season: "通年候補（バス・施設の季節運行に注意）"
+season: "2026年12月22日〜24日の条件付き例"
 departure: "tokyo"
 duration: "2泊3日"
-tags: ["どこかにビューーン！", "田沢湖駅", "田沢湖", "乳頭温泉", "日本酒", "車なし"]
+tags: ["どこかにビューーン！", "田沢湖駅", "田沢湖", "田沢湖高原温泉", "日本酒", "車なし"]
 draft: false
 ---
+
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import TazawakoKansaGu from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-01.webp';
-import TazawakoKansaGuMeta from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-01.webp.source.json';
-import NyutoOnsenLandscape from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-02.webp';
-import NyutoOnsenLandscapeMeta from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-02.webp.source.json';
+import lake from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-01.webp';
+import lakeMeta from '../blog/akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days/route-01.webp.source.json';
 
 ※この記事には宿泊予約の広告リンクを含みます。
 
-田沢湖駅から路線バスで湖畔を散策し、角館の駅前ホテルと乳頭温泉郷の宿を組み合わせる2泊3日案です。温泉宿の夕食で秋田の郷土料理や地酒を楽しめるか、予約時に確認します。
+田沢湖の湖畔をバスで一周し、角館を拠点に大仙市の秀よしへ。2泊目は駅前連泊と、秋田の料理を楽しむ田沢湖高原温泉から選びます。写真は冬の漢槎宮、トップ画像は秋の田沢湖です。
 
+<TrainCondition text="2026年12月22日（火）〜24日（木）、大人2人・小型荷物・雪道を歩ける方を想定した条件付きの例です。田沢湖駅に初日12時までに着き、最終日15時以降に発つ指定列車が必要。どこかにビューーン！では駅・列車を選べません。秀よしの見学、食事、宿や送迎が確認できない場合は旅程を組み直します。" />
 
-<TrainCondition text="田沢湖畔・乳頭温泉郷へは路線バスを利用する案です。田沢湖駅〜乳頭温泉郷は約45〜50分の案内がありますが、旅行日の時刻・運行期間・冬季ダイヤ、宿の送迎を確認してください。バス接続が合わない場合は旅程を短縮・変更します。" />
-
-## 1日目：田沢湖畔を歩いて角館に泊まる
-
-<TravelTimeline days={[{ dayNumber: 1, title: '田沢湖駅 → 湖畔散策 → 角館泊', steps: [
-  { title: '指定列車で田沢湖駅へ', points: ['漢槎宮へは田沢湖駅前から羽後交通の田沢湖一周線で潟尻停留所まで約30分、下車徒歩約1分。田沢湖畔停留所は別の場所です。新幹線到着後の接続と乗り場、帰りのバス、荷物預けを確認してください。'], transitDetail: { method: '路線バス・徒歩', route: '田沢湖駅前 → 潟尻 → 漢槎宮', specs: ['田沢湖一周線の潟尻行きと旅行日別の帰り便を確認。'] }, links: [{ label: '漢槎宮・アクセス（仙北市）', href: 'https://www.city.semboku.akita.jp/sightseeing/spot/04_ukigi.html' }, { label: '羽後交通・田沢湖一周線の時刻表', href: 'https://ugokotsu.co.jp/wp-content/jikoku/latest/tazawa2026.pdf' }] },
-  { title: '田沢湖と漢槎宮を歩く', image: TazawakoKansaGu, imageMetadata: TazawakoKansaGuMeta, points: ['湖畔の神社や遊歩道を歩き、湖の景色を楽しみます。風雨や積雪時は湖畔滞在を短くし、帰りのバス停と時刻を先に確認。昼食は湖畔の飲食店が営業していれば利用し、冬期など店が限られる日は駅前で食事を取ります。'], transitDetail: { method: '路線バス・徒歩', route: '漢槎宮 → 潟尻 → 田沢湖駅前物産館 田沢湖市', specs: ['潟尻から田沢湖駅へ戻るバスの運行と時刻を確認。'] } },
-  { title: '田沢湖市で十割そばと地酒を選ぶ', points: ['田沢湖駅前物産館「田沢湖市」には地元産そば粉の十割そば、地元の地酒や特産品があります。営業案内は9〜18時・年中無休。新幹線までの時間が短い場合は食事を省いて、お土産購入だけにします。'], transitDetail: { method: '徒歩・秋田新幹線', route: '田沢湖駅前物産館 田沢湖市 → 田沢湖駅 → 角館駅 → ホテルB4T角館', specs: ['物産館は駅から徒歩約1分。旅行日別の新幹線と宿への徒歩経路を確認。'] }, links: [{ label: '駅前物産館 田沢湖市（仙北市）', href: 'https://www.city.semboku.akita.jp/sightseeing/spot/04_ichi.html' }] },
-  { title: 'ホテルB4T角館に宿泊', categoryLabel: 'シティホテル', hotelData: { hotelNo: '1720' }, points: ['田沢湖駅から秋田新幹線で角館駅へ移動し、駅近くに泊まる案。列車接続と宿の予約条件を確認してください。夕食は角館市街の郷土料理店を選び、地酒や食事の提供、定休日を確認します。'], links: [{ label: 'JR東日本・ホテルB4T角館の案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] }
+<TravelTimeline days={[
+{dayNumber: 1, title: '12月22日｜湖を一周して角館へ', steps: [
+ {leadHeading: '12:05〜12:50｜駅前で昼食', title: '田沢湖市で十割そば', points: ['駅前物産館の十割そばを候補にします。食堂の営業、提供、価格と12:50までに食べ終えられるか、旅行前に確認します。', '営業を確認できず近隣の食事先も確保できない場合、湖一周バス前の昼食は未成立です。'], links: [{label: '仙北市・田沢湖市', href: 'https://www.city.semboku.akita.jp/sightseeing/spot/04_ichi.html'}]},
+ {leadHeading: '13:25〜14:56｜路線バスで湖畔へ', title: '田沢湖と漢槎宮', image: lake, imageMetadata: lakeMeta, points: ['田沢湖駅前13:25発、潟尻13:55着・14:15発、御座の石神社14:25着・14:35発、駅14:56着の一周線。降雪や凍結時は車内から景色を楽しみます。', '一周の大人運賃は1,250円の案内。運行日と停車可能かを確認。運休なら湖畔周遊を取りやめ、角館への接続を確認します。'], transitDetail: {method: '羽後交通・路線バス', route: '田沢湖駅前 → 潟尻 → 御座の石神社 → 田沢湖駅前'}, links: [{label: '田沢湖一周線・時刻表', href: 'https://ugokotsu.co.jp/wp-content/jikoku/latest/tazawa2026.pdf'}]},
+ {leadHeading: '16:07〜16:20｜角館へ', title: 'ホテルB4T角館', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/1720/1720.jpg', imageCredit: '楽天トラベル', hotelData: {hotelNo: '1720'}, points: ['田沢湖16:07発のこまち25号で角館16:20着。対象日の運行と空席を確認し、別途乗車券・特急券を手配します。駅隣接のホテルにチェックイン。', '夕食は18時から居酒屋なるほどを候補に、営業、席、料理と地酒・価格を確認。不可なら樅の木亭の営業と席を確保できる場合に変更します。翌朝用の食事も購入します。'], transitDetail: {method: '秋田新幹線・徒歩', route: '田沢湖16:07 → 角館16:20 → ホテル'}, links: [{label: 'こまち25号・JR東日本', href: 'https://timetables.jreast.co.jp/2612/train/010/010083.html'}, {label: '角館の飲食店案内', href: 'https://machiyahotel.jp/restaurant/'}]}
+]},
+{dayNumber: 2, title: '12月23日｜秀よしの蔵見学', steps: [
+ {leadHeading: '7:15〜10:40｜朝食と羽後長野への移動', title: '角館から大仙市へ', points: ['ホテルB4T角館に朝食提供はありません。前日購入した食事、または当朝営業を確認できた店で調達します。B案は9:25までにチェックアウトし、荷物を携行。', '角館10:00発→羽後長野10:06着。駅から道の駅なかせんまで約1.2km、雪道を見込んで徒歩34分枠です。運行と歩道状況を確認します。'], transitDetail: {method: 'JR・徒歩', route: '角館10:00 → 羽後長野10:06 → 道の駅なかせん'}, links: [{label: 'JR・普通列車', href: 'https://timetables.jreast.co.jp/2612/train/110/111931.html'}]},
+ {leadHeading: '10:40〜12:50｜直売所と昼食', title: '道の駅なかせん', points: ['直売所を見た後、11:25〜12:20にひだまり食堂で中華そばを候補に。冬季は10:30〜14:00、木曜休の案内です。12/23の営業、席、提供と価格を事前確認します。', '12:35に出て酒蔵へ徒歩約15分。昼食が確保できなければ代替が未確定のため旅程を見直します。'], links: [{label: '道の駅なかせん', href: 'https://www.komekome-nakasen.com/'}]},
+ {leadHeading: '13:00〜14:20｜見学と買い物', title: '鈴木酒造店 秀よし', points: ['13時の見学・きき酒は前日17時までに電話予約が必要。大人500円の案内です。12/23の受入、所要時間、試飲と14:20までの出発を0187-56-2121に確認します。', '予約できない・回答がない場合、蔵見学の旅としては不成立です。見学後は飲酒運転をせず駅まで歩きます。'], transitDetail: {method: '徒歩・JR', route: '酒蔵14:20 → 羽後長野14:45頃・15:08 → 角館15:14 → 田沢湖15:46'}, links: [{label: '秀よし・蔵見学', href: 'https://www.hideyoshi.co.jp/tour/'}, {label: 'JR・842M', href: 'https://timetables.jreast.co.jp/2612/train/130/130521.html'}]},
+ {leadHeading: '15:14以降｜泊まり方を比較', title: '2泊目を選ぶ', alternatives: [
+  {alternativeLabel: 'A 角館駅前に連泊', title: 'ホテルB4T角館', categoryLabel: '駅前ホテル', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/1720/1720.jpg', imageCredit: '楽天トラベル', hotelData: {hotelNo: '1720'}, points: ['角館15:14に下車し宿へ。夕食は樅の木亭を候補に、営業・席・地酒と価格を確保できた場合に利用します。朝食も翌日分を購入。'], incomingTransitDetail: {method: '徒歩', route: '角館駅 → ホテルB4T角館'}, transitDetail: {method: 'JR', route: '翌日 角館駅 → 田沢湖駅'}},
+  {alternativeLabel: 'B 温泉宿に泊まる', title: '亀の井ホテル田沢湖', categoryLabel: '温泉ホテル', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/11222/11222.jpg', imageCredit: '楽天トラベル', hotelData: {hotelNo: '11222'}, points: ['15:46田沢湖着。17:30発の宿送迎の2席と夕食への接続を、前日17時までの予約で確保できる場合のみ選びます。送迎まで駅の暖房・トイレ利用も確認。', '田沢湖高原温泉の宿で、乳頭温泉郷ではありません。夕食と地酒3種セットの提供・料金、翌朝食と10時発の送迎も確認。'], incomingTransitDetail: {method: '予約制送迎', route: '田沢湖駅17:30 → 亀の井ホテル田沢湖'}, transitDetail: {method: '予約制送迎', route: '翌日 宿10:00 → 田沢湖駅'}, links: [{label: '宿の送迎案内', href: 'https://kamenoi-hotels.com/tazawako/access/'}, {label: '食事・地酒', href: 'https://kamenoi-hotels.com/tazawako/restaurant/'}]}
+ ]}
+]},
+{dayNumber: 3, title: '12月24日｜宿ごとに田沢湖駅へ', steps: [
+ {leadHeading: '朝食後｜駅への移動', title: '角館連泊または温泉宿から出発', points: ['Aは朝食後チェックアウトし、角館10:55発こまち16号→田沢湖11:08着。運行・空席と乗車券・特急券を確認します。', 'Bは朝食と精算を済ませ、確保済みの宿10:00発送迎へ。駅到着時刻は未確認のため、11:30までに着けるか宿へ確認。満席・未回答ならBは選びません。'], links: [{label: 'こまち16号・JR東日本', href: 'https://timetables.jreast.co.jp/2612/train/030/033695.html'}]},
+ {leadHeading: '11:45〜14:15｜食事と土産', title: '田沢湖駅周辺', points: ['田沢湖市のそばを昼食候補に、食堂の営業時間と提供を事前確認。初日と重複するため別の営業店が確保できれば変更できます。食事先を確保できなければ昼食は未成立です。', '駅周辺で土産を選び、14:15までに改札へ。指定列車は15時以降を想定。降雪時は運行と遅延を確認し、無理な接続を避けます。']}
 ]}]} />
 
-## 2日目：乳頭温泉郷へ移動
+## 予約と予算
 
-<TravelTimeline days={[{ dayNumber: 2, title: '角館 → 田沢湖駅 → 乳頭温泉郷泊', steps: [
-  { title: '鉄道で田沢湖駅へ戻る', points: ['角館駅から田沢湖駅へ移動し、乳頭線のバスへ乗り継ぎます。接続と荷物の移動に余裕を持たせてください。'], transitDetail: { method: '秋田新幹線・路線バス', route: '角館駅 → 田沢湖駅 → 乳頭温泉郷', specs: ['列車から乳頭線バスへの乗継を旅行日別に確認。'] } },
-  { title: '乳頭温泉郷でブナ林と湯めぐりの時間', image: NyutoOnsenLandscape, imageMetadata: NyutoOnsenLandscapeMeta, points: ['乳頭温泉泊はバス停から宿までの道を確認し、チェックイン後に温泉で休みます。角館連泊を選ぶ場合は日帰り入浴と帰りのバス・列車の接続を先に確認します。乳頭温泉郷内の他の湯へ足を延ばす場合は、施設の営業時間・入浴受付・移動距離を確認し、宿の夕食時間に戻れる範囲にとどめます。'], links: [{ label: '休暇村乳頭温泉郷・館内施設と食事', href: 'https://www.qkamura.or.jp/nyuto/facilities/' }] },
-  { title: '2泊目の宿を選ぶ', alternatives: [
-    { title: 'ホテルB4T角館', alternativeLabel: '角館駅前', categoryLabel: 'シティホテル', hotelData: { hotelNo: '1720' }, points: ['角館に連泊する案。乳頭温泉は日帰り立ち寄りに変え、路線バスの往復と入浴受付時間が合う場合に選択。'], incomingTransitDetail: { method: '路線バス・秋田新幹線', route: '乳頭温泉郷 → 田沢湖駅 → 角館駅', specs: ['最終バス・列車の接続を確認'] }, transitDetail: { method: '徒歩・秋田新幹線', route: 'ホテル → 角館駅', specs: ['翌日の指定列車接続を確認'] }, links: [{ label: 'JR東日本・ホテルB4T角館の案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] },
-    { title: '休暇村 乳頭温泉郷', alternativeLabel: '乳頭温泉', categoryLabel: '温泉旅館', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/72803/72803.jpg', imageCredit: '楽天トラベル', hotelData: { hotelNo: '72803' }, points: ['乳頭温泉に泊まる案。田沢湖駅から乳頭温泉行きバスで「休暇村」下車、宿の前が停留所です。夕食は秋田の郷土食を中心としたビュッフェが案内され、売店では秋田の地酒も扱います。宿泊プラン・食事時刻・空室を確認してください。'], incomingTransitDetail: { method: '路線バス', route: '田沢湖駅 → 休暇村（乳頭温泉郷）', specs: ['旅行日別のバス運行と宿の夕食開始時刻を照合。'] }, transitDetail: { method: '路線バス', route: '休暇村（乳頭温泉郷） → 田沢湖駅', specs: ['朝のバス時刻と指定列車への接続を確認。'] }, links: [{ label: '休暇村乳頭温泉郷・アクセス', href: 'https://www.qkamura.or.jp/nyuto/access/' }, { label: '夕食・秋田の郷土料理と地酒', href: 'https://www.qkamura.or.jp/sp/nyuto/dishes/' }] }
-  ] }
-]}]} />
+秀よし見学500円と湖一周バス1,250円を合わせ、確認済みの掲載額は1人1,750円です。宿・JR・食事・飲み物・税・土産は含まれず総額ではありません。宿泊料金は12月22日から2泊、大人2人1室の条件で、部屋・食事・入湯税・取消条件とともに両案を照合してください。Bは送迎席と夕朝食が確保できなければ、Aの2連泊と食事を確保できる場合だけ切り替えます。
 
-## 3日目：温泉街から田沢湖駅へ
+情報は2026年12月14日調査。各店・蔵・宿への対象日の直接確認と予約は未実施です。
 
-<TravelTimeline days={[{ dayNumber: 3, title: '宿泊地 → 田沢湖駅 → 帰路', steps: [
-  { title: '朝食・温泉街の散策', points: ['宿の朝食時間とチェックアウトを確認。積雪や天候に応じて散策範囲を調整します。'], transitDetail: { method: '徒歩・路線バス・JR', route: '選んだ宿 → 田沢湖駅', specs: ['乳頭温泉泊は路線バスまたは宿送迎、角館泊はホテルから駅までの徒歩と列車接続を確認。'] } },
-  { title: '宿泊先から田沢湖駅へ戻る', points: ['乳頭温泉泊は乳頭線のバス、角館連泊は角館駅からJRで田沢湖駅へ。旅行日の運行と指定列車への接続を確認し、余裕がない場合は朝の散策を短縮します。'], transitDetail: { method: '路線バスまたは徒歩・JR', route: '休暇村 → 田沢湖駅 ／ ホテルB4T角館 → 角館駅 → 田沢湖駅', specs: ['選んだ宿に合わせ、乗車場所・運行・指定列車との接続を確認。'] } }
-]}]} />
-
-## 予約前に確認すること
-
-- 田沢湖畔と乳頭温泉郷のバスの運行日、冬季ダイヤ、運休・道路状況。
-- 休暇村乳頭温泉郷の空室、夕朝食の内容、田沢湖駅発着バスと乳頭温泉郷内の入浴受付。
-- 田沢湖畔の食事処の営業、ホテルB4T角館の宿泊条件と駅からの動線。
-- 移動が成立しない場合の予備案として、角館に2泊するか、温泉宿泊を取りやめるか。
-
-<TransitBookingHub destination="田沢湖・乳頭温泉" station="田沢湖駅" pref="akita" ticketType="dokokani" />
+<TransitBookingHub destination="田沢湖・角館" station="田沢湖駅" pref="akita" ticketType="dokokani" />
 <RelatedCourseCards pref="akita" currentSlug="akita-dokokani-tazawako-lake-nyuto-onsen-2nights-3days" />
-
-[田沢湖駅ガイドへ戻る](/special/dokokanibyun/station/tazawako/)
-
-情報は2026年12月12日確認。バス運行、宿の食事、施設営業は旅行前に公式情報で再確認してください。
-
