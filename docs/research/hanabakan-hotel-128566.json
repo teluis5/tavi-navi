@@ -1,0 +1,300 @@
+{
+  "checkedOn": "2026-12-14",
+  "scope": "角館・大曲の2泊3日コースの2泊目。登録準備資料。record・priceRecord・sourceMetadataを個別に用い、この外側のオブジェクトを実台帳に登録しない。",
+  "record": {
+    "hotelNo": "128566",
+    "name": "角館温泉　花葉館",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": "https://www.jalan.net/yad399180/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/128566/128566.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hotel-local-128566-bath.webp"
+    ],
+    "imageLayout": "carousel"
+  },
+  "identity": {
+    "address": "〒014-0344 秋田県仙北市角館町西長野古米沢30-19",
+    "phone": "0187-55-5888",
+    "official": "https://www.kayoukan.jp/05_access.html",
+    "rakutenDetail": "https://hotel.travel.rakuten.co.jp/hinfo/128566/detail/",
+    "rakutenTarget": "https://travel.rakuten.co.jp/HOTEL/128566/128566.html",
+    "rakutenTargetCheck": "HTTP 200、施設名一致。hotelNo から HotelPortalHub と buildRakutenTravelUrl が生成。台帳で楽天URLを上書きしない。",
+    "jalanAccess": "https://www.jalan.net/yad399180/access/",
+    "portalCheck": "じゃらんの施設詳細・アクセス案内で名称と住所が一致。直接の自動取得は503、検索サービス経由で施設ページ本文を確認。Yahoo!トラベルと一休は同館の個別ページを確認できずnull。周辺宿検索への置換はしない。"
+  },
+  "primaryPhoto": {
+    "url": "https://img.travel.rakuten.co.jp/share/HOTEL/128566/128566.jpg",
+    "status": 200,
+    "width": 500,
+    "height": 500,
+    "sha256": "27d76f96db3f6cbe7dcac78bbecc437406146500f0980f070e5349819f3b3cd1",
+    "credit": "楽天トラベル",
+    "authorization": "楽天トラベルの全ホテル画像についてユーザーが利用承認取得済みと確認。",
+    "gallery": "https://travel.rakuten.co.jp/HOTEL/128566/gallery.html",
+    "reference": {
+      "url": "https://trvimg.r10s.jp/share/image_up/128566/LARGE/wJ1KIB.jpeg",
+      "status": 200,
+      "width": 500,
+      "height": 500,
+      "sha256": "44725509f5e8d1aada2cbe1452851858dcd1d3d10b2e675d7693149ceb692fb1"
+    },
+    "visualCheck": "同館外観。玄関・屋根・庭の配置がギャラリー写真と一致。比較用画像を別スライドに加えない。"
+  },
+  "localPhoto": {
+    "path": "src/content/blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hotel-local-128566-bath.webp",
+    "metadataPath": "src/content/blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hotel-local-128566-bath.webp.source.json",
+    "sourceMetadata": {
+      "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+      "schemaVersion": "2.0",
+      "assetId": "akita_1338",
+      "hotelNo": "128566",
+      "creator": "秋田県観光連盟",
+      "sourceUrl": "https://akita-fun.jp/photo_gallery",
+      "licenseUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+      "provider": {
+        "id": "akita_tourism_federation",
+        "nameJa": "一般社団法人 秋田県観光連盟",
+        "nameEn": "Akita Prefecture Tourism Federation",
+        "libraryName": "あきたファン フォトギャラリー",
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "subject": {
+        "photoId": "1338",
+        "titleJa": "角館温泉 花葉館の大浴場",
+        "titleEn": "Indoor Garden-view Bath at Kakunodate Onsen Kayokan",
+        "prefecture": "秋田県",
+        "city": "仙北市",
+        "cityEn": "仙北 City",
+        "season": "spring",
+        "genre": "温泉・宿泊施設",
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "sceneType": "onsen",
+        "primaryEntities": [
+          "大浴場",
+          "内湯",
+          "日本庭園",
+          "角館温泉"
+        ],
+        "tags": [
+          "角館温泉",
+          "花葉館",
+          "仙北市",
+          "秋田の温泉",
+          "大浴場",
+          "内湯",
+          "庭園風呂",
+          "日帰り入浴",
+          "角館観光",
+          "温泉",
+          "秋田旅行",
+          "新緑"
+        ],
+        "rawTitleJa": "01角館温泉 花葉館",
+        "seasonalHighlight": "fresh_green",
+        "environment": "indoor",
+        "tagsEn": [
+          "Kakunodate Onsen",
+          "Kayokan",
+          "hot spring",
+          "indoor bath",
+          "garden view",
+          "Akita travel"
+        ]
+      },
+      "userConfirmedUsage": {
+        "scope": "tavi-navi commercial website publication",
+        "confirmedOn": "2026-12-13",
+        "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+        "imageRelativePath": "akita/01角館温泉 花葉館.jpg",
+        "sizeBytes": 3304784,
+        "modifiedTimeNs": 1794216096633000000,
+        "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+      },
+      "sourceAsset": {
+        "relativePath": "akita/01角館温泉 花葉館.jpg",
+        "sha256": "54491ffdadc08398c20e0edafc1d5f8fffedb81328718f1b9aad279ae75f239a",
+        "width": 2133,
+        "height": 1600
+      },
+      "rights": {
+        "licenseType": "user_authorized",
+        "commercialUse": true,
+        "creditRequired": true,
+        "creditNotice": "秋田県観光連盟",
+        "authorizationBasis": "ユーザーが既存アセットについて利用承認取得済みと確認"
+      },
+      "policy": {
+        "commercialUse": true,
+        "purposeConstraint": "tourism_pr_only",
+        "allowedProjects": [
+          "tavi-navi",
+          "DeepJapan",
+          "teluis",
+          "yomilee"
+        ],
+        "creditRequired": true,
+        "maxPerArticle": null,
+        "modification": "crop_and_resize_only",
+        "redistributionAllowed": false,
+        "published_url": "https://tavi-navi.net",
+        "purpose": "秋田県仙北市の観光と角館温泉 花葉館の紹介",
+        "terms_url": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf"
+      },
+      "blogCredit": {
+        "schemaVersion": "1.0",
+        "credit": {
+          "ja": {
+            "text": "秋田県観光連盟",
+            "modifiedText": null,
+            "sourceUrl": "https://akita-fun.jp/photo_gallery"
+          },
+          "en": {
+            "text": "Akita Prefecture",
+            "modifiedText": null,
+            "sourceUrl": "https://akita-fun.jp/photo_gallery"
+          }
+        },
+        "license": null,
+        "licenseUrl": null,
+        "sourceUrlKind": "provider",
+        "requiredNotice": "秋田県観光連盟",
+        "requiredNoticeOrigin": "原本の指定表記。観光目的でのクレジットを維持。",
+        "requiredLink": null,
+        "derivative": null,
+        "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+        "termsUrlEn": null,
+        "policyId": "akita_fan",
+        "policyVerifiedAt": "2026-12-14",
+        "creditRequirement": "optional_with_specified_names",
+        "policyNotes": "本記事の観光紹介への利用承認と原本のパス・サイズ・更新時刻を照合。指定名を表示し、縮小のみ。素材の再配布不可、用途変更時は再申請。完成後は制作中の一時データを速やかに消去。成果物提出不要。",
+        "policyVerified": true,
+        "usageAuthorizationVerified": true,
+        "needsReview": false
+      },
+      "i18n": {
+        "ja": {
+          "alt": "角館温泉 花葉館の石造りの内湯。大きな窓の外に緑の庭が広がる",
+          "caption": "角館温泉 花葉館の大浴場。写真は新緑の時期。",
+          "credit": "秋田県観光連盟"
+        }
+      },
+      "derivative": "縦横比を保って縮小し、WebPに変換。トリミング、色調変更、合成なし。"
+    },
+    "referenceOnly": {
+      "url": "https://trvimg.r10s.jp/share/image_up/128566/LARGE/PXtJ2m.jpeg",
+      "status": 200,
+      "width": 500,
+      "height": 500,
+      "sha256": "7b028722bb6153cd644a327a7304f318eed91f6f01f0c7eeb3eef028b061b021"
+    },
+    "visualCheck": "楽天ギャラリーの花葉館内湯と窓枠、石の浴槽、庭の配置を目視照合。窓外に人物の一部らしきものが見えるが、個人は識別できず、浴槽内に人物はいない。冬の景観や予約客室とは説明しない。",
+    "excludedRoomPhoto": {
+      "url": "https://trvimg.r10s.jp/share/image_up/128566/LARGE/rjn5ci.jpeg",
+      "reason": "楽天のギャラリーで定員3名。対象は最大4名の8畳和室。対象プランの部屋写真欄は空で、同じ部屋か検証できない。"
+    },
+    "originalMetadataCheck": "原本側のblogCreditは未判定のまま保持。個別userConfirmedUsageをphoto_usage_authorization.py --checkで照合し、提供元の条件と被写体を確認した本記事用の派生メタデータに判定を反映。",
+    "inMemoryPreview": {
+      "sharp": "0.35.6",
+      "resize": {
+        "width": 1200,
+        "height": 1200,
+        "fit": "inside",
+        "withoutEnlargement": true
+      },
+      "webp": {
+        "quality": 80
+      },
+      "width": 1200,
+      "height": 900,
+      "sizeBytes": 227628,
+      "sha256": "b22cfbb195a5b8c4fb47c77facc38b93182f11bb0f42352dd110a96af670b59e",
+      "written": false
+    }
+  },
+  "priceRecord": {
+    "twoMeals": {
+      "weekday": 12100,
+      "weekend": 14300
+    },
+    "noMeals": {
+      "weekday": 6600,
+      "weekend": 8800
+    },
+    "sampledAt": "2026-12-14T05:27:29.062354+09:00",
+    "samplePeriod": {
+      "start": "2026-12-16",
+      "end": "2027-03-03"
+    }
+  },
+  "priceEvidence": {
+    "target": "public/data/hotel-prices/rakuten.json → hotels[\"128566\"]",
+    "source": "楽天トラベル VacantHotelSearch 20170426",
+    "script": "scripts/update-hotel-prices.py --hotel-id 128566",
+    "method": "共通スクリプトに候補1施設をメモリで渡し、既存価格の対象期間内で水曜・土曜を検索。書き込み処理の直前で終了。既存ファイルのcheckedAtとperiodを維持し、他施設は更新しない。",
+    "sharedCheckedAt": "2026-12-11T14:30:45.581755+09:00",
+    "sharedPeriod": {
+      "start": "2026-12-11",
+      "end": "2027-03-05"
+    },
+    "adults": 2,
+    "rooms": 1,
+    "nights": 1,
+    "unit": "1名1泊の最低額の目安、円。weekdayは水曜、weekendは土曜。予約日の対象プラン価格と区別。"
+  },
+  "itineraryPrice": {
+    "planUrl": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/128566?f_nen1=2026&f_tuki1=12&f_hi1=23&f_nen2=2026&f_tuki2=12&f_hi2=24&f_otona_su=2&f_heya_su=1&f_page_no=1",
+    "checkin": "2026-12-23",
+    "checkout": "2026-12-24",
+    "adults": 2,
+    "rooms": 1,
+    "nights": 1,
+    "plan": "花スタンダード・きりたんぽ鍋付き和会席、和室8畳（トイレ付き、定員4人）",
+    "meals": "夕朝食。夕食18:00〜20:30、注文20:00まで。朝食7:00〜9:00、バイキングまたは個出しの弁当形式で選択不可。",
+    "totalTaxIncludedJpyBeforeCoupon": 26400,
+    "perPersonBeforeBathTaxJpy": 13200,
+    "couponTotalNotUsedJpy": 23400,
+    "bathTaxPerAdultJpy": 150,
+    "taxSource": "https://www.city.semboku.akita.jp/citizens/02_09.html",
+    "totalForTwoIncludingBathTaxJpy": 26700,
+    "terms": "15〜21時にチェックイン、10時までにチェックアウト。無料取消表示は12/19 23:59まで。予約時の条件を優先。",
+    "shuttle": "https://www.kayoukan.jp/img/basu20250414.jpg",
+    "evidenceFolder": "kakunodate-omagari-lodging-20261214",
+    "evidenceFiles": {
+      "128566-23-24-conditions.png": "339592005e926d40abd39949121e457feed6e9efde2a5d71afce1b036de85d2c",
+      "128566-23-24-plan.png": "25859ef4c1e06189d13b350c658a78a1d83864ca1208439af0a3fad8b772206a",
+      "128566-23-24-room.png": "db7dd69b9c5165282eb6c4c3da42b0883c2450fb7cf491cef653f1a3b995e01d",
+      "128566-23-24.html": "82f9b7c486eb6eb4573986460985aa1f755bf07f1659d34133855eaf79792ea2",
+      "128566-23-24.url.txt": "a641242243b2553a23404232acfd3927a55117d42c232f2ab9088b7838d5b07c"
+    }
+  },
+  "validation": {
+    "rules": [
+      "docs/hotel-catalog.md",
+      ".github/workflows/deploy.yml",
+      "src/data/hotel-local-photos.ts",
+      "src/components/SpotUnit.astro",
+      "src/components/HotelPortalHub.astro",
+      "src/utils/affiliate.ts"
+    ],
+    "staticCheck": "既存台帳に番号重複なし。画像URL、写真のパス・出典・許諾、2枚のcarousel、価格の対象期間と4区分の正値を確認。SpotUnitは楽天の外観、秋田県観光連盟の大浴場の順に結合。記事からimage、images、imageLayoutを上書きしない。",
+    "pending": [
+      "原本から記載のWebPと.source.jsonを保存してファイルの実在およびハッシュを検証する。",
+      "宿台帳にrecordを追加し、価格台帳に同番号のpriceRecordを反映する。既存価格の期間・日時が変わった場合は再取得。",
+      "記事から宿番号で参照し、実際のビルド後にスマホ・PCの2枚表示、各クレジットと予約ボタンを確認する。"
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1340",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1340",
+    "titleJa": "角館の伝統工芸「樺細工」の茶筒と器",
+    "titleEn": "Traditional Kakunodate Kabazaiku Cherry Bark Craftwork",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "all_year",
+    "genre": "伝統工芸品",
+    "rawTitleJa": "04樺細工",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "historic",
+    "environment": "indoor",
+    "primaryEntities": [
+      "樺細工",
+      "茶筒",
+      "酒器",
+      "山桜の樹皮"
+    ],
+    "tags": [
+      "樺細工",
+      "角館",
+      "仙北市",
+      "秋田県",
+      "伝統的工芸品",
+      "お土産",
+      "茶筒",
+      "山桜",
+      "和モダン"
+    ],
+    "tagsEn": [
+      "Kabazaiku",
+      "cherry bark craft",
+      "Kakunodate",
+      "Akita souvenirs",
+      "traditional craft",
+      "tea caddy"
+    ]
+  },
+  "specs": {
+    "width": 4368,
+    "height": 2912,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 6306590,
+    "sha256": "fa76b36bfb4d4c253cf55f3d9f0672052771e2f79402f179ae09c63d1abbea38",
+    "filename": "04樺細工.jpg",
+    "originalFilename": "04樺細工.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "角館の伝統工芸「樺細工」の茶筒と器（秋田県）- 山桜の樹皮の奥深い艶と温かみが魅力的な、秋田県角館を代表する国指定伝統的工芸品「樺細工」の数々。",
+      "caption": "山桜の樹皮の奥深い艶と温かみが魅力的な、秋田県角館を代表する国指定伝統的工芸品「樺細工」の数々。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "© 秋田県観光連盟",
+      "creditShort": "秋田県観光連盟",
+      "credits": [
+        "秋田県観光連盟"
+      ]
+    },
+    "en": {
+      "alt": "Traditional Kakunodate Kabazaiku Cherry Bark Craftwork - Exquisite Kabazaiku cherry bark crafts from Kakunodate, showcasing elegant tea caddies and cups with natural wood grain and glossy textures.",
+      "caption": "Exquisite Kabazaiku cherry bark crafts from Kakunodate, showcasing elegant tea caddies and cups with natural wood grain and glossy textures. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "© Akita Prefecture Tourism Federation",
+      "creditShort": "Akita Prefecture Tourism Federation",
+      "credits": [
+        "Akita Prefecture Tourism Federation"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-09T18:21:39+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/04樺細工.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 57576,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "山桜の樹皮の奥深い艶と温かみが魅力的な、秋田県角館を代表する国指定伝統的工芸品「樺細工」の数々。",
+    "descriptionEn": "Exquisite Kabazaiku cherry bark crafts from Kakunodate, showcasing elegant tea caddies and cups with natural wood grain and glossy textures.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "left"
+    ],
+    "satoriTemplate": "split_left",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "luxury",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "角館の伝統工芸・お土産ガイド",
+      "秋田の手仕事・職人技特集",
+      "日本の伝統工芸体験・購入スポット紹介"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": null,
+    "requiredNoticeOrigin": null,
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "クレジットは任意だが、表記する場合は規約の指定名称を使用。使用目的ごとの申請が必要。完成後の制作過程デジタルデータの消去条件も確認。©の追加は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/04樺細工.jpg",
+    "sizeBytes": 6306590,
+    "modifiedTimeNs": 1794216096489000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：秋田県観光連盟",
+  "sourceUrl": "https://akita-fun.jp/photo_gallery",
+  "derivative": "Resized to maximum 1600px and converted to WebP; no crop.",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\akita\\04樺細工.jpg"
+}

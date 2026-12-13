@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_789",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "789",
+    "titleJa": "鈴木酒造店（秀よし）の歴史ある酒蔵外観",
+    "titleEn": "Suzuki Shuzoten Brewery, Brewers of Hideyoshi Sake in Daisen",
+    "prefecture": "秋田県",
+    "city": "大仙市",
+    "cityEn": "大仙 City",
+    "season": "winter",
+    "genre": "食",
+    "months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "sceneType": "historic",
+    "primaryEntities": [
+      "酒蔵建築",
+      "杉玉",
+      "しめ縄",
+      "積雪"
+    ],
+    "tags": [
+      "秋田県",
+      "大仙市",
+      "鈴木酒造店",
+      "秀よし",
+      "酒蔵",
+      "日本酒",
+      "伝統建築",
+      "冬景色",
+      "歴史的建造物",
+      "黒塀",
+      "雪景色"
+    ],
+    "rawTitleJa": "01秀よし　鈴木酒造",
+    "seasonalHighlight": "snow_scape",
+    "environment": "outdoor",
+    "tagsEn": [
+      "Akita",
+      "Daisen",
+      "Sake Brewery",
+      "Hideyoshi",
+      "Traditional Architecture",
+      "Winter"
+    ]
+  },
+  "specs": {
+    "width": 4368,
+    "height": 2912,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 5522525,
+    "sha256": "3ee69c1cdaaa54b35f8c434b6809320c65e592c38f314483978c32b0cc165a81",
+    "filename": "01秀よし　鈴木酒造.jpg",
+    "originalFilename": "01秀よし　鈴木酒造.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "鈴木酒造店（秀よし）の歴史ある酒蔵外観（秋田県）- 屋根に雪をまとい、しめ縄と杉玉が飾られた大仙市の老舗蔵元「鈴木酒造店（秀よし）」。重厚な木造建築が伝統の酒造りの歴史を物語ります。",
+      "caption": "屋根に雪をまとい、しめ縄と杉玉が飾られた大仙市の老舗蔵元「鈴木酒造店（秀よし）」。重厚な木造建築が伝統の酒造りの歴史を物語ります。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "© 秋田県観光連盟",
+      "creditShort": "秋田県観光連盟",
+      "credits": [
+        "秋田県観光連盟"
+      ]
+    },
+    "en": {
+      "alt": "Suzuki Shuzoten Brewery, Brewers of Hideyoshi Sake in Daisen - The historic entrance of Suzuki Shuzoten, makers of Hideyoshi sake in Akita, framed by deep winter snow and traditional brewery ornaments.",
+      "caption": "The historic entrance of Suzuki Shuzoten, makers of Hideyoshi sake in Akita, framed by deep winter snow and traditional brewery ornaments. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "© Akita Prefecture Tourism Federation",
+      "creditShort": "Akita Prefecture Tourism Federation",
+      "credits": [
+        "Akita Prefecture Tourism Federation"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-09T19:02:10+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/01秀よし　鈴木酒造.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 69246,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "屋根に雪をまとい、しめ縄と杉玉が飾られた大仙市の老舗蔵元「鈴木酒造店（秀よし）」。重厚な木造建築が伝統の酒造りの歴史を物語ります。",
+    "descriptionEn": "The historic entrance of Suzuki Shuzoten, makers of Hideyoshi sake in Akita, framed by deep winter snow and traditional brewery ornaments.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "dark",
+    "mood": [
+      "nostalgic",
+      "serene"
+    ],
+    "appealScore": 3,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "秋田の老舗酒蔵巡りガイド",
+      "銘酒「秀よし」の醸造元紹介",
+      "大仙市の歴史散策モデルコース"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": null,
+    "requiredNoticeOrigin": null,
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "クレジットは任意だが、表記する場合は規約の指定名称を使用。使用目的ごとの申請が必要。完成後の制作過程デジタルデータの消去条件も確認。©の追加は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/01秀よし　鈴木酒造.jpg",
+    "sizeBytes": 5522525,
+    "modifiedTimeNs": 1794218527986000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：秋田県観光連盟",
+  "sourceUrl": "https://akita-fun.jp/photo_gallery",
+  "derivative": "Resized to maximum 1600px and converted to WebP; no crop.",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\akita\\01秀よし　鈴木酒造.jpg"
+}

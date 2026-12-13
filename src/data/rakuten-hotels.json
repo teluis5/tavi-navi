@@ -1,5 +1,23 @@
 [
   {
+    "hotelNo": "128566",
+    "name": "角館温泉　花葉館",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": "https://www.jalan.net/yad399180/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/128566/128566.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hotel-local-128566-bath.webp"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
     "hotelNo": "1720",
     "name": "ホテル B4T 角館",
     "categories": [

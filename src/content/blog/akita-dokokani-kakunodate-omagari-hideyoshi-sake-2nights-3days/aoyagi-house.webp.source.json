@@ -1,0 +1,198 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_local_02角館の武家屋敷（青柳家）",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "local_02角館の武家屋敷（青柳家）",
+    "titleJa": "角館武家屋敷 青柳家の屋敷内と襖絵",
+    "titleEn": "Interior and Painted Sliding Doors of the Aoyagi Samurai Manor in Kakunodate",
+    "prefecture": "秋田県",
+    "city": "秋田県",
+    "cityEn": "秋田県",
+    "season": "all_year",
+    "genre": "",
+    "rawTitleJa": "02角館の武家屋敷（青柳家）",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "historic",
+    "environment": "indoor",
+    "primaryEntities": [
+      "襖絵",
+      "武家屋敷青柳家",
+      "畳の間",
+      "伝統建築の梁と柱"
+    ],
+    "tags": [
+      "秋田県",
+      "角館",
+      "武家屋敷",
+      "青柳家",
+      "伝統建築",
+      "和室",
+      "襖絵",
+      "歴史探訪",
+      "みちのく小京都"
+    ],
+    "tagsEn": [
+      "Akita",
+      "Kakunodate",
+      "Samurai District",
+      "Aoyagi Samurai Manor",
+      "Tatami Room",
+      "Fusuma Painting",
+      "Historic Japan"
+    ]
+  },
+  "specs": {
+    "width": 5790,
+    "height": 3859,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 11160016,
+    "sha256": "4838c6b1b60d008e67d01c7415c8a68cf869704b59d650d358178171e45404a9",
+    "filename": "02角館の武家屋敷（青柳家）.jpg",
+    "originalFilename": "02角館の武家屋敷（青柳家）.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "角館武家屋敷 青柳家の屋敷内と襖絵（秋田県）- みちのくの小京都・角館を代表する青柳家の重厚な屋敷内。趣ある襖絵と畳敷きの空間が、往時の武士の暮らしと格式を今に伝えています。",
+      "caption": "みちのくの小京都・角館を代表する青柳家の重厚な屋敷内。趣ある襖絵と畳敷きの空間が、往時の武士の暮らしと格式を今に伝えています。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "© 秋田県観光連盟",
+      "creditShort": "秋田県観光連盟",
+      "credits": [
+        "秋田県観光連盟"
+      ]
+    },
+    "en": {
+      "alt": "Interior and Painted Sliding Doors of the Aoyagi Samurai Manor in Kakunodate - The atmospheric interior of Kakunodate's Aoyagi Samurai Manor, featuring artistic painted sliding doors and serene tatami rooms preserving historic heritage.",
+      "caption": "The atmospheric interior of Kakunodate's Aoyagi Samurai Manor, featuring artistic painted sliding doors and serene tatami rooms preserving historic heritage. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "© Akita Prefecture Tourism Federation",
+      "creditShort": "Akita Prefecture Tourism Federation",
+      "credits": [
+        "Akita Prefecture Tourism Federation"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-09T18:46:00+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/02角館の武家屋敷（青柳家）.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 32132,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "みちのくの小京都・角館を代表する青柳家の重厚な屋敷内。趣ある襖絵と畳敷きの空間が、往時の武士の暮らしと格式を今に伝えています。",
+    "descriptionEn": "The atmospheric interior of Kakunodate's Aoyagi Samurai Manor, featuring artistic painted sliding doors and serene tatami rooms preserving historic heritage.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "interior",
+    "focalPosition": "right",
+    "textSafeArea": [
+      "left",
+      "bottom"
+    ],
+    "satoriTemplate": "split_left",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "nostalgic",
+      "serene",
+      "majestic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": true,
+    "suitableFor": [
+      "couple",
+      "senior",
+      "inbound",
+      "solo"
+    ],
+    "bestFor": [
+      "角館武家屋敷通りの見どころ案内",
+      "歴史的日本建築の鑑賞記事",
+      "秋田の文化探訪モデルコース"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": null,
+    "requiredNoticeOrigin": null,
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "クレジットは任意だが、表記する場合は規約の指定名称を使用。使用目的ごとの申請が必要。完成後の制作過程デジタルデータの消去条件も確認。©の追加は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/02角館の武家屋敷（青柳家）.jpg",
+    "sizeBytes": 11160016,
+    "modifiedTimeNs": 1794217558960000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：秋田県観光連盟",
+  "sourceUrl": "https://akita-fun.jp/photo_gallery",
+  "derivative": "Resized to maximum 1600px and converted to WebP; no crop.",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\akita\\02角館の武家屋敷（青柳家）.jpg"
+}

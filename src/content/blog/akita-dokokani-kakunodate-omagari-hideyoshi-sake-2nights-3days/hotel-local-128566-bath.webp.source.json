@@ -1,0 +1,144 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "akita_1338",
+  "hotelNo": "128566",
+  "creator": "秋田県観光連盟",
+  "sourceUrl": "https://akita-fun.jp/photo_gallery",
+  "licenseUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1338",
+    "titleJa": "角館温泉 花葉館の大浴場",
+    "titleEn": "Indoor Garden-view Bath at Kakunodate Onsen Kayokan",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "spring",
+    "genre": "温泉・宿泊施設",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "sceneType": "onsen",
+    "primaryEntities": [
+      "大浴場",
+      "内湯",
+      "日本庭園",
+      "角館温泉"
+    ],
+    "tags": [
+      "角館温泉",
+      "花葉館",
+      "仙北市",
+      "秋田の温泉",
+      "大浴場",
+      "内湯",
+      "庭園風呂",
+      "日帰り入浴",
+      "角館観光",
+      "温泉",
+      "秋田旅行",
+      "新緑"
+    ],
+    "rawTitleJa": "01角館温泉 花葉館",
+    "seasonalHighlight": "fresh_green",
+    "environment": "indoor",
+    "tagsEn": [
+      "Kakunodate Onsen",
+      "Kayokan",
+      "hot spring",
+      "indoor bath",
+      "garden view",
+      "Akita travel"
+    ]
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/01角館温泉 花葉館.jpg",
+    "sizeBytes": 3304784,
+    "modifiedTimeNs": 1794216096633000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "sourceAsset": {
+    "relativePath": "akita/01角館温泉 花葉館.jpg",
+    "sha256": "54491ffdadc08398c20e0edafc1d5f8fffedb81328718f1b9aad279ae75f239a",
+    "width": 2133,
+    "height": 1600
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "秋田県観光連盟",
+    "authorizationBasis": "ユーザーが既存アセットについて利用承認取得済みと確認"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false,
+    "published_url": "https://tavi-navi.net",
+    "purpose": "秋田県仙北市の観光と角館温泉 花葉館の紹介",
+    "terms_url": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf"
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "秋田県観光連盟",
+    "requiredNoticeOrigin": "原本の指定表記。観光目的でのクレジットを維持。",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-14",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "本記事の観光紹介への利用承認と原本のパス・サイズ・更新時刻を照合。指定名を表示し、縮小のみ。素材の再配布不可、用途変更時は再申請。完成後は制作中の一時データを速やかに消去。成果物提出不要。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "角館温泉 花葉館の石造りの内湯。大きな窓の外に緑の庭が広がる",
+      "caption": "角館温泉 花葉館の大浴場。写真は新緑の時期。",
+      "credit": "秋田県観光連盟"
+    }
+  },
+  "derivative": "縦横比を保って縮小し、WebPに変換。トリミング、色調変更、合成なし。"
+}
