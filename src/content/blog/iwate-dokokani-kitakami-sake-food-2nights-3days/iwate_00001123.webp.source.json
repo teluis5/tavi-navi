@@ -1,0 +1,204 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00001123",
+  "asset_id": "iwate_00001123",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00001123",
+    "photoId": "00001123"
+  },
+  "subject": {
+    "photoId": "00001123",
+    "titleJa": "みちのく民俗村の紅葉と茅葺き民家",
+    "titleEn": "Thatch-roofed Folk Houses and Autumn Foliage at Michinoku Folklore Village",
+    "title_ja": "みちのく民俗村２",
+    "title_en": "みちのく民俗村２",
+    "prefecture": "岩手県",
+    "city": "北上市",
+    "cityEn": "北上 City",
+    "region": "県南エリア",
+    "area": "県南エリア",
+    "categories": [
+      "観光スポット"
+    ],
+    "category": "観光スポット",
+    "declared_size": "jpg:439.66 KB",
+    "rawTitleJa": "みちのく民俗村２",
+    "season": "autumn",
+    "months": [
+      10,
+      11
+    ],
+    "seasonalHighlight": "autumn_leaves",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "茅葺き民家",
+      "紅葉",
+      "散策路",
+      "池"
+    ],
+    "tags": [
+      "みちのく民俗村",
+      "北上市",
+      "岩手県",
+      "紅葉",
+      "茅葺き屋根",
+      "古民家",
+      "日本の原風景",
+      "散策"
+    ],
+    "tagsEn": [
+      "Michinoku Folklore Village",
+      "Kitakami",
+      "Iwate",
+      "autumn leaves",
+      "thatch roof",
+      "historic house"
+    ]
+  },
+  "specs": {
+    "width": 1280,
+    "height": 853,
+    "orientation": "landscape",
+    "aspectRatio": "1.5:1",
+    "fileSizeBytes": 450207,
+    "sha256": "85a649de977d50b0d1d93cf83835fe89ef2a95e6ebe47044fc2a078d9ce3c2aa",
+    "filename": "iwate_00001123.jpg",
+    "originalFilename": "00001123.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "みちのく民俗村の紅葉と茅葺き民家（岩手県）- 色づく紅葉と美しい茅葺き屋根の古民家が広がる、岩手県北上市のみちのく民俗村の秋の情景。",
+      "caption": "色づく紅葉と美しい茅葺き屋根の古民家が広がる、岩手県北上市のみちのく民俗村の秋の情景。（写真提供：公益財団法人 岩手県観光協会）",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Thatch-roofed Folk Houses and Autumn Foliage at Michinoku Folklore Village - A picturesque autumn view of historic thatched-roof houses surrounded by vibrant colored leaves at Michinoku Folklore Village in Kitakami, Iwate.",
+      "caption": "A picturesque autumn view of historic thatched-roof houses surrounded by vibrant colored leaves at Michinoku Folklore Village in Kitakami, Iwate.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00001123.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 511,
+    "fileSizeBytes": 131694,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "色づく紅葉と美しい茅葺き屋根の古民家が広がる、岩手県北上市のみちのく民俗村の秋の情景。",
+    "descriptionEn": "A picturesque autumn view of historic thatched-roof houses surrounded by vibrant colored leaves at Michinoku Folklore Village in Kitakami, Iwate.",
+    "timeOfDay": "daytime",
+    "weather": "cloudy",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": true,
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "東北の紅葉スポット特集",
+      "歴史を感じる古民家巡り",
+      "岩手県の観光モデルコース"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "公開規約に指定クレジットの記載を確認できない。著作権は協会または提供者に帰属するため個別に確認。登録・用途・加工条件も別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "iwate/iwate_00001123.jpg",
+    "sizeBytes": 450207,
+    "modifiedTimeNs": 1794242224709000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "© 岩手県観光協会",
+  "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+  "caption": "みちのく民俗村の茅葺き民家（秋の撮影例）",
+  "derivative": "共有原本から長辺1600px以下に縮小しWebPに変換。",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象既存写真の tavi-navi 商用掲載の承認取得済みと確認。固定台帳で原本のパス・サイズ・更新日時が対象と照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\iwate\\iwate_00001123.jpg"
+}

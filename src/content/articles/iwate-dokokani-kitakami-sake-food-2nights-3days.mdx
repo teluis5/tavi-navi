@@ -1,209 +1,88 @@
 ---
-title: "どこかにビューーン！北上駅で地酒と北上牛を味わう2泊3日"
-description: "北上駅前の飲食店で地酒・海鮮・北上牛を味わい、市内の自然や文化も訪ねる車なし2泊3日案です。"
+title: "どこかにビューーン！北上から南部杜氏と地酒を楽しむ2泊3日"
+description: "石鳥谷で酒造りの道具と試飲を楽しみ、北上の地酒と岩手の食を味わう公共交通の旅。駅前連泊と瀬美温泉を比較します。"
 heroImageAsset: "iwate-dokokani-kitakami-sake-food-2nights-3days/hero.webp"
-heroImageAlt: "JR北上駅の西口駅舎"
+heroImageAlt: "JR北上駅西口の駅舎"
 pubDate: 2026-12-12
-updatedDate: 2026-12-13
+updatedDate: 2026-12-14
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
-season: "通年（店舗営業を確認）"
+season: "冬（2026年12月21日〜23日の例）"
 departure: "tokyo"
 duration: "2泊3日"
-cities: ["北上市"]
-tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+cities: ["北上市", "花巻市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "温泉", "車なし"]
 draft: false
 ---
-import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
-import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import kitakamiSeafoodPhoto from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/kitakami-seafood-sample.webp';
-import kitakamiSeafoodCredit from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/kitakami-seafood-sample.webp.source.json';
-import tenshochiSakuraPhoto from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/tenshochi-sakura.webp';
-import tenshochiSakuraCredit from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/tenshochi-sakura.webp.source.json';
+import imgTojiMuseum from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/iwate_00000935.webp';
+import metaTojiMuseum from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/iwate_00000935.webp.source.json';
+import imgFolkVillage from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/iwate_00001123.webp';
+import metaFolkVillage from '../blog/iwate-dokokani-kitakami-sake-food-2nights-3days/iwate_00001123.webp.source.json';
+
 
 ※この記事には宿泊予約の広告リンクを含みます。
 
-北上駅周辺で地酒、海鮮、北上牛を楽しみ、市内の文化・自然スポットにも足を延ばす2泊3日です。飲食店の営業日に合わせ、徒歩や公共交通で巡ります。
+北上駅から在来線で石鳥谷へ。移築された土蔵の資料館で南部杜氏の仕事を知り、夜は北上の魚料理に地酒を合わせます。2泊目は駅前に連泊するAと、渓流沿いの瀬美温泉でいわて牛を味わうBを比較します。資料館は現役蔵の製造見学ではありません。
 
-<TrainCondition text="巓升郭は北上駅近くで海鮮・北上牛と酒を扱う観光協会掲載店です。和風ダイニング遊彩は公式案内で金・土17:00〜21:30、月〜木は予約営業の案内です。日曜の営業は確認できないため、店の予約が取れる日を選んでください。駅前の宿は北上駅東口・西口それぞれ徒歩圏です。" />
+**代表日は2026年12月21日（月）〜23日（水）、確認日は12月14日。** 東京発着・20歳以上2人1室、小さなリュックで冬道を最大約1.7km歩ける人向けです。往路は北上9:42着まで、復路は16:30発以降の列車が必要。行先や列車は指定できず、[どこかにビューーン！](https://dokokani-eki-net.com/faq.html)の東京発は通常1人往復6,000 JRE POINT。代表日の申込期間は11月30日〜12月15日23:59です。期限後は当選済みの人向けの例としてご覧ください。
 
-## 2泊3日のモデルコース
+Bの送迎は往復とも3日前までの予約が必要で、定員にも制限があります。列車決定後、遅くとも12月19日までに送迎往復・集合場所・食事時刻と夕食店の席を確保できなければ、該当案は採用しません。予約はしていません。
+
+## 2泊3日の行程
 
 <TravelTimeline days={[
-  {
-    "dayNumber": 1,
-    "title": "北上駅 → 駅前の地酒食と北上牛 → 北上泊",
-    "steps": [
-      {
-        "title": "北上駅に到着",
-        "points": [
-          "指定列車で北上駅へ。初日は駅周辺に荷物を預け、市街の飲食店へ徒歩で移動します。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "北上駅 → 市街の飲食店・駅前ホテル",
-          "specs": ["飲食店とホテルの所在地に合わせて歩行区間を確認"]
-        }
-      },
-      {
-        "leadHeading": "巓升郭で北上牛・海鮮と地酒",
-        "title": "寿司盛り合わせのイメージ写真（Photock提供）",
-        "image": kitakamiSeafoodPhoto,
-        "imageMetadata": kitakamiSeafoodCredit,
-        "isImageSample": true,
-        "points": [
-          "写真はPhotockの寿司盛り合わせのイメージで、巓升郭の実際のメニューや北上牛ではありません。",
-          "巓升郭は北上観光協会の案内で海鮮・北上牛と酒を扱う店。北上牛料理や地酒の銘柄、旅行日の営業・予約を店へ確認してから訪ねます。"
-        ],
-        "links": [
-          {
-            "label": "巓升郭の案内",
-            "href": "https://kitakami-kanko.jp/location/tourism-8344/"
-          }
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "北上駅 → 駅前飲食店"
-        }
-      },
-      {
-        "title": "1泊目の宿を選ぶ",
-        "alternatives": [
-          {
-            "title": "コンフォートホテル北上",
-            "alternativeLabel": "駅東口のビジネスホテル",
-            "categoryLabel": "ビジネスホテル",
-            "hotelData": { "hotelNo": "76399" },
-            "points": ["北上駅東口から徒歩0分。市街の飲食店へ歩いて移動する案です。"],
-            "incomingTransitDetail": { "method": "徒歩", "route": "北上駅東口 → コンフォートホテル北上", "specs": ["ホテル公式案内は徒歩0分"] },
-            "transitDetail": { "method": "徒歩", "route": "ホテル → 北上駅東口" },
-            "links": [
-              { "label": "公式サイト・アクセス", "href": "https://www.choice-hotels.jp/hotel/kitakami/access/" },
-              { "label": "公式サイト・宿泊予約", "href": "https://www.choice-hotels.jp/hotel/kitakami/" }
-            ]
-          },
-          {
-            "title": "南部ホテル",
-            "alternativeLabel": "駅西口の独立系ホテル",
-            "categoryLabel": "ビジネスホテル",
-            "hotelData": { "hotelNo": "1668" },
-            "points": ["北上駅西口から徒歩約1分。駅東口のコンフォートホテルと比べ、繁華街の青柳町に近い駅西口側を拠点にする案です。客室・共用設備と宿泊条件は予約時に確認してください。"],
-            "incomingTransitDetail": { "method": "徒歩", "route": "北上駅西口 → 南部ホテル", "specs": ["ホテル公式案内は駅から徒歩約1分"] },
-            "transitDetail": { "method": "徒歩", "route": "南部ホテル → 北上駅西口" },
-            "links": [{ "label": "南部ホテル公式・アクセス", "href": "https://www.nanbuhotel.com/access/" }]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "dayNumber": 2,
-    "title": "北上市内の文化・自然と地酒食 → 2泊目",
-    "steps": [
-      {
-        "title": "駅前ホテルから展勝地へ出発",
-        "points": ["コンフォートホテルは東口、南部ホテルは西口から北上駅へ徒歩で戻ります。展勝地の桜並木入口（珊瑚橋付近）まで歩き、季節の花や北上川沿いを散策します。"],
-        "transitDetail": { "method": "徒歩", "route": "各駅前ホテル → 北上駅 → 展勝地・桜並木入口", "specs": ["駅から桜並木入口まで徒歩約20分の案内。園内散策分も見込む"] }
-      },
-      {
-        "title": "北上展勝地の桜並木（2014年春の写真）",
-        "image": tenshochiSakuraPhoto,
-        "imageMetadata": tenshochiSakuraCredit,
-        "points": [
-          "写真は2014年4月に撮影された桜並木です。訪問日の開花状況を示すものではありません。",
-          "北上駅東口から桜並木入口（珊瑚橋付近）まで徒歩約20分の北上市立公園・展勝地を散策。公園施設の休業日や季節の開花状況を確認し、園内を歩いたら駅へ戻ります。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "北上駅東口 ⇔ 展勝地・桜並木入口",
-          "specs": [
-            "岩手県観光サイトの案内は桜並木入口まで徒歩約20分。園内の散策距離を見込む"
-          ]
-        },
-        "links": [{ "label": "岩手県観光サイト・展勝地アクセス", "href": "https://iwatetabi.jp/spots/4836/" }]
-      },
-      {
-        "title": "和風ダイニング遊彩で地酒と旬の料理",
-        "points": [
-          "公式案内では岩手の地酒や旬の食材を用意。金・土の17:00〜21:30が営業時間として掲載され、月〜木は予約で営業する場合があります。日曜の営業は公式ページで確認できないため、旅行日に電話で確かめ、予約してから訪問します。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "展勝地散策後、北上駅周辺へ戻る → 和風ダイニング遊彩"
-        },
-        "links": [{ "label": "和風ダイニング遊彩・公式サイト", "href": "https://yusai-kitakami.com/" }]
-      },
-      {
-        "title": "2泊目の宿を選ぶ",
-        "alternatives": [
-          {
-            "title": "コンフォートホテル北上",
-            "alternativeLabel": "駅東口のビジネスホテル",
-            "categoryLabel": "ビジネスホテル",
-            "hotelData": { "hotelNo": "76399" },
-            "points": [
-              "2泊目は北上駅東口前のホテルへ。遊彩から徒歩で戻り、翌朝も北上駅まで徒歩0分です。"
-            ],
-            "incomingTransitDetail": {
-              "method": "徒歩",
-              "route": "和風ダイニング遊彩 → コンフォートホテル北上"
-            },
-            "transitDetail": {
-              "method": "徒歩",
-              "route": "コンフォートホテル北上 → 北上駅東口",
-              "specs": ["公式案内は徒歩0分"]
-            },
-            "links": [
-              { "label": "公式サイト・アクセス", "href": "https://www.choice-hotels.jp/hotel/kitakami/access/" },
-              { "label": "公式サイト・宿泊予約", "href": "https://www.choice-hotels.jp/hotel/kitakami/" }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "dayNumber": 3,
-    "title": "北上駅周辺の朝食・物産 → 北上駅 → 帰路",
-    "steps": [
-      {
-        "title": "北上の朝食と買い物",
-        "points": [
-          "駅前で朝食を取る場合は店舗の開店時刻を確認し、北上駅の物産店で地酒や北上の土産を選ぶ時間を確保します。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "コンフォートホテル北上または南部ホテル → 北上駅",
-          "specs": [
-            "指定列車への接続を確保"
-          ]
-        }
-      },
-      {
-        "title": "北上駅から帰路へ",
-        "points": [
-          "駅に余裕を持って戻り、指定列車に乗車します。"
-        ]
-      }
-    ]
-  }
+  { dayNumber: 1, title: '12月21日（月）｜石鳥谷で酒造りを知り、北上で魚と地酒', steps: [
+    { leadHeading: '7:16〜10:26｜新幹線と在来線', title: '東京駅から石鳥谷駅へ', points: ['はやぶさ101号の例は東京7:16発→北上9:42着。新幹線乗換改札を通り、東北本線北上10:06発→石鳥谷10:26着。乗継は24分で、駅前ホテルへの立寄りはありません。', '在来線は片道440円でポイントの対象外。初日と最終日は荷物を携行します。大型荷物は駅ロッカーの空きや宿の預かりを別途確認。'], transitDetail: { method: '徒歩', route: '石鳥谷駅10:26 → 道の駅石鳥谷11:00頃', specs: ['約1.25km。冬道と入口探しを含め34分。'] }, links: [{ label: 'JR東日本・はやぶさ101号', href: 'https://timetables.jreast.co.jp/2612/train/050/054621.html' }, { label: 'JR東日本・東北本線', href: 'https://timetables.jreast.co.jp/2612/train/005/009471.html' }] },
+    { leadHeading: '11:05〜12:05｜酒粕入りの昼食', title: 'りんどう亭', points: ['酒匠ラーメンは辛味噌に酒粕を合わせ、エビ、渡りガニ、白金豚のチャーシューを使う一品。甲殻類や酒粕を避ける場合は注文前に確認します。', '参考表示1,150円は現行価格・税込区分を店側で二重確認できていないため、費用小計には含めず実費を加えます。'], transitDetail: { method: '敷地内移動', route: 'りんどう亭 → 南部杜氏伝承館' }, links: [{ label: 'りんどう亭・施設案内', href: 'https://sakashokan.com/post_facility/rindotei/' }] },
+    { leadHeading: '12:10〜13:55｜仕込み桶と南部杜氏の映画', title: '南部杜氏伝承館', images: [{ image: imgTojiMuseum, alt: '南部杜氏伝承館内に展示された酒造りの桶と道具', caption: '南部杜氏伝承館の仕込み桶と展示', imageMetadata: metaTojiMuseum }], imageLayout: 'native', points: ['移築された土蔵で直径約2mの仕込み桶や酒器、各地の酒瓶を見学。13時頃に有料サーバーのコインを買い、選んだ銘柄を控えます。13:30〜13:45は映画「南部杜氏」。', '入館無料、試飲は16時まで。コイン料金・銘柄・在庫は当日表示を確認。個人の自由見学で、稼働する製造場への立入りや蔵人の案内はありません。'], transitDetail: { method: '徒歩', route: '伝承館 → 隣の酒匠館' }, links: [{ label: '花巻市・南部杜氏伝承館', href: 'https://www.city.hanamaki.iwate.jp/bunkasports/bunka/1019887/sonotashisetsu/1002031.html' }] },
+    { leadHeading: '14:00〜16:00｜酒を選び北上に戻る', title: '酒匠館と石鳥谷駅', points: ['14:00〜14:35に売場で試した瓶のラベルを探し、14:35〜15:10に石鳥谷駅へ。15:30発→北上15:51着、ホテルの休憩は16:00頃から。', '雪などで次便の15:55発→北上16:17着になった場合も、共通ホテルで16:20頃から休み、17:35に夕食へ出発します。往路の接続を失った場合はこの行程の成立を保証できません。'], transitDetail: { method: 'JR・徒歩', route: '石鳥谷15:30 → 北上15:51 → コンフォートホテル北上', specs: ['次便は15:55 → 16:17。片道440円。'] }, links: [{ label: '酒匠館', href: 'https://sakashokan.com/post_facility/sakashokan/' }, { label: 'JR・次の列車', href: 'https://timetables.jreast.co.jp/2612/train/005/009561.html' }] },
+    { leadHeading: '16:00〜17:35｜駅東口で休憩', title: 'コンフォートホテル北上', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '76399' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/76399/LARGE/dbccf418a69b7c5df617efa08deadde93ba91339.47.9.26.3.jpg', alt: 'コンフォートホテル北上のツイン客室例', imageCredit: '楽天トラベル' }], points: ['両案共通の初泊。駅東口の宿でチェックインして休憩し、17:35に西口側へ出発。'], transitDetail: { method: '徒歩', route: 'ホテル → じん兵え', specs: ['約680m、20〜25分を確保。'] } },
+    { leadHeading: '18:00〜19:30｜三陸わかめと刺身に地酒', title: 'じん兵え', points: ['刺身5点盛り2,480円、三陸わかめサラダ680円、AKABU純米酒1合980円を2人で分け、あなご1本にぎり1,280円を各自に。計2人6,700円、お通しや追加注文は別です。', '席と銘柄の在庫は事前確認。昼の試飲量に応じて酒を控え、19:55までにホテルへ戻ります。'], transitDetail: { method: '徒歩', route: 'じん兵え → コンフォートホテル北上' }, links: [{ label: 'じん兵え・メニュー', href: 'https://jinbe-kitakami.com/menu/' }] }
+  ] },
+  { dayNumber: 2, title: '12月22日（火）｜詩歌の森から駅前連泊か瀬美温泉へ', steps: [
+    { leadHeading: '7:00〜9:05｜朝食と冬の徒歩', title: 'コンフォートホテル北上から詩歌の森へ', points: ['7:00〜7:55に無料朝食。Aは客室に荷物を置き、Bは8:10までにチェックアウトして携行します。8:15〜9:00、駅東口から西口を抜けて徒歩約1.73km。冬道として45分を見込みます。'], transitDetail: { method: '徒歩', route: 'コンフォートホテル北上 → 日本現代詩歌文学館' }, links: [{ label: 'ホテルの朝食', href: 'https://www.choice-hotels.jp/hotel/kitakami/breakfast/' }] },
+    { leadHeading: '9:05〜10:45｜農業を詠んだ作品', title: '日本現代詩歌文学館', points: ['企画展「いのちを継ぐ―農業と詩歌」（2027年3月14日まで）と井上靖記念室を見学。展示は無料。山口青邨宅は12〜3月閉鎖、屋外の碑は除雪状況に従います。'], transitDetail: { method: '徒歩', route: '文学館10:45 → クラソ・プレイス北上11:10', specs: ['約665m。'] }, links: [{ label: '日本現代詩歌文学館', href: 'https://www.shiikabun.jp/' }] },
+    { leadHeading: '11:10〜12:15｜定食で昼食', title: 'ラタン', points: ['クラソ・プレイス北上4階。生姜焼定食またはしまほっけ定食は各980円の掲載例。税込区分が未確認なので小計に含めず実費を加えます。'], links: [{ label: 'ラタン・店舗案内', href: 'https://peraichi.com/landing_pages/view/latan/' }] },
+    { leadHeading: '12:20以降｜2泊目を選ぶ', syncGroup: 'kitakami-stay', alternatives: [
+      { syncKey: 'station', alternativeLabel: 'A 駅前に連泊', title: '文学散歩とコンフォートホテル北上', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '76399' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/76399/LARGE/dbccf418a69b7c5df617efa08deadde93ba91339.47.9.26.3.jpg', alt: 'コンフォートホテル北上のツイン客室例', imageCredit: '楽天トラベル' }], points: ['12:20〜13:10館内で休憩。諏訪神社の芭蕉碑13:25〜13:45、帰帆場公園の啄木碑14:00〜14:20、駅西口の牧水碑を経由して14:50頃に宿へ。雪で園路や碑に近づけなければ散歩を省きます。', '15:30〜16:15は東口の北上観光物産館アクセスで地酒や工芸を見て16:25までに客室へ。試飲は前提にしません。'], incomingTransitDetail: { method: '徒歩', route: 'クラソ・プレイス → 諏訪神社 → 帰帆場公園 → ホテル' }, links: [{ label: '北上市の文学散歩', href: 'https://kitakami-kanko.jp/location/course05/' }] },
+      { syncKey: 'onsen', alternativeLabel: 'B 瀬美温泉へ', title: '瀬美温泉', categoryLabel: '温泉旅館', hotelData: { hotelNo: '19282' }, points: ['12:20〜13:00に駅東口方面へ約1.16km歩き、駅で休憩。13:40までに指定の東口集合場所へ。予約した無料送迎14:00発→14:30頃着。チェックインは15:00からで早い入室・入浴は見込みません。', '禁煙新館川側8畳和室＋広縁「桐の花」の例。15:30〜17:15に客室と利用時間内の内湯を楽しみます。長寿の湯の露天風呂は獣害で閉鎖、大浴場は内湯のみ。'], incomingTransitDetail: { method: '徒歩・予約送迎', route: 'クラソ・プレイス → 北上駅東口14:00 → 瀬美温泉14:30頃', specs: ['送迎は3日前までに往復予約。定員・集合場所を確認。'] }, links: [{ label: '瀬美温泉・送迎案内', href: 'https://travel.rakuten.co.jp/HOTEL/19282/CUSTOM/GW19282131212145901.html' }] }
+    ] },
+    { leadHeading: '夕食｜宿に合わせて選ぶ', syncGroup: 'kitakami-stay', alternatives: [
+      { syncKey: 'station', alternativeLabel: 'A 地元の酒を選ぶ', title: '隠家 北上店', points: ['17:30にホテルを出て17:45〜19:30に夕食。岩手短角牛ローストビーフ1,320円を2人で分け、バラ海苔のトマトクリームペスカトーレ1,320円を各自に。料理計3,960円。酒・お通しは別。', '北上市に所在する喜久盛酒造の銘柄「タクシードライバー」を候補に、在庫と価格を確認。なければ浜千鳥や南部美人を相談。19:45帰宿。'], incomingTransitDetail: { method: '徒歩', route: 'ホテル17:30 → 隠家17:45 → ホテル19:45' }, links: [{ label: '隠家・料理', href: 'https://ajito-kitakami.com/menu/' }, { label: '喜久盛酒造', href: 'https://japansake.or.jp/sakagura/jp/iwate/kikuzakari-shuzou/' }] },
+      { syncKey: 'onsen', alternativeLabel: 'B 宿で夕食', title: '瀬美温泉のいわて牛膳', points: ['18:00〜19:30は希望の食事枠。県産いわて牛の陶板焼き又はすき焼きを含む約11品のプランで、希望は予約時の備考欄へ。当日変更はできず、実際の開始は宿の案内に従います。', '酒は別注文で銘柄・料金未確認。夕食後の外出は想定しません。'], incomingTransitDetail: { method: '館内移動', route: '客室・内湯 → 広間または食事処' } }
+    ] }
+  ] },
+  { dayNumber: 3, title: '12月23日（水）｜展勝地の冬の昼食と民家', steps: [
+    { leadHeading: '朝〜10:45｜北上駅西口へ', syncGroup: 'kitakami-stay', alternatives: [
+      { syncKey: 'station', alternativeLabel: 'A 駅前ホテル', title: 'ホテルで朝食後、駅西口へ', points: ['7:30〜8:20に無料朝食。9:35までに精算し東口から西口へ。駅周辺で休憩し10:45までに西口1dのりばに集合。'], transitDetail: { method: '徒歩', route: 'コンフォートホテル北上 → 北上駅西口1dのりば' } },
+      { syncKey: 'onsen', alternativeLabel: 'B 瀬美温泉', title: '朝膳と予約送迎', points: ['7:30〜8:30を朝膳の目安とし9:25までに精算。予約済みの送迎9:45発→北上駅東口10:15頃着は約30分の推定で定刻保証ではありません。10:15〜10:35に西口へ移動し10:45までに1dのりばへ。'], transitDetail: { method: '予約送迎・徒歩', route: '瀬美温泉9:45 → 北上駅東口10:15頃 → 西口1dのりば' } }
+    ] },
+    { leadHeading: '11:08〜12:30｜冬定食とひっつみ', title: '展勝地レストハウス', points: ['おに丸号稲瀬線は北上駅前11:08発→展勝地11:25着、200円。バス停から約440m歩き、11:40〜12:30に冬定食1,320円。カレーひっつみと小鉢、漬物の組み合わせです。', '品切れなら同じ冬献立のネギ味噌ラーメン990円などに変更し、差額を反映します。'], transitDetail: { method: '徒歩', route: 'レストハウス12:30 → みちのく民俗村12:50', specs: ['約655m。'] }, links: [{ label: '稲瀬線の時刻表', href: 'https://www.city.kitakami.iwate.jp/material/files/group/56/onimaru_inase.pdf' }, { label: '展勝地レストハウス・食堂', href: 'https://tenshouchi.com/shoku/' }] },
+    { leadHeading: '12:50〜13:55｜茅葺民家を訪ねる', title: 'みちのく民俗村', images: [{ image: imgFolkVillage, alt: '秋のみちのく民俗村の茅葺き民家と紅葉', caption: 'みちのく民俗村の茅葺き民家（秋の撮影例）', imageMetadata: metaFolkVillage }], imageLayout: 'native', points: ['南部曲り家などの茅葺民家と旧校舎を中心に見学。入園無料。冬の園路と公開中の建物は入口で確認し、全棟入室や園内全域の踏破は前提にしません。'], transitDetail: { method: '徒歩・おに丸号', route: '民俗村13:55 → 展勝地14:15 → 北上駅前14:31発・14:49着', specs: ['駅方面最終便、200円。'] }, links: [{ label: 'みちのく民俗村', href: 'https://michinoku-fv.net/' }] },
+    { leadHeading: '14:49〜19:28｜土産と東京への帰路', title: '北上駅', points: ['西口から東口へ移動し、15:10〜15:45に北上観光物産館アクセスで土産を選び、16:00までに駅へ。やまびこ64号の例は北上16:30発→東京19:28着。'], links: [{ label: 'JR東日本・やまびこ64号', href: 'https://timetables.jreast.co.jp/2612/train/060/062682.html' }] }
+  ] }
 ]} />
 
-## 予約前に確認
+## 冬の交通と予約の条件
 
-- 旅行日は施設と飲食店の営業に合わせた連続3日で選びます。どこかにビューーン！の到着・帰路列車は申込後に決まるため、現地交通との接続を確認してください。
-- 宿は北上駅東口のコンフォートホテルと、西口・青柳町寄りの南部ホテルを比較しています。どちらも駅徒歩圏のビジネスホテルで、宿の位置と設備の違いを見て選べます。料金・評価は掲載していません。
-- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
-- [北上市：地酒の紹介](https://www.city.kitakami.iwate.jp/life/kitakamishinoshokai/kitakamishinokanko/10/12684.html)
-- [北上観光コンベンション協会：巓升郭](https://kitakami-kanko.jp/location/tourism-8344/)
-- [南部ホテル：公式アクセス](https://www.nanbuhotel.com/access/)
-- [コンフォートホテル北上：アクセス](https://www.choice-hotels.jp/hotel/kitakami/access/)
-- [和風ダイニング遊彩：公式サイト](https://yusai-kitakami.com/)
-- [岩手県公式観光サイト：展勝地](https://iwatetabi.jp/spots/4836/)
+おに丸号稲瀬線は月・水・金運行、12月29日〜1月3日は運休。帰りの14:31は駅方面最終便です。往路11:08に乗れない、運休、徒歩困難、帰路や配車に不安がある場合は駅から出ず現地運行を確認。タクシーを使えるのは配車を確保できた場合だけで、料金は別途実費です。雪や凍結があれば無理に歩きません。
 
-<TransitBookingHub destination="北上" station="北上駅" pref="iwate" ticketType="dokokani" />
+瀬美温泉の送迎は宿泊者対象で、迎え14:00・17:00、翌朝の送り9:45。3日前までに往復を予約し、乗車人数・車両事情による受入可否を確認します。17:00便への自動振替は前提にせず、送迎を取れなければBは採用しません。最終チェックイン18:00。温泉宿の部屋は15:00まで使えません。
+
+## 宿泊プランと参考費用
+
+2026年12月14日に大人2人1室で確認した対象日・指定客室の税込表示です。空室・価格は変動し、宿カードの一般的な料金目安とは条件が異なります。両宿とも食事・送迎と取消条件を予約画面と宿で確認してください。
+
+- **A 駅前2泊**：コンフォートホテル北上の禁煙ツインエコノミー18㎡、朝食2回無料、2人2泊23,600円。[12月21〜23日の宿泊プラン](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/76399?f_nen1=2026&f_tuki1=12&f_hi1=21&f_nen2=2026&f_tuki2=12&f_hi2=23&f_otona_su=2&f_heya_su=1&f_page_no=1)
+- **B 駅前1泊＋温泉1泊**：初泊コンフォートホテル北上2人11,500円、2泊目瀬美温泉「県産いわて牛プラン」桐の花・夕朝食付き2人42,000円、入湯税2人300円別。[12月21〜22日のコンフォート](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/76399?f_nen1=2026&f_tuki1=12&f_hi1=21&f_nen2=2026&f_tuki2=12&f_hi2=22&f_otona_su=2&f_heya_su=1&f_page_no=1)／[12月22〜23日の瀬美温泉](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/19282?f_nen1=2026&f_tuki1=12&f_hi1=22&f_nen2=2026&f_tuki2=12&f_hi2=23&f_otona_su=2&f_heya_su=1&f_page_no=1)
+
+確認できた費用の小計は、**Aが1人19,730円・2人39,460円、Bが1人32,850円・2人65,700円**。宿代、Bの入湯税、JRとバス1人1,280円、初日夕食1人3,350円、3日目冬定食1人1,320円、Aの2日目夕食料理1人1,980円を含みます。Bの2日目夕食と朝食は宿代に含みます。展示・民俗村は無料です。
+
+小計に初日・2日目の昼食実費、試飲コイン、追加の酒、お通し・席料等を足します。昼食を掲載例の1,150円と980円で仮置きすると1人A 21,860円、B 34,980円ですが、税込条件未確認で試飲・追加酒は含みません。東京駅までの交通、新幹線のポイント、初日朝食・帰宅後の夕食、買物、手荷物、臨時タクシーも別です。
+
+[北上駅ガイドへ戻る](/special/dokokanibyun/station/kitakami/)
+
 <RelatedCourseCards pref="iwate" currentSlug="iwate-dokokani-kitakami-sake-food-2nights-3days" />
-
