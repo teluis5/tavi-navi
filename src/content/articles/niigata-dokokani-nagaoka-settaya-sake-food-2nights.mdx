@@ -18,10 +18,14 @@ draft: false
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import imgNagaokaPonshukan from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/niigata_3012.webp';
 import metaNagaokaPonshukan from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/niigata_3012.webp.source.json';
+import imgNagaokaKikizake from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/niigata_3006.webp';
+import metaNagaokaKikizake from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/niigata_3006.webp.source.json';
 import imgNagaokaYoshinogawa from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/yoshinogawa-brewery.webp';
 import metaNagaokaYoshinogawa from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/yoshinogawa-brewery.webp.source.json';
 import imgNagaokaSettaya from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/settaya-street.webp';
 import metaNagaokaSettaya from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/settaya-street.webp.source.json';
+import imgKinaKura from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/niigata_2241.webp';
+import metaKinaKura from '../blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/niigata_2241.webp.source.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
@@ -41,7 +45,12 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
       areaLabel: "上越新幹線",
       title: "とき309号で長岡へ",
       categoryLabel: "鉄道",
-      points: ["時刻表上の例は東京08:48発・長岡10:44着。どこかにビューーン！の割当列車を選ぶことはできません。", "この到着条件を満たす便が割り当てられない場合、この行程は成立しません。"], links: [{ label: "とき309号・時刻表", href: "https://timetables.jreast.co.jp/2612/train/050/052421.html" }]
+      points: ["時刻表上の例は東京08:48発・長岡10:44着。どこかにビューーン！の割当列車を選ぶことはできません。", "この到着条件を満たす便が割り当てられない場合、この行程は成立しません。"], links: [{ label: "とき309号・時刻表", href: "https://timetables.jreast.co.jp/2612/train/050/052421.html" }],
+      transitDetail: {
+        method: "徒歩・駅構内移動",
+        route: "長岡駅新幹線改札 → 改札外2階ロッカー／ホテルニューオータニ長岡",
+        specs: ["ロッカー利用は改札外2階へ。ホテルのクロークを使う場合は、駅東口から徒歩約2分のホテルで荷物を預けてから昼食へ向かう分岐です。"]
+      }
     },
     {
       leadHeading: "10:44〜11:10　駅で荷物を整理",
@@ -215,6 +224,8 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
       leadHeading: "13:55〜14:25　鏝絵の蔵と米蔵を見学",
       areaLabel: "摂田屋",
       title: "旧機那サフラン酒製造本舗",
+      images: [{ image: imgKinaKura, alt: "摂田屋の旧機那サフラン酒製造本舗・鏝絵蔵の外観", caption: "旧機那サフラン酒製造本舗・鏝絵蔵（2018年12月撮影）", imageMetadata: metaKinaKura }],
+      imageLayout: "native",
       categoryLabel: "歴史的建造物",
       points: ["鏝絵蔵の外観と米蔵を見学。9:00〜17:00、火曜休、入場無料。鏝絵蔵から米蔵まで徒歩約2分です。", "庭園と離れ座敷は12〜3月閉鎖。サフラン酒は現在製造されていないため、試飲や製造見学は行程に含めていません。"],
       links: [{ label: "施設・冬季公開案内", href: "https://settaya-miyauchi.jp/kinasaffron/" }],
@@ -295,11 +306,11 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
       leadHeading: "10:25〜11:05　新潟の酒を少量ずつ飲み比べ",
       areaLabel: "CoCoLo長岡2階",
       title: "ぽんしゅ館 長岡驛店・唎酒番所",
-      image: imgNagaokaPonshukan,
-      imageMetadata: metaNagaokaPonshukan,
+      images: [{ image: imgNagaokaKikizake, alt: "ぽんしゅ館 長岡驛店の唎酒機とおちょこ", caption: "ぽんしゅ館 長岡驛店の唎酒機（2017年撮影）", imageMetadata: metaNagaokaKikizake }],
+      imageLayout: "native",
       categoryLabel: "日本酒・試飲",
-      points: ["1,000円でコイン5枚とおちょこを借り、最大5杯を試飲できます。20歳未満と子ども連れは入場できません。9:30〜19:15（L.O.19:00）。", "写真は店内に並ぶ新潟の日本酒で、唎酒機の写真ではありません。物販は9:00〜19:30の案内です。"],
-      links: [{ label: "ぽんしゅ館 長岡驛店・営業時間", href: "https://www.ponshukan.com/nagaoka/" }, { label: "写真提供・長岡のぽんしゅ館", href: "https://niigata-kankou.or.jp/photo/detail_3012.html" }],
+      points: ["1,000円でコイン5枚とおちょこを借り、最大5杯を試飲できます。20歳未満と子ども連れは入場できません。9:30〜19:15（L.O.19:00）。", "写真は2017年撮影の唎酒機です。現在の銘柄や設備は店頭で確認してください。物販は9:00〜19:30の案内です。"],
+      links: [{ label: "ぽんしゅ館 長岡驛店・営業時間", href: "https://www.ponshukan.com/nagaoka/" }, { label: "写真提供・長岡のぽんしゅ館", href: "https://niigata-kankou.or.jp/photo/detail_3006.html" }],
       transitDetail: {
         method: "徒歩",
         route: "CoCoLo長岡 → レストランナカタ",
@@ -323,6 +334,8 @@ import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
       leadHeading: "13:15〜14:00　荷物回収・土産選び",
       areaLabel: "長岡駅",
       title: "駅で調味料・地酒を選ぶ",
+      images: [{ image: imgNagaokaPonshukan, alt: "ぽんしゅ館 長岡驛店に並ぶ日本酒の瓶", caption: "ぽんしゅ館 長岡驛店に並ぶ日本酒（2017年撮影）", imageMetadata: metaNagaokaPonshukan }],
+      imageLayout: "native",
       categoryLabel: "買い物・帰路準備",
       points: ["ロッカー利用者は駅で荷物を回収。ニューオータニのクローク利用者は12:35〜13:15に東口の宿へ寄って荷物を受け取り、13:15から駅で買い物を始めます。", "味噌・醤油・日本酒などを選び、14:10までに改札へ。14:49発より前の列車ではなく、指定便の時刻と乗り場を再確認してください。"],
       links: [{ label: "CoCoLo長岡", href: "https://www.ponshukan.com/nagaoka/" }],
