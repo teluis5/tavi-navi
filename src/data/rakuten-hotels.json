@@ -1902,5 +1902,23 @@
       "src/content/blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/hotel-local-516-gallery.jpg"
     ],
     "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "54152",
+    "name": "厳美渓温泉　滝の湯　いつくし園",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54152/54152.jpg",
+    "localImagePaths": [
+      "src/content/blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/hotel-local-54152-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
   }
 ]
