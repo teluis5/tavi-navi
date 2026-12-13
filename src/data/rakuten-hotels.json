@@ -1516,9 +1516,7 @@
     "yahooUrl": null,
     "jalanUrl": null,
     "ikyuUrl": null,
-    "sourceArticles": [
-      "src/content/articles/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights.mdx"
-    ],
+    "sourceArticles": [],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1460/1460.jpg",
     "localImagePaths": [
       "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-1460-gallery.jpg"
@@ -1882,6 +1880,25 @@
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44888/44888.jpg",
     "localImagePaths": [
       "src/content/blog/yamagata-dokokani-akayu-sake-2nights/hotel-local-44888-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "38764",
+    "name": "越後湯沢温泉　湯沢グランドホテル＜新潟県＞",
+    "categories": [
+      "天然温泉ホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00030577/",
+    "jalanUrl": "https://www.jalan.net/yad322925/",
+    "ikyuUrl": "https://www.ikyu.com/00030577/",
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38764/38764.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-38764-gallery.jpg",
+      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-38764-sake.jpg"
     ],
     "imageLayout": "carousel"
   }
