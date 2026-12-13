@@ -1117,6 +1117,51 @@
         "start": "2026-12-16",
         "end": "2027-03-03"
       }
+    },
+    "32383": {
+      "twoMeals": {
+        "weekday": 15280,
+        "weekend": 17480
+      },
+      "noMeals": {
+        "weekday": 10780,
+        "weekend": 12980
+      },
+      "sampledAt": "2026-12-13T22:56:55.138857+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
+    },
+    "40434": {
+      "twoMeals": {
+        "weekday": 34100,
+        "weekend": 40100
+      },
+      "noMeals": {
+        "weekday": 25500,
+        "weekend": 31500
+      },
+      "sampledAt": "2026-12-13T22:56:55.138857+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
+    },
+    "70848": {
+      "twoMeals": {
+        "weekday": 8750,
+        "weekend": 8750
+      },
+      "noMeals": {
+        "weekday": 9000,
+        "weekend": 9000
+      },
+      "sampledAt": "2026-12-13T22:56:55.138857+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
     }
   }
 }
