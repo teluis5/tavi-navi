@@ -1,0 +1,43 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "rakuten_hotel_40434_gallery",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/40434/gallery.html",
+  "imageSourceUrl": "https://trvimg.r10s.jp/share/image_up/40434/MIDDLE/WQFbxt.jpeg?fit=inside%7C888:498",
+  "retrievedAt": "2026-12-13",
+  "provider": {
+    "nameJa": "楽天トラベル",
+    "official_url": "https://travel.rakuten.co.jp/HOTEL/40434/gallery.html"
+  },
+  "subject": {
+    "titleJa": "奥入瀬渓流ホテル　ｂｙ　星野リゾート：【和室】"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーの明示指示：楽天トラベルの写真はすべて許諾済み"
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "対象宿泊施設の紹介",
+    "terms_url": "https://travel.rakuten.co.jp/HOTEL/40434/gallery.html"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false,
+    "policyVerifiedAt": "2026-12-13",
+    "policyNotes": "ユーザーの明示指示による楽天トラベル写真の利用許諾"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "奥入瀬渓流ホテル　ｂｙ　星野リゾート：【和室】",
+      "caption": "奥入瀬渓流ホテル　ｂｙ　星野リゾート：【和室】（写真提供：楽天トラベル）",
+      "credit": "楽天トラベル"
+    }
+  }
+}

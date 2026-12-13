@@ -79,6 +79,8 @@ export interface TimelineStep {
 
   // 横スワイプ候補（カルーセル）機能
   alternativeLabel?: string; // 短縮ラベル推奨（例: "海鮮丼", "静岡牛", "イタリアン"）
+  syncGroup?: string; // 同じTravelTimeline内の候補を連動する任意のグループ名（候補順は一致。syncKey指定時は順序違いも対応）
+  syncKey?: string; // グループ内で対応する候補キー。全候補に一意のキーを設定すると順序違いも対応
   alternatives?: TimelineStep[]; // スワイプで切り替え可能な代替候補たち
 
   // 全画面スポットカードポップアップ用
@@ -153,6 +155,7 @@ timelineDays.forEach(day => {
                 {hasAlternatives ? (
                   <SpotCarousel
                     options={allOptions}
+                    syncGroup={step.syncGroup}
                     leadHeading={step.leadHeading}
                     trackId={`wide-track-${index}`}
                     incomingStep={!previousHasAlternatives && !previousStep?.connectionGuide ? previousStep : hasIncomingOptions && previousStep ? { title: previousStep.title } : undefined}
@@ -384,6 +387,10 @@ timelineDays.forEach(day => {
       }
 
       // 自動再生を行わず、読者が操作するまで候補を固定する。
+
+      // SpotCarousel owns active slide, tab, dot, and ARIA updates using its geometry-based state.
+      // Keep this legacy ratio-based updater only for older timeline tracks outside SpotCarousel.
+      if (htmlTrack.closest('.spot-carousel-container')) return;
 
       htmlTrack.addEventListener('scroll', () => {
         const slides = htmlTrack.querySelectorAll('.carousel-slide-item');

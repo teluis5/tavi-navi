@@ -1398,5 +1398,473 @@
       "src/content/blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/hotel-local-5284-room.jpg"
     ],
     "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "70848",
+    "name": "ホテルルートイン十和田",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70848/70848.jpg",
+    "localImagePaths": [
+      "src/content/blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/hotel-local-70848-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "40434",
+    "name": "奥入瀬渓流ホテル　ｂｙ　星野リゾート",
+    "categories": [
+      "リゾートホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40434/40434.jpg",
+    "localImagePaths": [
+      "src/content/blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/hotel-local-40434-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "32383",
+    "name": "浅虫温泉　絶景の宿　浅虫さくら観光ホテル",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/aomori-dokokani-shinaomori-sake-asamushi-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32383/32383.jpg",
+    "localImagePaths": [
+      "src/content/blog/aomori-dokokani-shinaomori-sake-asamushi-2nights-3days/hotel-local-32383-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "147604",
+    "name": "旅館　さくら湯",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/yamagata-dokokani-higashine-sake-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147604/147604.jpg",
+    "localImagePaths": [
+      "src/content/blog/yamagata-dokokani-higashine-sake-2nights/hotel-local-147604-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "181081",
+    "name": "ステイインホテル材木栄屋",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/yamagata-dokokani-kaminoyama-sake-food-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/181081/181081.jpg",
+    "localImagePaths": [
+      "src/content/blog/yamagata-dokokani-kaminoyama-sake-food-2nights-3days/hotel-local-181081-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "109376",
+    "name": "肘折温泉　丸屋",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/yamagata-dokokani-shinjo-hijiori-1night-2days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109376/109376.jpg",
+    "localImagePaths": [
+      "src/content/blog/yamagata-dokokani-shinjo-hijiori-1night-2days/hotel-local-109376-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "1460",
+    "name": "越後湯沢　ＨＡＴＡＧＯ井仙",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1460/1460.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-1460-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "6011",
+    "name": "越後湯沢温泉　ＮＡＳＰＡニューオータニ",
+    "categories": [
+      "リゾートホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6011/6011.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-6011-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "1033",
+    "name": "アートホテル上越",
+    "categories": [
+      "シティホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1033/1033.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-1033-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "67349",
+    "name": "ホテル法華クラブ新潟長岡",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-nagaoka-settaya-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67349/67349.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/hotel-local-67349-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "2104",
+    "name": "ホテルニューオータニ長岡",
+    "categories": [
+      "シティホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-nagaoka-settaya-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/2104/2104.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/hotel-local-2104-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "141308",
+    "name": "ＪＲ東日本ホテルメッツ新潟",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/141308/141308.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/hotel-local-141308-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "16683",
+    "name": "ホテル日航新潟",
+    "categories": [
+      "シティホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16683/16683.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/hotel-local-16683-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "5342",
+    "name": "浦佐ホテルオカベ",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-urasa-uonuma-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5342/5342.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/hotel-local-5342-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "176999",
+    "name": "ｒｙｕｇｏｎ",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-urasa-uonuma-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/176999/176999.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/hotel-local-176999-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "29194",
+    "name": "磯部温泉　舌切雀のお宿　ホテル磯部ガーデン",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29194/29194.jpg",
+    "localImagePaths": [
+      "src/content/blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/hotel-local-29194-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "28283",
+    "name": "アパホテル〈高崎駅前〉",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28283/28283.jpg",
+    "localImagePaths": [
+      "src/content/blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/hotel-local-28283-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "67856",
+    "name": "ホテル　ほていや",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67856/67856.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/hotel-local-67856-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "108127",
+    "name": "野沢温泉　旅館　さかや",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108127/108127.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/hotel-local-108127-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "109519",
+    "name": "アパホテル〈軽井沢駅前〉軽井沢荘　（２０２６年５月リニューアル）",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-karuizawa-hoshino-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109519/109519.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-karuizawa-hoshino-sake-2nights-3days/hotel-local-109519-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "19337",
+    "name": "善光寺宿坊　淵之坊",
+    "categories": [
+      "宿坊"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19337/19337.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights/hotel-local-19337-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "806",
+    "name": "ホテルメトロポリタン長野",
+    "categories": [
+      "シティホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/806/806.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights/hotel-local-806-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "187968",
+    "name": "別所温泉　緑屋",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/187968/187968.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/hotel-local-187968-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "516",
+    "name": "上田東急ＲＥＩホテル",
+    "categories": [
+      "シティホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/516/516.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/hotel-local-516-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "54152",
+    "name": "厳美渓温泉　滝の湯　いつくし園",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54152/54152.jpg",
+    "localImagePaths": [
+      "src/content/blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/hotel-local-54152-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "53416",
+    "name": "肘折温泉　大友屋旅館",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/yamagata-dokokani-shinjo-hijiori-1night-2days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53416/53416.jpg",
+    "localImagePaths": [
+      "src/content/blog/yamagata-dokokani-shinjo-hijiori-1night-2days/hotel-local-53416-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
   }
 ]

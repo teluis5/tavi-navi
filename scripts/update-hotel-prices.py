@@ -113,6 +113,7 @@ if existing is not None:
         sys.exit('既存対象期間内に平日・休前日のサンプルを確保できません')
 
 hotels = {}
+skipped_hotel_ids = []
 for hotel_id in sorted(hotel_ids):
     two_meals_weekday = []
     two_meals_weekend = []
@@ -184,7 +185,14 @@ for hotel_id in sorted(hotel_ids):
             'end': sample_dates[-1][0].isoformat(),
         }
         if not any(value for plan in ('twoMeals', 'noMeals') for value in hotels[hotel_id][plan].values()):
-            sys.exit(f'施設 {hotel_id} の対象期間中に料金を取得できませんでした。既存データは更新しません')
+            del hotels[hotel_id]
+            skipped_hotel_ids.append(hotel_id)
+            print(f'施設 {hotel_id} は対象期間の2食付き・素泊まり料金を取得できませんでした', flush=True)
+
+if skipped_hotel_ids:
+    print('対象料金を取得できなかった施設: ' + ', '.join(skipped_hotel_ids), flush=True)
+if existing is not None and not hotels:
+    sys.exit('対象施設の料金を取得できませんでした。既存データは更新しません')
 
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 payload = {

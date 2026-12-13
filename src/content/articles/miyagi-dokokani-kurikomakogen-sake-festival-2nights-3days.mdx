@@ -1,173 +1,403 @@
 ---
-title: "どこかにビューーン！くりこま高原駅から栗原の酒フェス・蔵巡りへ2泊3日"
-description: "2026年の初開催は終了し、次回日程は未発表。酒宴の翌日に宿泊者限定の蔵巡りバスがある場合を想定した、日程条件付き2泊3日案です。"
+title: "どこかにビューーン！くりこま高原駅から若柳・一関・有壁の地酒と郷土料理を巡る2泊3日"
+description: "くりこま高原駅から市民バスとJRで若柳・一関・有壁へ。旧酒蔵の道具、餅料理と地酒、宿場町を巡る車なしの2泊3日です。"
 heroImageAsset: "miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/hero.webp"
-heroImageAlt: "くりこま高原駅の東口に面した駅舎"
+heroImageAlt: "くりこま高原駅の東口"
 pubDate: 2026-12-12
 updatedDate: 2026-12-13
 lang: "ja"
 pref: "miyagi"
 category: "モデルコース"
-season: "次回イベントの開催日発表後のみ"
+season: "冬（2026年12月20〜22日を例示）"
 departure: "tokyo"
 duration: "2泊3日"
-cities: ["栗原市"]
-tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+cities: ["栗原市", "一関市"]
+tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒蔵", "郷土料理", "車なし"]
 draft: false
 ---
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import eventMealPhoto from '../blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/event-meal-sample.webp';
-import eventMealCredit from '../blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/event-meal-sample.webp.source.json';
-import kurikomaTownPhoto from '../blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/kurikoma-iwagasaki-townview.jpg';
-import kurikomaTownCredit from '../blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/kurikoma-iwagasaki-townview.jpg.source.json';
+import kuridenRailcarPhoto from '../blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/kurihara-denen-railway-m153.jpg';
+import kuridenRailcarCredit from '../blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/kurihara-denen-railway-m153.jpg.source.json';
+import sekinoichiWarehousePhoto from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days/sekinoichi-warehouse.webp';
+import sekinoichiWarehouseCredit from '../blog/iwate-dokokani-ichinoseki-sekinoichi-sake-2nights-3days/sekinoichi-warehouse.webp.source.json';
 
-2026年の初開催は、9月12日（土）にマルシェ・酒宴、13日（日）に宿泊者限定の蔵巡りバスツアーが別々に行われ、すでに終了しました。次回の日程・内容は未発表です。以下は同じ順序で開催される場合の条件付き案で、1日目に前泊、2日目に酒宴と対象宿泊施設への宿泊、3日目に蔵巡りバスと帰路を組みます。
+2026年の「栗原の酒フェスティバル」は終了し、次回の日程は未発表です（[宮城県の2026年開催案内](https://www.pref.miyagi.jp/site/nh-khsgsin-e/sakefes.html)）。この記事はフェスの開催を前提にせず、2026年12月20日（日）〜22日（火）のダイヤを例に、栗原の若柳、一関、有壁を公共交通で巡る2泊3日の案に改めました。公式情報をもとにした計画で、現地訪問・予約はしていません。どこかにビューーン！の指定列車や当日の運行で成立しない場合は、日程を組み替えてください。
 
-<TrainCondition text="2026年の初開催は終了済みで、次回日程は未発表です。2026年は9/12にマルシェ・酒宴、9/13に指定宿泊施設の宿泊者限定・事前予約制の蔵巡りバスが別日開催でした。次回も同じ日程構成とは限らないため、開催日・ツアー対象宿・集合解散場所・列車接続を主催者と旅行日別に確認できた場合のみ実施してください。" />
+<TrainCondition text="例示日は2026年12月20日（日）〜22日（火）。列車例はくりこま高原駅9:57着または11:13着で、後者は若柳線11:35発まで22分です。指定列車が11:13より遅く、企画の11:35便と予約昼食につながらない場合は初日の行程を組み直してください。復路は15:57以降の列車例を使います。初日の若柳線は16:23発が休日の最終便。火曜は駅前泊なら9時の直通便、いつくし園泊なら8:30頃の出発と9時の路線バス・10:39のJR接続が必要です。旅館泊は翌朝食を辞退し、返金・振替を見込まず一ノ関駅で別途食べます。" />
 
-次回の開催が決まる前に訪れる場合、駅徒歩約1分のエポカ21観光物産館では、公式案内に栗原の地酒や特産品の販売があります。駅構内の「おみやげ処くりこま」にも宮城・岩手の土産が並びます。物産館の営業と酒の銘柄・在庫を確認し、宿で飲む場合は持込み条件も確認してください。この買物は蔵見学やフェスの代替体験ではなく、下のツアー日程を成立させるものではありません。[エポカ21・観光物産館](https://epoca21.co.jp/facilities)／[おみやげ処くりこま](https://www.livit.jregroup.ne.jp/detail/65)
+日曜は旧くりはら田園鉄道の車両や資料を残すくりでんミュージアムと、予約できれば若柳の直売所のオムライス弁当へ。夜は郷土料理の「はっと」を使ったグラタンを味わいます。月曜は一関の旧仕込蔵で酒造道具を見た後、餅料理に「世嬉の一」の利き酒3種を合わせます。火曜は旧奥州街道の有壁宿を歩き、脇本陣だった萩野酒造の直売時間に合わせます（営業・在庫は要確認）。蔵見学や試飲の約束を置かず、初日は地場の酒・野菜を扱う駅前物産館、最終日は蔵元の売店を訪ねる構成です。2泊することで、休日の若柳線を使う初日、一関で酒と食を楽しむ月曜、蔵元の午前営業に合わせる火曜を分けられます。1泊目は駅前のホテルエポカ、2泊目は駅前に連泊するか、厳美渓温泉のいつくし園に泊まるか選べます。後者は温泉宿で夕食を取れますが、翌朝食を辞退して早く出発するため、有壁の滞在は約30分になります。
 
-## 2泊3日のモデルコース
+2泊目の選択に合わせて、3日目は同じ宿名の朝ルートを選んでください。いつくし園泊は有壁の散策時間が約30分と短くなります。
+
+## 1日目：若柳でくりでんの記憶と地元の昼食
 
 <TravelTimeline days={[
   {
-    "dayNumber": 1,
-    "title": "くりこま高原駅 → ホテルエポカ → 地元食",
-    "steps": [
+    dayNumber: 1,
+    title: '12月20日（日）東京 → くりこま高原 → 若柳 → 駅前泊',
+    steps: [
       {
-        "title": "くりこま高原駅に到着",
-        "points": [
-          "駅に隣接するホテルへ荷物を預け、開催日の案内・会場受付を確認します。"
+        title: '東京から新幹線でくりこま高原駅へ',
+        points: [
+          '12月20日の時刻例は、はやぶさ103号が東京7:56発・くりこま高原9:57着、やまびこ53号が東京8:45発・くりこま高原11:13着です。後者は11:35発の若柳線まで22分です。',
+          'どこかにビューーン！では行先と列車を指定できません。11:13着より後の列車でも11:35発に間に合う可能性はありますが、企画のバスと正午受取の予約昼食につながらない場合は初日の行程を組み直してください。最終バスまで若柳で過ごす計画なので、到着時刻と乗換余裕を実際の指定列車で判断してください。'
         ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "くりこま高原駅 → ホテルエポカ"
-        }
-      },
-      {
-        "title": "ホテルエポカの地元食材ディナーとイベント準備",
-        "image": eventMealPhoto,
-        "imageMetadata": eventMealCredit,
-        "isImageSample": true,
-        "points": [
-          "写真は寿司のイメージで、イベント会場の提供料理ではありません。",
-          "駅隣接のホテルエポカ展望レストランは地元食材を使った季節メニューを案内しています。ディナーの営業日・営業時間・メニューを予約前に確認し、翌日のマルシェと酒宴に備えます。休業日や予約が取れない場合は、駅周辺で営業確認できた飲食店を利用してください。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "くりこま高原駅周辺 → ホテルエポカ"
+        transitDetail: {
+          method: '東北・北海道新幹線',
+          route: '東京駅 → くりこま高原駅',
+          specs: ['2026年12月20日の列車例。指定された列車の発着時刻を優先。']
         },
-        "links": [
-          {
-            "label": "ホテルエポカ・レストラン案内",
-            "href": "https://epoca21.co.jp/restaurant"
-          }
+        links: [
+          { label: 'どこかにビューーン！公式', href: 'https://dokokani-eki-net.com/' },
+          { label: 'JR東日本・はやぶさ103号', href: 'https://timetables.jreast.co.jp/2612/train/025/029871.html' },
+          { label: 'JR東日本・やまびこ53号', href: 'https://timetables.jreast.co.jp/2612/train/010/013351.html' }
         ]
       },
       {
-        "title": "ホテルエポカに宿泊",
-        "categoryLabel": "シティホテル",
-        "hotelData": { "hotelNo": "16180" },
-        "points": [
-          "1泊目はくりこま高原駅隣接のホテルに宿泊。翌日の会場に徒歩で向かえます。朝食、イベント参加条件と宿泊プランを予約時に確認してください。"
+        title: '駅前で地酒を見て、若柳線に乗る',
+        points: [
+          '9:57着の列車なら、10:10〜11:10に駅徒歩約1分のエポカ21観光物産館で、栗原の地酒と産地直送の野菜を見比べられます。11:13着なら店に寄らず、11:35発のバス停へ向かい、買い物は最終日に回します。特定銘柄の在庫や試飲は前提にしません。',
+          'コインロッカーは空きがある場合だけ使い、入らない荷物は携行できる大きさにします。11:35発の栗原市民バス若柳線で若柳中町へ11:49着。日曜の休日欄を確認してください。'
         ],
-        "links": [
+        transitDetail: {
+          method: '徒歩・栗原市民バス若柳線',
+          route: 'くりこま高原駅 → 若柳中町 → わかやなぎ農産物直売所くりでん',
+          specs: ['11:35発 → 11:49着の休日便。直売所は停留所から徒歩約5分。一般運賃は片道200円。']
+        },
+        links: [
+          { label: 'エポカ21観光物産館', href: 'https://epoca21.co.jp/facilities' },
+          { label: 'JR東日本・くりこま高原駅', href: 'https://www.jreast.co.jp/estation/stations/632.html' },
+          { label: '栗原市民バス若柳線・時刻表', href: 'https://www.kuriharacity.jp/w010/010/010/020/001/wakayanagi.pdf' }
+        ]
+      },
+      {
+        title: 'くりでん直売所で昼食を受け取る',
+        points: [
+          '12:00に「わかやなぎ農産物直売所くりでん」で、予約したオムライス弁当を受け取り、店内のイートインで食べます。1個650円。12月20日正午受取分は12月17日までに電話で予約してください。予約は1〜30個、3日前までの案内です。',
+          '予約していない場合は、併設のくりねこ屋が11〜14時に営業しているか確認。月曜・木曜休みのほかイベントによる臨時休業があり、当日のメニューと価格は未確認です。'
+        ],
+        transitDetail: {
+          method: '徒歩',
+          route: 'わかやなぎ農産物直売所くりでん → くりでんミュージアム',
+          specs: ['同じ道路沿いを徒歩で移動。ミュージアムは直売所の道路向かい。']
+        },
+        links: [
+          { label: '栗原市・わかやなぎ農産物直売所くりでん', href: 'https://www.kuriharacity.jp/w018/020/010/060/030/40653.html' },
+          { label: 'くりでんミュージアム・直売所の取材記事', href: 'https://www.kuridenpark.com/post/%E3%82%8F%E3%81%8B%E3%82%84%E3%81%AA%E3%81%8E%E8%BE%B2%E7%94%A3%E7%89%A9%E7%9B%B4%E5%A3%B2%E6%89%80%E3%81%8F%E3%82%8A%E3%81%A7%E3%82%93' }
+        ]
+      },
+      {
+        title: 'くりでんミュージアムで鉄道の記憶をたどる',
+        image: kuridenRailcarPhoto,
+        imageMetadata: kuridenRailcarCredit,
+        points: [
+          '写真は2011年に若柳駅で撮影された、くりはら田園鉄道M153形の記録写真です。現在の展示や車両の運行状況を示す写真ではありません。',
+          '13:00〜15:20を目安に、旧機関車庫・修繕庫の保存車両や工作機械、ジオラマを見学。入館は大人500円、開館10〜17時、最終入館16時、火曜休館です。',
+          '旧若柳駅舎は12月6日から冬季閉鎖中のため、駅舎内部や乗車会は行程に含めません。直売所で餅や惣菜を選ぶ場合は15:25頃に戻り、15:50までに出発。雪や運休見込みがあれば見学を切り上げ、13:33発→13:47着の早いバスを選びます。'
+        ],
+        transitDetail: {
+          method: '徒歩・栗原市民バス若柳線',
+          route: 'くりでんミュージアム → 直売所くりでん → 若柳中町バス停 → くりこま高原駅 → ホテルエポカ',
+          specs: ['16:23発 → 16:37着の休日最終便。これ以降の若柳発バスはありません。バス停の屋根・暖房は未確認のため、防寒して待ちます。']
+        },
+        links: [
+          { label: 'くりでんミュージアム・利用案内', href: 'https://www.kuridenpark.com/guide' },
+          { label: 'くりでんミュージアム・冬季閉鎖のお知らせ', href: 'https://www.kuridenpark.com/' },
+          { label: '栗原市民バス若柳線・時刻表', href: 'https://www.kuriharacity.jp/w010/010/010/020/001/wakayanagi.pdf' }
+        ]
+      },
+      {
+        title: 'ホテルエポカで地元食材の夕食をとり、1泊目',
+        categoryLabel: 'シティホテル',
+        image: 'https://img.travel.rakuten.co.jp/share/HOTEL/16180/16180.jpg',
+        imageCredit: '楽天トラベル',
+        hotelData: { hotelNo: '16180' },
+        points: [
+          '駅に隣接するホテルへ。16:37着後に徒歩で移動し、荷物を置いて休憩します。',
+          '17:30〜19:00を目安に、展望レストランB&Jキッチンで「彩り野菜deはっとグラタン」1,400円を。栗原市は、はっとを小麦粉の郷土料理と紹介し、地元産の季節野菜を使ってフランス料理のグラタンと組み合わせた一皿と説明しています。野菜の内容は季節で変わるため、当日確認してください。夜は17〜21時、注文締切は20:30、第3水曜休みです。特別ディナー実施日は通常メニューの提供を予約時に確認してください。'
+        ],
+        links: [
+          { label: 'ホテルエポカ・宿泊案内', href: 'https://epoca21.co.jp/stay' },
+          { label: 'ホテルエポカ・レストラン営業時間', href: 'https://epoca21.co.jp/restaurant' },
+          { label: 'B&Jキッチン・昼夜メニュー', href: 'https://epoca21.co.jp/news/472' },
+          { label: '栗原市・はっとグラタンの食材と由来', href: 'https://www.kuriharacity.jp/geopark/040/010/170/PAGE000000000000005704.html' }
+        ]
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: '12月21日（月）一関の旧仕込蔵と餅料理、2泊目を選ぶ',
+    steps: [
+      {
+        title: '朝食後、築館一関線で一ノ関駅へ',
+        points: [
+          'ホテルエポカの朝食は7〜9時、最終受付8:30。9:00発の平日便でくりこま高原駅から一関駅前へ10:13着です。',
+          '2泊目にエポカを選ぶ場合は荷物を連泊の部屋へ。いつくし園を選ぶ場合は朝食後にチェックアウトし、小さな荷物を携行します。駅ロッカーは空きがあるときだけ利用。'
+        ],
+        transitDetail: {
+          method: '徒歩・栗原市民バス築館一関線',
+          route: 'ホテルエポカ → くりこま高原駅 → 一関駅前 → 世嬉の一酒造場',
+          specs: ['平日9:00発 → 10:13着。駅西口から酒造場まで徒歩約12分。バス停・乗車場所を当日に確認。']
+        },
+        links: [
+          { label: '栗原市民バス築館一関線・平日時刻表', href: 'https://www.kuriharacity.jp/w010/010/010/020/001/tsukidateichinoseki.pdf' },
+          { label: 'ホテルエポカ・宿泊と朝食', href: 'https://epoca21.co.jp/stay' }
+        ]
+      },
+      {
+        title: '世嬉の一の旧仕込蔵で酒造道具を見る',
+        image: sekinoichiWarehousePhoto,
+        imageMetadata: sekinoichiWarehouseCredit,
+        points: [
+          '写真は世嬉の一酒造場の旧売場倉庫です。酒の民俗文化博物館の館内や、現在の仕込み作業を写したものではありません。',
+          '一ノ関駅西口から徒歩約12分。10:45〜11:35を目安に酒の民俗文化博物館で旧仕込蔵の酒造道具や杜氏部屋を見学し、いちのせき文学の蔵にも立ち寄ります。博物館は9〜17時、大人300円。文学の蔵は無料です。年末年始の休館期間に当たらないか確認してください。'
+        ],
+        transitDetail: {
+          method: '徒歩',
+          route: '世嬉の一酒造場・酒の民俗文化博物館 → 蔵元レストランせきのいち',
+          specs: ['同じ敷地内を移動。']
+        },
+        links: [
+          { label: '世嬉の一・酒の民俗文化博物館', href: 'https://sekinoichi.co.jp/museum/' },
+          { label: '一関市観光協会・酒の民俗文化博物館', href: 'https://www.ichitabi.jp/spot/data.php?p=43' }
+        ]
+      },
+      {
+        title: '蔵元レストランせきのいちで餅料理と地酒',
+        points: [
+          '11:45〜13:00に、果報餅膳2,200円と「世嬉の一」3種の利き酒2,200円を楽しむ例です。餅だれの味を変えながら、純米大吟醸・大吟醸・純米吟醸を比べます。手延べはっと膳1,500円も選べます。酒造りの見学ではなく、旧仕込蔵の展示と食事・試飲を楽しむ行程です。',
+          '営業時間は11〜15時、火・水曜休み。公式紹介ページと予約フォームで締切表示が異なるため、3営業日前までに申し込み、店からの返信で予約成立を確認してください。料理名、セット内容、試飲銘柄は当日の在庫と案内を優先します。'
+        ],
+        transitDetail: {
+          method: '徒歩',
+          route: '酒の民俗文化博物館 → 蔵元レストランせきのいち',
+          specs: ['同じ敷地内を移動。食後は直売所・カフェへ。']
+        },
+        links: [
+          { label: '蔵元レストランせきのいち・料理と予約', href: 'https://sekinoichi.co.jp/cuisine/' },
+          { label: 'せきのいち・予約フォーム', href: 'https://sekinoichi.co.jp/cuisine/reservation/' },
+          { label: '公式メニューPDF（2・3・8ページ）', href: 'https://sekinoichi.co.jp/system/wp-content/uploads/2024/04/b27f6a6fac16a295079aede5bf943db6.pdf' }
+        ]
+      },
+      {
+        title: '直売所とカフェで一関の酒や品を選ぶ',
+        points: [
+          'いつくし園泊なら13:10〜13:50に「せきの市」で酒器、季節の酒や酒粕を使った食品を見て、14:00〜14:35はcafe徳蔵でコーヒー400円の例。15:00までに一ノ関駅前の乗り場へ向かいます。',
+          'ホテルエポカ連泊なら13:15〜14:10に買い物、14:15〜15:05はカフェで休憩。その後は駅前へ戻り、16:10までにバス乗り場を確認します。商品・試飲の種類や料金は当日の案内を確認し、追加の試飲は予算に含めません。'
+        ],
+        transitDetail: {
+          method: '徒歩',
+          route: '蔵元レストランせきのいち → せきの市・cafe徳蔵 → 一ノ関駅前',
+          specs: ['せきの市は9〜18時、cafe徳蔵は10〜17時。旅館泊は15:00、駅前連泊は16:10までに乗り場を確認。']
+        },
+        links: [
+          { label: 'せきのいち・エリアマップ', href: 'https://sekinoichi.co.jp/areamap/' },
+          { label: 'せきの市', href: 'https://sekinoichi.co.jp/market/' },
+          { label: 'cafe徳蔵', href: 'https://sekinoichi.co.jp/cafe/' }
+        ]
+      },
+      {
+        title: '2泊目は駅前連泊か厳美渓温泉を選ぶ',
+        syncGroup: 'kurikoma-stay',
+        alternatives: [
           {
-            "label": "ホテル公式",
-            "href": "https://epoca21.co.jp/"
+            title: 'ホテルエポカに連泊',
+            syncKey: 'epoca',
+            alternativeLabel: '駅前ホテル',
+            categoryLabel: 'シティホテル',
+            image: 'https://img.travel.rakuten.co.jp/share/HOTEL/16180/16180.jpg',
+            imageCredit: '楽天トラベル',
+            hotelData: { hotelNo: '16180' },
+            points: [
+              '一関駅前を16:10までに確認し、16:30発の築館一関線でくりこま高原駅へ17:43着。ホテルに戻って休み、18:15頃からB&Jキッチンで「くりはら野菜の味噌ピザ」1,800円の例。',
+              'レストランの注文締切は20:30。最終便18:40発は駅到着19:53で、締切まで37分しかありません。この便を使う日はホテルの夕食を前提にせず、出発前に一関駅周辺で営業中の夕食先を確認してください。'
+            ],
+            incomingTransitDetail: {
+              method: '徒歩・栗原市民バス築館一関線',
+              route: 'cafe徳蔵 → 一関駅前 → くりこま高原駅 → ホテルエポカ',
+              specs: ['16:30発 → 17:43着。15:05のカフェ後、駅までの徒歩と待ち時間を取ります。バス運賃は片道200円。']
+            },
+            links: [
+              { label: 'ホテルエポカ・宿泊案内', href: 'https://epoca21.co.jp/stay' },
+              { label: '栗原市民バス築館一関線・平日時刻表', href: 'https://www.kuriharacity.jp/w010/010/010/020/001/tsukidateichinoseki.pdf' },
+              { label: 'B&Jキッチン・営業時間', href: 'https://epoca21.co.jp/restaurant' }
+            ]
+          },
+          {
+            title: '厳美渓温泉 いつくし園',
+            syncKey: 'itsukushien',
+            alternativeLabel: '温泉旅館',
+            categoryLabel: '温泉旅館',
+            image: 'https://trvimg.r10s.jp/share/image_up/54152/origin/c9cd0bc9c499217bb35fac0dd55094c68a7dc2f5.47.9.26.3.jpg?fit=inside%7C888:498',
+            imageCredit: '楽天トラベル',
+            hotelData: { hotelNo: '54152' },
+            points: [
+              '一ノ関駅前西口⑨のりばから15:30発→厳美渓15:51着の岩手県交通バスを利用。停留所から宿まで徒歩約5分に冬の余裕を加え、16:05頃の到着を見込みます。次の16:30発→16:51着もありますが、宿までの歩行と夕食に余裕を取りたい案です。',
+              'やよい亭の渓流側禁煙和室8〜10畳、トイレ付き・室内風呂なし。冬季海鮮鍋の夕朝食付きプランで、18時頃の夕食開始を希望し、宿が指定する時刻に従います。最終開始は19:30。温泉は15〜24時、翌5〜9時の案内です。飲酒後の入浴は避けてください。',
+              '翌朝の朝食は利用しない旨を予約時に伝えます。返金や振替は見込まず、一ノ関駅で別の朝食を取る計画です。'
+            ],
+            incomingTransitDetail: {
+              method: '徒歩・岩手県交通バス',
+              route: 'cafe徳蔵 → 一ノ関駅前西口⑨のりば → 厳美渓 → いつくし園',
+              specs: ['15:30発 → 15:51着、片道540円。乗り場の位置変更や当日の案内を確認。停留所から宿まで徒歩約5分。']
+            },
+            links: [
+              { label: 'いつくし園・公式', href: 'https://www.itsukushien.co.jp/' },
+              { label: 'いつくし園・楽天トラベルの宿泊プラン', href: 'https://hotel.travel.rakuten.co.jp/hotelinfo/plan/54152' },
+              { label: '岩手県交通・一ノ関駅前のりば', href: 'https://www.iwatekenkotsu.co.jp/pdf/ichinoseki_sta_260525.pdf' },
+              { label: '岩手県交通・厳美渓線の平日時刻表', href: 'https://www.iwatekenkotsu.co.jp/pdf/timetable/33_ichinoseki/33100_genbikei-mizuyama_w_20260613.pdf' }
+            ]
           }
         ]
       }
     ]
   },
   {
-    "dayNumber": 2,
-    "title": "栗原のマルシェ・酒宴、対象宿泊施設に宿泊",
-    "steps": [
+    dayNumber: 3,
+    title: '12月22日（火）有壁の旧街道と萩野酒造の直売',
+    steps: [
       {
-        "title": "マルシェと事前予約制の酒宴",
-        "points": [
-          "2026年はくりこま高原駅東側ロータリー周辺で12:00〜17:00にマルシェ、駅隣接のホテルエポカ21で18:00〜20:00に事前予約制の酒宴が行われました。次回も同じ会場・時間とは限らないため、案内が出たら予約方法、試飲条件、食事、開催時刻を確認します。"
-        ],
-        "links": [
+        title: '前夜の宿に合わせて有壁へ移動',
+        syncGroup: 'kurikoma-stay',
+        alternatives: [
           {
-            "label": "宮城県・2026年初開催の案内",
-            "href": "https://www.pref.miyagi.jp/site/nh-khsgsin-e/sakefes.html"
+            title: 'ホテルエポカ連泊の朝',
+            syncKey: 'epoca',
+            alternativeLabel: '駅前ホテルから直通バス',
+            categoryLabel: '路線バス',
+            points: [
+              '7時からホテルの朝食を取り、8:25頃チェックアウト。駅ロッカーは空きがある場合だけ使い、それ以外は小さな荷物を携行します。',
+              '平日9:00発の築館一関線でくりこま高原駅から有壁駅前へ9:51着。徒歩と冬の余裕を取り、10時頃から旧街道へ向かいます。この便を逃した場合の代替交通は確認できていないため、有壁へ向かう前提を外してください。'
+            ],
+            transitDetail: {
+              method: '徒歩・栗原市民バス築館一関線',
+              route: 'ホテルエポカ → くりこま高原駅 → 有壁駅前',
+              specs: ['平日9:00発 → 9:51着。乗車前に時刻と乗り場を再確認。']
+            },
+            links: [
+              { label: '栗原市民バス築館一関線・平日時刻表', href: 'https://www.kuriharacity.jp/w010/010/010/020/001/tsukidateichinoseki.pdf' }
+            ]
+          },
+          {
+            title: 'いつくし園から一ノ関駅を経由する朝',
+            syncKey: 'itsukushien',
+            alternativeLabel: '温泉旅館からバス・JR',
+            categoryLabel: '路線バス・JR',
+            points: [
+              '旅館の朝食は利用せず、返金や振替は見込みません。8:30頃のチェックアウトが可能か宿泊プランで確認し、停留所まで徒歩約5分。小さな荷物を持って出発します。',
+              '9:00発→9:21着の瑞山線で一ノ関駅前へ。9:35〜10:05は駅構内のなの花一ノ関駅店で「鶏・金色揚げそば」を食べ、10:15までに改札へ。10:39発→10:45着の東北本線で有壁駅へ向かい、冬の歩行を含め10:55頃に旧街道へ着く見込みです。',
+              '揚げそばの630円は2026年8月の利用記録と取材記事にある参考額です。公式価格表には掲載がないため、店頭価格を優先します。有壁での散策・買い物は約30分となるので、時間をかけて歩きたい場合は駅前連泊を選んでください。'
+            ],
+            transitDetail: {
+              method: '徒歩・岩手県交通バス・JR東北本線',
+              route: 'いつくし園 → 厳美渓 → 一ノ関駅前 → 有壁駅',
+              specs: ['厳美渓9:00発 → 一ノ関駅前9:21着、片道540円。JR10:39発 → 有壁10:45着、乗車券210円。遅延時は接続を保証できません。']
+            },
+            links: [
+              { label: '岩手県交通・瑞山線の平日時刻表（2ページ）', href: 'https://www.iwatekenkotsu.co.jp/pdf/timetable/33_ichinoseki/33100_genbikei-mizuyama_w_20260613.pdf' },
+              { label: 'JR東日本・一ノ関駅発の列車時刻', href: 'https://timetables.jreast.co.jp/2612/train/045/046351.html' },
+              { label: 'なの花一ノ関駅店', href: 'https://www.livit.jregroup.ne.jp/detail/626' },
+              { label: '鶏・金色揚げそばの参考価格（利用記録）', href: 'https://tabelog.com/iwate/A0303/A030301/3007831/dtlrvwlst/B534660559/' },
+              { label: 'テレビ岩手・駅そばの取材', href: 'https://teleiwaya.tvi.jp/article/gourmet_168809772318657' }
+            ]
           }
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "くりこま高原駅周辺 → マルシェ会場 → ホテルエポカ21",
-          "specs": [
-            "次回の会場・受付場所を確認"
-          ]
-        }
+        ]
       },
       {
-        "title": "3日目の蔵巡りバス対象宿に宿泊",
-        "categoryLabel": "主催者指定の宿泊施設",
-        "points": [
-          "2026年の蔵巡りバスは指定宿泊施設の宿泊者限定でした。ホテルエポカが次回の対象施設になるかは未確認です。次回の対象宿一覧・予約条件を主催者に確認し、対象施設に予約が取れない場合は3日目のバスツアーを旅程に入れません。"
+        title: '有壁の旧宿場を歩き、萩野酒造で地酒を選ぶ',
+        image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/JR_East_Arikabe_Station_building%2C_Miyagi_Pref.jpg/960px-JR_East_Arikabe_Station_building%2C_Miyagi_Pref.jpg',
+        imageCredit: 'Mister0124 / Wikimedia Commons（CC BY-SA 4.0）',
+        points: [
+          '写真は2023年撮影のJR有壁駅舎です。駅舎の写真で、萩野酒造や旧本陣内部を写したものではありません。',
+          '駅前の佐藤庄助胸像から旧奥州街道を歩き、旧本陣の門は公道から眺めます。内部は非公開のため敷地に入りません。向かいの脇本陣が萩野酒造で、「萩の鶴」「日輪田」の蔵元です。',
+          'ホテルエポカ泊は10:00〜11:25、いつくし園泊は10:55〜11:25を目安にします。萩野酒造の店頭販売案内は9:30〜12:00、13:00〜17:00。営業が確認できれば、蔵元の「萩の鶴」「日輪田」の銘柄を売店で探す立ち寄りです。火曜の午前に営業する予定ですが、臨時休業や変更があるため訪問前に確認してください。一般の蔵見学は原則不可。試飲や特定銘柄の在庫も確約しません。'
         ],
-        "links": [
-          {
-            "label": "ホテルエポカ21公式",
-            "href": "https://epoca21.co.jp/"
-          }
-        ],
-        "transitDetail": {
-          "method": "徒歩または主催者指定の移動",
-          "route": "酒宴会場 → 次回のツアー対象宿",
-          "specs": [
-            "対象宿と酒宴後の移動を確認"
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "dayNumber": 3,
-    "title": "宿泊者限定の蔵巡りバスと帰路",
-    "steps": [
-      {
-        "title": "栗駒岩ヶ崎の町並みを眺めて、蔵巡りバスへ",
-        "image": kurikomaTownPhoto,
-        "imageMetadata": kurikomaTownCredit,
-        "points": [
-          "写真は2005年撮影の栗原市栗駒・岩ヶ崎の町並み遠景です。栗駒山、イベント会場、蔵巡りバスの車内や経路を写したものではありません。",
-          "2026年は8:00〜13:30のツアーでした。次回の日程・訪問蔵・集合解散場所・食事や試飲の内容・予約方法を主催者の案内で確認してください。ツアー終了後に駅へ戻る公共交通と、指定列車に間に合うかも旅行日別に確認します。"
-        ],
-        "transitDetail": {
-          "method": "主催者手配バス・公共交通",
-          "route": "対象宿 → 参加蔵 → 解散場所 → くりこま高原駅",
-          "specs": [
-            "次回ツアーの経路・解散時刻・駅への接続を確認"
-          ]
-        }
+        transitDetail: {
+          method: '徒歩・栗原市民バス築館一関線',
+          route: '萩野酒造・旧有壁宿本陣 → 有壁駅前 → くりこま高原駅',
+          specs: ['有壁駅前11:52発 → くりこま高原駅12:43着。一般運賃は片道200円。停留所へ11:35頃までに戻り、屋根や暖房を当てにせず防寒。']
+        },
+        links: [
+          { label: '有壁駅舎の写真・Wikimedia Commons', href: 'https://commons.wikimedia.org/wiki/File:JR_East_Arikabe_Station_building,_Miyagi_Pref.jpg' },
+          { label: '写真ライセンス・CC BY-SA 4.0', href: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+          { label: '宮城県・旧有壁宿本陣', href: 'https://www.pref.miyagi.jp/soshiki/bunkazai/kuni-siseki11.html' },
+          { label: '宮城県酒造組合・萩野酒造', href: 'https://miyagisake.jp/kuramoto/hagino/' },
+          { label: '萩野酒造・営業時間と販売案内', href: 'https://www.hagino-shuzou.co.jp/profile.php' },
+          { label: '栗原市民バス築館一関線・平日時刻表', href: 'https://www.kuriharacity.jp/w010/010/010/020/001/tsukidateichinoseki.pdf' }
+        ]
       },
       {
-        "title": "くりこま高原駅から帰路へ",
-        "points": [
-          "指定列車の発車時刻に合わせて駅へ戻ります。ツアー終了後に接続できる列車がない日程では、帰路を組める旅行日に変更します。"
+        title: '駅前で栗原の昼食と買い物をして帰路へ',
+        points: [
+          '12:43にくりこま高原駅へ戻ったら、13:00〜14:00はB&Jキッチンで「国産豚肉とくりはら野菜のペペロンチーノ」1,300円の例。2026年4月15日掲載の店メニューにある価格です。栗原の野菜を使った一皿で昼の旅を締め、当日の内容と価格を確認して注文します。昼の注文締切は14時です。',
+          '14:00〜15:15は駅徒歩約1分の観光物産館で地酒や土産を選び、荷物を回収。15:57発の新幹線に備えて駅へ戻ります。13:52発のバスを使った場合はくりこま高原駅14:43着となるため、昼食と買い物を省いて帰路を優先してください。'
+        ],
+        transitDetail: {
+          method: '徒歩',
+          route: 'B&Jキッチン → 観光物産館 → くりこま高原駅',
+          specs: ['物産館から駅へ徒歩約1分。帰路の指定列車に合わせて駅へ戻ります。']
+        },
+        links: [
+          { label: 'B&Jキッチン・2026年4月15日掲載メニュー', href: 'https://epoca21.co.jp/news/472' },
+          { label: 'B&Jキッチン・営業時間', href: 'https://epoca21.co.jp/restaurant' },
+          { label: 'エポカ21観光物産館', href: 'https://epoca21.co.jp/facilities' }
+        ]
+      },
+      {
+        title: 'やまびこ62号で東京へ',
+        points: [
+          '2026年12月22日の時刻例は、くりこま高原駅15:57発→東京駅18:24着。実際に指定された復路列車に合わせて駅へ戻ります。'
+        ],
+        transitDetail: {
+          method: '東北新幹線',
+          route: 'くりこま高原駅 → 東京駅'
+        },
+        links: [
+          { label: 'JR東日本・やまびこ62号', href: 'https://timetables.jreast.co.jp/2612/train/060/062711.html' }
         ]
       }
     ]
   }
 ]} />
 
-## 予約前に確認
+## 現地費用の目安
 
-- 2026年の初開催は終了済みです。次回開催日・日程構成は未発表であり、記事の行程は次回プログラムが発表された後に成立条件を再確認するための案です。
-- 2026年は9月12日（土）にマルシェと酒宴、13日（日）に指定宿泊施設宿泊者限定の蔵巡りバスが別日開催でした。DAY2に酒宴と蔵巡りをまとめないでください。
-- 次回の対象宿、宿泊日、酒宴会場、バス集合・解散場所、ツアー終了後の駅への移動は未確定です。指定宿が確認できない場合は、蔵巡りバスを含む行程は保留します。
-- 旅行日が決まったら、どこかにビューーン！の指定列車と会場・ツアー後の公共交通接続を確認してください。
-- 計画根拠（2026年12月12日確認。営業時間・交通・予約枠は旅行日に再確認）：
-- [宮城県：栗原の酒フェスティバル2026初開催案内](https://www.pref.miyagi.jp/site/nh-khsgsin-e/sakefes.html)
-- [ホテルエポカ公式](https://epoca21.co.jp/)
+2026年12月13日に確認した、2026年12月20〜22日・大人2名1室の表示を使った試算です。下表は1人分、最後の行だけ2名分です。宿泊料金は空室・プラン・予約条件で変わり、予約確定額ではありません。
 
-<TransitBookingHub destination="くりこま高原" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
+| 項目 | ホテルエポカに連泊 | いつくし園に1泊 |
+| --- | ---: | ---: |
+| 1泊目・ホテルエポカ（朝食付き） | 6,300円 | 6,300円 |
+| 2泊目（朝食付き／夕朝食付き） | 6,300円 | 10,000円 |
+| 入湯税 | 0円 | 150円 |
+| 日曜の昼食・夕食 | 2,050円 | 2,050円 |
+| 月曜の昼食・利き酒・喫茶 | 4,800円 | 4,800円 |
+| 月曜の夕食 | 1,800円 | 宿泊プランに含む |
+| 火曜の朝食 | 宿泊プランに含む | 630円（参考価格） |
+| 火曜の昼食 | 1,300円 | 1,300円 |
+| 栗原市民バス | 1,200円（6回） | 800円（4回） |
+| 岩手県交通 | 0円 | 1,080円（往復） |
+| JR東北本線 | 0円 | 210円 |
+| くりでんミュージアム・酒の民俗文化博物館 | 800円 | 800円 |
+| **1人分の現地費用** | **24,550円** | **28,120円** |
+| **2名分の現地費用** | **49,100円** | **56,240円** |
+
+ホテルエポカは、禁煙エキストラツイン・カジュアル朝食付き、2泊の室料合計25,200円（2名分）の表示例です。片方のベッドは簡易ベッドです。いつくし園はやよい亭の渓流側禁煙和室、冬季海鮮鍋の夕朝食付きプランで2名1室合計20,000円の例。いつくし園の翌朝食を辞退しても返金や振替は見込まず、駅そばの630円は2026年8月の利用記録・取材例による参考額として別計上しました。実際の価格は現地で確認してください。価格確認に使った予約ページ：[ホテルエポカ 12月20〜22日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/16180?f_nen1=2026&f_tuki1=12&f_hi1=20&f_nen2=2026&f_tuki2=12&f_hi2=22&f_otona_su=2&f_heya_su=1)、[ホテルエポカ 12月20〜21日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/16180?f_nen1=2026&f_tuki1=12&f_hi1=20&f_nen2=2026&f_tuki2=12&f_hi2=21&f_otona_su=2&f_heya_su=1)、[いつくし園 12月21〜22日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/54152?f_nen1=2026&f_tuki1=12&f_hi1=21&f_nen2=2026&f_tuki2=12&f_hi2=22&f_otona_su=2&f_heya_su=1)。
+
+どこかにビューーン！の往復は1人6,000 JRE POINTを別枠とし、新幹線代の現金換算は含めていません。東京での朝食、帰着後の夕食、ロッカー、土産、追加の飲食、代替交通も合計外です。弁当の代替注文や店頭在庫など、未確定の費用を合計に足していません。
+
+## 予約・訪問前に確認
+
+- **新幹線と日程**：例示は2026年12月20日（日）〜22日（火）。列車例は9:57着または11:13着で、後者は若柳線11:35発まで22分です。11:13着より後の指定列車でも11:35便に間に合う可能性はありますが、企画のバスと正午受取の予約昼食につながらないときは初日の行程を組み直してください。復路は15:57以降の列車例を使います。どこかにビューーン！では列車を選べないため、指定列車と接続を確認してください。
+- **若柳線と冬季運行**：日曜の11:35発・16:23発、火曜の9:00発・11:52発は表の曜日欄を確認。休日最終便を逃した場合、若柳から後続バスはありません。雪や道路規制・運休・大幅遅延では記載の接続を保証できません。
+- **昼食の弁当**：12月20日正午受取分は12月17日までに直売所へ電話予約（0228-32-7707）。未予約時のくりねこ屋は営業日と当日メニューを確認してください。
+- **世嬉の一の予約**：レストランは火・水曜休み。予約期限の案内がページ間で異なるため、3営業日前を目安に申し込み、店からの返信で成立を確認。営業時間、料理と利き酒セットの提供を旅行日に再確認してください。
+- **宿の比較**：ホテルエポカといつくし園は、12月13日の大人2名1室表示を使った例です。空室、料金、夕食時刻、朝食条件を予約時に確認。いつくし園泊では朝食辞退を事前に伝え、返金・振替を計算に入れないでください。
+- **有壁と萩野酒造**：旧本陣内部は非公開です。公道から門を眺め、敷地に入らないでください。萩野酒造は一般の蔵見学を原則受け入れておらず、臨時休業・店頭商品の変更があります。訪問前に営業を確認し、閉まっていた場合は買い物を省いて駅へ戻ります。
+- **冬の歩行と待ち時間**：旧若柳駅舎は12月6日から冬季閉鎖中です。若柳・有壁のバス停に屋根や暖房があるとは限らないため、防寒と滑りにくい靴を用意してください。駅前ホテル泊で火曜9時の有壁行きバスを逃した場合、代替便は企画確認できていません。いつくし園泊で朝の9時便に乗れない場合は、有壁を省いて厳美渓10:40発→一関駅前11:01着の瑞山線と、一関駅前11:30発→くりこま高原駅12:43着の築館一関線が運行するか確認し、帰路を優先します。道路規制時はこの代替接続も保証されません。
+
+<TransitBookingHub destination="くりこま高原・一関" station="くりこま高原駅" pref="miyagi" ticketType="dokokani" />
 <RelatedCourseCards pref="miyagi" currentSlug="miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days" />
-

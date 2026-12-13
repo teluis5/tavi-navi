@@ -1,0 +1,43 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "rakuten_hotel_28283_gallery",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/28283/gallery.html",
+  "imageSourceUrl": "https://trvimg.r10s.jp/share/image_up/28283/origin/ba229ec6cc7b418d60b91f1df8a35af4284f5abe.47.9.26.3.jpg?fit=inside%7C888:498",
+  "retrievedAt": "2026-12-13",
+  "provider": {
+    "nameJa": "楽天トラベル",
+    "official_url": "https://travel.rakuten.co.jp/HOTEL/28283/gallery.html"
+  },
+  "subject": {
+    "titleJa": "アパホテル〈高崎駅前〉：【2026年2月客室設備リニューアル】シングルルーム"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーの明示指示：楽天トラベルの写真はすべて許諾済み"
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "対象宿泊施設の紹介",
+    "terms_url": "https://travel.rakuten.co.jp/HOTEL/28283/gallery.html"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false,
+    "policyVerifiedAt": "2026-12-13",
+    "policyNotes": "ユーザーの明示指示による楽天トラベル写真の利用許諾"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "アパホテル〈高崎駅前〉：【2026年2月客室設備リニューアル】シングルルーム",
+      "caption": "アパホテル〈高崎駅前〉：【2026年2月客室設備リニューアル】シングルルーム（写真提供：楽天トラベル）",
+      "credit": "楽天トラベル"
+    }
+  }
+}

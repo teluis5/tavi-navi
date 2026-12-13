@@ -7,6 +7,7 @@ export interface Props {
   options: TimelineStep[];
   leadHeading?: string;
   trackId?: string;
+  syncGroup?: string;
   incomingStep?: TimelineStep;
   outgoingStep?: TimelineStep;
 }
@@ -16,6 +17,7 @@ const {
   leadHeading,
   incomingStep,
   outgoingStep,
+  syncGroup,
   trackId = `carousel-track-${Math.random().toString(36).slice(2, 9)}`,
 } = Astro.props;
 
@@ -48,7 +50,7 @@ function cleanText(text?: string): string {
 }
 ---
 
-<div class="spot-carousel-container" data-track-id={trackId}>
+<div class="spot-carousel-container" data-track-id={trackId} data-sync-group={syncGroup?.trim() || undefined}>
   {incomingStep && !incomingVaries && options[0] && <TransitStepBlock {...incomingTransit(options[0])} />}
   {incomingVaries && <div class="carousel-transit-panels">{options.map((option, index) => (
     <div data-carousel-incoming aria-hidden={index !== 0 ? 'true' : 'false'} inert={index !== 0}><TransitStepBlock {...incomingTransit(option)} /></div>
@@ -67,6 +69,7 @@ function cleanText(text?: string): string {
           class={`swipe-tab-btn ${optIdx === 0 ? 'is-active' : ''}`}
           aria-pressed={optIdx === 0 ? 'true' : 'false'}
           data-slide-index={optIdx}
+          data-sync-key={opt.syncKey}
         >
           {cleanText(opt.alternativeLabel) || cleanText(opt.title) || `候補${optIdx + 1}`}
         </button>
@@ -125,98 +128,236 @@ function cleanText(text?: string): string {
 </div>
 
 <script>
+  interface SyncPeer {
+    track: HTMLElement;
+    slides: HTMLElement[];
+    keys: string[];
+  }
+
+  interface SyncConfig {
+    peers: SyncPeer[];
+    keyMode: boolean;
+    initialIndex: number;
+  }
+
+  interface PendingSync {
+    index: number;
+    timer: number;
+  }
+
+  const pendingSync = new WeakMap<HTMLElement, PendingSync>();
+
+  function getScrollBehavior(): ScrollBehavior {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  }
+
+  function getClosestSlideIndex(track: HTMLElement, slides: HTMLElement[]): number {
+    if (slides.length === 0) return -1;
+    const trackRect = track.getBoundingClientRect();
+    const center = trackRect.left + trackRect.width / 2;
+    let closestIndex = 0;
+    let closestDistance = Number.POSITIVE_INFINITY;
+
+    slides.forEach((slide, index) => {
+      const rect = slide.getBoundingClientRect();
+      const distance = Math.abs(center - (rect.left + rect.width / 2));
+      if (distance < closestDistance) {
+        closestDistance = distance;
+        closestIndex = index;
+      }
+    });
+
+    return closestIndex;
+  }
+
+  function buildSyncConfigs(): Map<HTMLElement, SyncConfig> {
+    const configs = new Map<HTMLElement, SyncConfig>();
+
+    document.querySelectorAll<HTMLElement>('.tavinavi-timeline-wide').forEach((scope) => {
+      const groups = new Map<string, HTMLElement[]>();
+      const scopedCarousels = Array.from(scope.querySelectorAll<HTMLElement>('.spot-carousel-container'));
+
+      scopedCarousels.forEach((container) => {
+        const groupName = container.dataset.syncGroup?.trim();
+        if (!groupName) return;
+        const members = groups.get(groupName) ?? [];
+        members.push(container);
+        groups.set(groupName, members);
+      });
+
+      groups.forEach((containers) => {
+        const members = containers.map((container) => {
+          const track = container.querySelector<HTMLElement>('.peeking-carousel-track');
+          const slides = track ? Array.from(track.querySelectorAll<HTMLElement>('.carousel-slide-item')) : [];
+          const tabs = Array.from(container.querySelectorAll<HTMLButtonElement>('.swipe-tab-btn'));
+          return {
+            container,
+            track,
+            slides,
+            keys: tabs.map((tab) => tab.dataset.syncKey?.trim() ?? ''),
+          };
+        });
+
+        const firstCount = members[0]?.slides.length ?? 0;
+        const countsMatch = members.length > 1
+          && firstCount > 1
+          && members.every((member) => member.track && member.slides.length === firstCount);
+        const anyKeys = members.some((member) => member.keys.some((key) => key.length > 0));
+        const completeUniqueKeys = members.every((member) => (
+          member.keys.length === member.slides.length
+          && member.keys.length === firstCount
+          && member.keys.every((key) => key.length > 0)
+          && new Set(member.keys).size === member.keys.length
+        ));
+        const firstKeys = members[0]?.keys ?? [];
+        const matchingKeySets = completeUniqueKeys
+          && members.every((member) => firstKeys.length === member.keys.length
+            && firstKeys.every((key) => member.keys.includes(key)));
+        const canSync = countsMatch && (!anyKeys || (completeUniqueKeys && matchingKeySets));
+        const leaderKey = canSync && anyKeys ? firstKeys[0] : '';
+
+        members.forEach((member) => {
+          const peers = canSync
+            ? members
+              .filter((candidate) => candidate.container !== member.container)
+              .map((candidate) => ({
+                track: candidate.track!,
+                slides: candidate.slides,
+                keys: candidate.keys,
+              }))
+            : [];
+          const keyedIndex = leaderKey ? member.keys.indexOf(leaderKey) : 0;
+          configs.set(member.container, {
+            peers,
+            keyMode: canSync && anyKeys,
+            initialIndex: Math.max(0, keyedIndex),
+          });
+        });
+      });
+    });
+
+    return configs;
+  }
+
   function setupSpotCarousels() {
-    const containers = document.querySelectorAll('.spot-carousel-container');
+    const syncConfigs = buildSyncConfigs();
+    const containers = document.querySelectorAll<HTMLElement>('.spot-carousel-container');
 
     containers.forEach((container) => {
       const track = container.querySelector<HTMLElement>('.peeking-carousel-track');
       const tabs = container.querySelectorAll<HTMLButtonElement>('.swipe-tab-btn');
       const tabScroll = container.querySelector<HTMLElement>('.swipe-tab-scroll');
       const dots = container.querySelectorAll<HTMLElement>('.indicator-dot');
-      const slides = container.querySelectorAll<HTMLElement>('.carousel-slide-item');
+      const slides = Array.from(container.querySelectorAll<HTMLElement>('.carousel-slide-item'));
       const incomingPanels = container.querySelectorAll<HTMLElement>('[data-carousel-incoming]');
       const outgoingPanels = container.querySelectorAll<HTMLElement>('[data-carousel-outgoing]');
 
-      if (!track || slides.length === 0) return;
-      if (track.dataset.carouselReady) return;
+      if (!track || slides.length === 0 || track.dataset.carouselReady) return;
       track.dataset.carouselReady = 'true';
 
-      const updateActive = (idx: number, scrollTab = false) => {
-        tabs.forEach((tab, i) => {
-          const isActive = i === idx;
+      const syncConfig = syncConfigs.get(container) ?? { peers: [], keyMode: false, initialIndex: 0 };
+      const choiceKeys = Array.from(tabs).map((tab) => tab.dataset.syncKey?.trim() ?? '');
+
+      const updateActive = (index: number, scrollTab = false, behavior: ScrollBehavior = getScrollBehavior()) => {
+        const activeIndex = Math.max(0, Math.min(slides.length - 1, index));
+
+        tabs.forEach((tab, tabIndex) => {
+          const isActive = tabIndex === activeIndex;
           tab.classList.toggle('is-active', isActive);
           tab.setAttribute('aria-pressed', isActive ? 'true' : 'false');
           if (isActive && scrollTab && tabScroll) {
             const targetScroll = tab.offsetLeft - tabScroll.clientWidth / 2 + tab.clientWidth / 2;
-            tabScroll.scrollTo({ left: Math.max(0, targetScroll), behavior: 'smooth' });
+            tabScroll.scrollTo({ left: Math.max(0, targetScroll), behavior });
           }
         });
 
-        dots.forEach((dot, i) => {
-          dot.classList.toggle('is-active', i === idx);
+        dots.forEach((dot, dotIndex) => {
+          dot.classList.toggle('is-active', dotIndex === activeIndex);
         });
 
-        slides.forEach((slide, i) => {
-          const active = i === idx;
-          if (!active && slide.contains(document.activeElement)) track.focus({ preventScroll: true });
-          slide.classList.toggle('is-active-slide', active);
-          slide.inert = !active;
-          slide.setAttribute('aria-hidden', String(!active));
+        slides.forEach((slide, slideIndex) => {
+          const isActive = slideIndex === activeIndex;
+          if (!isActive && slide.contains(document.activeElement)) track.focus({ preventScroll: true });
+          slide.classList.toggle('is-active-slide', isActive);
+          slide.inert = !isActive;
+          slide.setAttribute('aria-hidden', String(!isActive));
         });
+
         [...incomingPanels, ...outgoingPanels].forEach((panel) => {
           const panels = panel.hasAttribute('data-carousel-incoming') ? incomingPanels : outgoingPanels;
-          const inactive = panels[idx] !== panel;
+          const inactive = panels[activeIndex] !== panel;
           panel.setAttribute('aria-hidden', String(inactive));
           panel.inert = inactive;
         });
       };
 
-      updateActive(0);
 
-      // タブクリック：画面全体の縦スクロールを一切巻き込まず、トラック内のみ横スクロール
+
+      const syncToPeers = (index: number) => {
+        if (syncConfig.peers.length === 0) return;
+        const sourceKey = syncConfig.keyMode ? choiceKeys[index] : '';
+
+        syncConfig.peers.forEach((peer) => {
+          const peerIndex = syncConfig.keyMode ? peer.keys.indexOf(sourceKey) : index;
+          const peerSlide = peer.slides[peerIndex];
+          if (!peerSlide || getClosestSlideIndex(peer.track, peer.slides) === peerIndex) return;
+
+          const previous = pendingSync.get(peer.track);
+          if (previous) window.clearTimeout(previous.timer);
+          const timer = window.setTimeout(() => {
+            if (pendingSync.get(peer.track)?.timer === timer) pendingSync.delete(peer.track);
+          }, 1500);
+          pendingSync.set(peer.track, { index: peerIndex, timer });
+          peer.track.scrollTo({ left: peerSlide.offsetLeft, behavior: getScrollBehavior() });
+        });
+      };
+
+      const initialIndex = Math.min(syncConfig.initialIndex, slides.length - 1);
+      updateActive(initialIndex, initialIndex > 0, 'auto');
+      if (initialIndex > 0) {
+        track.scrollTo({ left: slides[initialIndex].offsetLeft, behavior: 'auto' });
+      }
+
       tabs.forEach((tab) => {
         tab.addEventListener('click', () => {
-          const idx = Number(tab.dataset.slideIndex);
-          if (slides[idx]) {
-            track.scrollTo({ left: slides[idx].offsetLeft, behavior: 'smooth' });
-            updateActive(idx, true);
-          }
+          const index = Number(tab.dataset.slideIndex);
+          if (!slides[index]) return;
+          track.scrollTo({ left: slides[index].offsetLeft, behavior: getScrollBehavior() });
         });
       });
 
-      // スクロール検知：初回読み込み時やページ遷移時の誤爆自動スクロールを完全防止
-      let scrollTimer: any;
-      let isUserInteracting = false;
-
-      track.addEventListener('touchstart', () => { isUserInteracting = true; }, { passive: true });
-      track.addEventListener('mousedown', () => { isUserInteracting = true; }, { passive: true });
+      let scrollTimer: number | undefined;
+      let activeIndex = initialIndex;
 
       track.addEventListener('scroll', () => {
-        clearTimeout(scrollTimer);
-        scrollTimer = setTimeout(() => {
-          const trackRect = track.getBoundingClientRect();
-          const trackCenter = trackRect.left + trackRect.width / 2;
+        const visibleIndex = getClosestSlideIndex(track, slides);
+        if (visibleIndex >= 0 && visibleIndex !== activeIndex) {
+          activeIndex = visibleIndex;
+          updateActive(activeIndex, true);
+        }
 
-          let closestIdx = 0;
-          let minDiff = Infinity;
+        if (scrollTimer !== undefined) window.clearTimeout(scrollTimer);
+        scrollTimer = window.setTimeout(() => {
+          const settledIndex = getClosestSlideIndex(track, slides);
+          if (settledIndex < 0) return;
 
-          slides.forEach((slide, i) => {
-            const slideRect = slide.getBoundingClientRect();
-            const slideCenter = slideRect.left + slideRect.width / 2;
-            const diff = Math.abs(trackCenter - slideCenter);
-            if (diff < minDiff) {
-              minDiff = diff;
-              closestIdx = i;
-            }
-          });
+          const pending = pendingSync.get(track);
+          const wasSynchronized = pending?.index === settledIndex;
+          if (pending) {
+            window.clearTimeout(pending.timer);
+            pendingSync.delete(track);
+          }
 
-          updateActive(closestIdx, isUserInteracting);
+          if (settledIndex !== activeIndex) {
+            activeIndex = settledIndex;
+            updateActive(activeIndex, true);
+          }
+          if (!wasSynchronized) syncToPeers(settledIndex);
         }, 50);
       }, { passive: true });
     });
   }
 
-  // 初回実行とAstroページ遷移対応
   setupSpotCarousels();
   document.addEventListener('astro:page-load', setupSpotCarousels);
 </script>
@@ -345,5 +486,15 @@ function cleanText(text?: string): string {
     width: 18px;
     border-radius: 3px;
     background: #111827;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .swipe-tab-btn,
+    .indicator-dot {
+      transition: none;
+    }
+    .peeking-carousel-track,
+    .swipe-tab-scroll {
+      scroll-behavior: auto;
+    }
   }
 </style>

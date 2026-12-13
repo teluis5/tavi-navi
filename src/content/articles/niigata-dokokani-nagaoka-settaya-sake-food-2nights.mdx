@@ -1,12 +1,12 @@
 ---
 title: "どこかにビューーン！長岡・摂田屋で醸造文化と地酒｜車なし2泊3日"
-description: "長岡駅を起点に、宮内駅から徒歩で摂田屋の吉乃川・醸蔵や発酵の町並みを訪ねる2泊3日。休館日と飲食店の営業を確認しながら、長岡の地酒と郷土食を楽しみます。"
+description: "2026年12月20〜22日の時刻表をもとに、長岡駅から宮内・摂田屋を鉄道と徒歩で巡る2泊3日。吉乃川の醸蔵、発酵料理、長岡の地酒と郷土食を楽しみ、駅近のシティホテルとビジネスホテルを比較します。"
 pubDate: 2026-12-12
 updatedDate: 2026-12-13
 lang: "ja"
 pref: "niigata"
 category: "モデルコース"
-season: "通年（施設休館日を確認）"
+season: "冬（積雪・休館日を確認）"
 departure: "tokyo"
 duration: "2泊3日"
 cities: ["nagaoka"]
@@ -26,42 +26,362 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 
+<TrainCondition text="この行程は2026年12月20日（日）〜22日（火）の時刻表に合わせ、初日10:44までに長岡駅へ到着し、最終日14:49以降に長岡駅を出発できることが成立条件です。どこかにビューーン！は希望の列車を指定できないため、行先・列車決定後に条件を満たす便か確認してください。大雪・運休、歩道の積雪で移動できない場合は成立を見込めません。酒蔵や試飲を含むため、飲酒後の運転はしない行程です。" />
 
-<TrainCondition text="摂田屋の吉乃川・醸蔵は火曜休館です。開館日や試飲条件、長岡駅から宮内駅へのJR接続を旅行日ごとに確認してください。周辺の飲食店は曜日・営業時間が未確定のため、地酒を扱う店を予約前に選びます。酒蔵・施設の見学を含む場合は飲酒後に運転しない計画にしてください。" />
+2026年12月20日（日）〜22日（火）、長岡駅に10:44までに着き、最終日に14:49以降の列車で帰る2泊3日の例です。長岡駅周辺の郷土料理と地酒、宮内駅から歩いて巡る摂田屋の醸造文化を組み合わせました。レンタカーは使いません。2泊は同じ宿に泊まり、駅近のシティホテルとビジネスホテルを比較します。
 
-長岡の地酒と発酵文化を、長岡駅周辺と摂田屋で味わう2泊3日です。2日目はJRで宮内駅へ移動し、徒歩で吉乃川「醸蔵」と摂田屋の町並みを訪ねます。火曜休館を避け、昼食・夕食の店は旅行日の営業を確認して組み立ててください。
+旅程は2026年12月号の時刻表と、確認時点で案内されている通常営業時間をもとにしています。別の日に旅行する場合は列車時刻、曜日ごとの休館・営業、季節限定メニューを組み直してください。冬の徒歩枠には駅構内や雪道の余裕を含めていますが、降雪状況や運行乱れによっては予定どおり進められません。
 
-## 1日目：長岡駅周辺で地酒と郷土食
+## 1日目：長岡駅周辺でへぎそばと発酵食
 
 <TravelTimeline days={[
-  { dayNumber: 1, title: "長岡駅 → 駅周辺の食と地酒 → 長岡泊", steps: [
-    { leadHeading: "初日の夕食は割烹魚仙で長岡の地酒を", areaLabel: "長岡駅・殿町", title: "割烹 魚仙", categoryLabel: "郷土料理・地酒", points: ["長岡観光ナビは地酒の種類が豊富な店として紹介。掲載営業時間は17:00〜23:00、日曜定休", "到着時刻に合わせて予約し、旅行日の営業・提供銘柄を確認。日曜は別の営業店を選ぶ"], links: [{ label: "長岡観光ナビ・駅周辺グルメ（割烹魚仙）", href: "https://nagaoka-navi.or.jp/gourmet/station/area" }, { label: "長岡観光ナビ・長岡の地酒", href: "https://nagaoka-navi.or.jp/feature/SAKE/sake" }] },
-    { leadHeading: "駅への近さとホテルの過ごし方を比べる", areaLabel: "長岡駅周辺", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
-      { alternativeLabel: "シティホテル", title: "ホテルニューオータニ長岡", image: "https://img.travel.rakuten.co.jp/share/HOTEL/2104/2104.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "2104" }, categoryLabel: "シティホテル", areaLabel: "長岡駅東口側", points: ["長岡駅から徒歩圏。駅周辺の飲食店へ徒歩で移動しやすい", "公式施設案内と宿泊プラン、食事条件を予約時に確認"], links: [{ label: "長岡観光ナビ・施設案内", href: "https://nagaoka-navi.or.jp/reserve/41964" }] },
-      { alternativeLabel: "ビジネスホテル", title: "ホテル法華クラブ新潟長岡", image: "https://img.travel.rakuten.co.jp/share/HOTEL/67349/67349.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "67349" }, categoryLabel: "ビジネスホテル", areaLabel: "長岡駅大手口から徒歩約1分", points: ["大手口から徒歩約1分。初日・最終日の駅移動を短くしやすい", "公式アクセスで出口・館内案内を確認"], links: [{ label: "ホテル法華クラブ新潟長岡公式アクセス", href: "https://www.hokke.co.jp/niigata-nagaoka/access.html" }] }
-    ] }
+  { dayNumber: 1, title: "東京 → 長岡駅 → 郷土料理と発酵食 → 長岡泊", steps: [
+    {
+      leadHeading: "08:48東京発 → 10:44長岡着",
+      areaLabel: "上越新幹線",
+      title: "とき309号で長岡へ",
+      categoryLabel: "鉄道",
+      points: ["時刻表上の例は東京08:48発・長岡10:44着。どこかにビューーン！の割当列車を選ぶことはできません。", "この到着条件を満たす便が割り当てられない場合、この行程は成立しません。"], links: [{ label: "とき309号・時刻表", href: "https://timetables.jreast.co.jp/2612/train/050/052421.html" }]
+    },
+    {
+      leadHeading: "10:44〜11:10　駅で荷物を整理",
+      areaLabel: "長岡駅",
+      title: "駅ロッカーまたは宿のクロークを手配",
+      categoryLabel: "駅・荷物",
+      points: ["駅の改札外2階、お忘れ物センター横付近にロッカーの案内があります。現地でMサイズを使う場合の参照料金は1台1日500円。", "空きは保証されません。ロッカーが満杯なら小型荷物で歩くか、事前予約を確保。ニューオータニのクロークを使う場合は駅からホテルへ先に荷物を預け、11:10までに長岡小嶋屋本店へ向かえる場合に限ります。"],
+      links: [{ label: "長岡駅の構内案内", href: "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1085" }, { label: "駅ロッカー位置の案内", href: "https://ekinavi-net.jp/ja/kotsu/nagaoka-eki/" }, { label: "ロッカー料金・予約案内", href: "https://pocket.pulseapp.jp/lockers/nagaoka/" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "長岡駅ロッカー → 本店／ニューオータニのクローク → 本店",
+        specs: ["駅ロッカー利用は大手口から徒歩約5分の本店へ。11:10までに荷物処理を終え、11:30まで20分の徒歩枠を取ります。", "ニューオータニのクローク利用はホテルに荷物を置いてから本店へ向かう分岐。11:10を超える場合は昼食予約・以後の時程を調整できるときに限ります。"],
+        links: [{ label: "長岡小嶋屋本店", href: "https://nagaokakojimaya.owst.jp/" }]
+      }
+    },
+    {
+      leadHeading: "11:30〜12:45　へぎそばと吉乃川",
+      areaLabel: "殿町",
+      title: "長岡小嶋屋本店",
+      categoryLabel: "昼食・日本酒",
+      points: ["駅ビル内の支店ではなく殿町の本店へ。天へぎ2,486円と、厳選辛口 吉乃川150ml 671円を昼食に。", "通常案内は11:00〜22:00、水曜休（祝日を除く）。日曜の席は事前予約推奨です。"],
+      links: [{ label: "店舗・営業案内・予約", href: "https://nagaokakojimaya.owst.jp/" }, { label: "天へぎ", href: "https://nagaokakojimaya.owst.jp/foods" }, { label: "吉乃川150ml", href: "https://nagaokakojimaya.owst.jp/drinks" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "長岡小嶋屋本店 → 河井継之助記念館",
+        specs: ["大手口を経由する徒歩移動に25分枠を設定。冬は歩道の状態を見て出発してください。"],
+        links: [{ label: "河井継之助記念館", href: "https://nagaoka-navi.or.jp/spot/5992" }]
+      }
+    },
+    {
+      leadHeading: "13:10〜14:10　長岡の幕末史をたどる",
+      areaLabel: "長岡市長町",
+      title: "河井継之助記念館",
+      categoryLabel: "歴史・文化",
+      points: ["生家跡の記念館で、長岡藩政や河井継之助に関する資料を見学。長岡駅から徒歩約8分の案内です。", "大人200円、10:00〜17:00（入館16:30まで）。火曜休、祝日の場合は翌平日休。年末年始12月29日〜1月3日も休館です。"],
+      links: [{ label: "施設案内・休館日", href: "https://nagaoka-navi.or.jp/spot/5992" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "河井継之助記念館 → 長岡駅・CoCoLo長岡",
+        specs: ["14:10から駅方面へ戻り、14:30までの移動枠を計画。駅構内の移動も見込んでいます。"]
+      }
+    },
+    {
+      leadHeading: "14:30〜15:00　長岡の味噌・醤油を見比べる",
+      areaLabel: "CoCoLo長岡",
+      title: "ぽんしゅ館 長岡驛店の発酵調味料売場",
+      categoryLabel: "発酵文化・買い物",
+      points: ["駅売場で新潟の味噌・醤油などを見て、長岡の食文化を予習。駅ロッカー利用者は宿へ向かう前に長岡駅で荷物を回収します。", "ニューオータニのクローク利用者は駅で回収せず、宿へ向かって荷物を受け取り、そのままチェックイン。食料品の営業時間と在庫は当日の売場で確認してください。"],
+      links: [{ label: "ぽんしゅ館 長岡驛店", href: "https://www.ponshukan.com/nagaoka/" }]
+    },
+    {
+      leadHeading: "15:15チェックイン・17:35出発　宿は2連泊",
+      areaLabel: "長岡駅周辺",
+      title: "駅近の宿を選ぶ",
+      categoryLabel: "宿泊",
+      alternatives: [
+        {
+          alternativeLabel: "シティホテル",
+          title: "ホテルニューオータニ長岡",
+          categoryLabel: "シティホテル",
+          areaLabel: "長岡駅東口から徒歩約2分",
+          hotelData: { hotelNo: 2104 },
+          points: ["12月20日から同じ部屋に2連泊する条件で比較。チェックイン14:00、チェックアウト11:00。朝食は6:30〜9:30の案内です。", "前後の荷物は1階クロークに預けられる案内があります。初日の夕食・日本料理 胡蝶へは館内移動で向かえます。価格・空室は未確認です。"],
+          links: [{ label: "楽天トラベルの宿泊プラン", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/2104" }, { label: "アクセス・チェックイン・荷物", href: "https://travel.rakuten.co.jp/HOTEL/2104/CUSTOM/GW2104201011190236.html" }, { label: "館内レストラン 胡蝶", href: "https://www.nagaoka-newotani.co.jp/restaurant/kochou.html" }],
+          incomingTransitDetail: {
+            method: "徒歩",
+            route: "ぽんしゅ館・長岡駅 → ホテルニューオータニ長岡（クローク荷物の受取・チェックイン）",
+            specs: ["東口側へ徒歩約2分の案内。15:00から15:15までチェックインの移動枠を取ります。"]
+          },
+          transitDetail: {
+            method: "館内移動",
+            route: "ホテルニューオータニ長岡 → 1階 日本料理 胡蝶",
+            specs: ["18:00予約に合わせて17:50ごろ館内移動。食事代は宿泊プランに含めず別会計です。"]
+          }
+        },
+        {
+          alternativeLabel: "ビジネスホテル",
+          title: "ホテル法華クラブ新潟長岡",
+          categoryLabel: "ビジネスホテル",
+          areaLabel: "長岡駅大手口から徒歩約1分",
+          hotelData: { hotelNo: 67349 },
+          points: ["12月20日から同じ部屋に2連泊する条件で比較。チェックイン15:00、チェックアウト10:00。朝食は6:30〜10:00（最終入店9:30）の案内です。", "人工温泉の浴場があります。宿泊前後の荷物預かりは前提にせず、駅ロッカー等を手配してください。価格・空室は未確認です。"],
+          links: [{ label: "楽天トラベルの宿泊プラン", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/67349" }, { label: "公式アクセス", href: "https://www.hokke.co.jp/niigata-nagaoka/access.html" }, { label: "朝食案内", href: "https://www.hokke.co.jp/niigata-nagaoka/breakfast.html" }, { label: "浴場・館内案内", href: "https://www.hokke.co.jp/niigata-nagaoka/faq.html" }],
+          incomingTransitDetail: {
+            method: "徒歩",
+            route: "ぽんしゅ館・長岡駅 → ホテル法華クラブ新潟長岡",
+            specs: ["大手口から徒歩約1分の案内。15:00から15:15までチェックインの移動枠を取ります。"]
+          },
+          transitDetail: {
+            method: "徒歩・駅構内経由",
+            route: "ホテル法華クラブ新潟長岡 → 長岡駅 → ホテルニューオータニ長岡・胡蝶",
+            specs: ["17:35に宿を出発し、18:00の予約まで25分の移動枠を取ります。積雪や駅構内の通行状況を確認してください。"]
+          }
+        }
+      ]
+    },
+    {
+      leadHeading: "18:00〜19:30　長岡の発酵食を夕食に",
+      areaLabel: "ホテルニューオータニ長岡",
+      title: "日本料理 胡蝶「ながおか発酵食御膳」",
+      categoryLabel: "夕食・発酵料理",
+      points: ["1人4,000円、税・サービス料込。12月の例は舞茸とブロッコリーの塩麹白和え、佐渡サーモン味噌柚庵焼きなど。宿泊プランには含まれません。", "夜17:00〜21:00、料理L.O.20:30。TableCheckまたは電話0258-37-2102で事前予約推奨。料理指定時は前日取消50％、当日100％の案内です。"],
+      links: [{ label: "胡蝶・営業時間", href: "https://www.nagaoka-newotani.co.jp/restaurant/kochou.html" }, { label: "ながおか発酵食御膳", href: "https://www.nagaoka-newotani.co.jp/restaurant/article.html?id=626" }, { label: "予約", href: "https://www.tablecheck.com/ja/shops/newotani-nagaoka-kochou/reserve" }],
+      transitDetail: {
+        method: "徒歩・館内移動（宿泊先により異なる）",
+        route: "胡蝶 → ニューオータニ館内／長岡駅構内を経由して法華クラブへ",
+        specs: ["ニューオータニ泊は館内へ。法華クラブ泊は駅の東口から大手口側へ戻ります。計画では19:55までに宿へ戻る想定です。"]
+      }
+    }
   ]},
-  { dayNumber: 2, title: "長岡駅 → 宮内駅 → 摂田屋 → 長岡駅", steps: [
-    { leadHeading: "JRで宮内駅へ移動し、徒歩で醸蔵へ", areaLabel: "長岡市摂田屋", title: "吉乃川の酒蔵・醸蔵", image: imgNagaokaYoshinogawa, imageMetadata: metaNagaokaYoshinogawa, categoryLabel: "酒蔵・発酵文化", points: ["醸蔵は9:30〜16:30、SAKEバーの注文は16:00まで。火曜・年末年始休み、月曜または火曜が祝日の場合は翌水曜休み。入館無料、試飲は有料", "宮内駅から徒歩約10分。10名未満は予約不要、10名以上は要予約の案内。摂田屋の散策コースは徒歩約0.8km・約60分が目安"], transitDetail: { method: "徒歩", route: "吉乃川・醸蔵 → 摂田屋の町並み・食事先", specs: ["飲食店の場所と営業を事前に確認。"] }, links: [{ label: "醸蔵・長岡観光ナビ", href: "https://nagaoka-navi.or.jp/spot/41987" }, { label: "摂田屋徒歩コース", href: "https://nagaoka-navi.or.jp/feature/settaya60/settaya" }] },
-    { leadHeading: "発酵食や長岡の地酒を昼食・夕食に", areaLabel: "摂田屋または長岡駅周辺", title: "摂田屋の町並み（料理や店舗の写真ではありません）", image: imgNagaokaSettaya, imageMetadata: metaNagaokaSettaya, isImageSample: true, categoryLabel: "発酵食", points: ["食事処は営業日・昼夜の営業・酒類提供を確認して選ぶ。醸蔵の試飲後に徒歩またはJRで長岡駅へ戻る", "夕食は駅周辺に戻しておくと、宿までの移動を短くしやすい"], links: [{ label: "長岡観光ナビ・地酒と飲食情報", href: "https://nagaoka-navi.or.jp/feature/SAKE/sake" }] }
+  { dayNumber: 2, title: "長岡駅 → 宮内駅 → 摂田屋を徒歩で巡る → 長岡泊", steps: [
+    {
+      leadHeading: "07:30朝食・09:20宿を出発",
+      areaLabel: "長岡駅周辺",
+      title: "朝食後、JR信越本線で宮内駅へ",
+      categoryLabel: "朝食・鉄道",
+      points: ["長岡駅09:57発→宮内駅10:02着の普通列車を使う例。運賃は片道160円、往復320円です。", "宿から長岡駅へ歩き、乗車前に切符と当日の運行を確認。時刻表は2026年12月号の例です。"],
+      links: [{ label: "JR信越本線・時刻表", href: "https://timetables.jreast.co.jp/2612/train/000/002731.html" }, { label: "長岡〜宮内の運賃", href: "https://ekitan.com/rail-company/2/fare/sf-3643/st-3745" }],
+      transitDetail: {
+        method: "JR信越本線",
+        route: "長岡駅 09:57 → 宮内駅 10:02",
+        specs: ["片道160円。宮内駅で降りた後は摂田屋まで徒歩。宿から駅までの徒歩時間は選んだホテルと積雪状況を見込んでください。"]
+      }
+    },
+    {
+      leadHeading: "10:25〜10:40　宮内から醸造の町並みへ",
+      areaLabel: "摂田屋・旧三国街道",
+      title: "越のむらさきの社屋・煉瓦煙突を公道から見る",
+      image: imgNagaokaSettaya,
+      imageMetadata: metaNagaokaSettaya,
+      isImageSample: true,
+      categoryLabel: "醸造文化・町歩き",
+      points: ["宮内駅から徒歩約10分の案内に、雪道などを含め23分枠を設定。越のむらさきの建物と煉瓦煙突は公道から見学します。", "写真は摂田屋の町並みの例で、越のむらさきの社屋そのものではありません。平日の通常案内は9:00〜17:00です。"],
+      links: [{ label: "摂田屋徒歩コース", href: "https://nagaoka-navi.or.jp/feature/settaya60/settaya" }, { label: "越のむらさき", href: "https://nagaoka-navi.or.jp/spot/10160" }, { label: "長岡市エリアマップ", href: "https://www.city.nagaoka.niigata.jp/kankou/pamphlet/file/ar01g.pdf#page=4" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "越のむらさき → WILLOW HOUSE（旧三国街道沿い）",
+        specs: ["昼食予約の11:00に間に合うよう、徒歩移動に20分の枠を取っています。訪問先の位置と積雪を当日確認してください。"]
+      }
+    },
+    {
+      leadHeading: "11:00〜12:30　薪火と発酵料理の昼食",
+      areaLabel: "摂田屋",
+      title: "WILLOW HOUSE「薪火と発酵のコース」",
+      categoryLabel: "昼食・発酵料理",
+      points: ["1人4,800円税込、全6品のコース。季節野菜の発酵ポタージュ、自家製ぬか漬けとパルメザンチーズなど。12月21日（月）は昼食提供期間内の例です。", "11:00の予約枠確保が成立条件。火曜休、昼11:00〜16:00。予約は90分制でカード情報登録・店舗払い。"],
+      links: [{ label: "店舗情報・営業日", href: "https://nagaoka-navi.or.jp/spot/42660" }, { label: "コース予約・条件", href: "https://www.tablecheck.com/ja/shops/willowhouse-nagaoka/reserve" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "WILLOW HOUSE → 吉乃川 酒ミュージアム 醸蔵",
+        specs: ["昼食後に20分の徒歩枠を取ります。予約時間の終了、会計、冬の歩道状況に応じて余裕を調整してください。"],
+        links: [{ label: "酒ミュージアム 醸蔵", href: "https://yoshi1548.jp/johgura/" }]
+      }
+    },
+    {
+      leadHeading: "12:50〜13:45　酒器・ラベル・酒造りの歴史を見る",
+      areaLabel: "摂田屋",
+      title: "吉乃川 酒ミュージアム 醸蔵",
+      image: imgNagaokaYoshinogawa,
+      imageMetadata: metaNagaokaYoshinogawa,
+      categoryLabel: "酒蔵ミュージアム・試飲",
+      points: ["常倉のトラスや酒器・ラベルの展示を見て、売店とSAKEバーへ。入館無料、試飲は別料金。写真は吉乃川の建物・看板と設備で、仕込み蔵の見学写真ではありません。", "9:30〜16:30、バー注文は16:00まで。火曜休（火曜祝日は翌水曜休）・年末年始休。10名未満は予約不要、10名以上は要予約です。"],
+      links: [{ label: "吉乃川・醸蔵公式", href: "https://yoshi1548.jp/johgura/" }, { label: "開館・試飲案内", href: "https://nagaoka-navi.or.jp/spot/41987" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "吉乃川・醸蔵 → 旧機那サフラン酒製造本舗",
+        specs: ["徒歩約3分の道のりに、施設間の見学を含め10分の枠を取ります。"]
+      }
+    },
+    {
+      leadHeading: "13:55〜14:25　鏝絵の蔵と米蔵を見学",
+      areaLabel: "摂田屋",
+      title: "旧機那サフラン酒製造本舗",
+      categoryLabel: "歴史的建造物",
+      points: ["鏝絵蔵の外観と米蔵を見学。9:00〜17:00、火曜休、入場無料。鏝絵蔵から米蔵まで徒歩約2分です。", "庭園と離れ座敷は12〜3月閉鎖。サフラン酒は現在製造されていないため、試飲や製造見学は行程に含めていません。"],
+      links: [{ label: "施設・冬季公開案内", href: "https://settaya-miyauchi.jp/kinasaffron/" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "旧機那サフラン酒製造本舗・米蔵 → 長谷川酒造",
+        specs: ["徒歩約12分の案内に、移動・道順確認の20分枠を加えています。"]
+      }
+    },
+    {
+      leadHeading: "14:45〜15:00　平日の直売時間に地酒を探す",
+      areaLabel: "摂田屋",
+      title: "長谷川酒造の直売所",
+      categoryLabel: "酒蔵直売",
+      points: ["平日13:00〜16:00の直売時間内に、越後雪紅梅や一心を探します。銘柄と在庫は当日確認してください。", "冬季休止の案内があるため、蔵見学や有料試飲は含めません。問い合わせ先は0258-32-0270です。"],
+      links: [{ label: "長谷川酒造・店舗情報", href: "https://nagaoka-navi.or.jp/spot/7058" }, { label: "蔵見学・試飲の案内", href: "https://sekkobai.jp/topics/" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "長谷川酒造 → 宮内駅",
+        specs: ["酒蔵公式の目安は徒歩約20分。15:25までに駅へ着くよう25分の移動枠を取り、15:44発に乗車します。"]
+      }
+    },
+    {
+      leadHeading: "15:44宮内発 → 15:49長岡着",
+      areaLabel: "JR信越本線",
+      title: "宮内駅から長岡駅へ戻る",
+      categoryLabel: "鉄道",
+      points: ["時刻表上の例は宮内15:44発・長岡15:49着。乗り遅れた場合は上越線16:26発・16:30着の便も計画上の候補です。", "列車時刻・運行状況を当日確認してください。"],
+      links: [{ label: "宮内15:44発の時刻表", href: "https://timetables.jreast.co.jp/2612/train/035/039631.html" }, { label: "上越線16:26発の候補", href: "https://timetables.jreast.co.jp/2612/train/045/045841.html" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "長岡駅 → 2連泊中の宿",
+        specs: ["宿に戻って休憩。ニューオータニは東口側、法華クラブは大手口側のため、駅構内を通る経路と雪道の時間を見込んでください。"]
+      }
+    },
+    {
+      leadHeading: "17:35宿を出発・18:00〜19:30夕食",
+      areaLabel: "長岡駅大手口",
+      title: "新潟酒飯 越後の風",
+      categoryLabel: "夕食・新潟の地酒",
+      points: ["月曜17:00〜23:00、料理L.O.22:00・飲料L.O.22:30。長岡駅大手口から徒歩約3分。席予約推奨、席のみの当日取消料は1人3,000円の案内です。", "2人で極厚ブリ刺し4切1,680円、特製タレカツ980円、きりざい610円を分け、お通し500円と久保田 千寿1合1,220円を各自注文する例は1人3,355円。"],
+      links: [{ label: "店舗・営業時間・予約", href: "https://echigonokaze.owst.jp/" }, { label: "料理メニュー", href: "https://echigonokaze.owst.jp/foods" }, { label: "久保田 千寿", href: "https://echigonokaze.owst.jp/drinks" }],
+      transitDetail: {
+        method: "徒歩・駅構内経由",
+        route: "越後の風 → 長岡駅 → 宿泊先",
+        specs: ["ニューオータニは東口側、法華クラブは大手口側へ戻ります。19:55までに宿へ戻る計画ですが、積雪時は余裕を見てください。"]
+      }
+    }
   ]},
-  { dayNumber: 3, title: "長岡駅周辺で食・土産を選び帰路へ", steps: [
-    { leadHeading: "長岡駅ビルで地酒と郷土料理を買い、帰路へ", areaLabel: "長岡駅", title: "ぽんしゅ館 長岡驛店・CoCoLo長岡", image: imgNagaokaPonshukan, imageMetadata: metaNagaokaPonshukan, categoryLabel: "地酒・ご当地グルメ", points: ["CoCoLo長岡2階の物販は9:00〜19:30。唎酒番所は9:30〜19:15（L.O.19:00）、1,000円でコイン5枚とおちょこを借り、最大5杯の利き酒を楽しめます", "唎酒番所は20歳未満と子ども連れは入場不可。改札前の買物・食事は指定列車の発車に余裕を持って切り上げます"], links: [{ label: "ぽんしゅ館 長岡驛店・唎酒番所", href: "https://www.ponshukan.com/nagaoka/" }, { label: "長岡観光ナビ・地酒と郷土料理", href: "https://nagaoka-navi.or.jp/gourmet/sake/top" }] }
+  { dayNumber: 3, title: "長岡の戦災史と唎酒 → 郷土食 → 東京", steps: [
+    {
+      leadHeading: "07:30朝食・08:40チェックアウト",
+      areaLabel: "長岡駅周辺",
+      title: "荷物を預けて大手口から出発",
+      categoryLabel: "朝食・荷物",
+      points: ["朝食後08:40にチェックアウト。ニューオータニは荷物を館内クロークへ預けて資料館へ。法華クラブは宿での預かりを前提にせず、駅ロッカーへ荷物を置いてから大手口へ向かいます。", "駅ロッカーは空き状況を確認。昼食後は預け先に戻って回収するため、12:35〜13:15の移動枠も確保します。Mサイズの参照料金は1日500円です。"],
+      links: [{ label: "長岡駅ロッカー案内", href: "https://ekinavi-net.jp/ja/kotsu/nagaoka-eki/" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "ニューオータニのクローク → 資料館／長岡駅ロッカー → 資料館",
+        specs: ["ニューオータニ泊は荷物をクロークに預けて東口から資料館へ。法華クラブ泊は駅ロッカーへ荷物を預けた後、大手口へ歩きます。", "資料館は駅大手口から徒歩約10分の案内。08:40のチェックアウトから09:10の入館まで、荷物の預け入れと冬の徒歩を含めて進む計画です。"]
+      }
+    },
+    {
+      leadHeading: "09:10〜10:05　空襲と市街地の変遷を知る",
+      areaLabel: "長岡市坂之上町3丁目",
+      title: "長岡戦災資料館",
+      categoryLabel: "歴史・文化",
+      points: ["長岡空襲と市街地の歴史を資料でたどります。9:00〜16:30、入館は16:00まで、月曜休（祝日は翌日休）、入館無料。", "最終日は火曜日のため通常開館日の例です。展示や臨時休館の案内を直前に確認してください。"],
+      links: [{ label: "長岡戦災資料館", href: "https://nagaokasensai.net/" }, { label: "長岡駅からの案内", href: "https://nagaoka-navi.or.jp/spot/42094" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "長岡戦災資料館 → CoCoLo長岡・ぽんしゅ館",
+        specs: ["10:05に見学を終え、駅まで20分の移動枠。"]
+      }
+    },
+    {
+      leadHeading: "10:25〜11:05　新潟の酒を少量ずつ飲み比べ",
+      areaLabel: "CoCoLo長岡2階",
+      title: "ぽんしゅ館 長岡驛店・唎酒番所",
+      image: imgNagaokaPonshukan,
+      imageMetadata: metaNagaokaPonshukan,
+      categoryLabel: "日本酒・試飲",
+      points: ["1,000円でコイン5枚とおちょこを借り、最大5杯を試飲できます。20歳未満と子ども連れは入場できません。9:30〜19:15（L.O.19:00）。", "写真は店内に並ぶ新潟の日本酒で、唎酒機の写真ではありません。物販は9:00〜19:30の案内です。"],
+      links: [{ label: "ぽんしゅ館 長岡驛店・営業時間", href: "https://www.ponshukan.com/nagaoka/" }, { label: "写真提供・長岡のぽんしゅ館", href: "https://niigata-kankou.or.jp/photo/detail_3012.html" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "CoCoLo長岡 → レストランナカタ",
+        specs: ["大手口から徒歩約8分の案内に、信号や冬の歩行余裕を加え25分枠。11:30の開店に合わせます。"]
+      }
+    },
+    {
+      leadHeading: "11:30〜12:35　長岡の洋風カツを昼食に",
+      areaLabel: "長岡市大手通",
+      title: "レストランナカタ",
+      categoryLabel: "昼食・長岡洋食",
+      points: ["火曜11:30開店の平日ランチで、カツカレーと洋風カツ丼ケチャップのハーフ＆ハーフ1,020円を。", "電話0258-34-3305。開店直後の混み具合や販売状況は当日確認してください。"],
+      links: [{ label: "レストランナカタ・紹介とメニュー", href: "https://niigata-kankou.or.jp/blog/detail_1591.html" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "レストランナカタ → 長岡駅ロッカー／ホテルニューオータニのクローク → 長岡駅",
+        specs: ["12:35に昼食を終え、13:15まで40分の移動・回収枠。ロッカー利用は駅へ直行して回収。ニューオータニのクローク利用は東口のホテルへ寄って荷物を受け取り、駅へ戻ります。", "積雪や駅構内の混雑で遅れた場合は駅での買い物を短縮し、14:10の改札到着を優先してください。"]
+      }
+    },
+    {
+      leadHeading: "13:15〜14:00　荷物回収・土産選び",
+      areaLabel: "長岡駅",
+      title: "駅で調味料・地酒を選ぶ",
+      categoryLabel: "買い物・帰路準備",
+      points: ["ロッカー利用者は駅で荷物を回収。ニューオータニのクローク利用者は12:35〜13:15に東口の宿へ寄って荷物を受け取り、13:15から駅で買い物を始めます。", "味噌・醤油・日本酒などを選び、14:10までに改札へ。14:49発より前の列車ではなく、指定便の時刻と乗り場を再確認してください。"],
+      links: [{ label: "CoCoLo長岡", href: "https://www.ponshukan.com/nagaoka/" }],
+      transitDetail: {
+        method: "徒歩",
+        route: "CoCoLo長岡 → 新幹線改札",
+        specs: ["14:10までに改札へ。発車前の駅構内移動と乗車準備の時間を確保します。"]
+      }
+    },
+    {
+      leadHeading: "14:49長岡発 → 16:28東京着",
+      areaLabel: "上越新幹線",
+      title: "とき324号で帰路へ",
+      categoryLabel: "鉄道",
+      points: ["時刻表上の例は長岡14:49発・東京16:28着。長岡駅を14:49以降に出発できることが、このコースの成立条件です。", "どこかにビューーン！の割当列車と異なる場合は、条件に合う旅程へ組み直してください。"],
+      links: [{ label: "とき324号・時刻表", href: "https://timetables.jreast.co.jp/2612/train/095/098361.html" }]
+    }
   ]}
 ]} />
 
 <TransitBookingHub destination="長岡・摂田屋" station="長岡駅" pref="niigata" ticketType="dokokani" />
 
-## 予約前に確認
+## 予約・成立条件
 
-- 吉乃川・醸蔵は火曜休館の案内です。2日目を営業日に合わせ、見学・試飲・売店の対応と宮内駅からの徒歩経路を旅行日前に確認してください。
-- 割烹魚仙は日曜定休の案内があるため、夕食日を営業日に合わせて予約します。休業日と重なる場合は長岡観光ナビ掲載の別店舗を選び、地酒の提供を確認してください。
-- 宿泊プラン・夕食・チェックイン時刻、長岡駅の店とぽんしゅ館の営業時間は予約時に確認します。
+- **新幹線の時間が最優先です。** 例にした列車は、初日10:44までに長岡へ着き、最終日14:49以降に出発します。どこかにビューーン！では希望列車を指定できません。行先と列車が決まった後、到着・出発条件、宿、食事の順で確保してください。条件を満たす便でなければこの行程は成立しません。
+- **宿は2名1室・朝食付き・夕食なし・同じ施設に2連泊で比較します。** 宿泊日は12月20日チェックイン、22日チェックアウト。楽天トラベルで[ホテル法華クラブ新潟長岡](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/67349)と[ホテルニューオータニ長岡](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/2104)の同じ条件を検索してください。価格・空室は未確定です。決済前に税・朝食を含む総額、部屋タイプ、キャンセル条件を確認し、どちらも取れなければ行程を成立扱いにしないでください。
+- **長岡小嶋屋本店**は11:30の昼食を予約推奨。天へぎと日本酒の価格は確認時のメニュー例です。
+- **日本料理 胡蝶**は18:00の夕食をTableCheckまたは電話0258-37-2102で事前予約推奨。料理指定時は前日取消50％、当日100％という案内を予約時にも確認してください。食事はホテル宿泊プランとは別会計です。
+- **WILLOW HOUSE**は12月21日（月）11:00のコース予約を確保できることが成立条件です。12月21日は昼食対象期間内の例ですが、予約枠、コース提供、当日店舗払い、カード情報登録を予約画面で確認してください。遅刻または当日9:00以降の取消連絡は050-8883-3557へ。
+- **吉乃川・醸蔵**は火曜休館で、10名以上は要予約。12月21日は月曜の通常営業日を想定します。臨時休館、年末年始日程、バーの注文受付、試飲条件を出発前に再確認してください。仕込み蔵の見学はこの行程に含みません。
+- **長谷川酒造**は平日13:00〜16:00の直売を想定し、銘柄・在庫を当日確認します。冬季に休止される蔵見学や有料試飲は予定に含めません。
+- **越後の風**は月曜営業の例。席の予約推奨で、席のみの当日取消料は1人3,000円の案内です。休業日・料理提供・酒銘柄・予約条件を確認してください。
+- **荷物**は初日・最終日とも駅ロッカーを使う場合、各日Mサイズ1台で参照料金は1人合計1,000円です。ニューオータニのクロークを使う日は、その日のロッカー代は不要です。空きは保証されません。片方の区画が満杯なら別区画、両方満杯なら歩ける小型荷物で行動。持ち歩けない場合は事前予約ロッカー（別途予約料の案内あり）を確保するか、ニューオータニのクロークを利用できる宿泊条件にしてください。法華クラブで荷物を預ける前提は置いていません。
+- 歩道が通行できる程度の積雪を想定した徒歩コースです。大雪、運休、臨時休業、予約不成立などで時間条件を満たせない場合は無理に詰め込まず、旅行日や行程を変更してください。
 
-## 交通・営業日の確認先
+## 1人分の現地予算目安
 
-- [吉乃川・醸蔵](https://nagaoka-navi.or.jp/spot/41987)
+|項目|計算|小計|
+|---|---|---:|
+|昼食3回|天へぎ2,486円＋WILLOW HOUSE 4,800円＋ナカタ1,020円|8,306円|
+|夕食2回|胡蝶4,000円＋越後の風3,355円（共用料理3品を2人で分け、各自お通し・久保田）|7,355円|
+|昼の地酒・駅の唎酒|吉乃川150ml 671円＋唎酒番所1,000円|1,671円|
+|見学・現地交通|河井継之助記念館200円＋長岡〜宮内往復320円|520円|
+|宿・ロッカーを除く現地費用|大人2名で記載の料理を注文した場合の1人分|17,852円|
+
+**予算は1人17,852円＋実際の2泊宿泊費＋必要なロッカー代です。** 2人で1室を利用する場合、宿代は朝食付き2泊の税込総額を2で割ってください。朝食と越後の風の酒は宿泊費・夕食内に含め、別途加算していません。東京発の新幹線往復は1人6,000ポイント。自宅から東京駅までの交通、追加の試飲、土産、追加注文は含みません。
+
+## 交通・施設・予約先
+
+- [どこかにビューーン！](https://dokokani-eki-net.com/)
+- [JR東日本 2026年12月時刻表](https://timetables.jreast.co.jp/2612/)
+- [河井継之助記念館](https://nagaoka-navi.or.jp/spot/5992)
 - [摂田屋の徒歩コース](https://nagaoka-navi.or.jp/feature/settaya60/settaya)
-- [長岡の地酒情報](https://nagaoka-navi.or.jp/feature/SAKE/sake)
+- [越のむらさき](https://nagaoka-navi.or.jp/spot/10160)
+- [WILLOW HOUSE](https://nagaoka-navi.or.jp/spot/42660)
+- [吉乃川 酒ミュージアム 醸蔵](https://yoshi1548.jp/johgura/)
+- [旧機那サフラン酒製造本舗](https://settaya-miyauchi.jp/kinasaffron/)
+- [長谷川酒造](https://nagaoka-navi.or.jp/spot/7058)
+- [長岡戦災資料館](https://nagaokasensai.net/)
+- [写真提供：新潟県観光協会「長岡 ぽんしゅ館」](https://niigata-kankou.or.jp/photo/detail_3012.html)
 
 <RelatedCourseCards pref="niigata" currentSlug="niigata-dokokani-nagaoka-settaya-sake-food-2nights" limit={3} />
