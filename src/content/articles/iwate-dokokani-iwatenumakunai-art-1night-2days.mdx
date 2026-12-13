@@ -36,27 +36,21 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
     subtitle: '2026年12月のJR東日本時刻表を使った参考例。旅行日の運行を保証するものではありません。',
     steps: [
       {
-        title: '東京駅からいわて沼宮内駅へ',
-        time: '時刻例：東京07:32発 → いわて沼宮内10:00着',
+        title: '東京駅からいわて沼宮内駅へ、石神の丘まで歩く',
+        time: '東京07:32発 → いわて沼宮内10:00着 → 徒歩で施設へ10:30頃',
         icon: '🚄',
-        points: ['はやぶさ3号の時刻例です。どこかにビューーン！でこの列車が指定されるとは限らないため、行先・列車確定後に往復時刻を照合します。'],
+        points: [
+          'はやぶさ3号の時刻例です。どこかにビューーン！でこの列車が指定されるとは限らないため、行先・列車確定後に往復時刻を照合します。',
+          '駅から美術館・道の駅までは徒歩約10分。駅の出口確認や信号待ちも見込み、時程では30分を確保しています。'
+        ],
         transitDetail: {
-          method: '東北新幹線',
-          route: '東京駅 → いわて沼宮内駅',
-          specs: ['2026年12月の参考時刻。2027年の旅行日ダイヤは未確認。'],
-          links: [{ label: 'JR東日本・はやぶさ3号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/110/111131.html' }]
-        }
-      },
-      {
-        title: '駅から石神の丘美術館・道の駅へ',
-        time: '10:00〜10:30（徒歩・施設入口の確認を含む余裕枠）',
-        icon: '🚶',
-        points: ['いわて沼宮内駅から美術館・道の駅方面へ歩きます。岩手町の案内は徒歩約10分ですが、駅の出口確認や信号待ちも見込み、時程では30分を確保します。'],
-        transitDetail: {
-          method: '徒歩',
-          route: 'いわて沼宮内駅 → 石神の丘美術館・道の駅石神の丘',
-          specs: ['徒歩約10分。道路状況や天候に合わせて余裕を取ります。'],
-          links: [{ label: '岩手町・道の駅のアクセス', href: 'https://town.iwate.iwate.jp/town/accessmap/michinoeki/' }]
+          method: '東北新幹線・徒歩',
+          route: '東京駅 → いわて沼宮内駅 → 石神の丘美術館・道の駅石神の丘',
+          specs: ['新幹線は2026年12月の参考時刻です。駅から施設までは徒歩約10分の案内ですが、時程は30分確保。2027年の旅行日ダイヤは未確認。'],
+          links: [
+            { label: 'JR東日本・はやぶさ3号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/110/111131.html' },
+            { label: '岩手町・道の駅のアクセス', href: 'https://town.iwate.iwate.jp/town/accessmap/michinoeki/' }
+          ]
         }
       },
       {
@@ -79,50 +73,39 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
         }
       },
       {
-        title: '道の駅石神の丘で昼食',
-        time: '12:30〜13:30（食事時間の目安）',
+        title: '道の駅石神の丘で昼食・買い物・休憩',
+        time: '12:30〜14:30（食事と買い物の目安）',
         icon: '🍴',
         image: michinoekiPhoto,
         imageMetadata: michinoekiPhotoMetadata,
         points: [
           'レストランは10:30〜18:00、ラストオーダーは17:30。岩手町特産の春みどりを使った塩ラーメン、やまと豚、岩手めんこい黒牛などが公式に紹介されています。当日の営業とメニューを確認して選びます。',
-          'この写真は道の駅石神の丘を2014年10月に撮影したものです。'
+          '食後は産直・物産コーナーで岩手町の野菜や加工品を探します。茶屋っこは4〜10月の9:30〜16:30に営業し、木曜定休です。営業日が合う場合は甘味や休憩に立ち寄れます。品目は季節で変わるため公式案内を確認してください。',
+          '写真は道の駅石神の丘を2014年10月に撮影したものです。'
         ],
         transitDetail: {
           method: '徒歩',
           route: '石神の丘美術館 → 道の駅石神の丘',
-          specs: ['隣接施設です。'],
-          links: [{ label: '道の駅レストラン・地元食材の案内', href: 'https://isigaminooka.jp/restaurant_ishigami/information/' }]
-        }
-      },
-      {
-        title: '産直コーナーと茶屋っこを見て回る',
-        time: '13:30〜14:30（買い物・休憩の目安）',
-        icon: '🛍️',
-        points: [
-          '道の駅の産直・物産コーナーで岩手町の野菜や加工品を探します。',
-          '茶屋っこは4〜10月の9:30〜16:30に営業し、木曜定休です。営業日が合う場合は、食後の休憩や甘味に立ち寄れます。品目は季節で変わるため公式案内を確認してください。'
-        ],
-        transitDetail: {
-          method: '徒歩',
-          route: '道の駅石神の丘 → いわて沼宮内駅',
-          specs: ['駅まで徒歩約10〜20分。15:32発の列車例では、14:50頃までに駅へ戻る計画です。'],
+          specs: ['美術館に隣接する道の駅です。'],
           links: [
-            { label: '道の駅・茶屋っこの案内', href: 'https://isigaminooka.jp/firstfood/chayakko/' },
-            { label: '岩手町・駅からのアクセス', href: 'https://town.iwate.iwate.jp/town/accessmap/michinoeki/' }
+            { label: '道の駅レストラン・地元食材の案内', href: 'https://isigaminooka.jp/restaurant_ishigami/information/' },
+            { label: '道の駅・茶屋っこの案内', href: 'https://isigaminooka.jp/firstfood/chayakko/' }
           ]
         }
       },
       {
         title: 'いわて沼宮内駅から東京へ',
-        time: '時刻例：いわて沼宮内15:32発 → 東京18:04着',
+        time: '施設を14:30頃出発 → 駅14:50頃 → 15:32発 → 東京18:04着',
         icon: '🚄',
-        points: ['はやぶさ28号の時刻例です。駅には発車前に戻り、改札・乗車準備の時間を確保します。指定列車が異なる場合は、道の駅を出る時刻も組み直してください。'],
+        points: ['駅まで徒歩約10〜20分です。15:32発の列車例では14:50頃に駅へ戻り、発車まで約42分を確保します。はやぶさ28号の時刻例です。指定列車が異なる場合は、道の駅を出る時刻も組み直してください。'],
         transitDetail: {
-          method: '東北新幹線',
-          route: 'いわて沼宮内駅 → 東京駅',
-          specs: ['2026年12月の参考時刻。旅行日と指定列車を再確認。'],
-          links: [{ label: 'JR東日本・はやぶさ28号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/010/010091.html' }]
+          method: '徒歩・東北新幹線',
+          route: '道の駅石神の丘 → いわて沼宮内駅 → 東京駅',
+          specs: ['徒歩約10〜20分。新幹線は2026年12月の参考時刻です。旅行日と指定列車を再確認してください。'],
+          links: [
+            { label: '岩手町・道の駅から駅へのアクセス', href: 'https://town.iwate.iwate.jp/town/accessmap/michinoeki/' },
+            { label: 'JR東日本・はやぶさ28号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/010/010091.html' }
+          ]
         }
       }
     ]
