@@ -1,51 +1,268 @@
 ---
-title: "どこかにビューーン！いわて沼宮内駅から奥中山高原に泊まる1泊2日"
-description: "いわて沼宮内駅からIGRで奥中山高原へ。温泉のある宿で過ごす旅。"
+title: "どこかにビューーン！東京発・奥中山高原で温泉とスキーを楽しむ2泊3日"
+description: "東京から新幹線・IGR・県北バスを乗り継ぎ、奥中山高原へ。1日目に宿へ入り、2日目は荷物を置いたままスキーを満喫。3日目に昼前のバスで帰る、温泉も楽しむ冬の2泊3日コースです。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
-season: "通年"
+season: "冬（2026〜2027年シーズン）"
 departure: "tokyo"
-duration: "1泊2日"
-tags: ["どこかにビューーン！", "いわて沼宮内駅", "奥中山高原", "温泉", "IGR"]
+duration: "2泊3日"
+heroImageAsset: "iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/hero.webp"
+heroImageAlt: "雪をまとった木々の間にスキー場の斜面が広がる、奥中山高原の冬景色。"
+tags: ["どこかにビューーン！", "いわて沼宮内駅", "奥中山高原", "スキー", "スノーボード", "温泉", "車なし", "2泊3日"]
 draft: false
 ---
 import rakutenHotels from '../../data/hotel-catalog';
-import TourismPhoto from '../../components/TourismPhoto.astro';
-import regionalPhoto from '../blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/find47_mMKai.jpg';
+import skiPhoto from '../blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/hero.webp';
+import skiPhotoMeta from '../blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/hero.webp.source.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
+import ConclusionBox from '../../components/ConclusionBox.astro';
 
-いわて沼宮内駅からIGRに乗り継ぎ、奥中山高原へ。温泉のあるホテルに泊まり、自然に囲まれた時間を過ごします。
+奥中山高原でスキーと温泉を楽しむ、東京発の2泊3日コースです。1泊2日で夜間営業を使う方法もありますが、初日は14:54にスキー場前へ到着し、ナイター営業（16:30〜20:00）は宿の夕食（18:00〜20:00）と重なります。翌日も11:33発の帰りバスに合わせるため、滑走は午前中心です。日中の通常営業を一日楽しみ、初日は宿で温泉と夕食を取る構成にするため二泊三日にしました。ナイター利用を選ぶ場合は、券種とSNOW＊PASSとの併用条件を確認してください。
 
-<TourismPhoto src={regionalPhoto} alt="盛岡市玉山から望む岩手山" caption="盛岡市玉山から9月に撮影した岩手山。撮影地は奥中山の行程に含まれません。" credit="岩手山／intiraymi7（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/mMKai.html" />
+2027年1月16日（土）の参考時刻は、東京11:20発のはやぶさ19号から、いわて沼宮内駅でIGRに乗り換え、奥中山高原駅前14:40発の県北バスでスキー場前へ向かう流れです。列車はどこかにビューーン！で指定される保証がないため、行先決定後に旅行日の列車と接続を照合してください。
 
-写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+2日目は荷物を客室に置いて、一日を滑走に使います。スキー用具はSNOW＊PASSのレンタルを利用するため、3日目は宿泊用バッグを持って11:33発のバスで帰ります。大きな荷物を持ち込む場合は、出発前に岩手県北バスへ条件を確認してください。
 
-<TrainCondition text="東京〜いわて沼宮内は指定された直通新幹線。奥中山高原駅までのIGRは別運賃です。ホテルの最寄り駅からの送迎は条件付きのため、事前予約と時刻の確認が必要。帰りは同じ経路でいわて沼宮内駅に戻ります。" />
+<TrainCondition
+  title="初日の宿到着と3日目の荷物を事前確認"
+  text="参考例では、東京11:20発のはやぶさ19号がいわて沼宮内駅に13:49着、IGRは14:02発・奥中山高原14:14着、県北バスは14:40発・スキー場前14:54着です。ホテルはスキー場に併設し、チェックイン開始は15:00。列車の遅れや荷物の持込条件は旅行日・利用事業者へ確認してください。帰路はスキー用具を現地レンタルにして、宿泊用バッグだけでバスに乗る想定です。"
+/>
 
-奥中山高原の公式案内と宿泊施設の交通案内をもとにしています（2026年12月5日確認）。
+## 1日目：東京から奥中山高原へ
 
-## 1日目：高原のホテルへ
+土曜の代表例として2027年1月16日の時刻を示します。はやぶさ19号がいわて沼宮内駅に13:49着、IGR14:02発、奥中山高原駅前14:40発の土休日便に接続する想定です。どこかにビューーン！の指定列車は選べないため、列車確定後に同じ順序で接続できるか確認してください。
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → いわて沼宮内駅 → 奥中山高原駅 → ホテル', steps: [
-  { title: 'いわて沼宮内駅でIGRに乗り換え', points: ['新幹線到着後、別運賃のIGRで奥中山高原駅へ向かいます。'], transitDetail: { method: 'IGRいわて銀河鉄道・送迎またはバス', route: 'いわて沼宮内駅 → 奥中山高原駅 → ホテル奥中山高原', specs: ['駅からホテルまでは車約10分。送迎は条件を確認し要予約。'] }, links: [{ label: '奥中山高原公式：アクセス', href: 'https://www.okunakayamakogen.jp/access/' }, { label: '宿のアクセス・送迎', href: 'https://travel.yahoo.co.jp/00924158/access/' }] },
-  { title: 'ホテル奥中山高原に宿泊', image: rakutenHotels.hotel164673.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel164673, points: ['温泉と食事を楽しみます。到着・夕食時刻、宿泊料金を予約時に確認。'], links: [{ label: '奥中山高原公式：宿泊', href: 'https://www.okunakayamakogen.jp/stay/' }] }
-]}]} />
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: "東京駅 → いわて沼宮内駅 → 奥中山高原駅 → ホテル奥中山高原",
+    subtitle: "2027年1月16日（土）の参考時刻。確定列車と旅行日の運行は別途確認してください。",
+    steps: [
+      {
+        leadHeading: "新幹線で岩手県北へ",
+        title: "東京駅からいわて沼宮内駅へ",
+        time: "はやぶさ19号 11:20発 → 13:49着の例",
+        icon: "🚄",
+        desc: "どこかにビューーン！で確定する利用列車は申込時に選べません。はやぶさ19号の11:20発・13:49着は2026年12月号の時刻表で確認した代表例です。昼食は東京駅で乗車前に済ませるか、車内用を用意してください。13:49着からIGR14:02発までの乗換中に食事する余裕はありません。列車確定後に到着時刻を照合し、IGRへの乗換が成立しなければこの行程として扱わないでください。",
+        transitDetail: {
+          method: "東北新幹線",
+          route: "東京駅 → いわて沼宮内駅",
+          specs: ["2027年1月16日（土）の参考例。旅行日の時刻・指定列車は公式情報で確認"],
+          links: [
+            { label: "JR東日本・はやぶさ19号 停車駅時刻", href: "https://timetables.jreast.co.jp/2612/train/110/111161.html" },
+            { label: "JR東日本・いわて沼宮内駅の時刻表", href: "https://timetables.jreast.co.jp/2612/timetable/tt1193/1193010.html" },
+            { label: "どこかにビューーン！公式FAQ", href: "https://dokokani-eki-net.com/faq.html" }
+          ]
+        }
+      },
+      {
+        leadHeading: "13分の乗換後、IGRで高原へ",
+        title: "いわて沼宮内駅から奥中山高原駅へ",
+        time: "IGR 14:02発 → 14:14着の例",
+        icon: "🚃",
+        desc: "新幹線の到着からIGR発車までは13分の例です。改札・乗場・当日の運行を確認し、確定した新幹線から乗り継げるかを判断してください。",
+        transitDetail: {
+          method: "IGRいわて銀河鉄道",
+          route: "いわて沼宮内駅 → 奥中山高原駅",
+          specs: ["2026–27 SNOW＊PASS公式チラシの時刻例。旅行日ダイヤと運賃を確認"],
+          links: [
+            { label: "IGR・奥中山高原駅の時刻表と運賃", href: "https://igr.jp/station/okunakayamakogen/" },
+            { label: "2026–27 SNOW＊PASS公式チラシ", href: "https://igr.jp/wp-content/themes/igr/assets/pdf/IGR_snowpass_2627" }
+          ]
+        }
+      },
+      {
+        leadHeading: "土休日・祝日運行のバスへ",
+        title: "奥中山高原駅前からスキー場へ",
+        time: "県北バス14:40発★ → 14:54着の例",
+        icon: "🚌",
+        desc: "★便は土休日・祝日と12月29日〜1月3日の運行です。1月16日（土）は運行対象日。IGRは14:14に奥中山高原駅へ着き、バスは26分後の14:40発です。スキー場前へ14:54に着いたら、同じ高原施設内のホテルへ。乗車時は宿泊用の荷物を持ち込みます。",
+        transitDetail: {
+          method: "岩手県北バス",
+          route: "奥中山高原駅前 → 奥中山高原スキー場",
+          specs: ["14:40発★ → 14:54着。星印の運行日と乗り場は公式チラシで確認"],
+          links: [
+            { label: "2026–27 SNOW＊PASS公式チラシ・バス時刻表", href: "https://igr.jp/wp-content/themes/igr/assets/pdf/IGR_snowpass_2627" },
+            { label: "岩手県北バス・ご利用案内（手回り品）", href: "https://www.iwate-kenpokubus.co.jp/archives/6368/" }
+          ]
+        }
+      },
+      {
+        leadHeading: "温泉のある宿に2連泊",
+        title: "ホテル奥中山高原に宿泊",
+        time: "チェックイン開始15:00",
+        icon: "🏨",
+        desc: "県北バスは14:54にスキー場前へ到着します。ホテルはスキー場に併設し、チェックインは15:00から。着いたらフロントで手続きをして、客室に荷物を置いて休みます。",
+        points: [
+          "宿の案内では夕食18:00〜20:00、朝食7:30〜8:30。予約プランに食事が含まれるか確認",
+          "到着後は本館の煌星の湯、別館の朝朱の湯などを利用できます。営業時間や当日の営業施設を確認"
+        ],
+        hotelData: rakutenHotels.hotel164673,
+        links: [
+          { label: "ホテル奥中山高原・宿泊案内", href: "https://www.okunakayamakogen.jp/stay/" },
+          { label: "ホテル奥中山高原・アクセス", href: "https://www.okunakayamakogen.jp/access/" },
+          { label: "楽天トラベル・写真ギャラリー", href: "https://travel.rakuten.co.jp/HOTEL/164673/gallery.html" },
+          { label: "IGR・2026–27 SNOW＊PASS", href: "https://igr.jp/ticket/snowpass/" }
+        ]
+      }
+    ]
+  }
+]} />
 
-## 2日目：高原から駅へ
+## 2日目：客室に荷物を置いて、営業時間帯に滑る
 
-<TravelTimeline days={[{ dayNumber: 2, title: 'ホテル → 奥中山高原駅 → いわて沼宮内駅 → 東京駅', steps: [
-  { title: '朝の高原で過ごす', points: ['温泉や周辺の景色を楽しみ、送迎やバスの出発時刻を確認。季節営業の施設は事前に調べます。'], transitDetail: { method: '送迎またはバス・IGR', route: 'ホテル → 奥中山高原駅 → いわて沼宮内駅', specs: ['帰りの送迎は事前に宿へ相談。IGRと新幹線の接続を確認。'] }, links: [{ label: '奥中山高原公式：交通', href: 'https://www.okunakayamakogen.jp/access/' }] },
-  { title: 'いわて沼宮内駅から指定列車で帰る', points: ['天候や道路事情による遅れを見込んで余裕を取ります。'] }
-]}]} />
+1月17日（日）は、宿泊したまま滑走に集中できる一日です。ホテルはスキー場に併設。リフト券はセンターハウスで引き換え、レンタル品を受け取って、通常営業時間8:30〜16:30に滑ります。
 
-## 費用と条件
+<TravelTimeline days={[
+  {
+    dayNumber: 2,
+    title: "ホテル奥中山高原に荷物を置いて、奥中山高原スキー場へ",
+    subtitle: "2027年1月17日（日）の利用例。積雪・天候・当日運行で営業時間は変わることがあります。",
+    steps: [
+      {
+        leadHeading: "SNOW＊PASSでリフト券とレンタルを利用",
+        title: "奥中山高原スキー場で滑走",
+        time: "通常営業時間 8:30〜16:30（土休日）",
+        icon: "⛷️",
+        images: [{ image: "https://trvimg.r10s.jp/share/image_up/164673/origin/6b59db2a3b8ff65335a6a0410e0d7efe770aa29f.47.1.26.2.jpg?fit=inside%7C888%3A498", alt: "奥中山高原スキー場・西岳上部から望む雪景色", caption: "スキー場（西岳）上部からの景色", imageCredit: "楽天トラベル", imageMetadata: { creator: "楽天トラベル", creditText: "写真：楽天トラベル", sourceUrl: "https://travel.rakuten.co.jp/HOTEL/164673/gallery.html" } }],
+        imageLayout: "native",
+        desc: "IGR「奥中山高原 SNOW＊PASS」は、IGR全線（盛岡〜目時）、県北バスの奥中山地区、スキー場リフト1日券、スキーまたはボードのフルセット1日レンタルを含む1日有効のきっぷです。2027年1月17日は利用期間内で、12月29日〜1月3日の対象外期間にも当たりません。",
+        points: [
+          "2日目に使う想定です。前売りは利用開始日の1か月前から。リフト券はセンターハウスで引き換えます。レンタル品のサイズ・在庫・受取時刻を確認してください",
+          "昼食はホテル内レストラン「カシオペア」などが候補です。公式掲載のメニュー例は2025–26シーズンのもので、2026–27年の営業日・提供時間・メニューは要確認です",
+          "客室に荷物を置いて滑り、同じホテルに2泊目。客室に置ける物や用具の扱いは宿に確認してください"
+        ],
+        links: [
+          { label: "IGR・奥中山高原 SNOW＊PASSの内容と利用期間", href: "https://igr.jp/ticket/snowpass/" },
+          { label: "SNOW＊PASS公式チラシ・発売日と時刻表", href: "https://igr.jp/wp-content/themes/igr/assets/pdf/IGR_snowpass_2627" },
+          { label: "奥中山高原・スキー場の営業期間と営業時間", href: "https://www.okunakayamakogen.jp/winter-season/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93-2/" },
+          { label: "奥中山高原・当日のリフト運行状況", href: "https://www.okunakayamakogen.jp/winter-season/lift-operation-status/" }
+        ]
+      },
+      {
+        title: "ホテルの温泉で温まり、2泊目",
+        icon: "♨️",
+        images: [{ image: "https://trvimg.r10s.jp/share/image_up/164673/origin/b1a2904e3ec5a30a3ceddf4247bad1de19ebe37a.47.9.26.3.jpg?fit=inside%7C888%3A498", alt: "ホテル奥中山高原・本館温泉「煌星の湯」", caption: "本館温泉「煌星の湯」", imageCredit: "楽天トラベル", imageMetadata: { creator: "楽天トラベル", creditText: "写真：楽天トラベル", sourceUrl: "https://travel.rakuten.co.jp/HOTEL/164673/gallery.html" } }],
+        imageLayout: "native",
+        desc: "滑走後はホテルの温泉で温まり、夕食を取って2泊目。夕食の開始時刻と、温泉の当日営業を宿へ確認します。翌朝はチェックアウト後、宿泊用バッグを持って帰路につきます。",
+        transitDetail: {
+          method: "徒歩",
+          route: "奥中山高原スキー場 → ホテル奥中山高原",
+          specs: ["ホテルはスキー場に併設。滑走後は同じ高原施設内へ戻ります"]
+        },
+        links: [{ label: "ホテル奥中山高原・宿泊案内", href: "https://www.okunakayamakogen.jp/stay/" }]
+      }
+    ]
+  }
+]} />
 
-新幹線のJRE POINTのほか、IGR往復、宿泊・食事、送迎以外の移動があればその交通費が必要です。スキーなどの利用料は別途確認します。
+## 3日目：荷物を持って東京へ戻る
 
-<TransitBookingHub destination="奥中山" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" />
+1月18日（月）は10:00にチェックアウトし、11:33発の県北バスで奥中山高原駅前へ。スキー用具は現地レンタルを返却し、宿泊用バッグだけで乗る想定です。路線バスの荷物条件は事業者へ確認し、大きな荷物を持ち込む場合は事前に相談してください。いわて沼宮内駅では新幹線まで48分あるため、昼食用の軽食を用意しておくと安心です。
+
+<TravelTimeline days={[
+  {
+    dayNumber: 3,
+    title: "ホテル奥中山高原 → 奥中山高原駅 → いわて沼宮内駅 → 東京駅",
+    subtitle: "2027年1月18日（月）の接続参考例。荷物を持ったバス乗車条件と旅行日の運行を確認してください。",
+    steps: [
+      {
+        title: "チェックアウトして、荷物を持ってバス停へ",
+        time: "チェックアウト10:00／県北バス11:33発の例",
+        icon: "🧳",
+        desc: "ホテルはスキー場に併設し、県北バスの停留所「奥中山高原スキー場」も同じ高原施設内です。チェックアウト後、宿泊用バッグを持って11:33発のバス停へ向かいます。スキー用具は現地レンタルを返却して持参しません。",
+        transitDetail: {
+          method: "徒歩",
+          route: "ホテル奥中山高原 → 奥中山高原スキー場前のバス停",
+          specs: ["ホテルと停留所はスキー場の同じ施設内。出発時刻に余裕をもって移動"],
+          links: [
+            { label: "ホテル奥中山高原・アクセス", href: "https://www.okunakayamakogen.jp/access/" },
+            { label: "県北バス時刻表を含むSNOW＊PASS公式チラシ", href: "https://igr.jp/wp-content/themes/igr/assets/pdf/IGR_snowpass_2627" }
+          ]
+        }
+      },
+      {
+        title: "県北バスで奥中山高原駅前へ",
+        time: "11:33発 → 11:47着の例",
+        icon: "🚌",
+        desc: "11:33発は★印のない通常便の参考時刻です。路線バスの荷物条件を事前に確認してください。スキー・ボードは現地レンタルのため、持参荷物を宿泊用バッグに抑えられます。",
+        transitDetail: {
+          method: "岩手県北バス",
+          route: "奥中山高原スキー場 → 奥中山高原駅前",
+          specs: ["11:33発 → 11:47着は2026–27 SNOW＊PASS公式チラシの参考時刻。旅行日・荷物条件を確認"],
+          links: [
+            { label: "2026–27 SNOW＊PASS公式チラシ・帰りのバス", href: "https://igr.jp/wp-content/themes/igr/assets/pdf/IGR_snowpass_2627" },
+            { label: "岩手県北バス・ご利用案内（手回り品）", href: "https://www.iwate-kenpokubus.co.jp/archives/6368/" }
+          ]
+        }
+      },
+      {
+        title: "IGRでいわて沼宮内駅へ",
+        time: "12:33発 → 12:44着の例",
+        icon: "🚃",
+        desc: "バス到着からIGRまでは46分の例です。駅で乗車券を用意し、旅行日の時刻表と乗場を確認してください。SNOW＊PASSは2日目に使用するため、3日目のIGR運賃は含まれません。",
+        transitDetail: {
+          method: "IGRいわて銀河鉄道",
+          route: "奥中山高原駅 → いわて沼宮内駅",
+          specs: ["SNOW＊PASSの1日有効期間外。3日目のIGR乗車券を別に購入"],
+          links: [
+            { label: "IGR・奥中山高原駅の時刻表と運賃", href: "https://igr.jp/station/okunakayamakogen/" },
+            { label: "SNOW＊PASS公式チラシ", href: "https://igr.jp/wp-content/themes/igr/assets/pdf/IGR_snowpass_2627" }
+          ]
+        }
+      },
+      {
+        title: "新幹線で東京駅へ",
+        time: "はやぶさ20号 13:32発 → 16:04着の例",
+        icon: "🚄",
+        desc: "いわて沼宮内駅到着から新幹線発車までは48分の例です。荷物を持った乗換と旅行日の列車を確認し、確定した帰路列車がこの時刻に合わない場合は接続を見直してください。",
+        transitDetail: {
+          method: "東北新幹線",
+          route: "いわて沼宮内駅 → 東京駅",
+          specs: ["2026年12月時刻表の参考例。新幹線料金はSNOW＊PASSに含まれません"],
+          links: [
+            { label: "JR東日本・はやぶさ20号 停車駅時刻", href: "https://timetables.jreast.co.jp/2612/train/110/111192.html" },
+            { label: "JR東日本・いわて沼宮内駅の東京方面時刻表", href: "https://timetables.jreast.co.jp/2612/timetable/tt1193/1193020.html" }
+          ]
+        }
+      }
+    ]
+  }
+]} />
+
+## SNOW＊PASSの対象日と別に必要な運賃
+
+IGRの「奥中山高原 SNOW＊PASS」は、2026年12月19日〜2027年3月28日の発売・利用で、積雪状況により変更される場合があります。**2026年12月29日〜2027年1月3日は利用できません。** 1日間有効で、大人7,000円、中高生5,500円です。1月17日（日）に使う例は対象期間内かつ対象外期間の外です。
+
+セットに含まれるのは、IGR全線（盛岡〜目時）のフリーパス、奥中山地区の県北バス（奥中山高原駅前〜スキー場〜いわて子どもの森）、リフト1日券、スキーまたはボードのフルセット1日レンタルです。JR東日本の新幹線は含まれません。1日券のため、1日目・3日目のIGRや県北バス運賃にも使えません。この行程では1月16日と18日のIGR・バス運賃、新幹線、宿泊・食事代が別に必要です。
+
+## 予約・出発前に確認すること
+
+- **どこかにビューーン！の列車**：申込後に確定する列車は希望便に変更できません。到着・帰路の列車と、IGR・県北バスの接続を旅行日で確認します。
+- **初日の接続**：はやぶさ19号は13:49にいわて沼宮内駅着、IGRは14:02発で乗換13分。奥中山高原駅から県北バス14:40発までは26分あります。スキー場前の到着は14:54、ホテルのチェックイン開始は15:00です。これは参考例なので、確定した列車が同じ接続になるか確認します。
+- **荷物**：スキー用具はSNOW＊PASSのレンタルを利用し、3日目は宿泊用バッグだけでバスに乗る想定です。奥中山線の手荷物条件は案内ページに寸法・個数が見当たらないため、大きなバッグを持つ場合は岩手県北バスへ確認してください。
+- **スキー場**：2026–27シーズンの通常営業時間は平日8:40〜16:20、土休日8:30〜16:30。雪・天候・リフト運行により変更されるため、当日の公式運行情報を確認します。
+- **宿・食事**：宿は予約が必要です。夕朝食の有無、チェックイン・アウト、温泉の営業時間を予約プランと公式案内で確認します。レストランの2026–27年営業日は未確認です。
+
+### 公式情報（2026年12月確認、旅行日で再確認）
+
+- [IGR「奥中山高原 SNOW＊PASS」](https://igr.jp/ticket/snowpass/)・[2026–27公式チラシ](https://igr.jp/wp-content/themes/igr/assets/pdf/IGR_snowpass_2627) — 対象期間、12月29日〜1月3日の対象外期間、1日有効、料金、セット内容、バス・IGR時刻。
+- [ホテル奥中山高原・宿泊案内](https://www.okunakayamakogen.jp/stay/)・[アクセス](https://www.okunakayamakogen.jp/access/)・[温泉](https://www.okunakayamakogen.jp/hotspring/) — チェックイン・アウト、食事、温泉、連絡先。
+- [奥中山高原スキー場・営業時間](https://www.okunakayamakogen.jp/winter-season/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93-2/)・[リフト運行状況](https://www.okunakayamakogen.jp/winter-season/lift-operation-status/) — 営業時間・当日の運行情報。
+- [奥中山高原・レストラン「カシオペア」](https://www.okunakayamakogen.jp/ryouri/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%E3%80%80%E3%82%AB%E3%82%B7%E3%82%AA%E3%83%9A%E3%82%A2-2/) — 掲載メニュー例は2025–26シーズン。2026–27年の営業日・時間・提供内容は要確認。
+- [岩手県北バス・ご利用案内（手回り品）](https://www.iwate-kenpokubus.co.jp/archives/6368/) — 他の乗客の迷惑となる手回り品を断る場合がある旨の一般案内。奥中山線固有の条件は事業者へ確認。
+- [JR東日本・はやぶさ19号](https://timetables.jreast.co.jp/2612/train/110/111161.html)・[はやぶさ20号](https://timetables.jreast.co.jp/2612/train/110/111192.html)・[いわて沼宮内駅の時刻表（下り・上り）](https://timetables.jreast.co.jp/2612/timetable/tt1193/1193010.html) — 2026年12月号の参考時刻。旅行日の最新ダイヤを確認。
+- [どこかにビューーン！公式FAQ](https://dokokani-eki-net.com/faq.html) — 利用列車の決定・変更条件。
+
+<ConclusionBox>
+1月16日（土）出発の時刻例では、初日に奥中山高原へ移動して2連泊。1月17日（日）は荷物を置いたままスキー場の通常営業時間に滑り、18日（月）は11:33発のバスで東京へ戻ります。はやぶさ・IGR・県北バスの接続は旅行日の時刻とどこかにビューーン！の指定列車で照合し、県北バスへ大きな荷物の持込条件を確認してください。SNOW＊PASSは2日目の1日分を想定し、新幹線と1・3日目の交通費、宿泊・食事代は別途必要です。
+</ConclusionBox>
+
+<TransitBookingHub destination="奥中山高原" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" transportType="transit" showExperience={false} />
 
 [いわて沼宮内駅ガイドへ戻る](/special/dokokanibyun/station/iwatenumakunai/)

@@ -1,0 +1,10 @@
+{
+  "inputUrl": "https://travel.rakuten.co.jp/HOTEL/164673/gallery.html",
+  "maxSize": 1600,
+  "format": "webp",
+  "outputSha256": "11f1272fe893ce6c8ea0946aeed6ddffaa4cca5847012103f0e863e37eb30e0e",
+  "outputDimensions": [
+    1600,
+    1200
+  ]
+}

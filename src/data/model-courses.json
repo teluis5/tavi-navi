@@ -1396,5 +1396,16 @@
     "storeIds": [],
     "hotelIds": [],
     "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-iwatenumakunai-okunakayama-1night-2days",
+    "stationId": "iwatenumakunai",
+    "nights": 2,
+    "transportModes": ["shinkansen", "train", "bus", "walk"],
+    "themes": ["スキー", "スノーボード", "温泉", "車なし", "2泊3日"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["164673"],
+    "routeIds": []
   }
 ]
