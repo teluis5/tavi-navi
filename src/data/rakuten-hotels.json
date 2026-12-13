@@ -1866,5 +1866,23 @@
       "src/content/blog/yamagata-dokokani-shinjo-hijiori-1night-2days/hotel-local-53416-gallery.jpg"
     ],
     "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "44888",
+    "name": "割烹旅館　ビジネスホテル　よしのや",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/yamagata-dokokani-akayu-sake-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44888/44888.jpg",
+    "localImagePaths": [
+      "src/content/blog/yamagata-dokokani-akayu-sake-2nights/hotel-local-44888-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
   }
 ]

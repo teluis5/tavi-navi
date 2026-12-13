@@ -1,0 +1,43 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "rakuten_hotel_44888_gallery",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/44888/gallery.html",
+  "imageSourceUrl": "https://trvimg.r10s.jp/share/image_up/44888/origin/6ed3e6760644cad2b699dd6e2be27e6ce348b0f6.47.9.26.3.jpg?fit=inside%7C888:498",
+  "retrievedAt": "2026-12-14",
+  "provider": {
+    "nameJa": "楽天トラベル",
+    "official_url": "https://travel.rakuten.co.jp/HOTEL/44888/gallery.html"
+  },
+  "subject": {
+    "titleJa": "割烹旅館 ビジネスホテル よしのやの外観"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーの明示指示：楽天トラベルの写真はすべて許諾済み"
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "対象宿泊施設の紹介",
+    "terms_url": "https://travel.rakuten.co.jp/HOTEL/44888/gallery.html"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false,
+    "policyVerifiedAt": "2026-12-14",
+    "policyNotes": "ユーザーの明示指示による楽天トラベル写真の利用許諾"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "割烹旅館 ビジネスホテル よしのやの外観",
+      "caption": "割烹旅館 ビジネスホテル よしのやの外観（写真提供：楽天トラベル）",
+      "credit": "楽天トラベル"
+    }
+  }
+}
