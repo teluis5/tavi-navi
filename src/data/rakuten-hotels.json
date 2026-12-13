@@ -1286,5 +1286,117 @@
     "sourceArticles": [
       "src/content/articles/iwate-dokokani-ninohe-nanbubijin-1night-2days.mdx"
     ]
+  },
+  {
+    "hotelNo": "5766",
+    "name": "水上温泉　みなかみホテルジュラク",
+    "categories": [
+      "温泉旅館",
+      "天然温泉ホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/gunma-dokokani-kamimokogen-minakami-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5766/5766.jpg",
+    "localImagePaths": [
+      "src/content/blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/hotel-local-5766-room.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "31846",
+    "name": "水上温泉　おやど　松葉屋",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/gunma-dokokani-kamimokogen-minakami-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31846/31846.jpg",
+    "localImagePaths": [
+      "src/content/blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/hotel-local-31846-room.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "4792",
+    "name": "佐久平プラザ２１",
+    "categories": [
+      "ビジネスホテル",
+      "大浴場付きホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4792/4792.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/hotel-local-4792-room.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "188079",
+    "name": "アクアホテルプレミアム",
+    "categories": [
+      "シティホテル",
+      "大浴場付きホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/188079/188079.jpg",
+    "localImagePaths": [
+      "src/content/blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/hotel-local-188079-room.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "8673",
+    "name": "アクアホテル燕三条駅前店",
+    "categories": [
+      "ビジネスホテル",
+      "大浴場付きホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8673/8673.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/hotel-local-8673-room.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "5284",
+    "name": "弥彦温泉　四季の宿　みのや",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5284/5284.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/hotel-local-5284-room.jpg"
+    ],
+    "imageLayout": "carousel"
   }
 ]
