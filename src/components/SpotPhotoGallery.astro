@@ -111,13 +111,13 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
 ---
 
 {layout === 'native' ? (
-  <figure class={`native-photo-figure ${standalone ? 'is-standalone' : ''}`}>
+  <figure class={`wide-photo-container photo-native-container ${standalone ? 'is-standalone' : ''}`}>
     {photoItems[0]?.image && (
       <img src={getImageUrl(photoItems[0].image)} alt={photoItems[0].alt || photoItems[0].caption || title} class="native-photo-img" loading="lazy" />
     )}
     <figcaption class="native-photo-caption">
       <strong>{photoItems[0]?.caption || title}</strong>
-      {photoItems[0]?.imageMetadata ? <PhotoCredit metadata={photoItems[0].imageMetadata} /> : creditText && <span>{creditText}</span>}
+      <span class="photo-credit-tag native-photo-credit">{photoItems[0]?.imageMetadata ? <PhotoCredit metadata={photoItems[0].imageMetadata} /> : creditText}</span>
     </figcaption>
   </figure>
 ) : layout === 'pip' && isMulti ? (
@@ -437,7 +437,7 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
     border-radius: 12px;
     margin: 1.25rem 0;
   }
-  .native-photo-figure {
+  .wide-photo-container.photo-native-container {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -445,8 +445,12 @@ const creditText = formatCredits(photoItems, imageCredit, layout);
     width: fit-content;
     max-width: 100%;
     margin: 0;
+    aspect-ratio: auto;
+    height: auto;
+    overflow: visible;
+    background: transparent;
   }
-  .native-photo-figure.is-standalone { margin: 1.25rem 0; }
+  .wide-photo-container.photo-native-container.is-standalone { margin: 1.25rem 0; }
   .native-photo-img {
     display: block;
     width: auto;

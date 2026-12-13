@@ -94,10 +94,10 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
         icon: "🎒",
         points: ["朝食を済ませ、荷物を持って駅へ。素泊まりなら前日までに食事を用意します。", "IGRの運賃は新幹線と別です。行きは、いわて沼宮内駅で御堂までの乗車券を用意してください。IGR線ではICカードを使えず、御堂駅に自動券売機もありません。帰りの御堂14:43発はワンマン列車の例です。乗車時に整理券を取り、いわて沼宮内駅で降りるときに現金で精算します。小銭を準備し、降車方法は車内放送に従ってください。"],
         transitDetail: {
-          method: "徒歩",
-          route: "御堂駅 → 御堂観音堂・弓弭の泉",
-          specs: ["10:53着後、11:10ごろ出発。片道約4.1km・約60分を見込む計画"],
-          links: [{ label: "岩手町・弓弭の泉アクセス", href: "https://town.iwate.iwate.jp/town/accessmap/yuhazunoizumi/" }, { label: "Google マップ・御堂駅からの徒歩経路", href: "https://www.google.com/maps/dir/?api=1&origin=%E5%BE%A1%E5%A0%82%E9%A7%85&destination=%E5%BC%93%E5%BC%AD%E3%81%AE%E6%B3%89" }, { label: "IGR・御堂駅の設備と時刻表", href: "https://igr.jp/station/mido/" }]
+          method: "徒歩・IGRいわて銀河鉄道",
+          route: "モビリタコート岩手 → いわて沼宮内駅 → 御堂駅",
+          specs: ["宿から駅まで徒歩約15分。IGR いわて沼宮内10:48発 → 御堂10:53着の参考例"],
+          links: [{ label: "IGR・いわて沼宮内駅", href: "https://igr.jp/station/iwatenumakunai/" }, { label: "IGR・御堂駅", href: "https://igr.jp/station/mido/" }]
         }
       },
       {
@@ -107,6 +107,12 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
         points: ["岩手町の案内では駅から徒歩約30分ですが、Google マップの徒歩経路では約4.1km・約59分です。この記事は長い方を採用し、約60分で計画します。", "御堂駅にタクシー乗り場はありません。積雪・凍結・荒天時は歩かず、訪問時期を変更してください。"],
         imageLayout: "native",
         images: [{ image: yuhazuPhoto, alt: "木の手すりに囲まれた弓弭の泉と周囲の緑", imageCredit: "写真提供：楽天トラベル", imageMetadata: yuhazuPhotoMeta }],
+        transitDetail: {
+          method: "徒歩",
+          route: "御堂駅 → 御堂観音堂・弓弭の泉",
+          specs: ["10:53着後、11:10ごろ出発。片道約4.1km・約60分を見込む計画"],
+          links: [{ label: "岩手町・弓弭の泉アクセス", href: "https://town.iwate.iwate.jp/town/accessmap/yuhazunoizumi/" }, { label: "Google マップ・御堂駅からの徒歩経路", href: "https://www.google.com/maps/dir/?api=1&origin=%E5%BE%A1%E5%A0%82%E9%A7%85&destination=%E5%BC%93%E5%BC%AD%E3%81%AE%E6%B3%89" }]
+        },
 
       },
       {
