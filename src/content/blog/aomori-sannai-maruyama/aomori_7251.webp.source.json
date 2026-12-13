@@ -1,0 +1,27 @@
+{
+  "creator": "公益社団法人 青森県観光国際交流機構",
+  "creditText": "写真提供：公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_7251.html",
+  "assetId": "aomori_7251",
+  "termsUrl": "https://aomori-tourism.com/photos/detail_7251.html",
+  "derivative": "縮小・WebP変換（元の構図を維持）",
+  "originalAsset": {
+    "original": "photos/aomori/aomori_7251.jpg",
+    "original_root": "13_Assets",
+    "original_size": 4809601,
+    "original_mtime_ns": 1794233946868000000,
+    "max_size": 1200,
+    "quality": 80,
+    "format": "webp"
+  },
+  "usageAuthorizationVerified": true,
+  "usageAuthorizationNote": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認",
+  "authorizationCheck": {
+    "ledger": "tavi-navi-existing-2026-12-13.json",
+    "result": "対象",
+    "checkedOn": "2026-12-14",
+    "imageRelativePath": "aomori/aomori_7251.jpg"
+  },
+  "purpose": "tavi-navi.net 国内観光スポットの紹介",
+  "articleId": "aomori-sannai-maruyama"
+}
