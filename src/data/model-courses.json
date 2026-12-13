@@ -1374,5 +1374,16 @@
     "storeIds": [],
     "hotelIds": [],
     "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-iwatenumakunai-art-1night-2days",
+    "stationId": "iwatenumakunai",
+    "nights": 0,
+    "transportModes": ["shinkansen", "walk"],
+    "themes": ["アート", "地域食", "日帰り", "車なし"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
   }
 ]

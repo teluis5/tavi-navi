@@ -1,52 +1,154 @@
 ---
-title: "どこかにビューーン！いわて沼宮内駅から石神の丘美術館へ1泊2日"
-description: "駅近くの旅館に泊まり、石神の丘美術館と道の駅を歩きます。"
+title: "どこかにビューーン！いわて沼宮内駅から石神の丘美術館へ日帰り"
+description: "石神の丘美術館の企画展示と〈花とアートの森〉を歩き、道の駅で岩手町の食と産直を楽しむ日帰りコース。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
+heroImageAsset: "iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg"
+heroImageAlt: "道の駅石神の丘の建物と駐車場（2014年10月撮影）"
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
-season: "通年"
+season: "4〜10月（森歩き向き）"
 departure: "tokyo"
-duration: "1泊2日"
-tags: ["どこかにビューーン！", "いわて沼宮内駅", "石神の丘美術館", "車なし"]
+duration: "日帰り"
+tags: ["どこかにビューーン！", "いわて沼宮内駅", "石神の丘美術館", "道の駅石神の丘", "アート", "日帰り", "車なし"]
 draft: false
 ---
-import TourismPhoto from '../../components/TourismPhoto.astro';
-import regionalPhoto from '../blog/iwate-dokokani-iwatenumakunai-art-1night-2days/find47_EnhYT.jpg';
+import michinoekiPhoto from '../blog/iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg';
+import michinoekiPhotoMetadata from '../blog/iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg.source.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
-岩手町の石神の丘へ。駅近くで一泊し、自然の中の彫刻と美術館の企画展示を楽しみます。
+東京から新幹線でいわて沼宮内駅へ。石神の丘美術館で企画展示と屋外彫刻を見て、隣接する道の駅で岩手町の食や産直品を楽しみます。以下は車を使わない日帰りの時刻例です。
 
-<TourismPhoto src={regionalPhoto} alt="天峰山から望む岩手山" caption="天峰山から望む岩手山（5月撮影）。撮影地はこの行程に含まれません。" credit="天峰山／intiraymi7（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/EnhYT.html" />
+<TrainCondition
+  title="日帰りは現地滞在5時間以上が条件"
+  text="JR東日本の2026年12月時刻表の例は、東京07:32発・いわて沼宮内10:00着、帰りは同駅15:32発・東京18:04着です。現地滞在は5時間32分。JR東日本の案内では日帰りの現地滞在は最短5時間です。2027年の時刻と、どこかにビューーン！で指定される列車は未確認です。行先決定後は指定列車を変更できないため、確定した往復時刻で現地滞在が5時間以上あるか確認してください。5時間に満たない場合、この日帰り行程は使えません。"
+/>
 
-写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+## 石神の丘美術館と道の駅を歩く
 
-<TrainCondition text="東京〜いわて沼宮内は指定された直通新幹線です。美術館は原則月曜（祝日は翌日）と年末年始が休館。野外展示の利用条件や展示替え、降雪時の足元を確認してください。" />
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '東京駅 → いわて沼宮内駅 → 石神の丘 → 東京駅',
+    subtitle: '2026年12月のJR東日本時刻表を使った参考例。旅行日の運行を保証するものではありません。',
+    steps: [
+      {
+        title: '東京駅からいわて沼宮内駅へ',
+        time: '時刻例：東京07:32発 → いわて沼宮内10:00着',
+        icon: '🚄',
+        points: ['はやぶさ3号の時刻例です。どこかにビューーン！でこの列車が指定されるとは限らないため、行先・列車確定後に往復時刻を照合します。'],
+        transitDetail: {
+          method: '東北新幹線',
+          route: '東京駅 → いわて沼宮内駅',
+          specs: ['2026年12月の参考時刻。2027年の旅行日ダイヤは未確認。'],
+          links: [{ label: 'JR東日本・はやぶさ3号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/110/111131.html' }]
+        }
+      },
+      {
+        title: '駅から石神の丘美術館・道の駅へ',
+        time: '10:00〜10:30（徒歩・施設入口の確認を含む余裕枠）',
+        icon: '🚶',
+        points: ['いわて沼宮内駅から美術館・道の駅方面へ歩きます。岩手町の案内は徒歩約10分ですが、駅の出口確認や信号待ちも見込み、時程では30分を確保します。'],
+        transitDetail: {
+          method: '徒歩',
+          route: 'いわて沼宮内駅 → 石神の丘美術館・道の駅石神の丘',
+          specs: ['徒歩約10分。道路状況や天候に合わせて余裕を取ります。'],
+          links: [{ label: '岩手町・道の駅のアクセス', href: 'https://town.iwate.iwate.jp/town/accessmap/michinoeki/' }]
+        }
+      },
+      {
+        title: '石神の丘美術館で企画展示と屋外彫刻を見る',
+        time: '10:30〜12:30（滞在目安）',
+        icon: '🖼️',
+        points: [
+          '館内の企画展示と、石神山の斜面に広がる〈花とアートの森〉を見学します。森を一周する目安は20〜60分、距離は約1〜1.5kmです。作品や季節の草花を見ながら歩く時間を取ります。',
+          '開館は9:00〜17:00、最終入館は16:30。月曜休館（祝日の場合は翌日）で、年末年始も休館です。企画ギャラリーは展示替えで休室することがあります。',
+          '〈花とアートの森〉の観覧料は4〜10月が一般500円、11〜3月が一般300円で、支払いは現金のみです。冬期も通常は開館しますが、大雪など安全上の理由で急きょ閉鎖する場合があります。休館日、展示内容、当日の屋外エリアの状況を訪問前に確認してください。'
+        ],
+        transitDetail: {
+          method: '徒歩',
+          route: '石神の丘美術館 → 道の駅石神の丘',
+          specs: ['道の駅は美術館に隣接しています。'],
+          links: [
+            { label: '美術館・利用案内とアクセス', href: 'https://ishigami-iwate.jp/aboutus/access' },
+            { label: '美術館・花とアートの森', href: 'https://ishigami-iwate.jp/flower-and-art-forest-map' }
+          ]
+        }
+      },
+      {
+        title: '道の駅石神の丘で昼食',
+        time: '12:30〜13:30（食事時間の目安）',
+        icon: '🍴',
+        image: michinoekiPhoto,
+        imageMetadata: michinoekiPhotoMetadata,
+        points: [
+          'レストランは10:30〜18:00、ラストオーダーは17:30。岩手町特産の春みどりを使った塩ラーメン、やまと豚、岩手めんこい黒牛などが公式に紹介されています。当日の営業とメニューを確認して選びます。',
+          'この写真は道の駅石神の丘を2014年10月に撮影したものです。'
+        ],
+        transitDetail: {
+          method: '徒歩',
+          route: '石神の丘美術館 → 道の駅石神の丘',
+          specs: ['隣接施設です。'],
+          links: [{ label: '道の駅レストラン・地元食材の案内', href: 'https://isigaminooka.jp/restaurant_ishigami/information/' }]
+        }
+      },
+      {
+        title: '産直コーナーと茶屋っこを見て回る',
+        time: '13:30〜14:30（買い物・休憩の目安）',
+        icon: '🛍️',
+        points: [
+          '道の駅の産直・物産コーナーで岩手町の野菜や加工品を探します。',
+          '茶屋っこは4〜10月の9:30〜16:30に営業し、木曜定休です。営業日が合う場合は、食後の休憩や甘味に立ち寄れます。品目は季節で変わるため公式案内を確認してください。'
+        ],
+        transitDetail: {
+          method: '徒歩',
+          route: '道の駅石神の丘 → いわて沼宮内駅',
+          specs: ['駅まで徒歩約10〜20分。15:32発の列車例では、14:50頃までに駅へ戻る計画です。'],
+          links: [
+            { label: '道の駅・茶屋っこの案内', href: 'https://isigaminooka.jp/firstfood/chayakko/' },
+            { label: '岩手町・駅からのアクセス', href: 'https://town.iwate.iwate.jp/town/accessmap/michinoeki/' }
+          ]
+        }
+      },
+      {
+        title: 'いわて沼宮内駅から東京へ',
+        time: '時刻例：いわて沼宮内15:32発 → 東京18:04着',
+        icon: '🚄',
+        points: ['はやぶさ28号の時刻例です。駅には発車前に戻り、改札・乗車準備の時間を確保します。指定列車が異なる場合は、道の駅を出る時刻も組み直してください。'],
+        transitDetail: {
+          method: '東北新幹線',
+          route: 'いわて沼宮内駅 → 東京駅',
+          specs: ['2026年12月の参考時刻。旅行日と指定列車を再確認。'],
+          links: [{ label: 'JR東日本・はやぶさ28号の時刻表', href: 'https://timetables.jreast.co.jp/2612/train/010/010091.html' }]
+        }
+      }
+    ]
+  }
+]} />
 
-石神の丘美術館と岩手町の公式案内をもとにしています（2026年12月5日確認）。
+帰りが17:32発の時刻例なら、現地滞在は7時間32分です。余裕時間に町公式の「石神の丘アートコース」（1.62km、累積高低差41m）を歩く方法もあります。美術館の森一周コースと重なる部分があるため、距離を単純に足さず、どちらかを選んでください。雪・雨や足元の状態を確認し、歩きやすい靴で出かけましょう。
 
-## 1日目：駅近くに泊まる
+## 出発前に確認すること
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → いわて沼宮内駅 → 旅館笹相', steps: [
-  { title: '指定列車でいわて沼宮内駅に到着', points: ['翌日の美術館の開館を確認します。'], transitDetail: { method: '徒歩', route: 'いわて沼宮内駅 → 旅館笹相', specs: ['駅から徒歩約3分。'] }, links: [{ label: '岩手町：旅館笹相', href: 'https://town.iwate.iwate.jp/town/accessmap/sasaso-2/' }] },
-  { title: '旅館笹相に宿泊', points: ['空室・料金・食事条件を予約時に確認。'] }
-]}]} />
+- どこかにビューーン！で指定された往復列車の時刻と、現地滞在が5時間以上あること。行先決定後は指定列車を変更できません。5時間に満たない場合、この日帰り行程は使えません。
+- 美術館の休館日、企画ギャラリーの展示替え、季節ごとの観覧料と現金での支払い。冬期は大雪などで屋外エリアが急きょ閉鎖される場合があります。
+- 道の駅レストランの当日営業とメニュー、茶屋っこの営業日（木曜定休）と季節。
+- 森と町の散策路の天候、積雪、路面状況。体調や足元に合わせて屋外の歩行を短くします。
 
-## 2日目：花とアートの丘へ
+公式情報は2026年12月13日に確認しました。時刻・営業・料金は旅行日にも再確認してください。
 
-<TravelTimeline days={[{ dayNumber: 2, title: '駅 → 石神の丘美術館 → 道の駅 → 駅', steps: [
-  { title: '駅から石神の丘美術館へ', points: ['西口から道の駅方面へ歩きます。'], transitDetail: { method: '徒歩', route: 'いわて沼宮内駅 → 石神の丘美術館', specs: ['徒歩約10分。階段や積雪に注意。'] }, links: [{ label: '美術館公式：交通', href: 'https://ishigami-iwate.jp/aboutus/access' }] },
-  { title: '石神の丘美術館', duration: '見学の目安 90分', points: ['企画展示と野外の「花とアートの森」を楽しみます。9〜17時、最終入館16時30分。季節や企画で料金が異なります。'], transitDetail: { method: '徒歩', route: '美術館 → 道の駅石神の丘', specs: ['隣接施設へ。'] }, links: [{ label: '美術館公式：利用案内', href: 'https://ishigami-iwate.jp/aboutus/access' }] },
-  { title: '道の駅石神の丘', duration: '買い物・食事の目安 60分', points: ['岩手町の野菜や加工品を探します。レストランの営業日を確認。'], transitDetail: { method: '徒歩', route: '道の駅 → いわて沼宮内駅', specs: ['駅からの指定列車に余裕を取る。'] }, links: [{ label: '岩手町：道の駅', href: 'https://town.iwate.iwate.jp/town/accessmap/michinoeki/' }] },
-  { title: 'いわて沼宮内駅から指定新幹線で帰る', points: ['宿に荷物を預けた場合は受け取り時間を確保。'] }
-]}]} />
+### 参考にした公式情報
 
-## 費用と条件
+- [JR東日本「どこかにビューーン！」・利用条件](https://www.eki-net.com/top/product/shinkansen/e-dokokani.html)・[日帰りの最短滞在時間（JR東日本発表資料）](https://www.jreast.co.jp/press/2025/20251023_ho03.pdf#page=3)
+- JR東日本時刻表：[はやぶさ3号](https://timetables.jreast.co.jp/2612/train/110/111131.html)、[はやぶさ28号](https://timetables.jreast.co.jp/2612/train/010/010091.html)、[はやぶさ34号](https://timetables.jreast.co.jp/2612/train/050/051832.html)
+- 石神の丘美術館：[利用案内・交通アクセス](https://ishigami-iwate.jp/aboutus/access)、[花とアートの森](https://ishigami-iwate.jp/flower-and-art-forest-map)、[2026〜2027年冬期の案内](https://ishigami-iwate.jp/7249)、岩手町公式 [石神の丘アートコース](https://town.iwate.iwate.jp/town/wp-content/uploads/2026/03/260319kurort_isigami_map.pdf#page=1)
+- 道の駅石神の丘：[岩手町・アクセス](https://town.iwate.iwate.jp/town/accessmap/michinoeki/)、[レストランの案内](https://isigaminooka.jp/restaurant_ishigami/information/)、[茶屋っこ](https://isigaminooka.jp/firstfood/chayakko/)
 
-新幹線のJRE POINTに加え、宿泊・食事・美術館の観覧料が必要です。休館や荒天時は屋外の散策を変更します。
+弓弭の泉まで足を延ばす1泊2日案は[石神の丘と弓弭の泉を巡るコース](/iwate/dokokani-iwatenumakunai-yuhazu-1night-2days/)をご覧ください。
 
-<TransitBookingHub destination="岩手町" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" />
+<TransitBookingHub destination="岩手町" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" transportType="transit" showExperience={false} />
 
 [いわて沼宮内駅ガイドへ戻る](/special/dokokanibyun/station/iwatenumakunai/)

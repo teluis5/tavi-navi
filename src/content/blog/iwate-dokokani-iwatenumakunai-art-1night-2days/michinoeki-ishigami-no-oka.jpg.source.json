@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "wikimedia-michinoeki-ishigami-no-oka-2014",
+  "creator": "アラツク",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michinoeki_Ishigami_no_Oka.JPG",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "creditText": "写真：アラツク（Wikimedia Commons、CC BY-SA 4.0、2014年撮影）",
+  "derivative": "Wikimedia Commons掲載の原画像をそのまま使用。画像ファイルの切り抜き・編集なし。サイト表示時に画面比率に合わせてトリミングされる場合があります。",
+  "provider": {
+    "nameJa": "アラツク",
+    "libraryName": "Wikimedia Commons",
+    "official_url": "https://commons.wikimedia.org/wiki/File:Michinoeki_Ishigami_no_Oka.JPG"
+  },
+  "subject": {
+    "photographedAt": "2014-10-12",
+    "prefecture": "岩手県",
+    "city": "岩手町",
+    "titleJa": "道の駅石神の丘"
+  },
+  "specs": {
+    "width": 4000,
+    "height": 2001,
+    "sha256": "38CCFA46042DA6FE2A4098B4D2FDD9CA9B733D0A8B68F0B9E358AD333407E473",
+    "filename": "michinoeki-ishigami-no-oka.jpg",
+    "fileSizeBytes": 2405407
+  },
+  "rights": {
+    "creditNotice": "写真：アラツク（Wikimedia Commons、CC BY-SA 4.0、2014年撮影）",
+    "licenseId": "CC-BY-SA-4.0",
+    "commercialUse": true,
+    "licenseName": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creditRequired": true
+  },
+  "source": {
+    "detailUrl": "https://commons.wikimedia.org/wiki/File:Michinoeki_Ishigami_no_Oka.JPG",
+    "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Michinoeki_Ishigami_no_Oka.JPG",
+    "retrievedAt": "2026-12-13"
+  }
+}
