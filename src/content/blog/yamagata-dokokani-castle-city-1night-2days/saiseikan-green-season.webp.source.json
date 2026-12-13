@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_1780",
+  "creator": "山形県及び写真提供者",
+  "creditText": "© 山形県観光物産協会",
+  "sourceUrl": "https://yamagatakanko.com/photos/detail_1780.html",
+  "license": "やまがたへの旅 写真ダウンロード利用規約",
+  "licenseUrl": "https://yamagatakanko.com/photos/detail_1780.html#terms",
+  "derivative": "原本 photos/yamagata/yamagata_1780.jpg を長辺1200px以内・品質80のWebPに変換。切り抜きなし。",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_1780.html",
+    "sourceUrl": "https://yamagatakanko.com/photos/detail_1780.html"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_1780.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": false,
+    "creditNotice": "© 山形県観光物産協会",
+    "rightsHolder": "山形県及び写真を提供した第三者",
+    "permittedUse": "観光宣伝・販売促進資料、観光出版物での利用、編集・加工",
+    "prohibitedUse": "イメージを著しく損なう加工、公序良俗に反する加工、写真データの賃貸や製造・販売等"
+  },
+  "subjectTitle": "山形市郷土館",
+  "subject": "山形市郷土館",
+  "season": [
+    "春 / Spring",
+    "夏 / Summer"
+  ],
+  "caption": "緑の季節の山形市郷土館（旧済生館本館）。",
+  "original": "photos/yamagata/yamagata_1780.jpg",
+  "originalSha256": "206c08b067dac450e49a616fd140911dae1d1c0abd83566228f4f1a4ef68feeb",
+  "derivativeSha256": "713fb34ff2f9e94c6809bdb5802e64a2c692c3c66b1ad97720681e1401782ac4",
+  "width": 800,
+  "height": 1200,
+  "usageAuthorizationVerified": true,
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "yamagata/yamagata_1780.jpg",
+    "sizeBytes": 18104978,
+    "modifiedTimeNs": 1795573743309000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "notes": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認。2026-12-14 原本の個別JSONと承認台帳のパス・サイズ・更新時刻が一致。原本SHA-256、提供元の写真詳細・利用規約・クレジットを照合。緑の時期の参考写真と明記。縦位置のため塔屋を切らない。"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "yamagata_122",
+  "creator": "山形県及び写真提供者",
+  "creditText": "© 山形県観光物産協会",
+  "sourceUrl": "https://yamagatakanko.com/photos/detail_122.html",
+  "license": "やまがたへの旅 写真ダウンロード利用規約",
+  "licenseUrl": "https://yamagatakanko.com/photos/detail_122.html#terms",
+  "derivative": "原本 photos/yamagata/yamagata_122.jpg を長辺1600px以内・品質82のWebPに変換。切り抜きなし。",
+  "provider": {
+    "nameJa": "公益社団法人山形県観光物産協会",
+    "libraryName": "やまがたへの旅 写真ダウンロード",
+    "official_url": "https://yamagatakanko.com/photos/detail_122.html",
+    "sourceUrl": "https://yamagatakanko.com/photos/detail_122.html"
+  },
+  "rights": {
+    "termsUrl": "https://yamagatakanko.com/photos/detail_122.html#terms",
+    "termsText": "著作権は山形県及び写真を提供した第三者に帰属します。写真データの利用はかまいませんが、山形県及び写真を提供した第三者は著作権を放棄するものではありません。\n写真データは、加工あるいはそのままで、観光宣伝や販売促進の資料、観光出版物における使用、編集、加工してのご利用も可能です。\nただし、公序良俗に反するような加工、被写体のイメージを著しく損なう加工による使用は禁止します。\n写真データを利用しての賃貸及び製造・販売などの営業行為を行うことを禁止します。\n写真データの使用は使用者本人の責任にて行ってください。\n写真データの使用により損害又は不利益が生じたとしても、山形県はその損害又は不利益についていかなる責任も負いません。",
+    "commercialUse": "conditional",
+    "creditRequired": false,
+    "creditNotice": "© 山形県観光物産協会",
+    "rightsHolder": "山形県及び写真を提供した第三者",
+    "permittedUse": "観光宣伝・販売促進資料、観光出版物での利用、編集・加工",
+    "prohibitedUse": "イメージを著しく損なう加工、公序良俗に反する加工、写真データの賃貸や製造・販売等"
+  },
+  "subjectTitle": "蔵王温泉4",
+  "subject": "蔵王温泉4",
+  "season": [
+    "冬 / Winter"
+  ],
+  "caption": "冬の蔵王温泉。酒の赤い看板が見える通りに雪が残る。",
+  "original": "photos/yamagata/yamagata_122.jpg",
+  "originalSha256": "7367d227913c92282e76a0edb343c5a95361d237c16fe0f36bbe81d5e2107181",
+  "derivativeSha256": "d5f2608158d77d453a08a11816dd52fc804f09be3d85612436bbe6dca7227879",
+  "width": 1600,
+  "height": 1066,
+  "usageAuthorizationVerified": true,
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "yamagata/yamagata_122.jpg",
+    "sizeBytes": 20043456,
+    "modifiedTimeNs": 1795575877288000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "notes": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認。2026-12-14 原本の個別JSONと承認台帳のパス・サイズ・更新時刻が一致。原本SHA-256、提供元の写真詳細・利用規約・クレジットを照合。特定の店や試飲施設の写真、訪問日当日の景色とは記さない。"
+}
