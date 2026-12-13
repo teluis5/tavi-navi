@@ -1,75 +1,103 @@
 ---
-title: "どこかにビューーン！角館・大曲から秀よし酒蔵見学へ2泊3日"
-description: "角館駅または大曲駅を入口に、秀よしの予約見学と秋田の酒食を楽しむ2泊3日。駅ごとの動線と温泉宿の条件をまとめました。"
-heroImageAsset: "akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hero.webp"
-heroImageAlt: "角館の河原田家住宅。秋色の木々に囲まれた黒板塀と屋敷門。"
+title: "どこかにビューーン！角館・大曲から秀よしの酒蔵を訪ねる2泊3日"
+description: "角館駅・大曲駅の当選別に、秀よしの予約見学と秋田の酒食、駅前ホテルと温泉旅館を巡る公共交通の旅。"
+heroImageAsset: "akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hideyoshi-winter.webp"
+heroImageAlt: "雪が積もる秀よし醸造元・鈴木酒造店の外観"
 pubDate: 2026-12-12
-updatedDate: 2026-12-13
+updatedDate: 2026-12-14
 lang: "ja"
 pref: "akita"
 category: "モデルコース"
-season: "見学予約が取れる時期（季節変動あり）"
+season: "冬（2026年12月22日〜24日の例）"
 departure: "tokyo"
 duration: "2泊3日"
-tags: ["どこかにビューーン！", "角館駅", "大曲駅", "秀よし", "酒蔵見学", "車なし"]
+cities: ["仙北市", "大仙市"]
+tags: ["どこかにビューーン！", "角館駅", "大曲駅", "秀よし", "酒蔵見学", "温泉", "車なし"]
 draft: false
 ---
-import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
-import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import KakunodateOdanoHouse from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/route-01.webp';
-import KakunodateOdanoHouseMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/route-01.webp.source.json';
-import kakunodateAutumn from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/find47_6LUbk.webp';
-import kakunodateAutumnMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/find47_6LUbk.webp.source.json';
-import HideyoshiBrewery from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/route-02.webp';
-import HideyoshiBreweryMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/route-02.webp.source.json';
+import brewery from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hideyoshi-winter.webp';
+import breweryMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hideyoshi-winter.webp.source.json';
+import aoyagi from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/aoyagi-house.webp';
+import aoyagiMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/aoyagi-house.webp.source.json';
+import kabazaiku from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/kabazaiku-example.webp';
+import kabazaikuMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/kabazaiku-example.webp.source.json';
+import ando from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/ando-brewery.webp';
+import andoMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/ando-brewery.webp.source.json';
+import hanabi from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hanabi-museum.webp';
+import hanabiMeta from '../blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hanabi-museum.webp.source.json';
 
 ※この記事には宿泊予約の広告リンクを含みます。
 
-角館駅または大曲駅のどちらに当たっても使えるよう、両方の到着口を一記事にまとめました。武家屋敷の街並みと地元の酒食を楽しみ、予約できた場合に秀よしの蔵見学へ向かいます。
+角館の武家屋敷と地酒を楽しみ、翌日は列車で羽後長野へ。「秀よし」の鈴木酒造店で案内と試飲を受ける2泊3日です。角館駅・大曲駅どちらに当選しても、**決まった駅で往復**します。宿は角館駅前に連泊するAと、2泊目を角館温泉・花葉館で過ごすBを比較します。
 
+代表日は**2026年12月22日（火）〜24日（木）**、情報確認は12月14日。東京発の20歳以上2人1室、手が空く小型リュックと滑りにくい靴を想定。雪道を一度に約1.6km歩きます。列車・見学・宿・店の予約はしていません。
 
-<TrainCondition text="秀よしの蔵見学は季節で開始時刻が変わり、前日17時までの電話予約が必要です。夏瀬温泉 都わすれを選べるのは、見学終了後に羽後長野駅15:08発のJRへ余裕をもって乗り、角館駅16:30発の予約送迎に間に合う場合だけです。見学所要時間と当日の列車・送迎を予約前に確認し、難しい場合は角館市街のホテルB4Tに泊まります。" />
+どこかにビューーン！の東京発は通常1人往復6,000 JRE POINT、12月22日出発の申込期限は12月16日23:59。駅・列車は指定できません。期限後は当選済みの人向けの例で、別日は列車と営業を調べ直します。
 
-## 1日目：到着駅に合わせて角館へ
+- **角館当選**：12月22日は角館11:41までに到着、24日は角館15:51以降に出発。
+- **大曲当選**：12月22日は大曲10:50までに到着、24日は大曲17:08以降に出発。大曲〜角館の往復は別途切符が必要です。
 
-<TravelTimeline days={[{ dayNumber: 1, title: '角館駅または大曲駅 → 角館の街並み → 市街泊', steps: [
-  { title: '指定列車で角館駅または大曲駅へ', points: ['角館到着なら駅から徒歩で市街へ。大曲到着の場合はJRで角館へ移動する案です。到着列車と在来線の接続、荷物預けを確認してください。'], transitDetail: { method: '徒歩・JR田沢湖線', route: '角館駅 → 武家屋敷通り／大曲駅 → 角館駅 → 武家屋敷通り', specs: ['到着駅に応じて歩行経路または列車接続を確認。'] } },
-  { title: '桜の里で比内地鶏と稲庭うどん', points: ['武家屋敷通りの「桜の里」は比内地鶏の親子丼や稲庭うどんを提供する食事処。掲載営業時間は10:00〜16:30、不定休なので、到着時刻と当日の営業を確認します。遅い到着なら無理に立ち寄らず、夕食の郷土料理と日本酒を楽しむ時間に回してください。'], transitDetail: { method: '徒歩', route: '角館駅 → 武家屋敷通り・桜の里', specs: ['到着駅が大曲の場合はJR田沢湖線で角館へ移動してから徒歩。'] }, links: [{ label: '仙北市・角館町内飲食店一覧', href: 'https://www.city.semboku.akita.jp/sightseeing/travel/spot/documents/insyokuitiran_kakunodate.pdf' }] },
-  { title: '小田野家住宅と武家屋敷通りを歩く', images: [{ image: KakunodateOdanoHouse, alt: '小田野家住宅', caption: '小田野家住宅', imageMetadata: KakunodateOdanoHouseMeta }, { image: kakunodateAutumn, alt: '紅葉の時期の角館の武家屋敷通り', caption: '紅葉の時期の角館武家屋敷通り', imageMetadata: kakunodateAutumnMeta }], imageLayout: 'carousel', points: ['小田野家住宅は公開時期が限られます。開館中なら武家屋敷の造りを見学し、閉館期は黒板塀の通りと公開中の施設を散策します。季節ごとの公開期間・開館時間を確認してください。'], transitDetail: { method: '徒歩', route: '武家屋敷通り → ホテルB4T角館' }, links: [{ label: '仙北市・武家屋敷の公開情報', href: 'https://www.city.semboku.akita.jp/sightseeing/spot/07_buke.html' }] },
-  { title: 'ホテルB4T角館に宿泊', categoryLabel: 'シティホテル', hotelData: { hotelNo: '1720' }, points: ['角館駅近くを拠点にする案。大曲到着の場合も、初日に角館まで移動する行程です。列車の接続と宿泊条件を確認。'], links: [{ label: 'JR東日本・ホテルB4T角館案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] }
-]}]} />
+**秀よしの12月23日13時見学と、買物を含め14:20までに退館できること**を事前に蔵へ電話またはFAXで確認。不可・未回答ならこの蔵見学コースは不成立です。Bは花葉館の送迎2便各2席、翌朝7:15からの朝食・精算・9:00までの出発準備を予約前に確認できた場合のみ採用。不可・未回答なら、Aの2連泊と2日目夕食を事前に確保できた場合にAを通します。Aも取れなければ両案とも不成立です。
 
-## 2日目：秀よしを予約見学
+## 2泊3日の行程
 
-<TravelTimeline days={[{ dayNumber: 2, title: '角館 → 羽後長野 → 秀よし → 2泊目', steps: [
-  { title: 'JR田沢湖線で羽後長野駅へ', points: ['見学開始時刻に合う列車を選びます。羽後長野駅から蔵までは徒歩約10分。見学後に角館または大曲へ戻る列車も先に確かめてください。'], transitDetail: { method: 'JR田沢湖線・徒歩', route: '角館駅 → 羽後長野駅 → 鈴木酒造店・秀よし', specs: ['羽後長野駅から蔵まで徒歩約10分。旅行日別の列車と見学枠を照合。'] } },
-  { title: '鈴木酒造店・秀よしで蔵を見学し、旬の酒を試飲', image: HideyoshiBrewery, imageMetadata: HideyoshiBreweryMeta, points: ['酒蔵観光では蔵の歴史と酒造りの案内に加え、時期の日本酒をつまみと楽しめます。公式案内の開始時刻は仕込期間（10月15日〜3月31日）が13時・14時、仕込期間外（4月1日〜10月14日）が11時・14時。前日17時までに電話・FAXで予約し、休業日・所要時間・試飲内容を確認。日本語案内の見学料は大人500円です。試飲後は自転車を含め運転せず、列車で移動します。'], links: [{ label: '秀よし・酒蔵観光と予約', href: 'https://www.hideyoshi.co.jp/tour/' }, { label: '田沢湖・角館観光協会・秀よし', href: 'https://tazawako-kakunodate.com/spots/6236/' }] },
-    { title: '2泊目の宿を選ぶ', alternatives: [
-    { title: 'ホテルB4T角館', alternativeLabel: '角館駅前', categoryLabel: 'シティホテル', hotelData: { hotelNo: '1720' }, points: ['見学後に角館へ戻って宿泊する案。公共交通の接続が読める場合に選びやすい拠点です。'], incomingTransitDetail: { method: 'JR田沢湖線', route: '羽後長野駅 → 角館駅', specs: ['見学終了後の列車を確認'] }, transitDetail: { method: '徒歩・JR', route: 'ホテル → 角館駅または大曲駅', specs: ['帰路の指定列車に接続'] }, links: [{ label: 'JR東日本・ホテルB4T角館案内', href: 'https://www.jreast.co.jp/press/2025/akita/20251204_a01.pdf' }] },
-    { title: '夏瀬温泉 都わすれ', alternativeLabel: '夏瀬温泉', categoryLabel: '温泉旅館', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/141336/141336.jpg', imageCredit: '楽天トラベル', hotelData: { hotelNo: '141336' }, points: ['秀よしの見学後、羽後長野駅15:08発・角館駅15:14着のJRに余裕をもって乗れる早い時間帯の見学を予約できた場合に限る候補です。公式案内の開始時刻は仕込期間（10月15日〜3月31日）が13時・14時、仕込期間外（4月1日〜10月14日）が11時・14時。蔵見学の所要時間は公式ページに記載がないため、予約時に終了見込みを確認してください。角館駅16:30発の送迎は宿へ事前予約。15:08発に間に合わない日や送迎が取れない日は選ばず、ホテルB4T角館を選びます。'], incomingTransitDetail: { method: '徒歩・JR田沢湖線・宿の無料送迎', route: '秀よし → 羽後長野駅 → 角館駅 → 夏瀬温泉 都わすれ', specs: ['秀よしから羽後長野駅まで徒歩約10分。現行掲載の列車は羽後長野15:08発・角館15:14着。見学終了から駅までの徒歩と乗車に余裕があることを酒蔵へ確認。', '角館駅16:30発の宿送迎は事前予約制。季節・旅行日ごとの運行時刻と予約枠を宿へ確認。'], links: [{ label: 'JR東日本・羽後長野駅時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0217.html' }, { label: '都わすれ・送迎時刻変更のお知らせ', href: 'https://taenoyu.com/miyakowasure/2026/03/17/%E9%80%81%E8%BF%8E%E6%99%82%E9%96%93%E5%A4%89%E6%9B%B4%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/' }] }, transitDetail: { method: '事前予約制の無料送迎・JR田沢湖線', route: '夏瀬温泉 都わすれ → 角館駅 →（必要な場合）大曲駅', specs: ['通常の宿発は9:00・10:00・11:00。冬季など季節別の時刻、角館駅への到着時刻、予約方法を宿へ確認し、指定列車に余裕をもって接続できる便を予約。', '大曲駅へ向かう場合は角館駅からJR田沢湖線で移動。旅行日別の列車と指定列車への接続を確認。'], links: [{ label: '都わすれ・アクセスと送迎案内', href: 'https://taenoyu.com/miyakowasure/access/' }, { label: 'JR東日本・角館駅時刻表', href: 'https://timetables.jreast.co.jp/timetable/list0421.html' }] }, links: [{ label: '夏瀬温泉 都わすれ・公式予約', href: 'https://www3.yadosys.com/reserve/ja/room/calendar/147/ebdjeidihhgmgefdfdhcendn/all' }, { label: '施設公式・アクセス', href: 'https://taenoyu.com/miyakowasure/access/' }] }
+<TravelTimeline days={[
+  { dayNumber: 1, title: '12月22日（火）｜角館の武家屋敷と秀よし', steps: [
+    { leadHeading: '午前｜当選した駅から角館へ', syncGroup: 'winning-station', alternatives: [
+      { syncKey: 'kakunodate', alternativeLabel: '角館駅に当選', title: '東京から角館へ', points: ['こまち7号の例は東京8:37発→角館11:41着。改札・身支度を済ませ、12:05に荷物を持って昼食へ出発。'], incomingTransitDetail: { method: '秋田新幹線', route: '東京8:37 → 角館11:41' }, links: [{ label: 'JR東日本・こまち7号', href: 'https://timetables.jreast.co.jp/2612/train/110/111141.html' }] },
+      { syncKey: 'omagari', alternativeLabel: '大曲駅に当選', title: '大曲で出場して角館へ', points: ['こまち3号の例は東京7:32発→大曲10:50着。当選区間を一度出場し、別途購入した切符でこまち18号・大曲11:41発→角館11:56着。荷物は預けず12:05出発。', '大曲〜角館は片道乗車券350円と特定特急券760円、計1,110円の例。座席指定なしで普通車の空席を使います。帰りも同額が別途必要。'], incomingTransitDetail: { method: '秋田新幹線・別途切符', route: '東京7:32 → 大曲10:50、11:41 → 角館11:56' }, links: [{ label: 'JR東日本・特定特急券', href: 'https://www.jreast.co.jp/kippu/1206.html' }] }
+    ] },
+    { leadHeading: '12:35〜13:45｜比内地鶏の親子丼', title: '桜の里', points: ['角館駅12:05発、約1.14kmを30分枠で歩き、究極の比内地鶏親子丼1,980円の掲載例。12月22日の営業と2席を事前確認します。'], transitDetail: { method: '徒歩', route: '桜の里13:45 → 青柳家14:00', specs: ['約364m、15分枠。'] }, links: [{ label: '桜の里・メニュー', href: 'https://kakunodate-sakuranosato.com/menu' }] },
+    { leadHeading: '14:00〜15:20｜武家屋敷の門と資料', title: '角館歴史村 青柳家', image: aoyagi, imageMetadata: aoyagiMeta, points: ['武家屋敷の門と住まい、解体新書に関する資料を見る。冬は9〜16時、大人500円。'], transitDetail: { method: '徒歩', route: '青柳家15:20 → ホテルB4T角館16:00頃', specs: ['約1.5km、雪道40分枠。'] }, links: [{ label: '仙北市・武家屋敷', href: 'https://www.city.semboku.akita.jp/sightseeing/spot/07_buke.html' }] },
+    { leadHeading: '16:00〜17:30｜両案共通の初泊', title: 'ホテルB4T角館', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '1720' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/1720/LARGE/2f2e7f890ddcec4b55b6c2305ca073f79f2ad967.47.1.26.2.jpg', alt: 'ホテルB4T角館のDXツイン客室例', imageCredit: '楽天トラベル' }], points: ['駅隣接の禁煙DXツイン24㎡・素泊まり。スタッフ常駐なし。予約番号・電話番号・QRのいずれかを用意し、楽天予約では事前チェックイン対象外です。'], transitDetail: { method: '徒歩', route: 'ホテル17:30 → なるほど角館店18:00', specs: ['約890m、25分枠。'] } },
+    { leadHeading: '18:00〜19:50｜比内地鶏と秀よし', title: '居酒屋なるほど角館店', points: ['秀よし松声800円、比内地鶏串2本700円、おにぎり2個300円を各自、がっこ盛り450円を2人で分けて1人2,025円の掲載例。お通し等は別で、銘柄・価格・席を電話確認。', '松声がなければ同蔵の大吟醸を相談。19:50に出て20:15頃に徒歩で帰宿します。'], transitDetail: { method: '徒歩', route: 'なるほど角館店 → ホテルB4T角館' }, links: [{ label: 'なるほど角館店', href: 'https://www.tokiwa-naruhodo.com/naruhodo/kakunodate.html' }, { label: '料理', href: 'https://www.tokiwa-naruhodo.com/naruhodo/menu.html' }, { label: '地酒', href: 'https://www.tokiwa-naruhodo.com/naruhodo/sake.html' }] }
+  ] },
+  { dayNumber: 2, title: '12月23日（水）｜道の駅から秀よしの蔵へ', steps: [
+    { leadHeading: '7:15〜10:40｜駅の朝食と田沢湖線', title: '角館駅から羽後長野駅', points: ['駅のNewDaysで朝食を買い、7:30〜8:15に宿の部屋で食べます。商品・在庫・価格は未確認で実費。常温保存できる朝食を持参する方法もあります。', 'Aは不要な荷物を部屋へ、Bは9:25までに精算。9:40改札へ行き、普通列車角館10:00発→羽後長野10:06着、200円。'], transitDetail: { method: '徒歩', route: '羽後長野駅10:06 → 道の駅なかせん10:40', specs: ['約1.2km、雪道34分枠。'] }, links: [{ label: 'NewDays角館', href: 'https://shop.jr-cross.co.jp/eki/spot/detail?code=1552490' }, { label: 'JR東日本・田沢湖線', href: 'https://timetables.jreast.co.jp/2612/train/110/111931.html' }] },
+    { leadHeading: '10:40〜12:35｜中仙の食と昼食', title: '道の駅なかせん・ひだまり食堂', points: ['10:40〜11:25に直売所で杜仲豚やいぶりがっこを見て、11:25〜12:20に中華そば。市の紹介額500円は参考で、当日の価格・売切れや臨時休業は未確認。食堂は冬季10:30〜14:00、木曜定休の案内。'], transitDetail: { method: '徒歩', route: '道の駅12:35 → 鈴木酒造店12:50', specs: ['約496m、15分枠。'] }, links: [{ label: '道の駅なかせん', href: 'https://www.komekome-nakasen.com/' }] },
+    { leadHeading: '13:00〜14:20｜予約した場合だけ蔵の案内へ', title: '秀よし 鈴木酒造店', image: brewery, imageMetadata: breweryMeta, points: ['12月22日17:00までに電話0187-56-2121またはFAX 0187-56-2124で、大人2人の13時見学・試飲と14:20までの退館を確認。1時間程度の案内と試飲の後、14:00〜14:20に買物と冬支度。見学料は日本語大人500円の案内例。', '仕込期は13時・14時開始ですが、14時枠では15:08の列車に間に合わないため採用しません。予約不可・未回答ならこのコースは不成立。写真は酒蔵の外観で、蔵内や当日の積雪ではありません。'], transitDetail: { method: '徒歩・JR田沢湖線', route: '酒蔵14:20 → 羽後長野14:45 → 15:08発 → 角館15:14着', specs: ['駅まで約817m、25分枠。片道200円。'] }, links: [{ label: '秀よし・酒蔵観光', href: 'https://www.hideyoshi.co.jp/tour/' }, { label: '大仙市・見学案内', href: 'https://www.city.daisen.lg.jp/archive/p20260804140713' }] },
+    { leadHeading: '15:14以降｜2泊目を選ぶ', syncGroup: 'kakunodate-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A 駅前に連泊', title: 'ホテルB4T角館', categoryLabel: 'ビジネスホテル', hotelData: { hotelNo: '1720' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/1720/LARGE/2f2e7f890ddcec4b55b6c2305ca073f79f2ad967.47.1.26.2.jpg', alt: 'ホテルB4T角館のDXツイン客室例', imageCredit: '楽天トラベル' }], points: ['15:14から駅隣の部屋に戻り休憩。素泊まりの連泊です。'], incomingTransitDetail: { method: '徒歩', route: '角館駅 → ホテルB4T角館' } },
+      { syncKey: 'onsen', alternativeLabel: 'B 温泉旅館へ', title: '角館温泉 花葉館', categoryLabel: '温泉旅館', hotelData: { hotelNo: '128566' }, points: ['角館駅で休憩し16:10集合。事前予約した送迎16:30発→花葉館16:55着、17:00頃入館。駅15:30発は16分乗継で余裕がないため使いません。', '往復とも1時間前までの電話予約制。旅行前に0187-55-5888へ、12月23日の2席と翌朝9:20発の2席、乗り場を確認。翌朝7:15開始で朝食を取り、精算・9:00までの出発準備が可能かも予約前に確認します。'], incomingTransitDetail: { method: '宿泊者向け予約送迎', route: '角館駅16:30 → 花葉館16:55' }, links: [{ label: '花葉館・送迎案内', href: 'https://www.kayoukan.jp/05_access.html' }] }
+    ] },
+    { leadHeading: '夕食｜選んだ宿に合わせて', syncGroup: 'kakunodate-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A 角館の町で夕食', title: 'お食事処 源八', points: ['17:30に宿を出て18:00〜19:45に夕食。予約が必要で、2人で注文できるコース、銀たらの有無、米飯・実額・取消条件を先に確認。掲載目安は3,500円からで、銀たらがコース内とは限りません。飲物は別。20:10頃帰宿。'], incomingTransitDetail: { method: '徒歩', route: 'ホテル17:30 → 源八18:00 → ホテル20:10' }, links: [{ label: '田沢湖・角館観光協会 源八', href: 'https://tazawako-kakunodate.com/spots/6155/' }] },
+      { syncKey: 'onsen', alternativeLabel: 'B 旅館のきりたんぽ鍋', title: '花葉館の夕食', points: ['18:00〜19:30に、きりたんぽ鍋付き和会席。刺身・焼物・天ぷら・あきたこまちはメニュー例で当日の内容は確認。蔵で飲んだ後の夜は入浴を組まず、朝風呂を楽しみます。'], incomingTransitDetail: { method: '館内移動', route: '客室 → 館内レストラン' } }
+    ] }
+  ] },
+  { dayNumber: 3, title: '12月24日（木）｜樺細工とうどん、当選駅へ', steps: [
+    { leadHeading: '朝〜10:30｜宿別に伝承館へ', syncGroup: 'kakunodate-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A 駅前ホテル', title: '朝食と石黒家', points: ['7:10〜7:25に駅で朝食を買い、7:25〜8:00宿で食事。8:30までにチェックアウトし徒歩45分、9:15〜10:10に石黒家を見学。500円、不定休のため事前確認。休館なら公道から塀を見て入館料を除きます。'], transitDetail: { method: '徒歩', route: 'ホテル8:30 → 石黒家9:15 → 伝承館10:20頃' } },
+      { syncKey: 'onsen', alternativeLabel: 'B 温泉旅館', title: '朝風呂・朝食と送迎', points: ['6:10〜6:55に大浴場。予約前に宿が確認した場合、7:15〜8:15朝食、9:00までに精算・出発準備。予約送迎9:20発→角館駅9:50着、徒歩40分枠で伝承館へ。', '朝食はバイキングまたは弁当形式で指定不可。送迎と朝食を確認できなければB不採用です。'], transitDetail: { method: '予約送迎・徒歩', route: '花葉館9:20 → 角館駅9:50 → 伝承館10:30' } }
+    ] },
+    { leadHeading: '10:30〜11:40｜桜の樹皮を生かす技', title: '角館樺細工伝承館', image: kabazaiku, imageMetadata: kabazaikuMeta, points: ['木工品と樺細工の技を見学。写真は樺細工の器や茶筒の例で、同館の特定の展示品とは限りません。冬9〜16:30、入場16時まで、大人500円。実演時間は確約しません。'], transitDetail: { method: '徒歩', route: '伝承館11:40 → ふきや11:50' }, links: [{ label: '仙北市・樺細工伝承館', href: 'https://www.city.semboku.akita.jp/sightseeing/densyo/shisetsu.html' }] },
+    { leadHeading: '11:50〜13:00｜稲庭うどん', title: 'ふきや', points: ['稲庭温うどん・なめこ入り1,200円の掲載例。冬季不定休のため12月24日の営業・2席・価格を事前確認。'], links: [{ label: 'ふきや・お品書き', href: 'https://www.kakunodate-fukiya.com/menu.html' }] },
+    { leadHeading: '13:00以降｜当選駅に戻る', syncGroup: 'winning-station', alternatives: [
+      { syncKey: 'kakunodate', alternativeLabel: '角館駅から帰る', title: '安藤醸造本店と角館駅', image: ando, imageMetadata: andoMeta, points: ['13:00から徒歩30分、13:30〜14:20に本店で煉瓦造の建物と味噌・醤油の売場を見る。写真は雪のない季節の外観です。工場見学は含みません。徒歩30分で14:50角館駅、15:51発→東京19:04着の例。'], incomingTransitDetail: { method: '徒歩・秋田新幹線', route: 'ふきや → 安藤醸造 → 角館15:51発 → 東京19:04' }, links: [{ label: '安藤醸造・店舗', href: 'https://www.andojyozo.co.jp/shoplist' }, { label: 'JR東日本・こまち32号', href: 'https://timetables.jreast.co.jp/2612/train/020/021961.html' }] },
+      { syncKey: 'omagari', alternativeLabel: '大曲駅から帰る', title: '大曲の花火文化と帰路', image: hanabi, imageMetadata: hanabiMeta, points: ['13:00から角館駅へ徒歩40分、14:21発のこまち19号→大曲14:31着。別途1,110円の切符が必要。15:00〜16:00にはなび・アムで花火の歴史を見る。入館無料。写真は雪のない季節の外観です。', '16:25までに大曲駅へ戻り、当選便の例は17:08発→東京20:32着。14:21に間に合わない場合は帰路を優先し、同じ展示時間は保証できません。'], incomingTransitDetail: { method: '徒歩・秋田新幹線', route: '角館14:21 → 大曲14:31 → はなび・アム → 大曲17:08発' }, links: [{ label: 'はなび・アム', href: 'https://hanabimuseum.jp/fireworks' }, { label: 'JR東日本・こまち36号', href: 'https://timetables.jreast.co.jp/2612/train/110/111201.html' }] }
+    ] }
   ] }
-]}]} />
+]} />
 
-## 3日目：角館または大曲から帰路
+## 見学・送迎と冬の条件
 
-<TravelTimeline days={[{ dayNumber: 3, title: '宿泊地 → 到着時に選んだ駅 → 帰路', steps: [
-  { title: '朝の散策と食事', points: ['角館市街泊は朝の武家屋敷周辺を散策。夏瀬温泉 都わすれ泊は宿の朝食後、予約した送迎時刻に合わせて出発します。'], transitDetail: { method: '徒歩・宿の予約送迎・JR田沢湖線', route: 'ホテルB4T角館または夏瀬温泉 都わすれ → 角館駅 → 大曲駅（必要な場合）', specs: ['都わすれ泊は送迎予約と駅到着時刻を確認。大曲へ向かう場合は角館からJRで移動。'] } },
-  { title: '指定列車の発駅へ', points: ['往路が角館なら角館駅へ。大曲から出発する旅程では、夏瀬温泉 都わすれから角館駅まで宿の予約送迎で戻り、JR田沢湖線で大曲駅へ移動します。送迎の駅到着時刻と列車の接続を旅行日別に確認し、余裕を確保してください。'], transitDetail: { method: '宿の予約送迎・徒歩・JR', route: '夏瀬温泉 都わすれ → 角館駅 →（必要な場合）大曲駅', specs: ['都わすれ発の送迎は事前予約制。通常は9:00・10:00・11:00発ですが、季節別の時刻と角館駅到着時刻を宿へ確認。', '大曲駅へ向かう場合は角館駅からJR田沢湖線に乗車。旅行日別の列車と指定列車接続を確認。'] } }
-]}]} />
+秀よしは前日17時までの予約が必要。13時開始・2人・見学と試飲・14:20までの退館を蔵から回答を得てください。15:08の列車に乗れそうにない時点で宿・店へ連絡。次便は17:05発→角館17:11着で、Bの16:30送迎には間に合わず夕食も保証できません。雪道の徒歩が難しい日は無理に進まず、運行と移動の可否を確認します。
 
-## 予約前に確認すること
+花葉館の送迎予約は各便の1時間前が締切ですが、往復各2席を旅行前に確保。7:15朝食・精算後9:00までの準備が不可・未回答ならBを採用せず、Aの2連泊と源八の予約を事前に両方確保してからAを通します。両方確保できなければ不成立。列車の決定と必要条件の確認前に取消料が発生し得る予約を確定せず、プランごとの取消期限を確認してください。
 
-- 秀よしの見学日、季節別の開始時刻、休止日、前日17時までの予約可否。
-- 角館駅・大曲駅・羽後長野駅をつなぐJR列車と見学後の帰路便。
-- 夏瀬温泉 都わすれを選ぶ場合、早い時間帯の秀よし見学、羽後長野15:08発列車への乗車可否、角館駅16:30発の送迎予約、翌朝の送迎と帰路列車接続。いずれかが合わない場合は角館市街泊に変更。
-- 角館・大曲で利用する飲食店の営業・予約・地酒提供。
+## 宿と費用の目安
 
-<TransitBookingHub destination="角館・大曲・夏瀬温泉" station="角館駅・大曲駅" pref="akita" ticketType="dokokani" />
+2026年12月14日に楽天トラベルで対象日・大人2人1室を検索した税込・割引前の例。料金・空室は変わり、宿カードの一般的な料金目安と、この日付・部屋・食事の試算は異なります。
+
+- **A 駅前2泊**：ホテルB4T角館、禁煙DXツイン24㎡、素泊まり2泊2人25,600円。[12月22〜24日のプラン](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/1720?f_nen1=2026&f_tuki1=12&f_hi1=22&f_nen2=2026&f_tuki2=12&f_hi2=24&f_otona_su=2&f_heya_su=1&f_page_no=1)
+- **B 駅前1泊＋温泉1泊**：初泊同ホテル2人12,800円、花葉館和室8畳・きりたんぽ鍋付き夕朝食2人26,400円、入湯税2人300円別。[初泊12月22〜23日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/1720?f_nen1=2026&f_tuki1=12&f_hi1=22&f_nen2=2026&f_tuki2=12&f_hi2=23&f_otona_su=2&f_heya_su=1&f_page_no=1)／[花葉館12月23〜24日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/128566?f_nen1=2026&f_tuki1=12&f_hi1=23&f_nen2=2026&f_tuki2=12&f_hi2=24&f_otona_su=2&f_heya_su=1&f_page_no=1)
+
+角館当選時の小計は宿・入湯税・田沢湖線往復400円・青柳家と樺細工伝承館1,000円・蔵見学500円、Aのみ石黒家500円を含み、**A 1人15,200円、B 1人21,650円**。大曲当選は大曲〜角館の別切符往復2,220円を加え、**A 1人17,420円、B 1人23,870円**です。
+
+宿外の食事を掲載参考額で仮置きすると、角館当選A 24,405円・B 27,355円、大曲当選A 26,625円・B 29,575円／人。Aの源八3,500円は下限で実際の2人向け内容・金額は未確認。税込区分が不明な食事もあり、確定総額ではありません。Aの朝食2回・Bの初泊朝食、追加酒・お通し、土産、自宅〜東京駅の交通、往復ポイント、初日朝・帰宅後の夕食、臨時交通などは別です。
+
+[角館駅ガイドへ戻る](/special/dokokanibyun/station/kakunodate/) ／ [大曲駅ガイドへ戻る](/special/dokokanibyun/station/omagari/)
+
 <RelatedCourseCards pref="akita" currentSlug="akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days" />
-
-[角館駅ガイドへ戻る](/special/dokokanibyun/station/kakunodate/)・[大曲駅ガイドへ戻る](/special/dokokanibyun/station/omagari/)
-
-情報は2026年12月12日確認。見学・交通・宿の条件は旅行前に公式情報で再確認してください。
-
