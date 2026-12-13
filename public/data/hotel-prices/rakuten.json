@@ -1537,6 +1537,21 @@
         "start": "2026-12-16",
         "end": "2027-03-03"
       }
+    },
+    "27911": {
+      "twoMeals": {
+        "weekday": 25300,
+        "weekend": 26400
+      },
+      "noMeals": {
+        "weekday": null,
+        "weekend": null
+      },
+      "sampledAt": "2026-12-14T02:24:55.317261+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
     }
   }
 }
