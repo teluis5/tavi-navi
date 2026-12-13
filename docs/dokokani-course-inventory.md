@@ -23,7 +23,7 @@
 | 古川 | 3本（公開確認待ち） | `miyagi-dokokani-furukawa-yoshino-1night-2days.mdx`、`miyagi-dokokani-furukawa-yubikan-1night-2days.mdx`、`miyagi-dokokani-furukawa-naruko-1night-2days.mdx`。公開確認待ち。写真と旅行日の交通・営業条件を要確認。陸羽東線は鳴子温泉〜新庄間が運転見合わせ中 |
 | くりこま高原 | 3本（公開確認待ち） | `miyagi-dokokani-kurikomakogen-izunuma-1night-2days.mdx`、`miyagi-dokokani-kurikomakogen-kuriden-1night-2days.mdx`、`miyagi-dokokani-kurikomakogen-geopark-1night-2days.mdx`。公開確認待ち。写真と旅行日の営業・配車条件の確認が必要 |
 | 一ノ関 | 3本（公開確認待ち） | `iwate-dokokani-ichinoseki-hiraizumi-1night-2days.mdx`、`iwate-dokokani-ichinoseki-genbikei-1night-2days.mdx`、`iwate-dokokani-ichinoseki-geibikei-1night-2days.mdx`。公開確認待ち。旅行日の交通・営業と写真の確認が必要 |
-| 水沢江刺 | 3本（公開確認待ち） | `iwate-dokokani-mizusawaesashi-fujiwara-1night-2days.mdx`、`iwate-dokokani-mizusawaesashi-choei-1night-2days.mdx`、`iwate-dokokani-mizusawaesashi-space-2nights-3days.mdx`。公開確認待ち。宇宙遊学館記事は往復タクシーの事前確約が条件 |
+| 水沢江刺 | 3本（公開済み1本・公開確認待ち2本） | `iwate-dokokani-mizusawaesashi-fujiwara-1night-2days.mdx`、`iwate-dokokani-mizusawaesashi-choei-1night-2days.mdx`、`iwate-dokokani-mizusawaesashi-space-2nights-3days.mdx`（2026-12-14公開・確認済み）。ほか2本は公開確認待ち。宇宙遊学館記事は往復タクシーの事前確約が条件 |
 | 北上 | 3本（公開確認待ち） | `iwate-dokokani-kitakami-tenshochi-1night-2days.mdx`、`iwate-dokokani-kitakami-oni-1night-2days.mdx`、`iwate-dokokani-kitakami-geto-1night-2days.mdx`。公開確認待ち。写真と旅行日の交通・営業・送迎条件を要確認。元湯夏油は冬季休業 |
 | 新花巻 | 3本（公開確認待ち） | `iwate-dokokani-shinhanamaki-kenji-1night-2days.mdx`、`iwate-dokokani-shinhanamaki-dowamura-1night-2days.mdx`、`iwate-dokokani-shinhanamaki-hanamakionsen-1night-2days.mdx`。公開確認待ち。旅行日の交通・営業と写真の確認が必要 |
 | 盛岡 | 3本（公開確認待ち） | `iwate-dokokani-morioka-castle-1night-2days.mdx`、`iwate-dokokani-morioka-art-1night-2days.mdx`、`iwate-dokokani-morioka-tsunagi-onsen-1night-2days.mdx`。公開確認待ち。旅行日の交通・営業と写真の確認が必要 |
