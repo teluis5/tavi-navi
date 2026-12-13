@@ -1074,8 +1074,7 @@
       "shinkansen",
       "train",
       "bus",
-      "walk",
-      "taxi"
+      "walk"
     ],
     "themes": [
       "日本酒",
@@ -1087,7 +1086,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["31472", "109154"],
+    "hotelIds": ["31472", "27911"],
     "routeIds": []
   },
   {
