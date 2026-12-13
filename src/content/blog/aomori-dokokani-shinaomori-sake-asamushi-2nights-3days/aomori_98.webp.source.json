@@ -1,0 +1,205 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_98",
+  "asset_id": "aomori_98",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_98.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_98.html",
+    "raw_id": "98",
+    "photoId": "98"
+  },
+  "subject": {
+    "photoId": "98",
+    "titleJa": "青森県観光物産館アスパム",
+    "titleEn": "Aomori Prefectural Tourism and Local Products Center (ASPAM)",
+    "title_ja": "青森県観光物産館アスパム",
+    "title_en": "青森県観光物産館アスパム",
+    "prefecture": "青森県",
+    "city": "青森市",
+    "cityEn": "青森 City",
+    "region": "津軽",
+    "area": "津軽",
+    "categories": [],
+    "category": "",
+    "description": "Aomori（青森）Sightseeing（観光）Products（物産）Mansion（館）の頭文字を取った、青森県の観光と物産・郷土芸能の情報基地。「AOMORI」の「A」をイメージした正三角形ビルで、館内には、十和田湖やねぶたなどを臨場感あふれる360度全周スクリーンで紹介するパノラマ映画や、眺めが素晴らしい展望台、津軽こぎん刺しなどの工芸品実演展示に郷土料理店・軽食、お土産販売など「観る・買う・食べる・遊ぶ」全てが揃う。また、各種イベントや交通案内・観光モデルコースなど、旬の観光情報も入手できる。",
+    "orientation": "横",
+    "rawTitleJa": "青森県観光物産館アスパム",
+    "season": "all_year",
+    "months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "facility",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "青森県観光物産館アスパム",
+      "三角タワービル",
+      "青空"
+    ],
+    "tags": [
+      "青森",
+      "青森観光",
+      "アスパム",
+      "ランドマーク",
+      "近代建築",
+      "物産館",
+      "観光スポット"
+    ],
+    "tagsEn": [
+      "Aomori",
+      "ASPAM",
+      "landmark",
+      "architecture",
+      "tourism"
+    ]
+  },
+  "specs": {
+    "width": 4189,
+    "height": 2743,
+    "orientation": "landscape",
+    "aspectRatio": "1.53:1",
+    "fileSizeBytes": 3090542,
+    "sha256": "33663d2210399483205d517ac64a044b7b20d90d62962d4485212da2cb1cae43",
+    "filename": "aomori_98.jpg",
+    "originalFilename": "98_青森県観光物産館アスパム.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "青森県観光物産館アスパム（青森県）- 青空を背景にそびえ立つ、特徴的な三角柱の形をした青森県観光物産館アスパムの近代的な外観。",
+      "caption": "青空を背景にそびえ立つ、特徴的な三角柱の形をした青森県観光物産館アスパムの近代的な外観。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "Aomori Prefectural Tourism and Local Products Center (ASPAM) - The striking triangular architecture of the Aomori Prefectural Tourism and Local Products Center standing proudly against a clear blue sky.",
+      "caption": "The striking triangular architecture of the Aomori Prefectural Tourism and Local Products Center standing proudly against a clear blue sky.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_98.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 502,
+    "fileSizeBytes": 29484,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "青空を背景にそびえ立つ、特徴的な三角柱の形をした青森県観光物産館アスパムの近代的な外観。",
+    "descriptionEn": "The striking triangular architecture of the Aomori Prefectural Tourism and Local Products Center standing proudly against a clear blue sky.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "right",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "majestic",
+      "vibrant"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森市のランドマーク紹介",
+      "建築・観光スポット案内",
+      "お土産・特産品の紹介スポット"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://aomori-tourism.com/photos/detail_98.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://aomori-tourism.com/photos/detail_98.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://aomori-tourism.com/terms/index.html",
+    "termsUrlEn": null,
+    "policyId": "aomori_amazing",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_required",
+    "policyNotes": "サイト規約上クレジットは不要。©による権利者の断定はしない。被写体・第三者の権利は別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "aomori/aomori_98.jpg",
+    "sizeBytes": 3090542,
+    "modifiedTimeNs": 1794226722971000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：公益社団法人 青森県観光国際交流機構",
+  "sourceUrl": "https://aomori-tourism.com/photos/detail_98.html",
+  "caption": "アスパムの外観（撮影時の日中の景色）",
+  "derivative": "共有原本から長辺1600px以下に縮小しWebPに変換。",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認。固定台帳で原本のパス・サイズ・更新日時が対象と照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\aomori\\aomori_98.jpg"
+}
