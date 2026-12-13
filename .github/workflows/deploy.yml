@@ -482,6 +482,33 @@ jobs:
           if [ -n "$AUDIT_ARTICLE" ]; then set -- --article "$AUDIT_ARTICLE"; else set --; fi
           python3 "$RUNNER_TEMP/tavi_course_render_audit.py" "$@"
 
+      - name: Prepare compact preview artifact
+        if: ${{ github.ref != 'refs/heads/main' }}
+        run: |
+          python3 - <<'PY'
+          import pathlib,re,shutil
+          root=pathlib.Path('dist')
+          page='akita/dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/index.html'
+          target=pathlib.Path('compact-preview')
+          html=(root/page).read_text(encoding='utf-8')
+          paths={page}
+          paths.update(re.findall(r'/(?:_astro|_optimized|assets)/[^\s"\'<>?,]+',html))
+          for path in paths:
+              src=root/path.lstrip('/')
+              if src.is_file():
+                  out=target/path.lstrip('/')
+                  out.parent.mkdir(parents=True,exist_ok=True)
+                  shutil.copyfile(src,out)
+          print('Copied',len(list(target.rglob('*'))),'preview files')
+          PY
+      - name: Upload compact preview artifact
+        if: ${{ github.ref != 'refs/heads/main' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: compact-kakunodate-preview
+          path: compact-preview
+          retention-days: 1
+
   deploy:
     if: ${{ github.ref == 'refs/heads/main' }}
     needs: build
