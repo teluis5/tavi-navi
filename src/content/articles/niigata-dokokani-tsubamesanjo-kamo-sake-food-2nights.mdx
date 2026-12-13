@@ -1,71 +1,107 @@
 ---
-title: "どこかにビューーン！燕三条のものづくりと加茂の地酒｜条件付き2泊3日"
-description: "燕三条駅を起点に、地場産センターとJRで加茂へ向かう酒食の2泊3日。萬寿鏡は売店での購入・試飲が中心で、蔵見学ではありません。列車接続や飲食店の営業確認が必要な条件付き案です。"
-pubDate: 2026-12-12
-updatedDate: 2026-12-13
+title: "どこかにビューーン！燕三条・加茂・弥彦｜酒器作りと日本酒を味わう2泊3日"
+description: "錫のぐい呑みを作り、加茂の組子上てまり寿司と萬寿鏡、弥彦の御神酒蔵の酒を訪ねる車なし旅。駅前ホテル連泊と弥彦温泉の宿を写真付きで比較します。"
+pubDate: 2026-12-13
 lang: "ja"
 pref: "niigata"
 category: "モデルコース"
-season: "通年（営業日・交通を確認）"
+season: "冬（2026年12月20〜22日の行程例）"
 departure: "tokyo"
 duration: "2泊3日"
-cities: ["tsubame-sanjo", "kamo"]
-tags: ["どこかにビューーン！", "燕三条駅", "燕三条", "加茂", "萬寿鏡", "地酒", "背脂ラーメン", "2泊3日", "条件付き", "モデルコース"]
+cities: ["tsubame-sanjo", "kamo", "yahiko"]
+tags: ["どこかにビューーン！", "燕三条", "加茂", "弥彦", "日本酒", "酒器作り", "萬寿鏡", "2泊3日", "車なし"]
 heroImageAsset: "niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/hero-open.webp"
-heroImageAlt: "燕三条駅の燕口側の駅舎と駅前。"
+heroImageAlt: "燕三条駅と駅前の宿泊施設。"
 draft: false
 ---
 import TravelTimeline from '../../components/TravelTimeline.astro';
-import imgTsubameCenter from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/tsubame-center.webp';
-import metaTsubameCenter from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/tsubame-center.webp.source.json';
-import imgTsubameSakeSample from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/sake-barrels-sample.webp';
-import metaTsubameSakeSample from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/sake-barrels-sample.webp.source.json';
+import CourseBudget from '../../components/CourseBudget.astro';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import imgTsubameCenter from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/tsubame-center.webp';
+import metaTsubameCenter from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/tsubame-center.webp.source.json';
+import { getRakutenHotelImageUrl } from '../../utils/affiliate';
 
+const aquaHotelImage = getRakutenHotelImageUrl(8673);
+const minoyaImage = getRakutenHotelImageUrl(5284);
 
-<TrainCondition text="加茂の萬寿鏡は酒蔵見学を受け入れていないため、売店での購入・試飲が中心です。日曜・祝日休、土曜不定休のため月〜金の訪問を基本に、旅行日の営業を確認してください。弥彦温泉の四季の宿みのやを選ぶ場合は、2日目朝の弥彦駅→加茂駅と3日目の弥彦駅→燕三条駅のJR弥彦線・信越本線の運行と接続確認が必須です。往復どちらかの接続が取れない場合はみのや泊を選ばず、燕三条駅前の宿にしてください。" />
+<TrainCondition text="行程例は2026年12月20日（日）〜22日（火）。どこかにビューーン！は到着列車を選べないため、燕三条へ10時台前半までに着き、帰りは16:42以降に出る便が割り当てられる場合を想定しています。実際の割当列車がこの時間帯に合わないときは、この行程をそのまま使わず、燕三条市産業史料館または弥彦の滞在を調整してください。冬の積雪・遅延、各施設の臨時休業、食事付き宿の予約枠は旅行日ごとに確認してください。レンタカーは使わず、駅間はJR、駅から離れた史料館だけタクシーを使う想定です。" />
 
-燕三条のものづくりと、新潟の地酒・食を組み合わせる2泊3日の条件付き案です。2日目はJRで加茂駅へ移動し、萬寿鏡の売店を訪ねます。駅間の列車や食事処の営業が旅行日に合うことを確認してから実行してください。
+酒器を作ってから、その器で新潟の酒を味わう2泊3日です。燕市産業史料館で錫のぐい呑みを作り、加茂では組子細工の器に盛られたてまり寿司と萬寿鏡を合わせます。最後は彌彦神社を参拝し、門前の酒屋で弥彦酒造の一本を探します。萬寿鏡の蔵見学は行程に含めません。酒屋やよいの2階有料試飲も土日祝だけなので、火曜日は購入を中心にします。
 
-## 1日目：燕三条駅周辺で金属加工の町と食を楽しむ
+## 1日目｜燕三条で錫のぐい呑みを作る
 
 <TravelTimeline days={[
-  { dayNumber: 1, title: "燕三条駅 → 地場産センター → 駅周辺泊", steps: [
-    { leadHeading: "到着後は地場産センターで燕三条の道具を見る", areaLabel: "燕三条駅周辺", title: "燕三条地場産センター MESSEPIA", image: imgTsubameCenter, imageMetadata: metaTsubameCenter, categoryLabel: "ものづくり", points: ["地場の金属製品や工芸品を見て、駅周辺で食事・買物を楽しむ", "展示・売店の開館日と営業時間は訪問前に公式案内で確認"], links: [{ label: "新潟県観光協会・地場産センター", href: "https://niigata-kankou.or.jp/spot/detail_14685.html" }] },
-    { leadHeading: "駅徒歩のビジネスホテルか、弥彦温泉の旅館を選ぶ", areaLabel: "燕三条駅・弥彦温泉", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
-      { alternativeLabel: "ビジネスホテル", title: "コンフォートホテル燕三条", image: "https://img.travel.rakuten.co.jp/share/HOTEL/67849/67849.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "67849" }, categoryLabel: "ビジネスホテル", areaLabel: "燕三条駅から徒歩約3分", points: ["駅近で、加茂へJR移動する朝も燕三条駅へ戻りやすい", "宿泊プランや朝食提供時間は予約時に確認"], links: [{ label: "コンフォートホテル燕三条公式アクセス", href: "https://www.choice-hotels.jp/hotel/tsubamesanjo/access/" }] },
-      { alternativeLabel: "温泉旅館", title: "弥彦温泉 四季の宿 みのや", image: "https://img.travel.rakuten.co.jp/share/HOTEL/5284/5284.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "5284" }, categoryLabel: "温泉旅館", areaLabel: "弥彦駅から徒歩約10分", points: ["燕三条駅からJR弥彦線で弥彦駅へ移動し、駅から徒歩約10分の案内", "選ぶ前に2日目朝の弥彦→加茂、3日目の弥彦→燕三条の列車接続を確認。どちらかが成立しなければこの宿は選ばない"], links: [{ label: "四季の宿みのや公式サイト", href: "https://www.minoya.net/" }, { label: "宿のアクセス案内", href: "https://www.jalan.net/yad335689/access/" }] }
+  { dayNumber: 1, title: "燕三条駅 → 地場産センター → 錫のぐい呑み作り → 駅前泊", steps: [
+    { time: "10:08", duration: "到着後、徒歩約5分", leadHeading: "駅の燕口から金属加工の町へ", areaLabel: "燕三条駅・燕口", title: "燕三条駅に到着", categoryLabel: "鉄道", points: ["東京発は、とき307号（東京8:22発→燕三条10:08着）が行程例。どこかにビューーン！ではこの便が割り当てられるとは限りません。", "駅のコインロッカーまたはホテル預かりを利用し、体験工房へ持ち歩く荷物を小さくします。"], links: [{ label: "JR東日本・燕三条駅の時刻表", href: "https://timetables.jreast.co.jp/timetable/list1018.html" }, { label: "とき307号の時刻例", href: "https://timetables.jreast.co.jp/2612/train/035/038251.html" }] },
+    { time: "10:20〜11:15", duration: "見学・買物約55分", leadHeading: "金属加工の道具を手に取る", areaLabel: "燕三条地場産センター", title: "地場産センター物産館", image: imgTsubameCenter, imageMetadata: metaTsubameCenter, categoryLabel: "ものづくり", points: ["燕三条で作られた金属洋食器や調理道具を見比べます。午後に作るぐい呑みの素材や、仕上げの違いを思い浮かべる時間に。", "営業時間は9:30〜17:30。第1水曜・年末年始休館の案内があるため、対象日の営業を確認してください。"], links: [{ label: "地場産センター物産館・公式案内", href: "https://www.tsjiba.or.jp/michi/store/" }] },
+    { time: "11:30〜12:45", duration: "昼食約75分", leadHeading: "燕三条の食材を使った昼食", areaLabel: "地場産センター内", title: "Tsubamesanjo Bit 燕三条本店", categoryLabel: "昼食", points: ["ランチCの例は渡り蟹のトマトクリームパスタ2,500円。ランチ営業は11:30開始、注文は14:30までの案内です。", "席を予約し、コースや価格、当日の提供メニューを確認します。"], links: [{ label: "Tsubamesanjo Bit・店舗案内", href: "https://bit2013.com/restaurant/restaurant-tsubamesanjo/" }, { label: "ランチメニュー例", href: "https://r.gnavi.co.jp/jdtrb4z00000/menu3/" }] },
+    { time: "12:45〜13:10", duration: "タクシー約5分＋乗車余裕", leadHeading: "午後の体験工房へ", areaLabel: "燕三条駅 → 燕市産業史料館", title: "タクシーで燕市産業史料館へ", categoryLabel: "移動", points: ["駅前からタクシーで約5分の案内。配車と乗降の余裕を含めて25分を見込みます。", "タクシー料金は交通状況・乗場により変わるため、予算では2人で往復する額を1人あたり1,500円の目安として計上。"], links: [{ label: "燕市産業史料館・アクセス", href: "https://tim.securesite.jp/goannai.html" }, { label: "燕タクシー", href: "https://tsubametaxi-web.com/price" }] },
+    { time: "13:10〜15:40", duration: "約150分", leadHeading: "錫の板を木槌で打ち、自分のぐい呑みに", areaLabel: "燕市産業史料館", title: "錫ぐいのみ製作と館内見学", categoryLabel: "体験", points: ["「錫ぐいのみ製作」は高校生以上、3,300円、作業約30〜40分。個人は原則予約不要ですが、定員は3人で満席なら待ちます。受付は午後13時開始、16時まで。", "体験後は鎚起銅器や金属洋食器の展示を見学。入館料400円、16:30閉館です。予約が取れない体験ではなく、当日満席時は館内見学を先にして空きを確認します。"], links: [{ label: "燕市産業史料館・体験工房", href: "https://tim.securesite.jp/taiken.html" }, { label: "燕市産業史料館・利用案内", href: "https://tim.securesite.jp/goannai.html" }] },
+    { time: "15:40〜16:15", duration: "タクシーで駅へ戻りホテルへ", leadHeading: "駅前に戻ってチェックイン", areaLabel: "燕三条駅・三条口", title: "アクアホテル燕三条駅前店", categoryLabel: "ビジネスホテル", image: aquaHotelImage, imageCredit: "楽天トラベル", points: ["初日は燕三条駅前に宿泊。駅から徒歩約1分で、翌朝の弥彦線に乗りやすい立地です。2名1室・朝食付きの価格例は1人1泊約6,400円。料金は予約日・プランで変わります。", "10階に展望風呂。夕食は宿泊プランに含めず、館内の二半亭からルームサービスを注文する行程です。"], hotelData: { hotelNo: 8673, priceText: "2名1室・朝食付きの掲載例 1人1泊 約6,400円", features: ["燕三条駅から徒歩約1分", "10階展望風呂", "館内レストラン・ルームサービス"] }, links: [{ label: "アクアホテル燕三条駅前店・公式アクセス", href: "https://aqa-hotel.co.jp/access/" }, { label: "設備・展望風呂", href: "https://aqa-hotel.co.jp/facility/" }, { label: "楽天トラベルで宿泊プランを見る", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/8673" }] },
+    { time: "18:00〜19:30", duration: "館内で夕食", leadHeading: "できた器で刺身と久保田を味わう", areaLabel: "アクアホテル館内・二半亭", title: "ルームサービスの刺身定食と久保田 千寿", categoryLabel: "夕食・日本酒", points: ["2026年秋冬の案内にある日曜18:00〜20:30のルームサービスを利用。刺身定食1,250円を各1人分、久保田 千寿の冷酒1合700円を2人で分け、酒器代100円を加えた2人3,300円の計算例です。", "持込不可の飲食店へ自作のぐい呑みを持ち込まず、宿の部屋で使います。酒器は洗ってから使い、飲酒後すぐの入浴は避けます。"], links: [{ label: "二半亭・ルームサービス案内（2026年秋冬）", href: "https://aqa-hotel.co.jp/wp-content/uploads/2026/10/87fa3628bf3e19351640af299933d33d.pdf" }, { label: "久保田 千寿・蔵元の味わい案内", href: "https://www.asahi-shuzo.co.jp/kubota/senjyu/" }] }
+  ]},
+  { dayNumber: 2, title: "燕三条 → 加茂 → 萬寿鏡の酒と組子上てまり寿司", steps: [
+    { time: "7:30〜8:15", duration: "朝食", leadHeading: "ホテルの朝食後、荷物を整える", areaLabel: "燕三条駅前", title: "宿の朝食・チェックアウト", categoryLabel: "宿泊", points: ["朝食時間はプランにより異なるため予約時に確認。弥彦温泉泊を選ぶ場合、日中は小さな荷物を持ち運び、荷物預かりに依存しません。", "駅前連泊の場合は大きな荷物をホテルに置いたまま加茂へ。"] },
+    { time: "9:40〜10:20", duration: "駅構内で約20分", leadHeading: "燕口から三条口へ移動", areaLabel: "燕三条駅", title: "燕三条Wingで製品を見比べる", categoryLabel: "買物", points: ["前日に見た燕市の製品と、駅構内に並ぶ地場産品を比べます。温泉泊を選ぶ場合は、この時間までにチェックアウトし、持てる荷物だけで移動します。"], links: [{ label: "燕三条Wing・公式案内", href: "https://www.tsjiba.or.jp/wing/" }] },
+    { time: "10:39→11:13", duration: "JR弥彦線・信越本線、東三条で乗換", leadHeading: "2路線で加茂へ", areaLabel: "燕三条駅 → 加茂駅", title: "燕三条10:39発→東三条10:47着、11:05発→加茂11:13着", categoryLabel: "鉄道", points: ["2026年12月の時刻例。東三条では18分の乗換時間があります。雪による遅れも見込み、当日の運行を確認してください。", "燕三条からの運賃は片道253円の例。現地では車を使いません。"], links: [{ label: "燕三条→東三条 10:39発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/045/046231.html" }, { label: "東三条→加茂 11:05発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/010/011941.html" }] },
+    { time: "11:25〜11:55", duration: "散策約30分", leadHeading: "昼食前に加茂山公園と青海神社へ", areaLabel: "加茂駅から徒歩約5分", title: "青海神社と加茂山公園", categoryLabel: "神社・散策", points: ["駅から公園へ歩き、昼食の日本料理きふねへ向かいます。冬季のリス園は行程に含めません。", "積雪や路面凍結で歩きづらい日は、公園散策を短縮して店へ向かいます。"], links: [{ label: "青海神社・新潟県観光協会", href: "https://niigata-kankou.or.jp/spot/detail_5706.html" }] },
+    { time: "12:00〜13:15", duration: "昼食約75分", leadHeading: "組子の器と萬寿鏡を合わせる", areaLabel: "加茂山公園前", title: "日本料理きふね・組子上てまり寿司御膳", categoryLabel: "昼食・日本酒", points: ["組子上てまり寿司御膳1,890円と萬寿鏡の生貯蔵酒300ml・1,045円を2人で分けると、1人約2,413円。酒は昼食に合わせ、運転はしない前提です。", "木曜休、昼は10:30〜14:00の注文締切案内。席と当日の提供内容を予約時に確認してください。別案は雪椿酒造の酒粕を使うサーモン西京焼き御膳と純米吟醸酒ですが、今回は組子と萬寿鏡の組合せを基本にします。"], links: [{ label: "きふね・店舗と営業案内", href: "https://www.nihonryori-kifune.co.jp/about/" }, { label: "きふね・料理と日本酒のメニュー", href: "https://www.nihonryori-kifune.co.jp/restaurant/" }] },
+    { time: "13:15〜14:30", duration: "町歩き約75分", leadHeading: "酒蔵の町並みを公道から歩く", areaLabel: "加茂市若宮町・谷通り", title: "萬寿鏡の酒蔵周辺と木造商家", categoryLabel: "町歩き・地酒", points: ["マスカガミの蔵見学はできません。蔵の敷地へ入らず、公道から見える町並みを歩き、萬寿鏡の酒質の特徴やラベルの「F」「J」表記を事前に読んでから、昼の生貯蔵酒と別の銘柄の違いを考えます。", "加茂駅まで徒歩約15分。14:30には駅へ戻る方向へ。酒蔵での試飲・購入は予定に入れていません。"], links: [{ label: "新潟県酒造組合・マスカガミ（蔵見学について）", href: "https://www.niigata-sake.or.jp/kuramoto/masukagami/" }, { label: "萬寿鏡と加茂の町並み", href: "https://www.niigata-sake.or.jp/sake-topics/3496/" }] },
+    { time: "14:49→15:11", duration: "JR信越本線・弥彦線、東三条乗換", leadHeading: "燕三条駅前へ戻る", areaLabel: "加茂駅 → 燕三条駅", title: "加茂14:49発→東三条14:56着、15:05発→燕三条15:11着", categoryLabel: "鉄道", points: ["2026年12月の時刻例では東三条で9分乗換。乗継が成立する場合の便です。遅延時は駅で次の列車を確認し、みのや泊は16:09発の弥彦線を利用できるか確認します。", "燕三条へ戻ったら、駅前連泊はチェックイン済みのホテルで休憩。温泉泊は駅構内で待ち合わせ、乗車までの荷物をまとめます。"], links: [{ label: "加茂→東三条 14:49発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/010/012001.html" }, { label: "東三条→燕三条 15:05発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/005/009121.html" }] },
+    { time: "15:20以降", duration: "宿を選択", leadHeading: "2泊目は駅前に連泊するか、弥彦温泉へ", areaLabel: "燕三条駅・弥彦温泉", title: "2泊目の宿を選ぶ", categoryLabel: "宿泊", alternatives: [
+      { alternativeLabel: "駅前ホテル", time: "15:20〜18:00", title: "アクアホテル燕三条駅前店に連泊", categoryLabel: "ビジネスホテル", areaLabel: "燕三条駅から徒歩約1分", image: aquaHotelImage, imageCredit: "楽天トラベル", points: ["1泊目と同じ宿に戻って休憩。2泊とも朝食付きで1人合計約12,800円の掲載例です。", "18:00に三条口へ出て、駅から徒歩約5分のかきもとで夕食。煮込みと焼き鳥に地酒を合わせます。月曜17〜23時、定休日なしの案内ですが、営業・席を予約前に確認。吉乃川は飲み放題の掲載銘柄のため単品で必ず頼めるとは限りません。"], hotelData: { hotelNo: 8673, priceText: "2泊・朝食付きの掲載例 1人 約12,800円", features: ["駅から徒歩約1分", "10階展望風呂", "駅前で外食しやすい"] }, links: [{ label: "アクアホテル・楽天トラベル", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/8673" }, { label: "かきもと・店舗案内", href: "https://www.shinho-foods.jp/shop/detail/kakimoto/" }] },
+      { alternativeLabel: "弥彦温泉", time: "15:20〜17:20", title: "四季の宿みのやへ移動して温泉泊", categoryLabel: "温泉旅館", areaLabel: "燕三条駅からJRで弥彦駅へ、駅から徒歩約10分", image: minoyaImage, imageCredit: "楽天トラベル", points: ["燕三条16:09発→吉田16:21着、同じ列車が吉田で36分停車し、16:57発→弥彦17:05着の例。乗換はありません。駅から徒歩約10分、約17:20到着を見込みます。送迎は到着時刻と予約条件を宿に確認。", "冬の「月」会席・朝食付きプランの1人1泊21,450〜23,100円に入湯税150円を加算。夕食の提供時刻を予約時に伝え、17:20着が間に合うか必ず宿に確認してください。2日目夕食をこのプランに含めるため、かきもと夕食は加算しません。"], hotelData: { hotelNo: 5284, priceText: "2食付き掲載例 1人1泊 21,450〜23,100円＋入湯税", features: ["弥彦温泉", "最上階の露天風呂", "2食付きプラン"] }, links: [{ label: "四季の宿みのや・楽天トラベル", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/5284" }, { label: "みのや・アクセス", href: "https://www.minoya.net/contact/" }] }
     ] }
   ]},
-  { dayNumber: 2, title: "燕三条・弥彦 → 加茂 → 萬寿鏡 → 宿", steps: [
-    { leadHeading: "朝は宿泊地から加茂駅へ移動", areaLabel: "燕三条駅・弥彦駅 → 加茂駅", title: "JR弥彦線・信越本線（宿泊地別）", categoryLabel: "鉄道", points: ["コンフォートホテル泊は燕三条駅から、みのや泊は弥彦駅から出発。いずれも弥彦線で東三条方面へ進み、信越本線の加茂駅方面列車へ接続する案です", "弥彦線は本数が限られます。旅行日の朝に萬寿鏡の営業開始へ間に合う列車・乗換が確認できない場合、みのや泊を選ばないでください"], transitDetail: { method: "JR弥彦線・信越本線", route: "燕三条駅または弥彦駅 → 東三条駅 → 加茂駅", specs: ["宿泊地別の列車接続を旅行日ごとに確認。"] }, links: [{ label: "JR東日本・燕三条駅の時刻表", href: "https://timetables.jreast.co.jp/timetable/list1018.html" }, { label: "JR東日本・弥彦駅の時刻表", href: "https://timetables.jreast.co.jp/timetable/list1594.html" }, { label: "JR東日本・東三条駅の時刻表", href: "https://timetables.jreast.co.jp/timetable/list1283.html" }] },
-    { leadHeading: "加茂駅から萬寿鏡の売店へ", areaLabel: "加茂市", title: "飛騨高山の酒蔵に並ぶ酒樽（萬寿鏡の施設写真ではありません）", image: imgTsubameSakeSample, imageMetadata: metaTsubameSakeSample, isImageSample: true, categoryLabel: "地酒", points: ["案内されている営業時間は8:00〜16:30。日曜・祝日休、土曜不定休のため営業を要確認", "酒蔵見学は受け入れていない。加茂駅から徒歩約15分を目安に、店頭販売・試飲の条件を確認"], transitDetail: { method: "JR信越本線・弥彦線", route: "加茂駅 → 東三条駅 → 燕三条駅・昼食先", specs: ["食事先の位置と列車の乗換接続を旅行日で確認。"] }, links: [{ label: "萬寿鏡・新潟県観光協会", href: "https://niigata-kankou.or.jp/spot/7047" }] },
-    { leadHeading: "昼食は燕三条の食材を使う店で", areaLabel: "燕三条エリア", title: "Tsubamesanjo Bit 燕三条本店", categoryLabel: "ご当地グルメ", points: ["新潟県産・地元食材を生かした料理の店として観光協会に掲載され、アルコールのペアリング対応も登録されています", "加茂駅から東三条駅を経由して燕三条駅へ戻る接続を確認。日本酒の銘柄・ペアリング内容、営業時間、予約条件を事前確認。みのや泊は食後に燕三条から弥彦駅へ戻る弥彦線の接続も確認し、成立しない場合はみのや泊を選ばない"], transitDetail: { method: "JR信越本線・弥彦線（列車接続を確認）", route: "加茂駅 → 東三条駅 → 燕三条駅・店", specs: ["みのや泊は食後に燕三条駅から弥彦駅へ戻る列車も旅行日確認。"] }, links: [{ label: "にいがた観光ナビ・Tsubamesanjo Bit", href: "https://niigata-kankou.or.jp/gastronomy-award/award/detail_51488.html" }, { label: "Tsubamesanjo Bit公式・燕三条本店", href: "https://bit2013.com/restaurant/restaurant-tsubamesanjo/" }] }
-  ]},
-  { dayNumber: 3, title: "ものづくりを体験し、燕三条駅から帰路へ", steps: [
-    { leadHeading: "みのや泊は弥彦駅から燕三条駅へ戻る", areaLabel: "弥彦駅 → 燕三条駅", title: "JR弥彦線（みのや泊の場合）", categoryLabel: "鉄道", points: ["弥彦駅から弥彦線で燕三条駅へ。便により吉田駅で乗換となる場合があります", "帰路の新幹線に間に合う運行・乗換が旅行日で確認できない場合、みのや泊を選ばず燕三条駅前に宿泊してください"], transitDetail: { method: "JR弥彦線", route: "弥彦駅 → 吉田駅 → 燕三条駅", specs: ["直通便・乗換・帰路の接続を旅行日で確認。"] }, links: [{ label: "JR東日本・弥彦駅の時刻表", href: "https://timetables.jreast.co.jp/timetable/list1594.html" }, { label: "JR東日本・燕三条駅の時刻表", href: "https://timetables.jreast.co.jp/timetable/list1018.html" }] },
-    { leadHeading: "燕市産業史料館で金属加工の歴史と体験工房を見る", areaLabel: "燕市大曲", title: "燕市産業史料館", categoryLabel: "ものづくり", points: ["江戸時代の和釘づくりから現在の金属加工までを展示。鎚目入れなどの体験工房は閉館30分前まで受付", "開館9:00〜16:30、月曜休館（祝日の場合は翌平日）・年末年始休。燕三条駅から距離があるため、レンタカーを使わず路線バスの運行を確認し、便が合わない場合はタクシーを事前手配してから訪問"], transitDetail: { method: "路線バスまたはタクシー", route: "燕三条駅 → 燕市産業史料館 → 燕三条駅", specs: ["旅行日の路線・運行日と駅での待ち合わせ場所を確認。"] }, links: [{ label: "燕市・燕市産業史料館の利用案内", href: "https://www.city.tsubame.niigata.jp/kogyo/kanko/7/17508.html" }, { label: "燕市観光協会・食べる／買う（燕背脂ラーメン）", href: "https://tsubame-kankou.jp/buy_eat/" }] }
+  { dayNumber: 3, title: "弥彦で参拝と酒を選び、燕三条から帰路へ", steps: [
+    { time: "9:00〜10:55", duration: "宿別に合流", leadHeading: "駅前宿から出発、温泉宿は門前から参拝へ", areaLabel: "燕三条駅・弥彦駅", title: "弥彦へ移動", categoryLabel: "鉄道・徒歩", points: ["駅前連泊の場合は燕三条10:04発、吉田で12分停車し、弥彦10:37着の例。一の鳥居まで徒歩10〜15分、10:55に合流します。", "みのや泊の場合は朝食後10:00までにチェックアウトし、門前を歩いて10:55に一の鳥居へ。旅館から徒歩約10分の案内。降雪や積雪時は足元を見て歩き、時間に余裕を取ります。"], links: [{ label: "燕三条→弥彦 10:04発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/005/008871.html" }, { label: "彌彦神社・参道案内", href: "https://www.e-yahiko.com/spot/guide/" }, { label: "JR東日本・弥彦駅時刻表", href: "https://timetables.jreast.co.jp/timetable/list1594.html" }] },
+    { time: "10:55〜11:40", duration: "参拝約45分", leadHeading: "弥彦の神さまに参拝", areaLabel: "彌彦神社", title: "一の鳥居から拝殿へ", categoryLabel: "神社", points: ["玉の橋を眺め、拝殿へ。彌彦神社の作法は二礼四拍手一礼です。", "境内を歩く時間は天候や混雑で変わります。帰りの列車に合わせ、参拝のあとに買物・昼食の順で進みます。"], links: [{ label: "彌彦神社・参拝作法", href: "https://www.yahiko-jinjya.or.jp/visit/gosanpai/index.html" }] },
+    { time: "11:45〜12:15", duration: "買物約30分", leadHeading: "弥彦酒造の御神酒を探す", areaLabel: "彌彦神社前", title: "酒屋やよい神社前店", categoryLabel: "地酒・買物", points: ["弥彦酒造の「彌彦」「彌彦愛国」を手掛かりに、御神酒蔵の酒を探します。店頭在庫は保証されないため、旅行前に銘柄の取扱いを問い合わせます。", "火曜日は1階で購入。2階の有料試飲は土日祝のみで、この行程の火曜日には含めません。酒を買う場合は割れ物を持ち帰るため袋を確認。"], links: [{ label: "酒屋やよい神社前店・弥彦観光協会", href: "https://www.e-yahiko.com/shopping/sakayayayoi/" }, { label: "弥彦酒造の商品案内", href: "https://sakaya-yayoi.com/?cbid=1146308&csid=1&mode=cate&sort=p" }] },
+    { time: "12:15〜12:35", duration: "徒歩約20分", leadHeading: "門前の昼食処へ", areaLabel: "弥彦門前", title: "酒屋から釜めし弥彦へ徒歩移動", categoryLabel: "徒歩", points: ["店の位置と当日の積雪に応じて歩きます。行列があれば昼食後の土産時間を短縮。", "飲酒は店頭試飲に頼らず、帰路に運転を挟まない行程です。"] },
+    { time: "12:35〜14:00", duration: "昼食・待ち時間", leadHeading: "地元米の釜めしで旅を締める", areaLabel: "弥彦門前", title: "釜めし弥彦", categoryLabel: "昼食", points: ["エビ釜めしドリア1,650円は紹介記事の掲載例。地元コシヒカリを使うメニューとして案内されています。", "11〜14時の営業案内、予約不可。混雑時は提供まで待つため、14:30までに弥彦駅へ向かうよう買物時間を調整します。"], links: [{ label: "釜めし弥彦・弥彦観光協会", href: "https://www.e-yahiko.com/eat/kamameshiyahiko/" }, { label: "エビ釜めしドリアの掲載例", href: "https://gogo-stations.dokokani-eki-net.com/postlist/2162/" }] },
+    { time: "14:30〜15:41", duration: "JR弥彦線、燕三条へ", leadHeading: "弥彦駅から新幹線駅へ", areaLabel: "弥彦駅 → 燕三条駅", title: "弥彦15:11発→燕三条15:41着", categoryLabel: "鉄道", points: ["2026年12月時刻の例。燕三条駅到着から16:42発の新幹線まで61分あります。新幹線割当がこれより早い場合は、この帰路時刻と行程の適合を確認してください。", "駅で買物・トイレ・乗換の余裕を取ります。東京方面の例はとき330号16:42発→東京18:40着。"], links: [{ label: "弥彦→燕三条 15:11発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/100/100141.html" }, { label: "とき330号 16:42発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/075/076051.html" }] }
   ]}
 ]} />
 
+## 2泊目の宿を写真と過ごし方で選ぶ
+
+| 2泊目 | 駅前に連泊 | 弥彦温泉へ移動 |
+| --- | --- | --- |
+| 宿 | アクアホテル燕三条駅前店（楽天施設番号8673） | 四季の宿みのや（楽天施設番号5284） |
+| 1人1泊の目安 | 朝食付き約6,400円 | 2食付き21,450〜23,100円＋入湯税150円 |
+| 過ごし方 | 駅前に泊まり、かきもとで外食。翌朝は列車で弥彦へ | 夕食と温泉を宿で楽しみ、翌朝は弥彦神社へ歩く |
+| 選び方 | 交通をシンプルにし、宿泊費を抑えたい人 | 2泊目の夕食・温泉を宿で完結させたい人 |
+
+価格は2026年12月13日に確認した掲載プラン例で、旅行日指定の空室・確定額ではありません。2人1室利用を想定した1人分です。みのやのプランは冬季「月」会席を含む例。夕食の開始時刻、到着時間との両立、送迎の要否を予約時に確認してください。宿泊候補の写真は楽天トラベル掲載画像です。
+
+## 1人あたりの現地予算
+
+<CourseBudget
+  title="燕三条・加茂・弥彦 2泊3日の概算"
+  personLabel="大人2人・1人あたりの概算"
+  items={[
+    { category: "宿泊（2泊・朝食含む）", amount: "12,800円（駅前連泊）／28,000〜29,650円（駅前1泊＋みのや1泊・夕朝食付き）", note: "2名1室の掲載プラン例。旅行日指定の予約額ではありません" },
+    { category: "現地JR運賃", amount: "約1,012円", note: "燕三条〜加茂・弥彦のIC運賃例、4区間" },
+    { category: "タクシー", amount: "約1,500円", note: "燕三条駅〜史料館の往復を2人で折半する予算枠" },
+    { category: "入館・酒器作り", amount: "約3,700円", note: "産業史料館400円＋錫ぐい呑み製作3,300円" },
+    { category: "食事・酒", amount: "約8,213円", note: "1人分。初日昼2,500円、初日夕は2人分3,300円を折半して1,650円、2日目昼約2,413円、最終日昼1,650円。2日目夕食はみのや泊に含む" },
+    { category: "2日目夕食（駅前連泊のみ）", amount: "約3,000円", note: "1人分のかきもと飲食予算枠。温泉宿泊は夕食込みのため加算しない" }
+  ]}
+  totalPerPerson="約30,200円（駅前連泊）／約42,400〜44,100円（2泊目みのや）"
+  totalNote="東京発着の新幹線は別途6,000 JRE POINT（どこかにビューーン！東京発の例）。土産、追加の酒・飲食、駅ロッカー、予約条件で変わる費用は含みません。"
+/>
+
+## 予約・当日確認の要点
+
+- どこかにビューーン！の行先は決まっても、列車・時刻を選べない場合があります。燕三条の到着が10時台前半を過ぎる、または帰りの新幹線が16:42より早い割当なら、1日目の史料館または3日目の弥彦滞在を組み替えてください。
+- 錫ぐい呑みは当日満席の可能性があります。高校生以上の体験であること、受付時間、定員、所要時間、当日の材料・受付状況を燕市産業史料館に確認してください。
+- 加茂のきふねは席を予約し、萬寿鏡のメニューを確認。蔵見学・蔵内の試飲はありません。酒屋やよいでは火曜日に2階試飲を予定せず、購入したい銘柄の在庫を先に問い合わせます。
+- みのや泊を選ぶ場合、燕三条16:09発→弥彦17:05着の列車例、弥彦駅からの徒歩または送迎、旅館の夕食開始時刻を一緒に確認してください。弥彦線が乱れ、夕食に間に合わない場合は宿へ連絡し、予約条件に従います。
+- かきもとは駅前連泊の夕食候補です。営業・予約・飲みたい銘柄の単品提供を確認。吉乃川は飲み放題の掲載銘柄であり、銘柄を指定できると断定しません。
+- 積雪・強風で遅延や徒歩の危険がある場合は、酒器作りや町歩きの時間を削って駅移動に余裕を回します。公共交通の接続が成立しなければ、レンタカーを必須にせず、旅行日をずらすか行程を見直します。
+
 <TransitBookingHub destination="燕三条・加茂・弥彦" station="燕三条駅" pref="niigata" ticketType="dokokani" />
-
-## 予約前に確認
-
-- 萬寿鏡の直売所は酒蔵見学を受け入れていません。日曜・祝日休、土曜不定休の案内があるため、平日の営業・売店・試飲の可否を訪問前に確認します。
-- 四季の宿みのやを選ぶ場合、弥彦駅から加茂駅への朝のJR接続と、3日目の弥彦駅から燕三条駅への帰路接続が両方成立することを確認します。どちらかが合わない場合は燕三条駅前の宿を選びます。
-- 燕市産業史料館は月曜休館で、駅から離れています。体験の受付・公共交通・タクシーの配車を確認し、実際に移動できる場合だけ追加します。
-
-## 交通・営業日の確認先
-
-- [燕三条地場産センター](https://niigata-kankou.or.jp/spot/detail_14685.html)
-- [萬寿鏡・新潟県観光協会](https://niigata-kankou.or.jp/spot/7047)
-- [コンフォートホテル燕三条・アクセス](https://www.choice-hotels.jp/hotel/tsubamesanjo/access/)
-- [四季の宿みのや](https://www.minoya.net/)
-- [JR東日本・弥彦駅の時刻表](https://timetables.jreast.co.jp/timetable/list1594.html)
-- [JR東日本・東三条駅の時刻表](https://timetables.jreast.co.jp/timetable/list1283.html)
-- [JR東日本・燕三条駅の時刻表](https://timetables.jreast.co.jp/timetable/list1018.html)
 
 <RelatedCourseCards pref="niigata" currentSlug="niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights" limit={3} />

@@ -1,65 +1,98 @@
 ---
-title: "どこかにビューーン！佐久平から千曲錦と佐久の食へ｜温泉宿も選べる2泊3日"
-description: "佐久平駅を起点に、千曲錦の売店・有料試飲と佐久の郷土食を楽しむ2泊3日。佐久平駅前のビジネスホテルと、予約制送迎のある春日温泉宿を比べる条件付きコースです。"
-pubDate: 2026-12-12
-updatedDate: 2026-12-13
+title: "どこかにビューーン！佐久平2泊3日｜千曲錦と佐久の郷土食を味わう"
+description: "千曲錦の直売所と黒澤酒造・酒の資料館を訪ね、佐久鯉や信州サーモン、小諸のくるみそばを味わう2泊3日。駅前のビジネスホテルと展望風呂付きホテルを、同じ行程で比較します。"
+pubDate: 2026-12-13
 lang: "ja"
 pref: "nagano"
 category: "モデルコース"
-season: "通年（宿送迎と店舗営業日を確認）"
+season: "12月の水〜金曜を例にした行程（休業日・ダイヤは旅行日ごとに確認）"
 departure: "tokyo"
 duration: "2泊3日"
-cities: ["saku"]
-tags: ["どこかにビューーン！", "佐久平駅", "千曲錦", "佐久の地酒", "佐久鯉", "2泊3日", "車なし", "条件付き", "モデルコース"]
-heroImageAsset: "nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/hero-open.webp"
-heroImageAlt: "佐久市相生町の交差点。"
+cities: ["saku", "sakuho", "komoro"]
+tags: ["どこかにビューーン！", "佐久平駅", "千曲錦", "黒澤酒造", "佐久鯉", "小諸", "日本酒", "車なし", "2泊3日", "モデルコース"]
+heroImageAsset: "nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-koi-dish.webp"
+heroImageAlt: "佐久市の鯉のあらいの一例。本文で紹介する各店舗の料理そのものではありません。"
 draft: false
 ---
 import TravelTimeline from '../../components/TravelTimeline.astro';
-import imgSakuAerial from '../blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-aerial-1975.webp';
-import metaSakuAerial from '../blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-aerial-1975.webp.source.json';
-import imgSakudairaCarp from '../blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-koi-dish.webp';
-import metaSakudairaCarp from '../blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/saku-koi-dish.webp.source.json';
 import TrainCondition from '../../components/TrainCondition.astro';
+import CourseBudget from '../../components/CourseBudget.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 
+<TrainCondition text="本文は2026年12月23日（水）〜25日（金）の通常営業・運行を例に組んだ行程です。どこかにビューーン！は往復列車が選べないため、佐久平への10時半ごろまでの到着と、15時半以降に出発できる割当が成立条件です。千曲錦は日曜休、三河屋食堂は水曜休、懐古園は冬季水曜休園、丁子庵は冬季火・水休です。年末年始や臨時休業、旅行日の列車ダイヤは予約前に各公式情報で確認してください。酒蔵見学ではなく、千曲錦の直売所と黒澤酒造の資料館・売店を訪ねる内容です。" />
 
-<TrainCondition text="千曲錦の直売所は曜日で営業時間が異なり、不定休です。蔵見学は行わず、売店・試飲を訪問前に確認します。春日温泉のかすがの森は、対象日の宿泊プランが販売され、予約制送迎の往復も確定した場合だけ選べる条件付き分岐です。宿泊予約または送迎が取れない場合はこの分岐を選ばず、佐久平駅前の宿に2泊します。市内の飲食店と郷土料理の提供も旅行日ごとに確認が必要です。" />
+千曲錦の直売所で選んだ酒を佐久の料理に合わせ、翌日は小海線で八千穂へ。黒澤酒造の酒造道具や酒器を見て、売店の試飲で気になる味を探します。最終日は小諸城址から千曲川を眺め、くるみそばで締めくくる2泊3日です。酒造現場の見学は含みません。
 
-佐久平駅から徒歩で行ける酒蔵の直売所と、佐久の食をめぐる2泊3日です。千曲錦は直売・有料試飲を目的に訪ね、製造現場の見学とは区別します。2泊とも駅前にするか、2泊目を春日温泉へ移すかで宿の動線が変わるため、送迎の予約を先に確認してください。
+佐久平駅前に2連泊するので、酒を買った後も宿へ置きに戻れます。宿は、健康ランドを併設する佐久平プラザ21と、展望ラウンジ・大浴場を備えるアクアホテルプレミアムを比較します。どちらを選んでも行程の移動は変わりません。
 
-## 1日目：佐久平駅周辺で郷土食と地酒
+## 1日目｜千曲錦の直売所と、佐久の地酒を料理に合わせる
 
 <TravelTimeline days={[
-  { dayNumber: 1, title: "佐久平駅 → 駅周辺の食と散策 → 佐久平泊", steps: [
-    { leadHeading: "佐久鯉を扱う中込駅前の三河屋食堂へ", areaLabel: "佐久平駅 → 中込駅", title: "佐久鯉のあらい（中込駅前の三河屋食堂とは別店舗の写真）", image: imgSakudairaCarp, imageMetadata: metaSakudairaCarp, isImageSample: true, categoryLabel: "郷土料理", points: ["佐久市観光ナビ掲載の佐久鯉・養殖魚の和食店。掲載営業時間は11:30〜14:00、17:15〜20:30、不定休", "佐久平駅からJR小海線で中込駅へ向かう列車を確認。日本酒の提供・銘柄、当日の営業、佐久鯉の提供状況は店へ確認"], transitDetail: { method: "JR小海線", route: "佐久平駅 → 中込駅前", specs: ["旅行日の運行と食事後の宿への戻りを確認。"] }, links: [{ label: "佐久市観光ナビ・中込駅前 三河屋食堂", href: "https://www.sakukankou.jp/spot/1360/" }, { label: "佐久市観光協会・佐久の地酒", href: "https://www.sakukankou.jp/feature/2267/" }] },
-    { leadHeading: "駅近のビジネスホテルか、春日温泉の宿泊を選ぶ", areaLabel: "佐久平駅・春日温泉", title: "2泊する宿を選ぶ", categoryLabel: "宿泊", alternatives: [
-      { alternativeLabel: "駅前ホテル", title: "佐久平プラザ21", image: "https://img.travel.rakuten.co.jp/share/HOTEL/4792/4792.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "4792" }, categoryLabel: "ビジネスホテル", areaLabel: "佐久平駅蓼科口から徒歩約2分", points: ["駅前を拠点にでき、酒蔵の直売所や飲食店への移動を組み立てやすい", "ホテルと健康ランドの利用条件・営業時間を公式案内で確認"], links: [{ label: "佐久平プラザ21公式アクセス", href: "https://sakudaira.ikenotaira-resort.co.jp/sakudaira/access/" }] },
-      { alternativeLabel: "温泉旅館", title: "春日温泉 かすがの森", image: "https://img.travel.rakuten.co.jp/share/HOTEL/135454/135454.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "135454" }, categoryLabel: "温泉旅館", areaLabel: "春日温泉", points: ["佐久平駅から無料送迎バスの案内あり。前日までに電話予約、満席の場合あり", "公式案内の送迎は佐久平駅14:30発・春日温泉9:45発。現行時刻・運行日を必ず宿に確認"], links: [{ label: "かすがの森公式アクセス・送迎", href: "https://www.kasuganomori.com/access/" }] }
-    ] }
+  { dayNumber: 1, title: "東京 → 佐久平 → 千曲錦 → 佐久平泊", steps: [
+    { leadHeading: "新幹線で佐久平へ。まず宿に荷物を預ける", areaLabel: "東京駅 → 佐久平駅", duration: "午前", title: "北陸新幹線「あさま605号」の例", categoryLabel: "鉄道", points: ["東京9:04発→佐久平10:19着の列車例。割当列車は選べないため、午前の到着条件を満たさない場合は本文の行程どおりには回れません", "蓼科口側の宿へ荷物預けを相談して駅へ戻る。チェックイン前の預かりは両ホテルの案内に記載"] , links: [{ label: "JR東日本・あさま605号の時刻例", href: "https://timetables.jreast.co.jp/2612/train/035/038751.html" }, { label: "佐久平プラザ21・よくある質問", href: "https://sakudaira.ikenotaira-resort.co.jp/contact/faq.html" }, { label: "アクアホテルプレミアム・よくある質問", href: "https://www.aqa-hotel.com/premium/faq/" }] },
+    { leadHeading: "昼は、きのこの天ぷらと手打ちそば", areaLabel: "佐久平駅周辺", duration: "11:00〜12:15", title: "佐久の草笛", categoryLabel: "昼食", points: ["駅から徒歩約2分。冬季は11:00〜14:30、月曜休、予約可。現金のみ", "もり蕎麦830円に、季節のきのこ天ぷら640円を追加する例。鯉のあらいも扱うため、佐久の郷土料理を選ぶ際はメニューを確認"] , links: [{ label: "佐久の草笛・営業時間と店舗情報", href: "https://www.kusabue-ueda.co.jp/saku/shop/" }, { label: "佐久の草笛・メニュー", href: "https://www.kusabue-ueda.co.jp/saku/" }] },
+    { leadHeading: "直売所で、夕食に合わせる酒を選ぶ", areaLabel: "佐久平駅 → 千曲錦酒造", duration: "12:45〜13:45", title: "千曲錦の直売所", categoryLabel: "日本酒", transit: "佐久平駅から徒歩約15分", transitRoute: "駅前 → 千曲錦酒造", transitSpecs: ["往復と信号待ちを含めて徒歩約30分を見込む"], points: ["2026年9月から原則日曜休。平日9:00〜16:00、10人以上は事前連絡", "直売店の試飲は厳選6種の案内あり。試飲機の当日銘柄や有料試飲の料金は確約せず、現地表示で確認。「帰山」があれば、甘みや酸味の印象を夕食に合わせてみます"] , links: [{ label: "千曲錦酒造・見学と直売", href: "https://www.chikumanishiki.com/experience/index.php" }, { label: "佐久市観光協会・直売所と試飲", href: "https://www.sakukankou.jp/spot/1447/" }, { label: "日本酒造組合中央会・千曲錦酒造", href: "https://japansake.or.jp/sakagura/jp/nagano/chikumanishiki-shuzou/" }] },
+    { leadHeading: "駅併設の物産館を見てからチェックイン", areaLabel: "佐久平駅", duration: "14:05〜15:00", title: "プラザ佐久で地酒と土産を下見", categoryLabel: "買い物", transit: "千曲錦酒造から徒歩で駅へ", points: ["地酒や土産を見て、購入した酒は宿へ持ち帰ります", "15:00ごろ宿へ。試飲後すぐの入浴は避け、休憩を挟みます"], links: [{ label: "プラザ佐久・ショップ案内", href: "https://www.shinkou-saku.or.jp/plazasaku/shop" }] },
+    { leadHeading: "2泊する宿を選ぶ。駅前連泊なので翌日の移動は共通", areaLabel: "佐久平駅・蓼科口", duration: "15:00チェックイン", title: "駅前ホテルを2連泊で比較", categoryLabel: "宿泊", alternativeLabel: "佐久平プラザ21", image: "https://img.travel.rakuten.co.jp/share/HOTEL/4792/4792.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "4792", priceText: "1人1泊6,950〜10,700円の掲載例" }, points: ["佐久平駅蓼科口から徒歩約2分。健康ランドとサウナがあり、夕食は駅周辺の店へ出る人に", "掲載料金は2名1室・朝食付きの1人1泊例。15時チェックイン、10時チェックアウト"] , links: [{ label: "佐久平プラザ21・公式アクセス", href: "https://sakudaira.ikenotaira-resort.co.jp/sakudaira/access/" }, { label: "佐久平プラザ21・楽天トラベルの宿泊プラン", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/4792" }], alternatives: [
+      { alternativeLabel: "アクアホテルプレミアム", title: "アクアホテルプレミアム", categoryLabel: "シティホテル", areaLabel: "佐久平駅蓼科口から徒歩約1分", duration: "15:00チェックイン", image: "https://img.travel.rakuten.co.jp/share/HOTEL/188079/188079.jpg", imageCredit: "楽天トラベル", hotelData: { hotelNo: "188079", priceText: "1人1泊15,750〜21,900円の掲載例" }, points: ["37㎡のコンフォートツイン、展望ラウンジと大浴場。朝食付きで、客室と館内でゆったり過ごしたい人に", "掲載料金は2名1室・朝食付きの1人1泊例。15時チェックイン、10時チェックアウト"] , links: [{ label: "アクアホテルプレミアム・公式", href: "https://www.aqa-hotel.com/premium/" }, { label: "アクアホテルプレミアム・朝食", href: "https://www.aqa-hotel.com/premium/restaurant/" }, { label: "アクアホテルプレミアム・楽天トラベルの宿泊プラン", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/188079" }] }
+    ] },
+    { leadHeading: "夜は「帰山」と信州サーモンを合わせる", areaLabel: "佐久平駅周辺", duration: "17:30〜19:15", title: "旬菜ダイニング和さび", categoryLabel: "夕食", transit: "駅から徒歩約3分", points: ["予約優先。17:00〜23:00、ラストオーダー22:00。日曜と第1・第3月曜休", "メニュー掲載の帰山・裏帰山の飲み比べ1,280円と、信州サーモンの味噌たたき900円を例に、酒だけ・料理だけ・一緒に味わう順で比べます"] , links: [{ label: "和さび・営業時間と店舗情報", href: "https://wasabi-saku.com/restaurants/wasabi/" }, { label: "和さび・メニュー", href: "https://wasabi-saku.com/restaurants/wasabi/menu.html" }] }
   ]},
-  { dayNumber: 2, title: "千曲錦の直売・試飲と佐久の食", steps: [
-    { leadHeading: "千曲錦の直売所で日本酒を選ぶ", areaLabel: "佐久市", title: "千曲錦・直売所", categoryLabel: "地酒", points: ["平日9:00〜16:00、土日祝10:00〜16:00が案内時間。不定休のため当日の営業を確認", "有料試飲あり。蔵見学は行わず、試飲受付・販売状況を訪問前に問い合わせる"], transitDetail: { method: "徒歩または路線バス", route: "千曲錦・直売所 → 佐久市内の食事先", specs: ["選ぶ店の所在地と宿への帰路を確認。"] }, links: [{ label: "千曲錦・佐久市観光ナビ", href: "https://www.sakukankou.jp/spot/1447/" }, { label: "佐久市観光協会・佐久の地酒", href: "https://www.sakukankou.jp/feature/2267/" }] },
-    { leadHeading: "酒蔵の後は地元の食を合わせる", areaLabel: "佐久市内", title: "佐久の地酒に合う食事", categoryLabel: "郷土料理", points: ["佐久鯉や地元食材の料理店から、酒類提供・営業時間を確認して選ぶ", "駅前ホテル泊なら佐久平駅周辺へ戻り、春日温泉泊なら予約送迎の復路・宿の夕食条件を確認"] }
+  { dayNumber: 2, title: "佐久平 → 中込 → 八千穂 → 佐久平泊", steps: [
+    { leadHeading: "小海線で滑津へ。徒歩で旧中込学校を見学", areaLabel: "佐久平駅 → 滑津駅", duration: "8:58〜10:35", title: "旧中込学校", categoryLabel: "歴史・文化", image: "https://upload.wikimedia.org/wikipedia/commons/2/2b/Old-Nakagomi-School-01.jpg", imageCredit: "写真：Rs1421／Wikimedia Commons（CC BY-SA 3.0）", transit: "佐久平8:58発 → 滑津9:06着（小海線128D）", transitRoute: "滑津駅 → 旧中込学校は徒歩約3分", points: ["9:15〜10:35。1875年の擬洋風建築で、ステンドグラスや太鼓楼を見学", "一般260円、冬季9:00〜16:00。月曜・祝日の翌日など休館。写真は紹介施設の実物です"] , links: [{ label: "JR東日本・小海線128Dの時刻例", href: "https://timetables.jreast.co.jp/2612/train/000/002141.html" }, { label: "佐久市・旧中込学校", href: "https://www.city.saku.nagano.jp/bunka/bunkazai/bunkazaijimusyo/kyunakagomigakko.html" }, { label: "写真・ライセンス出典", href: "https://commons.wikimedia.org/wiki/File:Old-Nakagomi-School-01.jpg" }] },
+    { leadHeading: "中込駅まで歩き、佐久鯉の丼で昼食", areaLabel: "中込駅周辺", duration: "11:30〜12:15", title: "三河屋食堂の鯉丼", categoryLabel: "郷土料理", transit: "旧中込学校から中込駅まで徒歩約15分。余裕を含めて移動に約25分", points: ["鯉丼1,300円。開店時刻は商工会議所が11:15、観光協会が11:30と異なるため、両方に重なる11:30以降で計画", "水曜休の案内あり。前日に0267-62-0037へ営業と12:15までの食事可否を確認。駅前で乗車券を用意し、12:37発の列車を優先します"] , links: [{ label: "佐久商工会議所・三河屋食堂", href: "https://www.sakucci.or.jp/sakushop/shop/%E3%88%B2%E4%B8%89%E6%B2%B3%E5%B1%8B%E9%A3%9F%E5%A0%82/" }, { label: "佐久市観光協会・三河屋食堂", href: "https://www.sakukankou.jp/spot/1360/?from=eat" }] },
+    { leadHeading: "八千穂駅から資料館へ。道具と酒器を知る", areaLabel: "中込駅 → 八千穂駅", duration: "12:37〜13:45", title: "黒澤酒造・酒の資料館", categoryLabel: "酒造文化", transit: "小海線230D 中込12:37発 → 八千穂12:56着。駅から徒歩約5分", points: ["13:05〜13:45、無料。酒造道具、ジオラマ、酒器、井筒長のラベルなどを見ます。製造現場の見学ではありません", "資料館は10:00〜17:00、甘酒などは16:30まで。年末年始休業"] , links: [{ label: "JR東日本・小海線230Dの時刻例", href: "https://timetables.jreast.co.jp/2612/train/045/046021.html" }, { label: "黒澤酒造・酒の資料館とショップ", href: "https://kurosawa.biz/index.php/shop/" }] },
+    { leadHeading: "ショップの有料試飲で井筒長とマルトを飲み比べ", areaLabel: "八千穂駅周辺", duration: "13:45〜14:45", title: "黒澤酒造のショップ", categoryLabel: "日本酒", points: ["お猪口付き3種300円または6種500円の案内例。販売品には井筒長や生酛造りのマルトがありますが、試飲の当日銘柄は限定しません", "飲まない人には併設のホット甘酒も。購入品は宿へ持ち帰り、夜の食事に合わせます"] , links: [{ label: "黒澤酒造・商品案内", href: "https://kurosawa.biz/" }, { label: "JR東日本・小海線229Dの時刻例", href: "https://timetables.jreast.co.jp/2612/train/005/008901.html" }] },
+    { leadHeading: "15:09発で佐久平へ戻る", areaLabel: "八千穂駅 → 佐久平駅", duration: "14:50〜15:40", title: "小海線229D", categoryLabel: "鉄道", transit: "八千穂15:09発 → 佐久平15:40着", points: ["14:50ごろ駅に戻り、乗車まで約19分。列車の遅れや運行日を当日も確認", "宿で買った酒を置いてから、夕食へ向かいます"] },
+    { leadHeading: "信州牛と、その日の地酒で夕食", areaLabel: "佐久平駅・浅間口", duration: "17:30〜19:00", title: "黒船 佐久平店", categoryLabel: "夕食", transit: "浅間口から徒歩約2分", points: ["木曜17:00〜23:00、ラストオーダー22:00。信州牛薄切りレア仕立て1,430円の掲載例", "地酒はその日の取扱いを店で相談。黒澤酒造の銘柄が必ずあるとは限らないため、持参酒を飲める店としては案内しません"] , links: [{ label: "黒船 佐久平店・営業案内", href: "https://kurofune-nagano.jp/sakudaira/" }] }
   ]},
-  { dayNumber: 3, title: "佐久平駅へ戻り、食と土産を楽しんで帰路へ", steps: [
-    { leadHeading: "駅前または送迎バスで佐久平駅へ", areaLabel: "佐久市 → 佐久平駅", title: "佐久市中心部周辺の1975年空中写真", image: imgSakuAerial, imageMetadata: metaSakuAerial, isImageSample: true, categoryLabel: "交通", points: ["春日温泉からは予約制送迎を利用する想定。宿発時刻と列車接続を予約前に確認", "佐久平駅周辺で昼食・買物を追加する場合は列車時刻に合わせて調整"] }
+  { dayNumber: 3, title: "佐久平 → 小諸 → 佐久平 → 東京", steps: [
+    { leadHeading: "チェックアウト後、小海線で小諸へ", areaLabel: "佐久平駅 → 小諸駅", duration: "9:03〜9:17", title: "小海線131D", categoryLabel: "鉄道", transit: "佐久平9:03発 → 小諸9:17着", points: ["7:15ごろ朝食、8:25チェックアウト。荷物は宿へ預けるか、駅ロッカーの空きがある場合に利用", "小諸駅から徒歩約3分で懐古園の三の門へ"] , links: [{ label: "JR東日本・小海線131Dの時刻例", href: "https://timetables.jreast.co.jp/2612/train/000/002541.html" }, { label: "JR東日本・佐久平駅のロッカー案内", href: "https://www.jreast.co.jp/estation/stations/736.html" }] },
+    { leadHeading: "千曲川を見下ろす、小諸城址懐古園", areaLabel: "小諸市", duration: "9:30〜11:15", title: "懐古園・水の手展望台", categoryLabel: "城跡・眺望", image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Komoro_castle02s3872.jpg", imageCredit: "写真：663highland／Wikimedia Commons（CC BY-SA 3.0）", points: ["散策券300円、冬季9:00〜17:00。冬季は水曜休園、12月29日〜1月3日休園", "水の手展望台から千曲川と城の断崖を眺め、前日に訪ねた黒澤酒造の仕込み水の川へ思いをつなぎます"] , links: [{ label: "小諸市・懐古園の利用案内", href: "https://www.city.komoro.lg.jp/komoro_zoo/riyouannai/10227.html" }, { label: "小諸市観光協会・水の手展望台", href: "https://www.komoro-tour.jp/spot/castle/kaikoen/kaikoen08/" }, { label: "写真・ライセンス出典", href: "https://commons.wikimedia.org/wiki/File:Komoro_castle02s3872.jpg" }] },
+    { leadHeading: "すり鉢でくるみをすり、くるみそばのつゆに", areaLabel: "小諸駅・北国街道", duration: "11:35〜12:45", title: "そば蔵 丁子庵", categoryLabel: "昼食", transit: "小諸駅から徒歩約5分", points: ["くるみそば1,320円の例。11:00〜18:30、12〜3月は火・水曜休", "初日のもり蕎麦とは異なるくるみの風味を楽しみます。休業日が重なる場合はこの曜日設定で実行しないでください"] , links: [{ label: "丁子庵・店舗情報", href: "https://choujian.jp/about" }, { label: "丁子庵・メニュー", href: "https://choujian.jp/menu/101492" }] },
+    { leadHeading: "北国街道の町並みを歩いて駅へ", areaLabel: "小諸・本町", duration: "12:45〜13:40", title: "北国街道・本町", categoryLabel: "街歩き", points: ["旧宿場町の店構えを公道から眺めながら駅へ。13:40までに小諸駅へ戻ります", "散策は列車を優先して切り上げます"] , links: [{ label: "小諸市観光協会・北国街道本町", href: "https://www.komoro-tour.jp/spot/hokkokukaido/honmachi/" }, { label: "JR東日本・小海線232Dの時刻例", href: "https://timetables.jreast.co.jp/2612/train/005/008981.html" }] },
+    { leadHeading: "佐久平で荷物を受け取り、新幹線で東京へ", areaLabel: "小諸駅 → 佐久平駅 → 東京駅", duration: "14:00〜17:12", title: "小海線232D・北陸新幹線あさま622号", categoryLabel: "帰路", transit: "小諸14:00発 → 佐久平14:17着。あさま622号15:47発 → 東京17:12着の例", points: ["佐久平駅に着いてから新幹線まで90分。荷物回収と土産購入に使い、15:20までに新幹線改札へ", "プラザ佐久の案内営業時間は8:00〜20:00。割当の復路列車が15:30より早い場合はこの行程を使えません"] , links: [{ label: "JR東日本・あさま622号の時刻例", href: "https://timetables.jreast.co.jp/2612/train/035/039141.html" }, { label: "プラザ佐久・ショップ案内", href: "https://www.shinkou-saku.or.jp/plazasaku/shop" }] }
   ]}
 ]} />
 
-<TransitBookingHub destination="佐久平・春日温泉" station="佐久平駅" pref="nagano" ticketType="dokokani" />
+## 旅の条件と宿の選び方
 
-## 予約前に確認
+- 代表日は2026年12月23日（水）〜25日（金）。首都圏発の2人旅、駅と各施設間を徒歩で移動できる人を想定した編集上の仮定です。人数・予算・旅行日はユーザー指定ではありません。
+- 千曲錦と黒澤酒造は売店・資料館を訪ねます。製造工程の見学をするコースではありません。試飲可能な銘柄や料金は当日の案内に従います。
+- 佐久平駅前に2連泊する案です。佐久平プラザ21は健康ランドとサウナを利用し、夕食は街へ出たい人に。アクアホテルプレミアムは広めのツイン、展望ラウンジと大浴場、朝食を宿で楽しみたい人に向きます。
+- 宿泊料金は2026年12月13日に確認した2名1室・朝食付きの1人1泊掲載例です。旅行日の空室・確定料金ではありません。土産、追加注文、駅ロッカーは別。
 
-- 千曲錦の直売所は営業日・時間が曜日で異なり、不定休です。酒蔵見学は行わず、売店と有料試飲の営業・受付を確認してから向かいます。
-- 春日温泉 かすがの森は、旅行日の宿泊プランが実際に予約できること、送迎の運行・空席・佐久平駅の往復時刻を確認できた場合だけ候補です。宿泊または交通のどちらかが確保できない場合は、佐久平プラザ21に2泊する行程にしてください。
-- 三河屋食堂を含む市内の食事先は、旅行日の営業・佐久鯉・日本酒の提供と予約可否を確認します。
+<CourseBudget
+  id="nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights"
+  title="2泊3日の現地費用目安（1人分）"
+  personLabel="2名1室・朝食付き、2026年12月の掲載例"
+  totalPerPerson="28,800〜36,300円（佐久平プラザ21）／46,400〜58,700円（アクアホテルプレミアム）"
+  totalNote="宿2泊分と現地の昼食・夕食・小海線・入館料・試飲予算を含む目安。首都圏からの往復に使う6,000 JRE POINT、土産、追加酒、ロッカー代は含みません。宿は予約日・空室・プランで変動し、予約操作は未実施です。"
+  items={[
+    { category: "現地の昼食・夕食・小海線・入館・試飲予算", amount: "14,900円", note: "昼食3回、夕食2回各4,000円の予算枠、試飲予算、見学料等を含む" },
+    { category: "宿泊2泊・佐久平プラザ21", amount: "13,900〜21,400円", note: "2名1室、朝食付きの1人1泊6,950〜10,700円×2泊" },
+    { category: "宿泊2泊・アクアホテルプレミアム", amount: "31,500〜43,800円", note: "2名1室、朝食付きの1人1泊15,750〜21,900円×2泊" }
+  ]}
+/>
 
-## 交通・営業日の確認先
+<TransitBookingHub destination="佐久平・八千穂・小諸" station="佐久平駅" pref="nagano" ticketType="dokokani" />
 
-- [千曲錦・佐久市観光ナビ](https://www.sakukankou.jp/spot/1447/)
-- [佐久平プラザ21・アクセス](https://sakudaira.ikenotaira-resort.co.jp/sakudaira/access/)
-- [かすがの森・送迎案内](https://www.kasuganomori.com/access/)
+## 予約・運行前に確認すること
+
+1. どこかにビューーン！の割当列車が佐久平に10時半ごろまでに着き、3日目に15時半以降の新幹線で帰れるか確認します。行程例の列車は指定できません。
+2. 千曲錦は2026年9月以降、原則日曜休。直売・試飲の当日条件を確認します。黒澤酒造の資料館は年末年始休業です。
+3. 三河屋食堂は水曜休の案内があり、開店時刻にも差があります。前日に営業と食事所要時間を電話確認し、昼食を12:15までに終える想定です。確認できない場合は昼食を朝のうちに用意し、12:37発の小海線を優先します。
+4. 懐古園と丁子庵の冬季休業日を確認します。祝日翌日や年末年始の休業が重なる旅行日には、そのまま適用しません。
+5. 各列車の時刻は2026年12月号の例です。冬の遅延や運休、旅行日の時刻変更を出発前にも確認してください。
+
+## 参考・確認先
+
+- [えきねっと・どこかにビューーン！](https://www.eki-net.com/top/product/shinkansen/e-dokokani.html)
+- [JR東日本・2026年運賃改定後の地方交通線運賃表](https://www.jreast.co.jp/2026unchin-kaitei/assets/pdf/chihou.pdf)
+- [千曲錦酒造・蔵見学と直売所](https://www.chikumanishiki.com/experience/index.php)
+- [黒澤酒造・酒の資料館とショップ](https://kurosawa.biz/index.php/shop/)
+- [旧中込学校の写真：Rs1421／Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old-Nakagomi-School-01.jpg)（CC BY-SA 3.0）
+- [懐古園三の門の写真：663highland／Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Komoro_castle02s3872.jpg)（CC BY-SA 3.0）
 
 <RelatedCourseCards pref="nagano" currentSlug="nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights" limit={3} />
