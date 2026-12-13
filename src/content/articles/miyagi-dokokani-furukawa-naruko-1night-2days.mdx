@@ -1,11 +1,14 @@
 ---
-title: "どこかにビューーン！古川駅から鳴子温泉に泊まる1泊2日"
-description: "古川駅で陸羽東線に乗り換えて鳴子温泉へ。温泉宿と共同浴場を楽しみます。"
+title: "どこかにビューーン！古川から鳴子温泉へ｜温泉街と滝の湯を楽しむ1泊2日"
+description: "東京から古川を経由して鳴子温泉へ。時刻表例と昼食、宿、滝の湯をつないだ、温泉街をゆっくり歩く1泊2日の行程です。"
+heroImageAsset: "miyagi-dokokani-furukawa-ichinokura-sake-2nights-3days/miyagi_130052-2.jpg"
+heroImageAlt: "鳴子温泉のこけし店の一例"
 pubDate: 2026-12-05
+updatedDate: 2026-12-14
 lang: "ja"
 pref: "miyagi"
 category: "モデルコース"
-season: "通年"
+season: "冬"
 departure: "tokyo"
 duration: "1泊2日"
 tags: ["どこかにビューーン！", "古川駅", "鳴子温泉", "陸羽東線"]
@@ -16,31 +19,59 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
-古川駅から「奥の細道湯けむりライン」陸羽東線で鳴子温泉へ。駅近くの温泉宿に泊まり、翌日は共同浴場にも立ち寄ります。
+東京から新幹線で古川へ向かい、陸羽東線で鳴子温泉に泊まる1泊2日の例です。温泉街を歩き、共同浴場「滝の湯」に一度入る旅なら、現地で過ごす時間を確保できます。代表日は<strong>2027年2月15日（月）〜16日（火）</strong>。以下の列車時刻は2026年12月号の時刻表をもとにしており、旅行日が2027年3月13日以降の場合は改正後の時刻を確認してください。
 
-<TrainCondition text="東京〜古川は指定された直通新幹線。古川〜鳴子温泉の陸羽東線は別運賃です。鳴子温泉〜新庄間は大雨の影響で運転見合わせ中（2026年12月5日確認）。駅周辺の一部の足湯・手湯も休止中です。運行と営業を旅行日に確認してください。" />
+<TrainCondition text="古川〜鳴子温泉の列車時刻は2026年12月号を参照（適用は2027年3月12日まで）。2026年12月14日確認時点では鳴子温泉〜新庄が運転見合わせ・代行バス運行中ですが、この行程で乗る古川〜鳴子温泉は対象区間外です。運行状況は変わるため、出発前にJR東日本で確認してください。" />
 
-JR東日本、大崎市、鳴子温泉郷観光協会、宿の公式案内をもとにしています（2026年12月5日確認）。
+運行状況は[JR東日本：陸羽東線の運行情報](https://traininfo.jreast.co.jp/train_info/line.aspx?gid=4&lineid=riku-eastline)で確認できます。
 
-## 1日目：鳴子温泉の宿へ
+## 1日目：古川から鳴子温泉へ
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 古川駅 → 鳴子温泉駅 → 鳴子観光ホテル', steps: [
-  { title: '古川駅で陸羽東線へ', points: ['新幹線の到着と在来線の接続を確認し、鳴子温泉へ向かいます。'], transitDetail: { method: 'JR陸羽東線', route: '古川駅 → 鳴子温泉駅', specs: ['新幹線とは別運賃。'] }, links: [{ label: 'JR東日本：古川駅の時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1388/1388040.html' }, { label: 'JR東日本：東北エリア運行情報', href: 'https://traininfo.jreast.co.jp/train_info/tohoku.aspx' }] },
-  { title: '鳴子観光ホテルに宿泊', image: rakutenHotels.hotel9300.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel9300, points: ['鳴子温泉駅から徒歩約2分。食事開始時刻と宿泊料金は予約時に確認。'], links: [{ label: '鳴子観光ホテル公式：交通', href: 'https://www.narukokankouhotel.co.jp/access/' }] }
+<TravelTimeline days={[{ dayNumber: 1, title: '東京 → 古川 → 鳴子温泉', steps: [
+  { title: '新幹線と陸羽東線を乗り継ぐ', duration: '東京 08:45発 → 古川 11:03着／古川 11:15発 → 鳴子温泉 12:01着', points: ['東京から「やまびこ53号」で古川へ。古川駅で陸羽東線に乗り換えます。接続は12分と短めなので、新幹線が定刻で着く前提の計画です。', '乗り換えに間に合わない場合は、古川12:15発の列車で鳴子温泉13:02着へ。昼食と温泉街の散策を短くします。'], transitDetail: { method: '東北新幹線・JR陸羽東線', route: '東京 → 古川 → 鳴子温泉', specs: ['指定列車・時刻は旅行日に再確認。古川〜鳴子温泉は新幹線と別運賃。'] }, links: [{ label: 'JR東日本：やまびこ53号', href: 'https://timetables.jreast.co.jp/2612/train/010/013351.html' }, { label: 'JR東日本：古川駅の陸羽東線時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable/tt1388/1388040.html' }, { label: 'JR東日本：陸羽東線下り列車', href: 'https://timetables.jreast.co.jp/2612/train/055/055111.html' }] },
+  { title: 'ゑがほ食堂で昼食', duration: '12:10頃（代替列車なら13:10頃）', points: ['鳴子温泉駅近くの食堂で、山菜きのこそばなどを昼食に。観光協会の掲載時間は9:00〜15:00ですが不定休です。2026年3月版マップの山菜きのこそばは1,200円でした。', '営業日・メニューは訪問前に電話で確認してください。12:15発の列車に切り替えた日は、昼食後の散策を短くします。'], transit: '鳴子温泉駅から徒歩約1分', links: [{ label: '鳴子温泉郷観光協会：ゑがほ食堂', href: 'https://www.welcome-naruko.jp/shop/%E3%82%91%E3%81%8C%E3%81%BB%E9%A3%9F%E5%A0%82' }, { label: '観光協会：2026年3月版温泉街マップ', href: 'https://www.welcome-naruko.jp/wp-content/uploads/2026/03/map-karakoro-4-20260312.pdf' }] },
+  { title: '湯元の商店街を歩く', duration: '13:00〜14:30頃', points: ['こけし店や温泉街の通りを歩き、宿に向かう前の時間を過ごします。積雪や凍結がある日は歩く範囲を短くしてください。', '12:15発の列車に乗った場合は、昼食後の残り時間に合わせて散策を切り上げます。'], transit: '温泉街を徒歩で散策' },
+  { title: '鳴子観光ホテルにチェックイン', duration: '15:00頃', image: rakutenHotels.hotel9300.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel9300, points: ['鳴子温泉駅から徒歩約2分。掲載の到着時刻はホテル公式の過ごし方例を参考にしています。実際のチェックイン時刻、夕食開始時刻、遅れる場合の連絡期限は予約プランで確認してください。', 'チェックイン前の荷物預かり条件は確認できていないため、小型の1泊荷物を携行する想定です。'], links: [{ label: '鳴子観光ホテル：アクセス', href: 'https://www.narukokankouhotel.co.jp/access/' }, { label: '鳴子観光ホテル：過ごし方例', href: 'https://www.narukokankouhotel.co.jp/spend/' }] },
+  { title: '共同浴場「滝の湯」に入る', duration: '15:30頃から', points: ['大崎市の案内では7:30〜21:00、最終受付20:30、大人300円。タオルを持参し、混雑時は入浴時間を調整してください。', '2026年12月14日時点で、無料券付き宿泊プランの予約ページは休止中でした。予約するプラン詳細に無料券が明記されている場合のみ、2名分600円を費用から差し引いてください。'], transit: 'ホテルから徒歩約2分', links: [{ label: '大崎市：滝の湯', href: 'https://www.city.osaki.miyagi.jp/kanko/atatamaru/1/5543.html' }, { label: '鳴子観光ホテル：無料券付きプランの案内（現在休止中）', href: 'https://reserve.489ban.net/client/nkh/0/detail/1213483' }] },
+  { title: '宿で夕食・温泉を楽しむ', duration: '夕食時刻は予約時に確認', points: ['1泊2食付きプランを想定しています。ホテル公式の過ごし方例では夕食18:00ですが、実際の開始時刻や最終到着条件は予約プランによって確認してください。'] }
 ]}]} />
 
-## 2日目：温泉街と共同浴場
+## 2日目：温泉街を歩いて帰路へ
 
-<TravelTimeline days={[{ dayNumber: 2, title: '鳴子観光ホテル → 滝の湯 → 鳴子温泉駅 → 古川駅', steps: [
-  { title: '温泉街を散策', points: ['帰りの陸羽東線を先に確認し、ゆとりを持って共同浴場へ向かいます。'], transitDetail: { method: '徒歩', route: '鳴子温泉街 → 滝の湯', specs: ['足元や混雑状況を確認。'] } },
-  { title: '共同浴場・滝の湯', duration: '入浴の目安 45分', points: ['白濁した湯と板張りの浴槽を楽しみます。7時30分〜21時、最終受付20時30分。大人300円。タオルは持参。'], transitDetail: { method: '徒歩・JR陸羽東線', route: '滝の湯 → 鳴子温泉駅 → 古川駅', specs: ['列車の本数と新幹線への接続を確認。'] }, links: [{ label: '大崎市：滝の湯', href: 'https://www.city.osaki.miyagi.jp/kanko/atatamaru/1/5543.html' }, { label: '鳴子温泉郷観光協会：足湯・手湯の休止', href: 'https://www.naruko.gr.jp/%E6%89%8B%E6%B9%AF-%E8%B6%B3%E6%B9%AF-%E5%88%A9%E7%94%A8%E4%BC%91%E6%AD%A2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E5%BD%93%E9%9D%A2%E3%81%AE%E9%96%93/' }] },
-  { title: '古川駅から指定新幹線で帰る', points: ['宿に荷物を預ける場合は鳴子温泉駅に戻る前に受け取ります。'] }
+<TravelTimeline days={[{ dayNumber: 2, title: '鳴子温泉 → 古川 → 東京', steps: [
+  { title: '朝食後、温泉街をもう一度歩く', duration: '朝食 7:30頃／散策 8:15〜9:20頃', points: ['朝食時刻は宿のプランで確認。荷造りを済ませ、チェックアウト後に駅へ向かいます。', '散策を切り上げて鳴子温泉駅へ。9:50頃までに駅へ着く計画です。'] },
+  { title: '陸羽東線で古川へ戻る', duration: '鳴子温泉 10:08発 → 古川 10:54着', points: ['古川駅から徒歩約7分の和膳きたはまで昼食にします。県の掲載情報では火・水・木曜の昼営業は11:30〜13:00です。10:54着後は開店まで余裕を見て、駅周辺で休憩します。'], transitDetail: { method: 'JR陸羽東線', route: '鳴子温泉駅 → 古川駅', specs: ['列車の時刻は2026年12月号の例。旅行日前に再確認。'] }, links: [{ label: 'JR東日本：陸羽東線上り時刻表', href: 'https://timetables.jreast.co.jp/2612/timetable-v/268u1.html' }] },
+  { title: '和膳きたはまで昼食', duration: '11:30頃から。13:00までに退店', points: ['県の店舗情報では火・水・木曜の昼営業は11:30〜13:00。電話番号は0229-22-0595です。混雑や配膳の遅れを見込み、13:10発の新幹線に間に合うよう12:15頃までに食べ終えて駅へ戻ります。', '急いで列車に乗る必要が出た場合は走らず、古川14:10発の「やまびこ58号」に切り替えてください。'], transit: '古川駅から徒歩約7分', links: [{ label: '宮城県：和膳きたはまの店舗情報', href: 'https://shunsentanbou.pref.miyagi.jp/chisanchisyo/detail_146.html' }] },
+  { title: 'やまびこ56号で東京へ', duration: '古川 13:10発 → 東京 15:24着', points: ['昼食後、12:50頃までに古川駅へ戻る予定です。乗車列車・指定席は旅行日に合わせて確認してください。'], transitDetail: { method: '東北新幹線', route: '古川駅 → 東京駅', specs: ['昼食が遅れた場合は、古川14:10発・東京16:24着の「やまびこ58号」へ変更。'] }, links: [{ label: 'JR東日本：やまびこ56号', href: 'https://timetables.jreast.co.jp/2612/train/010/013861.html' }, { label: 'JR東日本：やまびこ58号', href: 'https://timetables.jreast.co.jp/2612/train/010/014031.html' }] }
 ]}]} />
 
-## 費用と条件
+## 遅れたとき・営業条件が合わないとき
 
-新幹線のJRE POINTに加え、陸羽東線往復、宿泊・食事、滝の湯の入浴料が必要です。湯めぐりチケットは現在販売休止中のため、共同浴場では現金で支払います。
+- **初日に古川11:15発へ乗れない場合：** 12:15発で鳴子温泉13:02着に変更し、食事と散策を短縮します。さらに遅れて14:18発・15:02着になる場合は、宿へ到着予定を連絡し、町歩きは省略してください。夕食に間に合うかは宿の予約条件によるため、保証できません。
+- **2日目の昼食が混んでいる場合：** 13:10発に間に合わせるために急がず、14:10発の「やまびこ58号」へ変更します。鳴子温泉10:08発に乗れず11:10発・古川11:55着となった場合は、きたはまの営業時間が13時までなので食事時間が短くなります。入店できない、または落ち着いて食べられない場合は駅で軽食に切り替え、店舗の営業状況は出発前に確認してください。
+- **時刻表の適用期間：** 2026年12月号の例は2027年3月12日までです。2027年3月13日以降に旅行する場合は改正後の時刻表を使います。
+
+## 費用の目安（大人2名）
+
+| 項目 | 2名分の目安 |
+| --- | ---: |
+| 東京〜古川・新幹線往復 | 約47,880円 |
+| 古川〜鳴子温泉・陸羽東線往復 | 約2,860円 |
+| 鳴子観光ホテル・1泊2食 | 約34,100円（2026年12月11日時点の参考価格） |
+| 1日目の昼食 | 約2,400円 |
+| 2日目の昼食 | 約3,000円（予算見積もり） |
+| 滝の湯 | 無料券付きプランなら0円、券がなければ600円 |
+
+税を別に数える前の合計は<strong>約90,240円（無料券付きプラン）／約90,840円（無料券なし）</strong>です。ホテル公式の案内では宿泊税は表示価格に含まれず、現地で別途支払います。課税条件に該当する場合は2名で600円、大崎市の入湯税は2名で300円が目安です。両方を別に支払う場合、総額は**約91,140円／約91,740円**です。ホテル価格は2026年12月11日のスナップショットで、旅行日・部屋・入湯税の扱いは未確認です。運賃や食事代も購入・利用時に変わる場合があります。
+
+- [宮城県：宿泊税](https://www.pref.miyagi.jp/site/shukuhakuzei/index.html)
+- [鳴子観光ホテル：宿泊税のお知らせ](https://www.narukokankouhotel.co.jp/news/%E3%80%90%E5%AE%BF%E6%B3%8A%E7%A8%8E%E5%B0%8E%E5%85%A5%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%91/)
+- [大崎市：入湯税](https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/somubu/zeimuka/5/2/7/2821.html)
+
+「温泉街を歩いて、滝の湯に一度入る」旅なら1泊2日で組めます。共同浴場を複数巡る、鳴子温泉郷の周辺地域まで足を延ばす、雪の日にゆっくり過ごすなら2泊3日が向きます。
 
 <TransitBookingHub destination="鳴子温泉" station="古川駅" pref="miyagi" ticketType="dokokani" />
 
 [古川駅ガイドへ戻る](/special/dokokanibyun/station/furukawa/)
+
+出典：JR東日本、大崎市、宮城県、鳴子温泉郷観光協会、鳴子観光ホテルの公式情報。時刻・営業・料金は2026年12月14日時点で確認した例です。食堂の営業日、宿のプランと食事時刻、列車の運行は旅行日直前に確認してください。
