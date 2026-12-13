@@ -1920,5 +1920,23 @@
       "src/content/blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/hotel-local-54152-gallery.jpg"
     ],
     "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "53416",
+    "name": "肘折温泉　大友屋旅館",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/yamagata-dokokani-shinjo-hijiori-1night-2days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53416/53416.jpg",
+    "localImagePaths": [
+      "src/content/blog/yamagata-dokokani-shinjo-hijiori-1night-2days/hotel-local-53416-gallery.jpg"
+    ],
+    "imageLayout": "carousel"
   }
 ]
