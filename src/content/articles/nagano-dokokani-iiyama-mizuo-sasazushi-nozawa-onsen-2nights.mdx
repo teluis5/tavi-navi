@@ -31,7 +31,7 @@ import templeMeta from '../blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-on
 
 <TravelTimeline days={[
 {dayNumber: 1, title: '12月22日｜郷土料理と水尾の蔵', steps: [
- {leadHeading: '11:30〜12:20｜飯山の昼食', title: '六兵衛で富倉そばと笹ずし', points: ['飯山駅から雪道を見込み徒歩25分枠。富倉そばと笹ずしを候補に、12/22の営業、2席、両料理の提供と価格、12:20までの会計を確認します。', '不定休で、食事が確保できず代替店も決まらなければ昼食は未成立です。'], links: [{label: '北信州の食・六兵衛', href: 'https://kitashinshu-oishii-fair.jp/shops/view/180'}]},
+ {leadHeading: '11:30〜12:20｜飯山の昼食', title: '六兵衛で富倉そばと笹ずし', transitDetail: {method: '徒歩', route: '六兵衛 → 田中屋酒造店'}, points: ['飯山駅から雪道を見込み徒歩25分枠。富倉そばと笹ずしを候補に、12/22の営業、2席、両料理の提供と価格、12:20までの会計を確認します。', '不定休で、食事が確保できず代替店も決まらなければ昼食は未成立です。'], links: [{label: '北信州の食・六兵衛', href: 'https://kitashinshu-oishii-fair.jp/shops/view/180'}]},
  {leadHeading: '13:45受付・14:00〜16:00｜予約制の見学', title: '田中屋酒造店「水尾」', points: ['六兵衛から酒蔵へ徒歩。昼休みは12:00〜13:15です。蔵のプレミアムツアーは2時間、2人10,000円（税込）の案内で、水尾4種と飯山ゆかりのつまみを含みます。12/22の開催、2人の受入と16時終了を蔵に確約してもらえた場合のみ参加。', '前日から納豆を控え、清潔な服装・防寒など蔵の指定を守ります。7日前50％・3日前75％・当日100％の取消条件と指定列車の決定時期を予約前に確認。見学を予約できない場合は酒蔵見学の旅として不成立です。'], transitDetail: {method: '徒歩', route: '六兵衛 → 田中屋酒造店 → ホテルほていや'}, links: [{label: '水尾・蔵見学と予約条件', href: 'https://www.mizuo.co.jp/news/mizuo-kengakuetc/'}, {label: '酒蔵の営業時間', href: 'https://www.mizuo.co.jp/company/'}]},
  {leadHeading: '16:00以降｜飯山に泊まる', title: 'ホテルほていや', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/67856/67856.jpg', imageCredit: '楽天トラベル', hotelData: {hotelNo: '67856'}, points: ['酒蔵から徒歩でホテルへ。雪道とチェックインを確認し、休憩します。18:00〜19:30の夕食は店・料理・席・価格が未確定。旅行前に確保できなければ初日の夕食は不成立です。', '翌朝の朝食の提供と開始時刻も宿へ確認。']}
 ]},
@@ -44,7 +44,7 @@ import templeMeta from '../blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-on
  ]}
 ]},
 {dayNumber: 3, title: '12月24日｜飯山で昼食を取り帰路へ', steps: [
- {leadHeading: '朝〜11:40｜宿ごとの朝', title: '人形館または野沢温泉からの帰路', image: temple, imageMetadata: templeMeta, isImageSample: true, points: ['写真は飯山市の光蓮寺です。Aは朝食・精算後9:20頃に宿を出て、10:00〜10:50高橋まゆみ人形館。冬季10〜16時、大人620円の案内です。宿から雪道で徒歩40分枠、館から駅へも40分枠。12/24の営業と歩道状況を確認。', 'Bは朝食・精算後、野沢温泉中央ターミナル11:15発→飯山駅11:40着のライナー。満員や道路遅延時は接続を保証できません。'], links: [{label: '高橋まゆみ人形館・開館情報', href: 'https://www.ningyoukan.net/access/'}, {label: '野沢温泉村・ライナー', href: 'https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000201/index.html'}]},
+ {leadHeading: '朝〜11:40｜宿ごとの朝', title: '人形館または野沢温泉からの帰路', transitDetail: {method: '徒歩', route: '飯山駅 → 飯山市役所・食堂ふじ味', specs: ['Aは人形館から駅を経由、Bは野沢温泉ライナーで駅に到着後に向かいます。']}, image: temple, imageMetadata: templeMeta, isImageSample: true, points: ['写真は飯山市の光蓮寺です。Aは朝食・精算後9:20頃に宿を出て、10:00〜10:50高橋まゆみ人形館。冬季10〜16時、大人620円の案内です。宿から雪道で徒歩40分枠、館から駅へも40分枠。12/24の営業と歩道状況を確認。', 'Bは朝食・精算後、野沢温泉中央ターミナル11:15発→飯山駅11:40着のライナー。満員や道路遅延時は接続を保証できません。'], links: [{label: '高橋まゆみ人形館・開館情報', href: 'https://www.ningyoukan.net/access/'}, {label: '野沢温泉村・ライナー', href: 'https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000201/index.html'}]},
  {leadHeading: '12:10〜14:00｜昼食と飯山駅へ', title: '市役所5階の食堂ふじ味', points: ['駅から約1.1km、雪道30分枠。平日11:30〜13:30の案内がある食堂で、12/24の一般利用、料理・価格・席と13時までの会計を確認します。', '食後は駅まで30分以上を見て14時頃改札へ。昼食が使えず代替も確保できない場合は行程を見直し、降雪時は駅への帰着を優先します。'], transitDetail: {method: '徒歩', route: '飯山駅 → ふじ味 → 飯山駅'}, links: [{label: '信州いいやま観光局・飲食店', href: 'https://www.iiyama-ouendan.net/?post_type=food'}]}
 ]}]} />
 
