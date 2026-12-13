@@ -1,7 +1,9 @@
 // 旧記事の参照キーを共通台帳から組み立てる。
 import hotels from './rakuten-hotels.json';
+import { buildRakutenTravelUrl } from '../utils/affiliate';
+import { normalizeHotelBookingUrl } from './hotel-booking-url';
 type Hotel = { hotelNo: string; name: string; legacyName?: string; legacyKeys?: string[]; [key: string]: unknown };
-const allHotels = hotels as Hotel[];
+const allHotels = (hotels as Hotel[]).map((hotel) => normalizeHotelBookingUrl(hotel, buildRakutenTravelUrl));
 const hotelCatalog: Record<string, any> = {};
 const hotelByNo = new Map(allHotels.map((hotel) => [String(hotel.hotelNo), hotel]));
 
