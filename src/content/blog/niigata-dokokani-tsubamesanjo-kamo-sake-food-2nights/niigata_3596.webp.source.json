@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "niigata_3596",
+  "provider": {
+    "nameJa": "公益社団法人 新潟県観光協会",
+    "libraryName": "写真ライブラリー",
+    "official_url": "https://niigata-kankou.or.jp/photo/detail_3596.html"
+  },
+  "subject": {
+    "titleJa": "燕市産業史料館",
+    "prefecture": "新潟県",
+    "sourceDetail": "写真ライブラリー\n\nPhoto\n\n新潟県の観光写真・画像素材をダウンロードできるフォトライブラリーです。\nエリア・カテゴリー・季節・縦横・キーワードから目的の写真を探せます。\n\n画像検索\nご利用ガイド\nダウンロードリスト\n燕市産業史料館\nID\n3596\n撮影場所\n燕市\n撮影年月日\n2021年11月15日\n画像サイズ\n5472px×3648px (10MB)\n向き\n横\nリストに追加\nリストを見る"
+  },
+  "specs": {
+    "filename": "niigata_3596.jpg",
+    "width": 5472,
+    "height": 3648,
+    "fileSizeBytes": 10131448,
+    "sha256": "cc4a5363d258211147d9473ec362573ffd6218f026468f528ae1607343634cff"
+  },
+  "rights": {
+    "termsUrl": "https://niigata-kankou.or.jp/photo/guide.html",
+    "creditRequired": false,
+    "creditNotice": "公益社団法人 新潟県観光協会",
+    "purposeRestriction": "新潟県の観光振興を目的とした広報活動",
+    "postPublicationReporting": "WEB掲載時は掲載日・URLを協会へ連絡",
+    "retention": "制作上不要となった写真データは速やかに消去",
+    "multipleMedia": "同一目的なら複数媒体で再申請不要"
+  },
+  "source": {
+    "applicationStatus": "submitted",
+    "mailMessageId": "<20261211090528.92B6890025AD8@travelzip37.lsx.jp>",
+    "retrievedAt": "2026-12-11T09:29:45.248167+00:00",
+    "originalFilename": "3596_燕市産業史料館.jpg",
+    "purpose": "ウェブサイトによる新潟県の観光情報の紹介"
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "公益社団法人 新潟県観光協会",
+        "modifiedText": null,
+        "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_3596.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_3596.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "公益社団法人 新潟県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://niigata-kankou.or.jp/photo/guide.html",
+    "termsUrlEn": null,
+    "policyId": "niigata_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_name",
+    "policyNotes": "表記は不要だが必要な場合の指定名称あり。申請時の目的と掲載後の連絡等を確認。©への置換と英語表記は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "creditText": "写真：公益社団法人 新潟県観光協会",
+  "sourceUrl": "https://niigata-kankou.or.jp/photo/detail_3596.html",
+  "derivative": "原本を長辺1600px以下に縮小しWebPに変換。",
+  "caption": "史料館内の展示室",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象の燕市産業史料館写真について利用承認済みと明示。"
+}
