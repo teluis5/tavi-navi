@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_859",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "859",
+    "titleJa": "秋田駅「あきたくらす」で楽しむ秋田地酒の飲み比べ",
+    "titleEn": "Sake Tasting at Akita Kurasu in Akita Station",
+    "prefecture": "秋田県",
+    "city": "秋田市",
+    "cityEn": "秋田 City",
+    "season": "all_year",
+    "genre": "食 施設関係",
+    "rawTitleJa": "02あきたくらす",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "gourmet",
+    "environment": "indoor",
+    "primaryEntities": [
+      "日本酒飲み比べセット",
+      "酒瓶（雪の茅舎・新政・刈穂）",
+      "スタンディングバーカウンター",
+      "スタッフ"
+    ],
+    "tags": [
+      "あきたくらす",
+      "秋田駅",
+      "日本酒",
+      "地酒飲み比べ",
+      "新政",
+      "雪の茅舎",
+      "刈穂",
+      "立ち飲みバー",
+      "秋田グルメ",
+      "エキナカ"
+    ],
+    "tagsEn": [
+      "Akita Kurasu",
+      "Akita Station",
+      "Japanese Sake",
+      "Sake Tasting",
+      "Local Brewery",
+      "Ekinaka Bar"
+    ]
+  },
+  "specs": {
+    "width": 2067,
+    "height": 1378,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 1917694,
+    "sha256": "28ae7fb8c710fdfd61c32dee41d7c237d821403e58be8b085d68ebac1d80d94f",
+    "filename": "02あきたくらす.jpg",
+    "originalFilename": "02あきたくらす.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "秋田駅「あきたくらす」で楽しむ秋田地酒の飲み比べ（秋田県）- 秋田駅構内の「あきたくらす」で、刈穂や新政、雪の茅舎など選りすぐりの銘酒を気軽に味わえる贅沢な飲み比べ体験。",
+      "caption": "秋田駅構内の「あきたくらす」で、刈穂や新政、雪の茅舎など選りすぐりの銘酒を気軽に味わえる贅沢な飲み比べ体験。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "© 秋田県観光連盟",
+      "creditShort": "秋田県観光連盟",
+      "credits": [
+        "秋田県観光連盟"
+      ]
+    },
+    "en": {
+      "alt": "Sake Tasting at Akita Kurasu in Akita Station - Enjoying a curated sake flight featuring prominent Akita brews like Aramasa and Yuki no Bosha at the Akita Kurasu tasting bar in Akita Station.",
+      "caption": "Enjoying a curated sake flight featuring prominent Akita brews like Aramasa and Yuki no Bosha at the Akita Kurasu tasting bar in Akita Station. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "© Akita Prefecture Tourism Federation",
+      "creditShort": "Akita Prefecture Tourism Federation",
+      "credits": [
+        "Akita Prefecture Tourism Federation"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-09T18:17:29+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/02あきたくらす.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 52252,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "秋田駅構内の「あきたくらす」で、刈穂や新政、雪の茅舎など選りすぐりの銘酒を気軽に味わえる贅沢な飲み比べ体験。",
+    "descriptionEn": "Enjoying a curated sake flight featuring prominent Akita brews like Aramasa and Yuki no Bosha at the Akita Kurasu tasting bar in Akita Station.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "left"
+    ],
+    "satoriTemplate": "split_left",
+    "hasPeople": true,
+    "peopleStyle": "face_visible",
+    "dominantColor": "warm",
+    "mood": [
+      "appetizing",
+      "serene"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "秋田駅周辺のグルメ立ち寄りスポット特集",
+      "秋田の銘酒・地酒飲み比べガイド",
+      "電車の待ち時間に楽しむエキナカ体験"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": null,
+    "requiredNoticeOrigin": null,
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "クレジットは任意だが、表記する場合は規約の指定名称を使用。使用目的ごとの申請が必要。完成後の制作過程デジタルデータの消去条件も確認。©の追加は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/02あきたくらす.jpg",
+    "sizeBytes": 1917694,
+    "modifiedTimeNs": 1794215846414000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」",
+  "sourceUrl": "https://akita-fun.jp/photo_gallery",
+  "caption": "あきたくらすの地酒飲み比べの撮影例。銘柄や価格は撮影時のもの",
+  "derivative": "共有原本から長辺1600px以下に縮小しWebPへ変換。切り抜きなし。",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象既存写真の tavi-navi 商用掲載の承認取得済みと確認。固定台帳で原本のパス・サイズ・更新日時が対象と照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\akita\\02あきたくらす.jpg"
+}
