@@ -297,8 +297,8 @@ export const stationAccess: Record<string, { href: string; route: string; method
     },
     {
       "href": "/iwate/dokokani-ninohe-tendaiji-1night-2days/",
-      "route": "二戸駅 → 二戸パークホテル",
-      "method": "徒歩またはタクシー"
+      "route": "二戸駅 → 天台寺 → 滴生舎 → 二戸駅",
+      "method": "JRバス東北・徒歩"
     },
     {
       "href": "/iwate/dokokani-ninohe-design-science-1night-2days/",

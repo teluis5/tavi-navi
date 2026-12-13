@@ -22,6 +22,8 @@ const articles = defineCollection({
       heroImage: z.string().optional(),
       heroImageAsset: z.string().optional(),
       heroImageAlt: z.string().optional(),
+      heroImageCredit: z.string().optional(),
+      heroImageCreditUrl: z.string().url().optional(),
       tags: z.array(z.string()).default([]),
       draft: z.boolean().default(false),
     }),

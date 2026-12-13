@@ -220,6 +220,28 @@
     "routeIds": []
   },
   {
+    "id": "iwate-dokokani-ninohe-tendaiji-1night-2days",
+    "stationId": "ninohe",
+    "nights": 1,
+    "transportModes": [
+      "shinkansen",
+      "bus",
+      "walk"
+    ],
+    "themes": [
+      "天台寺",
+      "浄法寺漆",
+      "文化財",
+      "伝統工芸"
+    ],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [
+      "32073"
+    ],
+    "routeIds": []
+  },
+  {
     "id": "miyagi-dokokani-kurikomakogen-geopark-1night-2days",
     "stationId": "kurikomakogen",
     "nights": 1,
