@@ -1197,7 +1197,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["8673", "5284"],
     "routeIds": []
   },
   {
@@ -1265,7 +1265,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["5766", "31846"],
     "routeIds": []
   },
   {
@@ -1354,7 +1354,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": [],
+    "hotelIds": ["4792", "188079"],
     "routeIds": []
   },
   {
