@@ -25,7 +25,7 @@ import kumanoTaisha from '../blog/yamagata-dokokani-akayu-sake-2nights/course-02
 import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/course-02.webp.source.json';
 
 
-赤湯温泉に2泊し、宮内の東の麓酒造へ予約見学に出かけるコースです。酒蔵が受け入れられる平日に合わせて曜日を選び、見学の前後に温泉街と地元の食を楽しみます。
+赤湯温泉の旅館または高畠駅直結のホテルに2連泊し、宮内の東の麓酒造へ予約見学に出かけるコースです。酒蔵が受け入れられる平日に合わせて曜日を選び、見学の前後に温泉街と地元の食を楽しみます。高畠泊は、赤湯との往復にJR山形線を利用します。
 
 <TrainCondition text="東の麓酒造は平日10:00〜16:00の予約制見学が候補ですが、業務都合で受入不可の日があります。見学枠と宮内駅から蔵までの徒歩経路を予約時に確認してください。赤湯駅から温泉宿への送迎は要予約の宿があるため、予約時に手配します。" />
 
@@ -33,19 +33,19 @@ import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/cours
 
 <TravelTimeline days={[
   { dayNumber: 1, title: '東京駅 → 赤湯駅 → 赤湯温泉', steps: [
-    { title: '到着後は赤湯ラーメンと駅周辺の酒食', points: ['赤湯駅周辺で昼食を取り、店の営業日・昼の営業時間を確認。', '駅交流ラウンジの地酒・ワインサーバーは提供状況を現地で確認し、無理に試飲を旅程の前提にしません。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → 赤湯駅' }, transitDetail: { method: '徒歩・宿の予約送迎', route: '赤湯駅 → 温泉街の宿', specs: ['宿送迎の有無、時間と予約期限を確認。'] }, links: [{ label: '赤湯駅交流ラウンジの案内', href: 'https://yamagatakanko.com/yamagatabi-145' }] },
+    { title: '到着後は赤湯ラーメンと駅周辺の酒食', points: ['赤湯駅周辺で昼食を取り、店の営業日・昼の営業時間を確認。', '駅交流ラウンジの地酒・ワインサーバーは提供状況を現地で確認し、無理に試飲を旅程の前提にしません。'], incomingTransitDetail: { method: '指定された山形新幹線', route: '東京駅 → 赤湯駅' }, transitDetail: { method: '宿の予約送迎またはJR山形線', route: '赤湯駅 → 御殿守 ／ 赤湯駅 → 高畠駅直結ホテル', specs: ['御殿守の送迎は要予約。高畠泊はJR山形線の時刻を確認。'] }, links: [{ label: '赤湯駅交流ラウンジの案内', href: 'https://yamagatakanko.com/yamagatabi-145' }] },
     { title: '異なるジャンルの宿を選んで2連泊', alternatives: [
       { alternativeLabel: '温泉旅館', title: '上杉の御湯 御殿守', categoryLabel: '温泉旅館', hotelData: { hotelNo: '18448' }, points: ['赤湯温泉街で2連泊し、蔵訪問後も館内の湯と夕食を楽しむ宿。公式案内では11種の湯船と山形牛・四季の食材を使う会席を紹介しています。', '駅送迎の運行時刻と予約期限、夕食の開始時刻・日本酒メニューを予約時に確認。'], incomingTransitDetail: { method: '宿の無料送迎（要予約・時間確認）', route: '赤湯駅 → 御殿守' }, transitDetail: { method: '徒歩または宿の予約送迎', route: '御殿守 → 赤湯駅 → 宮内駅方面', specs: ['宮内訪問日は宿から赤湯駅までの移動とフラワー長井線の便を別々に確認。'] }, links: [{ label: '御殿守公式・アクセス', href: 'https://www.gotenmori.co.jp/access/' }, { label: '御殿守公式・料理', href: 'https://www.gotenmori.co.jp/cuisine/' }] },
       { alternativeLabel: '駅直結ホテル', title: 'ホテルフォルクローロ高畠', categoryLabel: 'シティホテル', hotelData: { hotelNo: '1721' }, points: ['高畠駅に直結するホテルで、駅からの荷物移動を短くできます。高畠に2連泊し、赤湯・宮内へはJRとフラワー長井線を乗り継ぐ動線です。', '併設温泉の営業と宿泊者利用条件、見学日の列車接続を確認。赤湯温泉街を宿の徒歩圏で楽しみたい場合は御殿守を選びます。'], incomingTransitDetail: { method: 'JR奥羽本線（山形線）', route: '赤湯駅 → 高畠駅直結' }, transitDetail: { method: 'JR奥羽本線・フラワー長井線', route: '高畠駅 → 赤湯駅 → 宮内駅', specs: ['赤湯駅での乗換と蔵見学予約時刻の接続を旅行日ごとに確認。'] }, links: [{ label: 'ホテル公式・交通案内', href: 'https://www.folkloro-takahata.com/access/' }] }
     ] }
   ]},
   { dayNumber: 2, title: 'フラワー長井線で宮内へ、予約見学', steps: [
-    { leadHeading: '予約した時間に合わせ、宮内駅から蔵へ', title: '東の麓酒造の蔵見学', points: ['見学は電話予約が必要で、現場の仕事によって受け入れできない日があります。予約時に開始時刻・所要時間・試飲の有無を確認します。', '宮内駅から蔵までは徒歩約8分。試飲する人は蔵から先も徒歩と列車で移動し、車の運転はしません。'], transitDetail: { method: 'フラワー長井線・徒歩', route: '赤湯駅 → 宮内駅 → 東の麓酒造', specs: ['赤湯駅から宮内駅の列車と、帰りの便を先に確認。'] }, links: [{ label: '東の麓酒造・見学予約', href: 'https://www.azumanofumoto.co.jp/contact/' }, { label: '東北酒蔵街道・蔵の紹介', href: 'https://www.tohoku-sakurakaido.jp/sakagurakaido/sakagura/view/42' }] },
+    { leadHeading: '予約した時間に合わせ、宮内駅から蔵へ', title: '東の麓酒造の蔵見学', points: ['見学は電話予約が必要で、現場の仕事によって受け入れできない日があります。予約時に開始時刻・所要時間・料金・試飲の有無を確認します。', '宮内駅から蔵までは徒歩約8分。赤湯〜宮内の普通運賃は大人片道240円、往復480円の案内。高畠泊は高畠〜赤湯のJR運賃が別途必要です。'], transitDetail: { method: 'フラワー長井線・徒歩', route: '赤湯駅 → 宮内駅 → 東の麓酒造', specs: ['高畠泊はJR山形線で赤湯に出て乗換。赤湯〜宮内の列車と帰りの便を旅行日ごとに確認。'] }, links: [{ label: '東の麓酒造・見学予約', href: 'https://www.azumanofumoto.co.jp/contact/' }, { label: '山形鉄道・運賃表', href: 'https://flower-liner.jp/fare/' }, { label: '山形鉄道・時刻表', href: 'https://flower-liner.jp/timetable/' }, { label: '東北酒蔵街道・蔵の紹介', href: 'https://www.tohoku-sakurakaido.jp/sakagurakaido/sakagura/view/42' }] },
     { leadHeading: '熊野大社の門前町で昼食をとり、参拝', title: '熊野大社と宮内の昼食', image: kumanoTaisha, imageMetadata: kumanoTaishaMeta, points: ['蔵の予約時間に無理がなければ、南陽市観光協会の宮内まち歩きで紹介する門前町の飲食店・酒販店を訪ねます。昼営業と定休日を店に確認し、予約時間の前後どちらに置くか決めます。', '熊野大社は参拝時間と境内行事を公式案内で確認。蔵から神社への徒歩ルートと、宮内駅へ戻る時間を見込んでください。'], transitDetail: { method: '徒歩・フラワー長井線', route: '東の麓酒造・熊野大社 → 宮内駅 → 赤湯駅' }, links: [{ label: '南陽市観光協会・宮内まち歩き', href: 'https://nanyotabi.jp/宮内まち歩き/' }] },
-    { leadHeading: '蔵を訪ねた日の夕食は赤湯で予約', title: '赤湯温泉で山形の酒と夕食', points: ['宿泊プランの夕食で日本酒を注文できるか、山形県産酒の銘柄と追加料金を宿へ確認します。外食にする場合は赤湯温泉の飲食店を予約し、徒歩で宿へ戻れる場所を選びます。', '試飲後は追加の飲酒量に気を配り、水や食事を挟んで宿で休みます。'] }
+    { leadHeading: '選んだ宿に合わせて夕食を決める', title: '赤湯または高畠で山形の酒と夕食', points: ['御殿守泊は宿の夕食で日本酒の銘柄と追加料金を確認。温泉街で外食する場合は、宿まで徒歩で戻れる店を予約します。', '高畠駅直結ホテル泊は、赤湯で夕食後にJR山形線で高畠へ戻る列車の時刻を先に確認。接続が合わない場合は日中に高畠へ戻り、ホテルの案内も参考に営業中の食事先を確保します。駅間の列車運賃と飲食代は宿泊費とは別です。'] }
   ]},
   { dayNumber: 3, title: '温泉街の朝と帰路', steps: [
-    { leadHeading: 'チェックアウト後は赤湯温泉街を歩く', title: '烏帽子山公園と温泉街', image: akayuFootbath, imageMetadata: akayuFootbathMeta, points: ['荷物預けを宿に確認して、温泉街から烏帽子山公園へ。季節の花の見頃や坂道を考え、足湯・公園・土産店から列車までに回れる範囲を選びます。', '赤湯駅への送りを使う場合は予約便と発車時刻を照合。徒歩で向かう場合も距離と荷物を考慮してください。'], transitDetail: { method: '徒歩または宿の予約送迎', route: '赤湯温泉街 → 赤湯駅' } },
+    { leadHeading: 'チェックアウト後は赤湯温泉街を歩く', title: '烏帽子山公園と温泉街', image: akayuFootbath, imageMetadata: akayuFootbathMeta, points: ['御殿守泊は宿から、高畠駅直結ホテル泊はJR山形線で赤湯へ戻ってから温泉街へ。荷物預け先と帰りの指定列車を先に確認します。', '季節の花の見頃や坂道を考え、足湯・公園・土産店から時間内に回れる範囲を選びます。御殿守の赤湯駅送迎は予約制で、利用時刻を宿に確認。'], transitDetail: { method: 'JR山形線・徒歩または宿の予約送迎', route: '高畠駅 → 赤湯駅 → 温泉街 → 赤湯駅 ／ 御殿守 → 温泉街 → 赤湯駅' } },
     { leadHeading: '駅に戻る前に南陽の地酒を探す', title: '赤湯駅交流ラウンジ・駅周辺', points: ['駅交流ラウンジの試飲設備・営業時間は旅行日に確認します。酒を購入する場合は販売店の営業を先に調べ、試飲する人は帰りの列車まで飲酒を続けないようにします。', '昼食を駅前で取る場合、店の昼営業と列車時刻を照合し、余裕をもって改札へ。'], links: [{ label: '山形県観光情報・赤湯駅交流ラウンジ', href: 'https://yamagatakanko.com/yamagatabi-145' }] }
   ]}
 ]} />

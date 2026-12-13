@@ -26,12 +26,12 @@ import OiraseLobbyMeta from '../blog/aomori-dokokani-shichinohetowada-hatomasa-s
 七戸十和田駅から十和田市中心部へバスで移動し、地酒と郷土料理、公開日に合えば鳩正宗の見学を組み合わせる2泊3日案です。奥入瀬方面へ足を延ばす場合は、季節運行のバスや宿の送迎が確保できたときに限ります。
 
 
-<TrainCondition text="鳩正宗の公開見学は2〜3月の実施日が候補です。次回開催日・予約条件・試飲の有無を酒蔵に確認してから旅行日を決めます。七戸十和田駅〜十和田市のバス、奥入瀬方面の季節運行、宿の送迎は旅行日ごとに接続確認が必要です。条件が合わない場合は十和田市内2泊に変更してください。" />
+<TrainCondition text="鳩正宗の見学については観光案内に2〜3月の記載がありますが、最新の受付日・予約条件・試飲は蔵元に確認が必要です。見学ができない場合は十和田市内の酒販店で鳩正宗を探し、市街で連泊する案に切り替えます。七戸十和田駅〜十和田市・奥入瀬方面のバスは便ごとに運行日が異なります。割当列車、宿の夕食と往復の接続を旅行日ごとに確認してください。" />
 
 ## 1日目：七戸十和田から十和田市へ
 
 <TravelTimeline days={[{ dayNumber: 1, title: '七戸十和田駅 → 十和田市中心部 → 市街泊', steps: [
-  { title: '指定列車で七戸十和田駅へ', points: ['駅から十和田市中心部へ十和田観光電鉄バスを利用する案。到着列車とバスの接続、運行日、乗り場を確認してください。'], transitDetail: { method: '十和田観光電鉄バス', route: '七戸十和田駅 → 十和田市中心部', specs: ['到着列車との接続、運行日、乗り場を確認。'] }, links: [{ label: '七戸十和田駅発バス案内', href: 'https://toutetsu.co.jp/jikoku/shichinohe-towada.html' }] },
+  { title: '指定列車で七戸十和田駅へ', points: ['駅から十和田市中心部へ十和田観光電鉄バスを利用。2026年10月1日版には七戸十和田駅12:29発→十和田市中央13:10着の例があり、到着列車が接続する場合に利用できます。', '同版では十和田市中央まで大人880円。便により土日祝運休・土日祝のみ運行があり、年末年始とお盆も異なります。運賃・時刻・乗り場を旅行日に確認してください。'], transitDetail: { method: '十和田観光電鉄バス', route: '七戸十和田駅 → 十和田市中心部', specs: ['12:29→13:10は2026年10月1日版の例。割当列車との接続と便の運行日を確認。'] }, links: [{ label: '七戸十和田駅発着バス・運賃表（2026年10月1日版）', href: 'https://toutetsu.co.jp/img/shichinohetowada.pdf' }] },
   { title: '官庁街通りと十和田市現代美術館を歩く', image: TowadaArtCenter, imageMetadata: TowadaArtCenterMeta, points: ['通常は館内展示と官庁街通りの屋外作品を見て回る行程です。2027年4月1日から2028年3月末まで予定される改修休館中は館内展示を見られず、屋外作品のみ（工事状況により一部休止）となります。開館時間・休館日も旅行日別に確認してください。', '夕食は市内の店で十和田バラ焼きと県内の地酒を。バラ焼きは市内の複数店で提供され、店ごとに味が異なります。営業日と地酒の取扱い、予約を確認して選びます。'], transitDetail: { method: '徒歩', route: '官庁街通り・十和田市現代美術館 → 十和田市内の夕食店 → ホテルルートイン十和田', specs: ['美術館が改修休館中の場合は屋外作品と商店街を散策。夕食店からホテルまでの徒歩経路を確認。'] }, links: [{ label: '十和田市現代美術館・利用案内と休館情報', href: 'https://towadaartcenter.com/overview/' }, { label: '十和田バラ焼き（青森県観光情報）', href: 'https://aomori-tourism.com/spot/detail_3627.html' }] },
   { title: 'ホテルルートイン十和田に宿泊', categoryLabel: 'ビジネスホテル', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/70848/70848.jpg', imageCredit: '楽天トラベル', hotelData: { hotelNo: '70848' }, points: ['十和田市街を拠点にする案。到着駅から十和田市中央まで路線バス、中心部からホテルまでは徒歩または路線バスで移動します。バス停、荷物預かり、チェックイン時間を予約時に確認してください。'], links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_548/parking/' }] }
 ]}]} />
@@ -39,7 +39,7 @@ import OiraseLobbyMeta from '../blog/aomori-dokokani-shichinohetowada-hatomasa-s
 ## 2日目：鳩正宗の公開見学と宿の選択
 
 <TravelTimeline days={[{ dayNumber: 2, title: '十和田市内 → 公開見学または地酒探訪 → 2泊目', steps: [
-  { title: '鳩正宗の公開見学日に予約して訪問', points: ['公開見学日が旅行日に重なり、予約が取れた場合だけ蔵を訪ねます。開始場所・所要時間・参加条件・試飲の有無を確認し、往復のバスも先に確定します。開催日が合わない場合は、十和田市内で鳩正宗など県内酒を扱う飲食店を選び、バラ焼きや南部の郷土料理と合わせます。'], transitDetail: { method: '路線バス・徒歩', route: '十和田市内 → 鳩正宗（予約した集合場所） → 十和田市中心部', specs: ['公開見学の集合場所と開始時刻を蔵元に確認。市街からの往復交通を予約・照合し、試飲後は運転せず公共交通で戻る。'] }, links: [{ label: '鳩正宗の見学案内（青森県酒造組合）', href: 'https://sakagura-kengaku.com/kengaku/hatomasamune' }, { label: '十和田バラ焼き（青森県観光情報）', href: 'https://aomori-tourism.com/spot/detail_3627.html' }] },
+  { title: '鳩正宗の見学または市街で地酒を選ぶ', points: ['鳩正宗の見学は、蔵元（0176-23-0221）に受け入れ・予約枠・開始場所・所要時間・試飲と市街からの往復交通を確認できた場合のみ訪問します。観光案内には2〜3月公開の記載がありますが、旅行日の開催を保証するものではありません。', '見学が取れない場合は市内の吉金商店で鳩正宗を探す案。月〜金10:00〜19:00、土10:00〜18:00、日曜・年末年始休の案内で、銘柄の在庫は事前に確認します。飲食店で飲む場合は居酒屋えびすの鳩正宗1合500円のメニュー例があります。17:00〜22:00、日曜休。価格や提供は変わります。'], transitDetail: { method: '路線バス・徒歩', route: '十和田市内 → 見学先または市内の酒販店 → 2泊目の宿', specs: ['蔵見学案は集合場所・往復交通と予約を確定。酒販店案は市内滞在とし、当日の営業を確認します。'] }, links: [{ label: '鳩正宗・会社案内と問い合わせ先', href: 'https://www.hatomasa.jp/company' }, { label: '鳩正宗・観光案内（公開時期）', href: 'https://www.japan47go.travel/ja/detail/5294718a-d2d8-4864-b734-a43f591100b3' }, { label: '吉金商店・営業時間と取扱い', href: 'https://www.yoshikin-shop.com/' }, { label: '居酒屋えびす・日本酒メニュー', href: 'https://www.towada-yebisu.co.jp/menu.html' }] },
   { title: '2泊目の宿を選ぶ', alternatives: [
     { title: 'ホテルルートイン十和田', alternativeLabel: '十和田市街', categoryLabel: 'ビジネスホテル', image: 'https://img.travel.rakuten.co.jp/share/HOTEL/70848/70848.jpg', imageCredit: '楽天トラベル', hotelData: { hotelNo: '70848' }, points: ['市街に連泊する案。翌日は十和田市中央から七戸十和田駅方面の路線バスへ。朝食・チェックアウトと旅行日の運行を確認します。'], incomingTransitDetail: { method: '徒歩・路線バス', route: '見学先または市街 → ホテル', specs: ['見学場所からホテルまでの徒歩・バス経路を確認。'] }, transitDetail: { method: '十和田観光電鉄バス', route: '十和田市中央 → 七戸十和田駅', specs: ['指定列車に接続する便と乗り場を旅行日別に確認。'] }, links: [{ label: 'ホテル公式', href: 'https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_548/parking/' }] },
     { title: '奥入瀬渓流ホテル by 星野リゾート', images: [{ image: 'https://img.travel.rakuten.co.jp/share/HOTEL/40434/40434.jpg', imageCredit: '楽天トラベル', alt: '奥入瀬渓流ホテル'  }, { image: OiraseLobby, imageMetadata: OiraseLobbyMeta, alt: '奥入瀬渓流ホテルのロビーラウンジ', caption: 'ロビーラウンジ（写真は緑の季節）' }], imageLayout: 'carousel', alternativeLabel: '奥入瀬温泉', categoryLabel: 'リゾートホテル', hotelData: { hotelNo: '40434' }, points: ['温泉・渓流沿いの宿で一泊する案。十和田市中央から焼山方面の路線バスで「焼山」下車、徒歩約3分です。宿の送迎バスを使う場合は発着駅・季節・予約条件を確認してください。夕食時間に間に合う便と、最終日の七戸十和田駅への乗継が確保できる場合に限り選びます。'], incomingTransitDetail: { method: '十和田観光電鉄バス・徒歩', route: '十和田市中央 → 焼山 → 奥入瀬渓流ホテル', specs: ['焼山方面の運行日・時刻を確認。降車後は徒歩約3分。夕食時刻に間に合う便を選びます。'] }, transitDetail: { method: '徒歩・十和田観光電鉄バス', route: '奥入瀬渓流ホテル → 焼山 → 十和田市中央 → 七戸十和田駅', specs: ['宿から焼山まで徒歩約3分。焼山発のバスと十和田市中央での七戸十和田駅行き乗継を旅行日別に確認し、指定列車より余裕をもって駅に着ける場合だけ選択。'] }, links: [{ label: 'ホテル公式アクセス・路線バス', href: 'https://hoshinoresorts.com/ja/hotels/oirasekeiryu/access/' }, { label: '十和田観光電鉄・十和田～焼山バス時刻表', href: 'https://toutetsu.co.jp/jikoku/towada-yakeyama.htm' }] }
@@ -49,12 +49,13 @@ import OiraseLobbyMeta from '../blog/aomori-dokokani-shichinohetowada-hatomasa-s
 ## 3日目：宿から駅へ戻って帰路
 
 <TravelTimeline days={[{ dayNumber: 3, title: '十和田市または奥入瀬 → 七戸十和田駅 → 帰路', steps: [
-  { title: '朝食とチェックアウト', points: ['奥入瀬泊は夕朝食の時間とチェックアウトを確認。焼山バス停まで徒歩約3分、路線バスで十和田市中央へ戻り、七戸十和田駅行きに乗り継ぎます。市街泊は宿から十和田市中央へ移動します。'], transitDetail: { method: '徒歩・十和田観光電鉄バス', route: '奥入瀬渓流ホテル → 焼山 → 十和田市中央 → 七戸十和田駅／ホテルルートイン十和田 → 十和田市中央 → 七戸十和田駅', specs: ['宿泊地別に旅行日の運行と十和田市中央での乗継を確認。指定列車に間に合う余裕のある便だけ選択。'] }, links: [{ label: '十和田観光電鉄・十和田～焼山バス時刻表', href: 'https://toutetsu.co.jp/jikoku/towada-yakeyama.htm' }, { label: '十和田観光電鉄・七戸十和田駅発バス案内', href: 'https://toutetsu.co.jp/jikoku/shichinohe-towada.html' }] },
-  { title: '七戸十和田駅から指定列車で帰路へ', points: ['路線バスの遅れや冬季運行も考慮し、指定列車に余裕を持って間に合う便を選びます。接続が取れない場合は、奥入瀬泊を選ばず市街泊に変更してください。'], transitDetail: { method: '十和田観光電鉄バス', route: '十和田市中央 → 七戸十和田駅', specs: ['旅行日別の運行・指定列車接続を確認。'] } }
+  { title: '朝食とチェックアウト', points: ['奥入瀬泊は夕朝食の時間とチェックアウトを確認。焼山バス停まで徒歩約3分、路線バスで十和田市中央へ戻り、七戸十和田駅行きに乗り継ぎます。市街泊は宿から十和田市中央へ移動します。'], transitDetail: { method: '徒歩・十和田観光電鉄バス', route: '奥入瀬渓流ホテル → 焼山 → 十和田市中央 → 七戸十和田駅／ホテルルートイン十和田 → 十和田市中央 → 七戸十和田駅', specs: ['宿泊地別に旅行日の運行と十和田市中央での乗継を確認。指定列車に間に合う余裕のある便だけ選択。'] }, links: [{ label: '十和田観光電鉄・十和田～焼山バス時刻表', href: 'https://toutetsu.co.jp/jikoku/towada-yakeyama.htm' }, { label: '七戸十和田駅発着バス時刻表', href: 'https://toutetsu.co.jp/img/shichinohetowada.pdf' }] },
+  { title: '七戸十和田駅から指定列車で帰路へ', points: ['2026年10月1日版には十和田市中央14:35発→七戸十和田駅15:20着の例があります。奥入瀬泊の場合、焼山発の便が市中央でこのバスに接続することも確認します。', '路線バスの遅れや冬季運行も考慮し、割当列車に余裕を持って間に合う便を選びます。接続が取れない場合は、奥入瀬泊を選ばず市街泊に変更してください。'], links: [{ label: '七戸十和田駅発着バス時刻表', href: 'https://toutetsu.co.jp/img/shichinohetowada.pdf' }] }
 ]}]} />
 
 ## 予約前に確認すること
 
+- 現地交通費の一部：2026年10月1日版では、七戸十和田駅〜十和田市中央の路線バスは大人片道880円、往復1,760円です。十和田市街連泊案の駅・市街往復だけの額で、蔵への移動、食事、宿泊、新幹線のポイントは含みません。奥入瀬泊は焼山方面への往復も別に必要です。旅行日の運賃を[駅発着時刻・運賃表](https://toutetsu.co.jp/img/shichinohetowada.pdf)で確認してください。
 - 鳩正宗の次回見学日、予約方法、参加条件、見学内容。
 - 七戸十和田駅と十和田市間、十和田市中央と焼山間の最新バス時刻・乗継・季節運行を確認。
 - 奥入瀬渓流ホテル泊は、十和田市中央から焼山へ向かう便が夕食時刻に間に合い、翌朝に焼山→十和田市中央→七戸十和田駅の接続が成立する場合だけ選択。接続できない日は十和田市街2泊に変更。
