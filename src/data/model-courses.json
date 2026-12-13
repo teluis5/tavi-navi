@@ -1185,19 +1185,19 @@
     "transportModes": [
       "shinkansen",
       "train",
-      "bus",
-      "walk"
+      "walk",
+      "taxi"
     ],
     "themes": [
       "日本酒",
-      "酒蔵",
+      "酒器作り",
       "地元の食",
       "温泉",
-      "条件付き"
+      "車なし"
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["67849", "5284"],
+    "hotelIds": [],
     "routeIds": []
   },
   {
@@ -1252,11 +1252,12 @@
     "transportModes": [
       "shinkansen",
       "bus",
+      "walk",
       "taxi"
     ],
     "themes": [
       "日本酒",
-      "酒蔵",
+      "ガラス工芸",
       "地元の食",
       "温泉",
       "車なし",
@@ -1264,7 +1265,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["9340", "108787"],
+    "hotelIds": [],
     "routeIds": []
   },
   {
@@ -1345,7 +1346,7 @@
     ],
     "themes": [
       "日本酒",
-      "酒蔵",
+      "酒造資料館",
       "地元の食",
       "温泉",
       "車なし",
@@ -1353,7 +1354,7 @@
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["4792", "135454"],
+    "hotelIds": [],
     "routeIds": []
   },
   {
@@ -1430,80 +1431,4 @@
     "hotelIds": ["164673"],
     "routeIds": []
   },
-  {
-    "id": "niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights",
-    "stationId": "tsubamesanjo",
-    "nights": 2,
-    "transportModes": [
-      "shinkansen",
-      "train",
-      "walk",
-      "taxi"
-    ],
-    "themes": [
-      "日本酒",
-      "酒器作り",
-      "地元の食",
-      "温泉",
-      "車なし"
-    ],
-    "facilityIds": [],
-    "storeIds": [],
-    "hotelIds": [
-      "8673",
-      "5284"
-    ],
-    "routeIds": []
-  },
-  {
-    "id": "gunma-dokokani-kamimokogen-minakami-sake-food-2nights",
-    "stationId": "jomorekogen",
-    "nights": 2,
-    "transportModes": [
-      "shinkansen",
-      "bus",
-      "walk",
-      "taxi"
-    ],
-    "themes": [
-      "日本酒",
-      "ガラス工芸",
-      "地元の食",
-      "温泉",
-      "車なし",
-      "条件付き"
-    ],
-    "facilityIds": [],
-    "storeIds": [],
-    "hotelIds": [
-      "5766",
-      "31846"
-    ],
-    "routeIds": []
-  },
-  {
-    "id": "nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights",
-    "stationId": "sakudaira",
-    "nights": 2,
-    "transportModes": [
-      "shinkansen",
-      "train",
-      "walk"
-    ],
-    "themes": [
-      "日本酒",
-      "酒造資料館",
-      "地元の食",
-      "温泉",
-      "車なし",
-      "条件付き"
-    ],
-    "facilityIds": [],
-    "storeIds": [],
-    "hotelIds": [
-      "4792",
-      "188079"
-    ],
-    "routeIds": []
-  }
 ]
