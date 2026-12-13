@@ -1,231 +1,95 @@
 ---
-title: "どこかにビューーン！仙台駅のむとう屋試飲と地酒・旬味で楽しむ2泊3日"
-description: "仙台駅構内のむとう屋で宮城の地酒を有料試飲し、地酒と旬味 東家で地魚や牛たんを楽しむ公共交通中心の2泊3日です。"
-heroImageAsset: "miyagi-dokokani-sendai-sake-food-2nights-3days/hero.webp"
-heroImageAlt: "仙台城跡から眺める仙台市街と紅葉した木々"
+title: "どこかにビューーン！仙台から浦霞のきき酒と宮城の食を楽しむ2泊3日"
+description: "本塩釜の浦霞直営店とすし、仙台の地酒と冬の食を楽しむ旅。駅前連泊と秋保温泉を比較します。"
+heroImageAsset: "miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-station-exterior.jpg"
+heroImageAlt: "仙台駅西口の外観"
 pubDate: 2026-12-12
-updatedDate: 2026-12-13
+updatedDate: 2026-12-14
 lang: "ja"
 pref: "miyagi"
 category: "モデルコース"
-season: "通年（飲食店営業と年末年始の試飲休止を確認）"
+season: "冬（2026年12月22日〜24日の例）"
 departure: "tokyo"
 duration: "2泊3日"
-cities: ["仙台市"]
-tags: ["どこかにビューーン！", "2泊3日", "日本酒", "地酒", "酒食", "車なし"]
+cities: ["仙台市", "塩竈市"]
+tags: ["どこかにビューーン！", "日本酒", "地酒", "2泊3日", "温泉", "車なし"]
 draft: false
 ---
-import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
-import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
-import sendaiSeafoodPhoto from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/seafood-sample.webp';
-import sendaiSeafoodCredit from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/seafood-sample.webp.source.json';
-import sendaiStationPhoto from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-station-exterior.jpg';
-import sendaiStationCredit from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-station-exterior.jpg.source.json';
+import SpotPhotoGallery from '../../components/SpotPhotoGallery.astro';
+import station from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-station-exterior.jpg';
+import stationMeta from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-station-exterior.jpg.source.json';
+import urakasumiPhoto from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/urakasumi-saura-exterior.jpg';
+import urakasumiPhotoMeta from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/urakasumi-saura-exterior.jpg.source.json';
+import sasakamaPhoto from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/miyagi-sasakamaboko.jpg';
+import sasakamaPhotoMeta from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/miyagi-sasakamaboko.jpg.source.json';
+import gyutanPhoto from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-gyutan-sample.jpg';
+import gyutanPhotoMeta from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/sendai-gyutan-sample.jpg.source.json';
+import looplePhoto from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/loople-sendai-bus.jpg';
+import looplePhotoMeta from '../blog/miyagi-dokokani-sendai-sake-food-2nights-3days/loople-sendai-bus.jpg.source.json';
 
 ※この記事には宿泊予約の広告リンクを含みます。
 
-仙台駅に着いた日は駅から歩ける「地酒と旬味 東家」で地魚や牛たんと宮城の酒を。2日目は仙台駅1階のむとう屋で有料試飲を楽しみ、2泊目は市街のホテルか秋保温泉を選ぶ2泊3日です。
+仙台から仙石線で本塩釜へ。すしを味わい、浦霞の直営店で酒器と有料きき酒を楽しんだら、夜は仙台で地酒と魚を注文します。2泊目は駅前に連泊してせり鍋を楽しむAと、秋保温泉で会席と湯に浸るBを比較。**浦霞の蔵ガイドは当面休止中**で、製造場の見学は含みません。
 
-<TrainCondition text="地酒と旬味 東家の店舗情報では仙台駅から徒歩約5分、夕食は17:00〜23:30（ラストオーダー22:30）、全席喫煙可と案内されています。定休日・地酒の銘柄・料理内容を訪問日に確認してください。むとう屋 仙台駅店は仙台駅1階、10:00〜20:00（試飲ラストオーダー19:30）の案内で、50mlの有料試飲や飲み比べセットがあります。年末年始は試飲を休止する期間があるため、訪問日前に公式案内を確認します。宿泊地から帰路列車への接続も旅行日ごとに確かめてください。" />
+代表日は**2026年12月22日（火）〜24日（木）**、確認日は12月14日。東京発、20歳以上2人1室、小型リュックで冬の市街地を一度に約1km歩ける人を想定。どこかにビューーン！は駅・列車を選べず、**仙台9:04までの到着と17:10以降の出発**が条件です。東京発は通常1人往復6,000 JRE POINT、出発日の申込期限は12月16日23:59。期限後は当選済みの人向けの例として、別日は列車・営業・宿を再確認してください。
 
-## 2泊3日のモデルコース
+Bは宿の予約確定前に、12月23日仙台駅東口14:00発・24日宿10:00発の送迎を各2席、翌朝7:30開始の朝食と9:30までの精算・乗車準備を確認。送迎満席、朝食や精算が間に合わない、未回答の場合はBを選びません。Aの連泊の空室・料金と、2日目18:30の東家の2人分コースを事前に確認し、宿を確保し店から予約承認を得た場合のみ2日目の朝からAに切替えます。どちらか取れなければこの日程は不成立です。実際の予約や問合せはしていません。
+
+## 2泊3日の行程
 
 <TravelTimeline days={[
-  {
-    "dayNumber": 1,
-    "title": "仙台駅 → 地酒と旬味 → 仙台市街泊",
-    "steps": [
-      {
-        "title": "仙台駅に到着",
-        "points": [
-          "指定列車で到着。宿に荷物を預け、駅周辺で旅を始めます。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "仙台駅 → ホテルメトロポリタン仙台 → 地酒と旬味 東家"
-        }
-      },
-      {
-        "title": "地酒と旬味 東家で地酒と地魚・牛たん",
-        "image": sendaiSeafoodPhoto,
-        "imageMetadata": sendaiSeafoodCredit,
-        "isImageSample": true,
-        "points": [
-          "写真は寿司のイメージで、東家の実際の提供メニューではありません。店舗情報には地魚の刺身盛り合わせや牛たん料理が掲載されています。",
-          "仙台駅から徒歩約5分の店です。案内されている夕食時間は17:00〜23:30（ラストオーダー22:30）、全席喫煙可。営業日・地酒の銘柄・料理内容・予約を訪問日に確認してください。"
-        ],
-        "links": [
-          {
-            "label": "地酒と旬味 東家・店舗情報",
-            "href": "https://azumaya.foodre.jp/"
-          }
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "地酒と旬味 東家 → ホテルメトロポリタン仙台（駅周辺）"
-        }
-      },
-      {
-        "title": "ホテルメトロポリタン仙台に宿泊",
-        "categoryLabel": "シティホテル",
-        "hotelData": { "hotelNo": "389" },
-        "points": [
-          "1泊目は仙台駅近くを拠点にします。予約プランと宿泊当日のチェックイン時刻を確認してください。"
-        ],
-        "links": [
-          {
-            "label": "ホテルメトロポリタン仙台：アクセス",
-            "href": "https://sendai.metropolitan.jp/access/index.html"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "dayNumber": 2,
-    "title": "仙台駅で試飲 → 市街または秋保温泉泊",
-    "steps": [
-      {
-        "title": "仙台朝市で三陸の魚介や惣菜を選ぶ",
-        "points": [
-          "仙台駅西口から徒歩約5分。鮮魚や野菜の店、惣菜店が並ぶ商店街で、店頭の魚介や宮城の食材を見ながら朝食を探します。営業は店舗ごとに異なり、日曜・祝日は休む店が多いため、目当ての店の営業を確認します。"
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "ホテルメトロポリタン仙台 → 仙台朝市 → 仙台駅",
-          "specs": ["仙台駅西口から徒歩約5分。朝市の開店前に駅店で試飲を始めないよう、営業時間を照合。"]
-        },
-        "links": [
-          { "label": "仙台朝市・営業時間と店舗案内", "href": "https://sendaiasaichi.com/" },
-          { "label": "仙台朝市商店街（宮城県観光情報）", "href": "https://www.miyagi-kankou.or.jp/theme/detail.php?id=11530" }
-        ]
-      },
-      {
-        "title": "むとう屋 仙台駅店で宮城の地酒を有料試飲",
-        "image": sendaiStationPhoto,
-        "imageMetadata": sendaiStationCredit,
-        "points": [
-          "写真は仙台駅西口の外観で、むとう屋の店内や試飲カウンターではありません。店舗は駅1階にあります。",
-          "公式案内の営業時間は10:00〜20:00、試飲ラストオーダーは19:30。50mlの有料試飲や飲み比べセットを楽しめます。試飲は食事と一緒に楽しむため、仙台朝市で軽く食べてから立ち寄ります。年末年始には試飲休止期間があるため、当日の営業・試飲受付を確認してください。"
-        ],
-        "links": [
-          {
-            "label": "むとう屋 仙台駅店・営業時間と試飲案内",
-            "href": "https://www.e-mutouya.jp/shop-sendai.html"
-          }
-        ],
-        "transitDetail": {
-          "method": "徒歩",
-          "route": "仙台駅構内 → むとう屋 仙台駅店"
-        }
-      },
-      {
-        "title": "仙台市街で昼食と散策",
-        "points": [
-          "試飲後は駅周辺や商店街で昼食・買い物を。飲酒後は運転せず、徒歩や公共交通で移動します。"
-        ]
-      },
-      {
-        "title": "2泊目の宿を選ぶ",
-        "alternatives": [
-          {
-            "title": "ホテルメトロポリタン仙台",
-            "alternativeLabel": "仙台駅近くのシティホテル",
-            "categoryLabel": "シティホテル",
-            "hotelData": { "hotelNo": "389" },
-            "points": [
-              "市街に連泊する案。仙台駅周辺の夕食・買い物に便利です。宿泊プランと朝食時間は予約時に確認してください。"
-            ],
-            "incomingTransitDetail": {
-              "method": "徒歩",
-              "route": "仙台市街 → ホテルメトロポリタン仙台"
-            },
-            "transitDetail": {
-              "method": "徒歩",
-              "route": "ホテル → 仙台駅"
-            },
-            "links": [
-              {
-                "label": "ホテル公式・アクセス",
-                "href": "https://sendai.metropolitan.jp/access/index.html"
-              }
-            ]
-          },
-          {
-            "title": "秋保温泉 佐勘",
-            "alternativeLabel": "温泉旅館",
-            "categoryLabel": "温泉旅館",
-            "image": "https://img.travel.rakuten.co.jp/share/HOTEL/63615/63615.jpg",
-            "imageCredit": "楽天トラベル",
-            "hotelData": { "hotelNo": "63615" },
-            "points": [
-              "試飲後に仙台駅から秋保温泉へ移動して泊まる案です。路線バス・宿送迎の運行日、乗り場、夕食時刻を予約時に確定してください。"
-            ],
-            "incomingTransitDetail": {
-              "method": "路線バス・宿の予約送迎",
-              "route": "仙台駅 → 秋保温泉 佐勘",
-              "specs": [
-                "旅行日の運行と宿送迎の予約条件を確認"
-              ]
-            },
-            "transitDetail": {
-              "method": "宿送迎・路線バス",
-              "route": "佐勘 → 仙台駅",
-              "specs": [
-                "帰路列車に合う送迎・バスを確認"
-              ]
-            },
-            "links": [
-              {
-                "label": "佐勘・アクセス",
-                "href": "https://www.hotel-sakan.com/access/"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "dayNumber": 3,
-    "title": "仙台市街または秋保温泉 → 仙台駅 → 帰路",
-    "steps": [
-      {
-        "title": "宿泊地から仙台駅へ",
-        "points": [
-          "市街泊で帰路まで時間がある場合は、仙台朝市で魚介や惣菜を見て軽食を。秋保泊は宿の朝食後、予約した送迎または路線バスで仙台駅へ戻ります。指定列車に間に合う便を旅行日ごとに確認し、余裕がある場合だけ駅到着後に朝市へ立ち寄ってください。"
-        ],
-        "transitDetail": {
-          "method": "徒歩・路線バス・宿送迎",
-          "route": "宿泊地 → 仙台駅",
-          "specs": [
-            "秋保温泉泊は予約した送迎または路線バスの時刻を確認。市街泊は駅への徒歩・公共交通を確認。"
-          ]
-        }
-      },
-      {
-        "title": "仙台駅から帰路へ",
-        "points": [
-          "仙台駅で笹かまぼこやずんだ菓子など宮城の食品を選び、指定列車に乗車します。駅ビルの営業と乗車時刻に合わせて買い物・昼食時間を取ってください。"
-        ]
-      }
-    ]
-  }
+  { dayNumber: 1, title: '12月22日（火）｜塩竈のすしと浦霞、仙台の夜', steps: [
+    { leadHeading: '7:32〜10:18｜仙台で仙石線へ', title: '仙台駅から本塩釜駅', image: station, imageMetadata: stationMeta, points: ['はやぶさ3号の例は東京7:32発→仙台9:04着。地下の仙石線10番線へ移り9:50発→本塩釜10:18着、普通きっぷ350円。乗換46分で駅外のホテルには立ち寄りません。', '写真は仙台駅西口。大きな荷物は預け先・引取りを含めた別行程が必要です。'], transitDetail: { method: '徒歩', route: '本塩釜駅10:18 → 塩竈市杉村惇美術館10:40', specs: ['約732m、冬道22分枠。'] }, links: [{ label: 'JR東日本・はやぶさ3号', href: 'https://timetables.jreast.co.jp/2612/train/110/111131.html' }, { label: 'JR東日本・仙石線', href: 'https://timetables.jreast.co.jp/2612/train/130/130771.html' }] },
+    { leadHeading: '10:40〜11:40｜塩竈ゆかりの絵画', title: '塩竈市杉村惇美術館', points: ['港町で暮らした画家の魚や静物画に注目して常設展を見ます。一般300円、入館16:30まで。'], transitDetail: { method: '徒歩', route: '美術館11:40 → すし哲12:00', specs: ['約588m、20分枠。'] }, links: [{ label: '杉村惇美術館・常設展', href: 'https://sugimurajun.shiomo.jp/permanent' }] },
+    { leadHeading: '12:00〜13:20｜塩竈ですし', title: 'すし哲 塩竈本店', points: ['「しおがま」の内容を聞き、その日の魚を楽しみます。組合掲載4,080円は参考で、現行価格と税込区分は未確認。平日の席と価格を事前に確認します。'], transitDetail: { method: '徒歩', route: 'すし哲13:20 → 浦霞 酒ギャラリー13:30', specs: ['約268m、10分枠。'] }, links: [{ label: 'すし哲・塩竈本店', href: 'https://www.shiogama-sushitetsu.com/shiogama/' }] },
+    { leadHeading: '13:30〜14:40｜直営店で酒器ときき酒', title: '浦霞 酒ギャラリー', images: [{ image: urakasumiPhoto, alt: '浦霞の看板とのれんがある佐浦の建物外観', caption: '浦霞醸造元・佐浦の外観', imageMetadata: urakasumiPhotoMeta }], imageLayout: 'native', points: ['県内限定酒や地元の酒器を見て、希望者はお猪口と専用コインのセット300円から有料できき酒。銘柄・種類数は当日次第で、少量にして水分も取ります。', '直営店は10〜17時、コイン販売は16:50まで。蔵内ガイドは当面休止中で、試飲・買物と製造場の見学は別です。'], transitDetail: { method: '徒歩・仙石線', route: '酒ギャラリー14:40 → 本塩釜15:41発 → 仙台16:08着', specs: ['14:55〜15:15駅の案内所、15:30までにホーム。片道350円。'] }, links: [{ label: '浦霞・直営店舗', href: 'https://www.urakasumi.com/shop/' }, { label: 'JR東日本・仙石線', href: 'https://timetables.jreast.co.jp/2612/train/080/080581.html' }] },
+    { leadHeading: '16:25〜17:35｜駅西口で初泊', title: 'ホテルメトロポリタン仙台', categoryLabel: 'シティホテル', hotelData: { hotelNo: '389' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/389/LARGE/18e7a70e53ec49497eab0070a9336076f355c197.47.9.26.3.jpg', alt: 'ホテルメトロポリタン仙台の禁煙スタンダードツイン客室例', imageCredit: '楽天トラベル' }], points: ['両案とも駅西口の本館に初泊。16:25頃にチェックインし休憩、17:35に夕食へ出発します。イーストとは別です。'], transitDetail: { method: '徒歩', route: 'ホテル17:35 → 糀や仁太郎18:00', specs: ['約515m、20分枠と入店手続き。'] } },
+    { leadHeading: '18:00〜20:00｜浦霞と金華しめ鯖', title: '糀や仁太郎 仙台駅前店', points: ['金華〆鯖炙り刺身1,800円を2人で分け、半合炊きのはらこ飯1,200円と浦霞純米酒グラス690円を各自に。掲載例は1人2,790円、お通し等は別。席・炊き上がり・入荷を確認します。', '本塩釜15:41発に乗れない場合は16:00発→仙台16:28着までならホテル経由。フロントが混雑し夕食に遅れそうなら店に連絡。20:20頃に帰宿します。'], transitDetail: { method: '徒歩', route: '糀や仁太郎 → ホテルメトロポリタン仙台' }, links: [{ label: '糀や仁太郎・料理と酒', href: 'https://nitarouekimae.owst.jp/' }] }
+  ] },
+  { dayNumber: 2, title: '12月23日（水）｜笹かまぼこ・牛たんと宿別の午後', steps: [
+    { leadHeading: '7:30〜10:35｜朝食と笹かまぼこ', title: '阿部蒲鉾店本店', images: [{ image: sasakamaPhoto, alt: '皿に並んだ笹かまぼこの例', caption: 'イメージ写真：笹かまぼこの盛り付けの一例。手焼き体験の実物ではありません', imageMetadata: sasakamaPhotoMeta }], imageLayout: 'native', points: ['8:30までにホテルで朝食。Aは荷物を部屋に、Bは9:20までに精算。9:35から徒歩25分、本店1階で笹かまぼこ手焼き1枚400円の例。年末の実施は事前確認。休止・満員時は物販のみで購入代を実費にし、手焼き代を小計から除きます。'], transitDetail: { method: '徒歩', route: '阿部蒲鉾店10:35 → 仙台駅3階10:55', specs: ['約20分の移動枠。'] }, links: [{ label: '阿部蒲鉾店・店舗案内', href: 'https://www.abekama.co.jp/store' }] },
+    { leadHeading: '10:55〜12:30｜牛たんの昼食', title: 'たんや善治郎 牛たん通り店', images: [{ image: gyutanPhoto, alt: '仙台駅牛たん通りの牛たん料理例', caption: 'イメージ写真：仙台駅牛たん通りの牛たんの一例。善治郎の指定料理ではありません', imageMetadata: gyutanPhotoMeta }], imageLayout: 'native', points: ['席予約不可。待ち時間を含め95分の枠で、牛たん3枚6切れ定食2,475円の例。12:30までに食事と会計を終えられるか入店前に確認します。', '行列が心配な場合は、2人分の弁当の内容・価格・予約・受取時刻と、持込飲食できる場所・利用時間を事前に確認し、移動と食事を12:30までに終えられるときだけ変更。定食代を外し、弁当と場所の利用料を実費に差替えます。送迎車内での食事は想定しません。確認できない場合や12:30までに食べ終えられない場合、その後の博物館・送迎との接続は保証できません。'], links: [{ label: 'たんや善治郎・店舗', href: 'https://www.tanya-zenjirou.jp/restaurant/gyutandori' }, { label: 'たんや善治郎・定食', href: 'https://www.tanya-zenjirou.jp/menu/' }] },
+    { leadHeading: '12:30以降｜2泊目を選ぶ', syncGroup: 'sendai-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A 駅前連泊と博物館', title: '仙台市博物館・駅前ホテル', categoryLabel: 'シティホテル', hotelData: { hotelNo: '389' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/389/LARGE/18e7a70e53ec49497eab0070a9336076f355c197.47.9.26.3.jpg', alt: 'ホテルメトロポリタン仙台の禁煙スタンダードツイン客室例', imageCredit: '楽天トラベル' }], points: ['13:00に仙台駅西口16番へ。るーぷる仙台13:20発→博物館・国際センター・緑彩館前13:38着、徒歩約3分。13:50〜15:25に冬の常設展を見ます。一般460円。', '15:45までに停留所へ戻り15:58発→仙台駅前16:47着、17:00頃にホテルへ。バスは1回300円、周回して2回乗車。'], incomingTransitDetail: { method: 'るーぷる仙台・徒歩', route: '仙台駅前13:20 → 博物館前13:38 → 15:58発 → 仙台駅前16:47' }, links: [{ label: 'るーぷる仙台・平日時刻表', href: 'https://loople-sendai.jp/img/about/20250901_20min.pdf' }, { label: '仙台市博物館・年間展示', href: 'https://www.city.sendai.jp/museum/tenji/tokubetsuten/nendo/nendobetsu-r08.html' }] },
+      { syncKey: 'onsen', alternativeLabel: 'B 秋保温泉に泊まる', title: 'ホテルニュー水戸屋', categoryLabel: '温泉旅館', hotelData: { hotelNo: '29475' }, images: [{ image: 'https://trvimg.r10s.jp/share/image_up/29475/LARGE/gMthPr.jpeg', alt: 'ホテルニュー水戸屋の禁煙白梅亭和室の客室例', imageCredit: '楽天トラベル' }], points: ['12:30〜13:00に駅で休憩、東口バスプールへ向かい13:25集合。予約確定済みの無料送迎14:00発→14:30頃宿着は道路事情による目安。荷物を持参し14:30から手続き、15:00〜17:30は大浴場と休憩。', '禁煙白梅亭和室10〜12.5畳。プールは当面休止、貸切風呂は別料金・当日予約。往復送迎と翌朝の食事・精算は宿泊予約前に確認が必要です。'], incomingTransitDetail: { method: '宿泊者向け予約送迎', route: '仙台駅東口14:00 → ホテルニュー水戸屋14:30頃' }, links: [{ label: 'ホテルニュー水戸屋・送迎', href: 'https://www.mitoya-group.co.jp/access.html' }] }
+    ] },
+    { leadHeading: '夕食｜選んだ宿に合わせて', syncGroup: 'sendai-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A せり鍋と地酒', title: '地酒と旬味 東家', points: ['18:05にホテルを出て18:30〜20:30、せり鍋・焼き魚・刺身を含む6品のコース6,600円の掲載例。生ビール・焼酎・日本酒5種類などのスタンダード飲み放題付きで、120分制・飲物の注文は終了20分前まで。銘柄や当日の提供条件は確認し、飲む量は自分で調整します。全席喫煙可です。', '2人以上のリクエスト予約は店の承諾後に確定。取消料の案内に差があるため適用条件と追加料金の回答を得てから予約し、20:45頃帰宿します。'], incomingTransitDetail: { method: '徒歩', route: 'ホテル18:05 → 東家18:30 → ホテル20:45' }, links: [{ label: '東家・店舗案内', href: 'https://azumaya.foodre.jp/' }, { label: 'せり鍋コース', href: 'https://r.gnavi.co.jp/plan/t246500/plan-reserve/plan/plan_list/%3Ac19' }] },
+      { syncKey: 'onsen', alternativeLabel: 'B 温泉旅館で会席', title: 'ホテルニュー水戸屋の夕食', points: ['18:00〜19:30の開始枠から18:30を希望し、20:00頃まで季節の和会席膳。実際の開始は宿の案内に従い、会場はレストランまたは大広間です。個室や特定の魚・酒は約束されません。'], incomingTransitDetail: { method: '館内移動', route: '客室・大浴場 → 食事会場' }, links: [{ label: 'ホテルニュー水戸屋・よくある質問', href: 'https://mitoya-group.co.jp/faq.html' }] }
+    ] }
+  ] },
+  { dayNumber: 3, title: '12月24日（木）｜朝市と展望テラス、駅で酒を選ぶ', steps: [
+    { leadHeading: '朝〜11:35｜宿から仙台朝市へ', syncGroup: 'sendai-stay', alternatives: [
+      { syncKey: 'city', alternativeLabel: 'A 駅前ホテル', title: 'ホテルメトロポリタン仙台から朝市へ', points: ['7:45〜8:45に朝食、10:30に精算し徒歩で朝市へ。10:50〜11:35に鮮魚・野菜の店先を見て昼食の列を確認。'], transitDetail: { method: '徒歩', route: 'ホテル → 仙台朝市 → はましん食堂' } },
+      { syncKey: 'onsen', alternativeLabel: 'B 秋保温泉', title: 'ホテルニュー水戸屋から送迎', points: ['事前確認できた場合、7:30〜8:30朝食、9:30までに精算・乗車準備。予約送迎10:00発→仙台駅東口10:30頃着は目安。道路遅延に余裕を取り11:25頃までに仙台朝市へ向かいます。'], transitDetail: { method: '宿泊者向け予約送迎・徒歩', route: 'ホテル10:00 → 仙台駅東口10:30頃 → 仙台朝市11:25頃' } }
+    ] },
+    { leadHeading: '11:45〜13:00｜魚屋の食堂で昼食', title: 'はましん食堂', points: ['刺身・生サーモン・いくらの朝市丼2,750円は掲載参考例。魚種、売切れ、価格を店で確認し、売切れ時は提供中の海鮮丼を相談。'], transitDetail: { method: '徒歩', route: '仙台朝市13:00 → AER展望テラス13:30', specs: ['約1km。歩道・エレベーターを含め30分。'] }, links: [{ label: '仙台朝市・はましん食堂', href: 'https://sendaiasaichi.com/shop/view/52' }] },
+    { leadHeading: '13:30〜14:15｜仙台の街を見渡す', title: 'AER31階展望テラス', points: ['東側の海の方向、西側の山並みを眺める無料の展望施設。遠景は天候次第で、悪天候・立入制限時は無理に出ず駅へ向かいます。'], transitDetail: { method: '徒歩', route: 'AER14:15 → むとう屋仙台駅店14:35', specs: ['約593m、20分枠。'] }, links: [{ label: '宮城県観光連盟・AER展望テラス', href: 'https://www.miyagi-kankou.or.jp/theme/detail.php?id=16422' }] },
+    { leadHeading: '14:35〜18:44｜駅で土産と帰路', title: 'むとう屋仙台駅店・仙台駅', points: ['14:35〜15:15に駅1階で土産酒を探し、15:15〜16:30は駅で休憩。年末は角打ち休止期間があるため試飲を組まず、蔵元限定品の再入手も約束しません。', '16:30に新幹線改札へ。はやぶさ30号は仙台17:10発→東京18:44着の例。'], links: [{ label: 'むとう屋仙台駅店', href: 'https://www.e-mutouya.jp/shop-sendai.html' }, { label: 'JR東日本・はやぶさ30号', href: 'https://timetables.jreast.co.jp/2612/train/125/129741.html' }] }
+  ] }
 ]} />
 
-## 予約前に確認
+## 交通・予約を確認
 
-- むとう屋の営業時間・試飲受付・年末年始の試飲休止日を[公式案内](https://www.e-mutouya.jp/shop-sendai.html)で確認してください。
-- 東家の店舗情報には牛たん、地魚、営業時間、全席喫煙可の案内があります。訪問日の営業・予約・料理・日本酒を確認してください。
-- 秋保温泉泊では、仙台駅からの移動と帰路便の接続、宿送迎の予約条件を旅行日ごとに確認してください。
-- 宿の候補は宿泊スタイルを比べるためのものです。宿泊プラン、食事、交通を旅行日に合わせて確定してください。
-- 計画根拠（2026年12月13日確認。営業時間・交通・予約条件は旅行日に再確認）：
-  - [むとう屋 仙台駅店](https://www.e-mutouya.jp/shop-sendai.html)
-  - [地酒と旬味 東家・店舗情報](https://azumaya.foodre.jp/)
-  - [ホテルメトロポリタン仙台・アクセス](https://sendai.metropolitan.jp/access/index.html)
-  - [佐勘・アクセス](https://www.hotel-sakan.com/access/)
+<SpotPhotoGallery title="るーぷる仙台の車両例" images={[{ image: looplePhoto, alt: 'るーぷる仙台の車両例', caption: 'A案で利用する、るーぷる仙台の車両例', imageMetadata: looplePhotoMeta }]} imageLayout="native" standalone={true} />
 
-<TransitBookingHub destination="仙台" station="仙台駅" pref="miyagi" ticketType="dokokani" />
+るーぷる仙台の13:20発に乗れない場合は13:40発→13:58着、博物館14:10〜15:45、16:05に停留所へ。復路最終16:18発→仙台駅前17:07着です。道路遅延等で夕食に遅れそうなら店に連絡。仙石線・路線バスの運休や危険な雪道の場合、予定どおりの接続は保証できません。
+
+ニュー水戸屋の送迎は宿泊者向けで往復各2席の事前確保が必要です。朝食7:30開始・1時間の食事・9:30までの精算と乗車準備も宿に確認し、回答なしや不可ならB不採用。送迎の別便へ自動的に振り替える想定はしていません。宿の取消条件と夕食店の席・取消条件を予約前に確認し、列車決定や必要条件の確認前に取消料が生じ得る予約を確定しないでください。
+
+## 宿泊条件と費用
+
+2026年12月14日に楽天トラベルで対象日・大人2人1室を検索した、割引・クーポン適用前の税込例。宿カードの一般的な料金目安と対象日・食事・客室を指定した試算は異なり、空室・金額は変わります。
+
+- **A 仙台駅前2泊**：ホテルメトロポリタン仙台本館の禁煙スタンダードツイン27.9㎡、朝食2回付き、2人56,200円。宿泊税2人2泊1,200円を別途見込み、計57,400円。[12月22〜24日のプラン](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/389?f_nen1=2026&f_tuki1=12&f_hi1=22&f_nen2=2026&f_tuki2=12&f_hi2=24&f_otona_su=2&f_heya_su=1&f_page_no=2)
+- **B 駅前1泊＋秋保温泉1泊**：初泊同ホテル2人27,600円、2泊目ニュー水戸屋の禁煙白梅亭和室・夕朝食付き2人37,400円。宿泊税2人2泊1,200円、入湯税2人300円を別途見込み、計66,500円。[初泊12月22〜23日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/389?f_nen1=2026&f_tuki1=12&f_hi1=22&f_nen2=2026&f_tuki2=12&f_hi2=23&f_otona_su=2&f_heya_su=1&f_page_no=1)／[ニュー水戸屋12月23〜24日](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/29475?f_nen1=2026&f_tuki1=12&f_hi1=23&f_nen2=2026&f_tuki2=12&f_hi2=24&f_otona_su=2&f_heya_su=1&f_page_no=1)
+
+宿の食事・税見込み、仙石線往復700円、美術館ときき酒最小600円、初日夕食2,790円、笹かま手焼きと牛たん定食2,875円、Aのみるーぷる2回と博物館1,060円を含む小計は**A 1人36,725円・2人73,450円、B 1人40,215円・2人80,430円**。宿泊税は素泊まり税抜の課税判定と料金への包含を宿で確認し、重複計上を避けてください。
+
+別に初日のすし、最終日の朝市丼、Aの2日目夕食が必要。掲載参考額ですし4,080円、朝市丼2,750円、Aのせり鍋6,600円を仮置きすると1人A 50,155円・B 47,045円ですが、価格条件や席が未確認で確定総額ではありません。初日朝・帰宅後の夕食、自宅〜東京駅の交通、新幹線ポイント、追加酒やお通し、土産、荷物預け、臨時交通なども別です。
+
+[仙台駅ガイドへ戻る](/special/dokokanibyun/station/sendai/)
+
 <RelatedCourseCards pref="miyagi" currentSlug="miyagi-dokokani-sendai-sake-food-2nights-3days" />
