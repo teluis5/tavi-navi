@@ -4,6 +4,11 @@ on:
     # 毎月1日 午前9:00 JST (00:00 UTC)
     - cron: '0 0 1 * *'
   workflow_dispatch:
+    inputs:
+      hotel_ids:
+        description: '対象施設番号（カンマ区切り、空欄は全施設）'
+        required: false
+        type: string
 permissions:
   contents: write
   actions: write
@@ -24,7 +29,18 @@ jobs:
         env:
           RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
           RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
-        run: python scripts/update-hotel-prices.py
+          HOTEL_IDS: ${{ inputs.hotel_ids }}
+        run: |
+          python - <<'PY'
+          import os, re, subprocess
+          value = os.environ.get('HOTEL_IDS', '').strip()
+          if value and not re.fullmatch(r'\d+(\s*,\s*\d+)*', value):
+              raise SystemExit('施設番号は数字とカンマで指定してください')
+          args = []
+          for hotel_id in value.split(',') if value else []:
+              args.extend(['--hotel-id', hotel_id.strip()])
+          subprocess.run(['python', 'scripts/update-hotel-prices.py', *args], check=True)
+          PY
       - name: Commit and publish updated hotel data
         env:
           GH_TOKEN: ${{ github.token }}
