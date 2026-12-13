@@ -1157,10 +1157,8 @@
     "nights": 2,
     "transportModes": [
       "shinkansen",
-      "train",
       "bus",
-      "walk",
-      "taxi"
+      "walk"
     ],
     "themes": [
       "日本酒",
