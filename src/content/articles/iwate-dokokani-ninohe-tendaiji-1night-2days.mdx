@@ -1,172 +1,70 @@
 ---
-title: "どこかにビューーン！二戸から天台寺と浄法寺漆へ1泊2日｜バスと徒歩の行程"
-description: "二戸に1泊し、路線バスと徒歩で天台寺・滴生舎へ。土曜の便、徒歩時間の差、食事と帰りの新幹線まで時刻順に案内します。"
+title: "どこかにビューーン！二戸駅から天台寺・浄法寺漆へ｜余裕を持って巡る2泊3日"
+description: "二戸駅から路線バスで天台寺、浄法寺歴史民俗資料館、滴生舎を訪ねる2泊3日。参拝と見学日を分け、バス移動に無理のない行程例です。"
 pubDate: 2026-12-05
 updatedDate: 2026-12-13
-heroImage: "https://img.travel.rakuten.co.jp/kanko/thumb/3000087_1898_2.jpg"
-heroImageAlt: "天台寺の境内の風景"
-heroImageCredit: "写真：楽天トラベル"
-heroImageCreditUrl: "https://kanko.travel.rakuten.co.jp/iwate/spot/S3000087_photo.html"
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
 season: "5〜10月"
 departure: "tokyo"
-duration: "1泊2日"
-tags: ["どこかにビューーン！", "二戸駅", "天台寺", "浄法寺漆", "滴生舎"]
+duration: "2泊3日"
+tags: ["どこかにビューーン！", "二戸駅", "天台寺", "浄法寺漆", "2泊3日"]
+heroImage: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/091103tendai.jpg/960px-091103tendai.jpg"
+heroImageAlt: "天台寺の本堂"
+heroImageCredit: "saitohswebpage / Wikimedia Commons（パブリックドメイン）"
+heroImageCreditUrl: "https://commons.wikimedia.org/wiki/File:091103tendai.jpg"
 draft: false
 ---
 import rakutenHotels from '../../data/hotel-catalog';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
-import ninoheStationPhoto from '../blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/ninohe-station.webp';
-import ninoheStationPhotoMeta from '../blog/iwate-dokokani-ninohe-nanbubijin-1night-2days/ninohe-station.webp.source.json';
 
-東京から二戸へ1泊し、翌日は天台寺と滴生舎を路線バスで訪ねる行程です。境内の参拝に加え、漆器の展示・販売を見て、浄法寺漆の産地に触れます。二戸から天台寺までは上り坂と参道を含む徒歩があるため、歩行時間を確認してから選んでください。
+二戸駅が行き先に決まった場合の2泊3日モデルコースです。天台寺の参拝に一日、浄法寺歴史民俗資料館と滴生舎の見学に一日を使い、山道の徒歩と路線バスの乗り継ぎに余裕を持たせます。木曜出発・土曜帰着の例として、平日と週末のバス時刻を組み合わせています。
 
-<TrainCondition text="金曜発・土曜観光、雪の少ない5〜10月を想定した1泊2日の例です。新幹線は2026年12月掲載の時刻、バスは土日祝ダイヤを示します。旅行日の指定列車・バス時刻は予約時に再確認してください。天台寺停留所から寺までは公式案内の徒歩約25分に対し、Google Mapsの徒歩経路は約44分です。天台寺・滴生舎は火曜休業で、滴生舎は年末年始も休みます。" />
+<TrainCondition text="どこかにビューーン！は往復の時間帯を申込時に選び、行先・列車は申込後3日以内に決まります。決定後に利用者都合で列車を変更できません。2泊3日で申し込み、旅行日が決まった後に延泊する前提にはしないでください。最終日は週末13:32発・二戸14:00着のバス例を使います。ホテルで荷物を受け取る場合、ホテルと駅の往復・受取後に駅へ戻る時間を含め、駅到着後に列車まで45分以上確保できる便を選んでください。記載時刻は2026年12月の新幹線参考例と掲載中のバス時刻で、2027年の割当列車・運行を保証しません。" />
 
-時刻・営業時間・運賃は2026年12月13日に各公式案内を確認しました。新幹線は2026年12月の掲載例、路線バスは現行の土日祝時刻表を使っています。将来の旅行日や「どこかにビューーン！」で案内された列車にそのまま当てはまるとは限らないため、旅行日が決まったら列車・バス双方の時刻と運行日を照合してください。
+JR東日本、JRバス東北、天台寺、滴生舎、二戸パークホテルなどの公開情報をもとに構成しました（2026年12月13日確認）。バス・施設・店舗の旅行日営業と、宿のプラン条件は出発前に再確認してください。
 
-## 1日目：二戸駅前の展望とデザイン・科学の展示
+## 2泊3日で参拝日と見学日を分ける
+
+天台寺の参拝に一日、浄法寺歴史民俗資料館と滴生舎の見学に一日を使います。木曜出発・土曜帰着の例では、2日目は平日、3日目は週末ダイヤです。3日目は13:32発のバスで二戸へ戻ります。最終列車は、ホテルでの荷物受取と駅までの移動を終えてから45分以上の余裕が取れる便にしてください。
 
 <TravelTimeline days={[
-  {
-    dayNumber: 1,
-    title: '東京駅 → 二戸駅 → なにゃーと → シビックセンター → 二戸パークホテル',
-    steps: [
-      {
-        title: '新幹線で二戸駅へ',
-        duration: '参考：07:32発 → 10:12着',
-        image: ninoheStationPhoto,
-        imageMetadata: ninoheStationPhotoMeta,
-        points: ['この時刻は、2026年12月掲載のはやぶさ3号（東京07:32発・二戸10:12着）の例です。駅のコインロッカーに荷物を預けてから、駅前を回ります。旅程は指定された直通新幹線に合わせて調整してください。'],
-        transitDetail: { method: '徒歩', route: '二戸駅 → なにゃーと', specs: ['二戸駅に隣接する施設です。駅構内図ではコインロッカーも確認できます。'] },
-        links: [{ label: 'JR東日本：はやぶさ3号', href: 'https://timetables.jreast.co.jp/2612/train/110/111131.html' }, { label: 'JR東日本：二戸駅構内図・コインロッカー', href: 'https://www.jreast.co.jp/estation/stations/1185.html' }]
-      },
-      {
-        title: 'なにゃーと展望タワーと物産センター',
-        duration: '10:30〜11:20',
-        points: ['展望タワーから二戸のまちを360度見渡します。タワーは9:00〜21:00、入場無料です。', '1階の物産センターは8:30〜19:00。北東北の特産品を見て、駅前で土地の品を選びます。'],
-        transitDetail: { method: '徒歩', route: 'なにゃーと → 二戸駅NewDaysミニ', specs: ['なにゃーとは二戸駅に隣接しています。'] },
-        links: [{ label: 'なにゃーと：施設・営業時間・待合室', href: 'https://nanyato-sisetu.com/' }]
-      },
-      {
-        title: 'NewDaysミニで早めの昼食を買う',
-        duration: '11:20〜11:50',
-        points: ['おにぎりや弁当などを購入し、飲食できる駅待合室で食べます。店舗在庫は保証されないため、買えない場合に備えて軽食を持参してください。'],
-        transitDetail: { method: '徒歩', route: '二戸駅 → 二戸市シビックセンター', specs: ['センター公式は駅から徒歩約20分、Google Mapsは約21分。ここでは移動に30分を確保し、11:50〜12:20に歩きます。'] },
-        links: [{ label: 'NewDaysミニ 二戸店：営業時間', href: 'https://shop.jr-cross.co.jp/eki/spot/detail?code=1551595' }, { label: 'NewDays：おにぎり・弁当の商品カテゴリ', href: 'https://retail.jr-cross.co.jp/newdays/product/index.html?id=1' }, { label: 'なにゃーと：待合室の利用案内', href: 'https://nanyato-sisetu.com/' }, { label: '二戸市シビックセンター：交通アクセス', href: 'https://www.nbsk.or.jp/civic/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/%E4%BA%A4%E9%80%9A%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/' }, { label: 'Google Maps：二戸駅からシビックセンター', href: 'https://www.google.com/maps/dir/%E4%BA%8C%E6%88%B8%E9%A7%85/%E4%BA%8C%E6%88%B8%E5%B8%82%E3%82%B7%E3%83%93%E3%83%83%E3%82%AF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/' }]
-      },
-      {
-        title: '福田繁雄デザイン館と田中舘愛橘記念科学館',
-        duration: '12:20〜14:00（100分は行程上の目安）',
-        points: ['2階のデザイン館と3階の科学館を見学します。一般・高校生の2館共通券は360円。開館は9:00〜17:00、入館は16:30までです。特別展・企画展の開催時は料金が変わる場合があります。', '100分はこの旅程で確保した滞在枠で、一般個人の標準所要時間ではありません。時間配分は科学館35分・デザイン館45分・受付や階移動20分を仮置きし、展示内容や混み具合で前後します。団体向け手引きには科学館の常設展示約30分という目安がありますが、団体利用の参考です。', 'デザイン館・科学館は月曜休館。祝日の翌日、年末年始や臨時休館もあるため、旅行日の公式カレンダーで開館を確認してください。'],
-        transitDetail: { method: '徒歩', route: '二戸市シビックセンター → 二戸駅', specs: ['公式アクセスの徒歩目安は約20分。14:00に出発し、14:20ごろ駅へ戻る計画です。'] },
-        links: [{ label: 'シビックセンター公式：開館時間・休館日', href: 'https://www.nbsk.or.jp/civic/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/%E9%96%8B%E9%A4%A8%E6%99%82%E9%96%93%E3%83%BB%E4%BC%91%E9%A4%A8%E6%97%A5/' }, { label: 'シビックセンター公式：入館料', href: 'https://www.nbsk.or.jp/civic/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/%E5%85%A5%E9%A4%A8%E6%96%99/' }, { label: 'シビックセンター公式：交通アクセス', href: 'https://www.nbsk.or.jp/civic/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85/%E4%BA%A4%E9%80%9A%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/' }, { label: '科学館：団体利用の手引き', href: 'https://www.nbsk.or.jp/tanakadate/wp-content/uploads/2023/04/tebiki202305.pdf#page=1' }]
-      },
-      {
-        title: '二戸駅で荷物を回収してホテルへ',
-        duration: '14:20〜14:30 駅ロッカーから荷物を回収',
-        points: ['駅に戻ったらコインロッカーの荷物を取り、ホテルへ向かいます。二戸駅からホテルまでは徒歩約12分です。'],
-        transitDetail: { method: '徒歩', route: '二戸駅 → 二戸パークホテル', specs: ['14:30ごろ駅を出て、15:00以降にチェックインします。'] },
-        links: [{ label: 'JR東日本：二戸駅構内図・コインロッカー', href: 'https://www.jreast.co.jp/estation/stations/1185.html' }, { label: '二戸パークホテル公式：アクセス', href: 'https://www.ninohe-parkhotel.jp/access/' }]
-      },
-      {
-        title: '二戸パークホテルにチェックイン',
-        duration: '15:00以降',
-        image: rakutenHotels.ninohePark.imageUrl,
-        imageCredit: '楽天トラベル',
-        hotelData: rakutenHotels.ninohePark,
-        points: ['二戸駅から徒歩約12分の駅近ホテルです。チェックイン15:00、チェックアウト10:00。客室・食事付きプラン・料金は旅行日に合わせて予約画面で選びます。'],
-        transitDetail: { method: '徒歩', route: '二戸パークホテル → 龍潭酒家', specs: ['夕食はホテルから歩いて行ける店を選びます。'] },
-        links: [{ label: '二戸パークホテル公式：アクセス', href: 'https://www.ninohe-parkhotel.jp/access/' }, { label: '二戸パークホテル公式：客室', href: 'https://www.ninohe-parkhotel.jp/room/single/' }]
-      },
-      {
-        title: '龍潭酒家で地産地消の中国料理',
-        duration: '夕食：18:00〜21:00',
-        points: ['地元食材を使う二戸市内の中国料理店です。金曜は夜営業の時間帯に利用できます。日曜定休で、営業日・予約条件は来店前に確認してください。'],
-        transitDetail: { method: '徒歩', route: '龍潭酒家 → 二戸パークホテル', specs: ['夕食後は徒歩でホテルへ戻り、翌朝の早いバスに備えます。'] },
-        links: [{ label: '龍潭酒家公式：営業時間・メニュー', href: 'https://www.rontan-shuka.com/' }]
-      }
-    ]
-  },
-  {
-    dayNumber: 2,
-    title: '二戸駅 → 天台寺 → 滴生舎 → 二戸駅 → 東京駅',
-    steps: [
-      {
-        title: 'ホテルを出て二戸駅へ',
-        duration: '07:25ごろ出発',
-        points: ['朝食は7:00から開くNewDaysミニで購入できます。ホテルをチェックアウトしたら駅のコインロッカーに荷物を預け、軽装で浄法寺方面へ向かいます。帰着後に同じロッカーから荷物を回収します。'],
-        transitDetail: { method: '徒歩', route: '二戸パークホテル → 二戸駅', specs: ['徒歩約12分。8:37発のバスに乗るため、出発前に乗り場と当日の運行を確認します。'] },
-        links: [{ label: '二戸パークホテル公式：アクセス', href: 'https://www.ninohe-parkhotel.jp/access/' }, { label: 'NewDaysミニ 二戸店：営業時間', href: 'https://shop.jr-cross.co.jp/eki/spot/detail?code=1551595' }]
-      },
-      {
-        title: 'JRバス東北で天台寺停留所へ',
-        duration: '土日祝：08:37発 → 09:00着',
-        points: ['二戸駅東口の2番乗り場から乗車します。片道運賃は730円。平日とは便が異なるため、旅行日に合う時刻表を開いてください。'],
-        transitDetail: { method: 'JRバス東北', route: '二戸駅 → 天台寺停留所', specs: ['土日祝の参考便：08:37発・09:00着。片道730円。'] },
-        links: [{ label: 'JRバス東北：土日祝 二戸〜浄法寺', href: 'https://www.jrbustohoku.co.jp/route/14/173/' }, { label: 'JRバス東北：平日 二戸〜浄法寺', href: 'https://www.jrbustohoku.co.jp/route/14/172/' }]
-      },
-      {
-        title: '天台寺停留所から境内へ歩く',
-        duration: '徒歩約44分の経路推定',
-        points: ['天台寺公式の案内は停留所から徒歩約25分ですが、Google Mapsの徒歩経路は約2.64km・44分です。ここでは余裕を見て44分で計算します。上り坂と参道を含むため、坂道を歩ける方向けです。'],
-        transitDetail: { method: '徒歩・上り坂', route: '天台寺停留所 → 天台寺', specs: ['天台寺公式の徒歩目安は約25分。Google Mapsの徒歩経路は約44分。現地の歩道・参道の状況で変わります。'] },
-        links: [{ label: '天台寺公式：アクセス', href: 'https://tendaiji.or.jp/access.html' }, { label: 'Google Maps：停留所から天台寺の徒歩経路', href: 'https://www.google.com/maps/dir/%E5%A4%A9%E5%8F%B0%E5%AF%BA%EF%BC%88%E3%83%90%E3%82%B9%EF%BC%89/Tendaiji+Temple/data=!4m8!4m7!1m2!1m1!19sChIJw7AfMKrXhF8RDmVXgEY-7u0!1m2!1m1!19sChIJvdieiKfXhF8RvUbqMQ8bHwU!3e2' }]
-      },
-      {
-        title: '天台寺を参拝',
-        duration: '09:44〜11:14（90分）',
-        images: [{ image: 'https://img.travel.rakuten.co.jp/kanko/thumb/3000087_1898_2.jpg', alt: '天台寺の境内の風景', imageCredit: '楽天トラベル' }],
-        imageCredit: '楽天トラベル',
-        points: ['4〜10月の拝観時間は8:30〜17:00、拝観料は大人500円です。90分は自分のペースで境内を歩くための時間として確保しています。2時間の案内を予約する行程ではありません。'],
-        transitDetail: { method: '徒歩', route: '天台寺 → 滴生舎', specs: ['Google Mapsの徒歩経路で約28分。公式の所要時間ではなく目安です。'] },
-        links: [{ label: '天台寺公式：境内案内・拝観時間', href: 'https://tendaiji.or.jp/info/' }, { label: '楽天トラベル：天台寺の写真', href: 'https://kanko.travel.rakuten.co.jp/iwate/spot/S3000087_photo.html' }, { label: 'Google Maps：天台寺から滴生舎の徒歩経路', href: 'https://www.google.com/maps/dir/Tendaiji+Temple/%E6%BB%B4%E7%94%9F%E8%88%8E(Tekiseisya)/data=!4m8!4m7!1m2!1m1!19sChIJvdieiKfXhF8RvUbqMQ8bHwU!1m2!1m1!19sChIJz9h_sajXhF8RRLkUz7N-X6w!3e2' }]
-      },
-      {
-        title: '滴生舎で浄法寺漆に触れる',
-        duration: '11:42〜12:27（45分）',
-        points: ['浄法寺塗の展示や販売品を見て、漆器の形や仕上げを確かめます。営業時間は9:00〜17:00、火曜・年末年始休業。2026年4月1日から営業時間が変更されています。'],
-        transitDetail: { method: '徒歩', route: '滴生舎 → 天台寺停留所', specs: ['Google Mapsの徒歩経路で約10分。停留所へ戻り、13:32発のバスを待ちます。'] },
-        links: [{ label: '滴生舎公式：アクセス・営業時間', href: 'https://urushi-joboji.com/life/access/access_tekiseisha' }, { label: '滴生舎公式：2026年4月の営業時間変更', href: 'https://urushi-joboji.com/news/3585' }, { label: 'Google Maps：滴生舎から停留所の徒歩経路', href: 'https://www.google.com/maps/dir/%E6%BB%B4%E7%94%9F%E8%88%8E(Tekiseisya)/%E5%A4%A9%E5%8F%B0%E5%AF%BA%EF%BC%88%E3%83%90%E3%82%B9%EF%BC%89/data=!4m8!4m7!1m2!1m1!19sChIJz9h_sajXhF8RRLkUz7N-X6w!1m2!1m1!19sChIJw7AfMKrXhF8RDmVXgEY-7u0!3e2' }]
-      },
-      {
-        title: '天台寺停留所から二戸駅へ戻る',
-        duration: '土日祝：13:32発 → 14:00着',
-        points: ['44分の上り徒歩・寺90分・寺から滴生舎28分・滴生舎から停留所10分で計算すると、停留所に12:37ごろ戻ります。13:32発まで約55分の余裕があります。公式の徒歩25分を使う場合は余裕が約74分です。'],
-        transitDetail: { method: 'JRバス東北', route: '天台寺停留所 → 二戸駅', specs: ['土日祝の参考便：13:32発・14:00着。片道730円。'] },
-        links: [{ label: 'JRバス東北：土日祝 二戸〜浄法寺', href: 'https://www.jrbustohoku.co.jp/route/14/173/' }]
-      },
-      {
-        title: '二戸駅で遅めの昼食を買い、東京へ',
-        duration: '14:00〜15:19 駅で休憩・昼食',
-        points: ['14:00に二戸駅へ戻ったら、コインロッカーから荷物を回収します。NewDaysミニでおにぎり・弁当などを探し、駅の待合室で遅めの昼食を取ります。店頭在庫は保証されないため、軽食を持参してください。', '帰りの参考は、2026年12月掲載のはやぶさ28号（二戸15:19発・東京18:04着）です。帰着から発車まで79分あり、荷物の回収・食事と乗車準備に充てます。'],
-        transitDetail: { method: '東北新幹線', route: '二戸駅 → 東京駅', specs: ['参考：はやぶさ28号・15:19発 → 18:04着。旅行日に案内された列車と時刻を確認してください。'] },
-        links: [{ label: 'JR東日本：はやぶさ28号', href: 'https://timetables.jreast.co.jp/2612/train/010/010091.html' }, { label: 'NewDaysミニ 二戸店：営業時間', href: 'https://shop.jr-cross.co.jp/eki/spot/detail?code=1551595' }, { label: 'NewDays：おにぎり・弁当の商品カテゴリ', href: 'https://retail.jr-cross.co.jp/newdays/product/index.html?id=1' }]
-      }
-    ]
-  }
+  { dayNumber: 1, title: '東京駅 → 二戸駅 → なにゃーと → 二戸パークホテル', steps: [
+    { title: '二戸駅に到着し、駅前で昼食・買物', images: [{ image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nanyato_Observation_Tower_160716.jpg/960px-Nanyato_Observation_Tower_160716.jpg', alt: '二戸駅前のなにゃーと展望塔', imageCredit: 'Yauchi / Wikimedia Commons（CC BY-SA 4.0）' }], points: ['2026年12月の「はやぶさ1号」の時刻例は東京06:32発・二戸09:09着です。到着後はホテルに荷物を預けられるか確認し、不可なら駅ロッカーの空き・サイズを確かめます。なにゃーとで昼食と物産の買物をし、翌日の軽食も用意します。', 'とりっぷ亭の掲載時間は11:00〜15:00、火曜休（2024年10月のIGR資料）。旅行日営業は事前に確認。'], transitDetail: { method: '東北新幹線・徒歩', route: '東京駅 → 二戸駅 → なにゃーと', specs: ['2026年12月の参考列車であり、旅行日・割当列車の時刻ではありません。'] }, links: [{ label: 'JR東日本：はやぶさ1号（2026年12月）', href: 'https://timetables.jreast.co.jp/2612/train/030/033852.html' }, { label: 'なにゃーと公式', href: 'https://nanyato-sisetu.com/' }, { label: 'IGR：とりっぷ亭掲載情報', href: 'https://igr.jp/wp-content/uploads/2024/03/one_two_yutai1001.pdf' }] },
+    { title: '二戸パークホテルに2連泊', image: rakutenHotels.ninohePark.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.ninohePark, points: ['チェックイン15:00、チェックアウト10:00。楽天トラベル掲載の朝食時間は7:00〜9:00ですが、宿泊日のプランで提供開始時刻を確認します。', '二戸駅から徒歩約12分。2日目はチェックアウトせず、部屋に大きな荷物を置いて天台寺へ。3日目はチェックアウト後の荷物預かりと、バスから戻る14:00頃の受取が可能か宿へ確認します。預かり不可なら駅ロッカーのサイズ・空き・利用時間を事前に確認してください。', '2日目の夕食はホテル内レストラン「山桜」を使う場合、営業日・提供時間・予約条件を宿へ確認してください。'], links: [{ label: '二戸パークホテル公式：宿泊・アクセス', href: 'https://www.ninohe-parkhotel.jp/' }, { label: '楽天トラベル：二戸パークホテル（No.32073、宿泊プラン・朝食案内）', href: 'https://travel.rakuten.co.jp/HOTEL/32073/32073.html' }] },
+  ]},
+  { dayNumber: 2, title: '平日：二戸駅 → 天台寺を参拝 → 二戸市内に連泊', steps: [
+    { title: 'ホテルの部屋に荷物を置き、平日08:22発のバスで天台寺へ', points: ['平日08:22発・天台寺08:45着、片道730円の掲載例を使います。2日目はチェックアウトせず、部屋に大きな荷物を置いて、日帰り用の荷物だけで出発します。', 'ホテルの朝食掲載時間は7:00〜9:00です。朝食を取る場合は8:22発に間に合う提供時刻か宿へ確認し、難しければ前夜に軽食を用意します。ホテルから二戸駅までは徒歩約12分なので、乗り場と支払方法を確認して早めに出発してください。'], transitDetail: { method: '徒歩・JRバス東北', route: '二戸パークホテル → 二戸駅 → 天台寺停留所', specs: ['平日便の旅行日運行・運賃を再確認。'] }, links: [{ label: 'JRバス東北：平日 二戸〜浄法寺', href: 'https://www.jrbustohoku.co.jp/route/14/172/' }] },
+    { title: '10:00開始の参道ガイドで天台寺を参拝し、13:36発のバスで二戸へ', image: 'https://img.travel.rakuten.co.jp/kanko/thumb/3000087_1898_2.jpg', imageCredit: '楽天トラベル', points: ['天台寺停留所から境内までは公式案内で徒歩約25分ですが、Google Mapsの徒歩経路は約2.64km・44分です。8:45着のバスから歩くと9:29頃の到着見込みなので、10:00開始の約2時間の参道ガイドを7日前までに予約し、集合場所・料金・実施可否を確定してください。', 'ガイド後は境内を見学し、持参した軽食で昼食を取ります。13:36発のバスに乗るため、徒歩約44分を見込み12:40頃までに境内を出発してください。掲載例は二戸駅14:05着です。ホテルへ戻って2泊目を過ごし、夕食の営業・提供時間は宿へ確認します。'], transitDetail: { method: '徒歩・JRバス東北', route: '天台寺停留所 → 天台寺 → 天台寺停留所 → 二戸駅', specs: ['坂道・石段があるため歩きやすい靴で。帰路も徒歩約44分を見込んで余裕を取ります。'] }, links: [{ label: '天台寺公式：アクセス', href: 'https://www.tendaiji.or.jp/access.html' }, { label: 'Google Maps：停留所から天台寺の徒歩経路', href: 'https://www.google.com/maps/dir/%E5%A4%A9%E5%8F%B0%E5%AF%BA%EF%BC%88%E3%83%90%E3%82%B9%EF%BC%89/Tendaiji+Temple/data=!4m8!4m7!1m2!1m1!19sChIJw7AfMKrXhF8RDmVXgEY-7u0!1m2!1m1!19sChIJvdieiKfXhF8RvUbqMQ8bHwU!3e2' }, { label: '天台寺参道ガイド案内：所要時間・予約方法', href: 'https://www.ninohe-kanko.com/wp-content/themes/ninohe-kanko/data/tendaiji_about_n.pdf' }, { label: 'JRバス東北：平日 二戸〜浄法寺', href: 'https://www.jrbustohoku.co.jp/route/14/172/' }] },
+  ]},
+  { dayNumber: 3, title: '週末：二戸駅 → 浄法寺歴史民俗資料館 → 滴生舎 → 二戸駅', steps: [
+    { title: 'チェックアウトして荷物を預け、週末08:37発のバスへ', points: ['週末便の掲載例は二戸08:37発・天台寺09:00着です。朝食とチェックアウトを済ませ、二戸パークホテルに荷物を預けて8:10頃までに駅前の乗り場へ向かいます。預かり不可なら駅ロッカーのサイズ・空き・利用時間を前日までに確認してください。', '天台寺停留所から資料館まではGoogle Mapsの徒歩経路で約15分です。バスの運行日と乗り場を旅行日前に再確認します。'], transitDetail: { method: '徒歩・JRバス東北', route: '二戸パークホテル → 二戸駅 → 天台寺停留所 → 浄法寺歴史民俗資料館', specs: ['週末便の運行・乗降場所を旅行日に再確認。'] }, links: [{ label: 'JRバス東北：週末 二戸〜浄法寺', href: 'https://www.jrbustohoku.co.jp/route/14/173/' }, { label: 'Google Maps：天台寺停留所から資料館への徒歩経路', href: 'https://www.google.com/maps/dir/%E5%A4%A9%E5%8F%B0%E5%AF%BA%EF%BC%88%E3%83%90%E3%82%B9%EF%BC%89/Johoji+Rekishiminzoku+Museum/data=!4m8!4m7!1m2!1m1!19sChIJw7AfMKrXhF8RDmVXgEY-7u0!1m2!1m1!19sChIJX36sXQDXhF8R0WoJwwmeCnU!3e2' }, { label: '浄法寺歴史民俗資料館：岩手県公式観光サイト', href: 'https://iwatetabi.jp/spots/4380/' }] },
+    { title: '資料館と滴生舎を見学し、13:32発のバスで二戸へ', points: ['資料館は9:00〜16:30。停留所から徒歩約15分のため9:15頃に着く見込みです。月曜・祝日・年末年始の休館と臨時休館を旅行日前に確認します。見学時間は展示内容に合わせて調整してください。滴生舎までは徒歩約5分です。', '滴生舎は9:00〜17:00、火曜と年末年始は休みです。昼食を取れる店は確約できないため軽食を持参し、見学後は徒歩約9分の停留所へ向かいます。13:32発に余裕をもって間に合うよう、遅くとも12:45頃には滴生舎を出発してください。かつら庵は甘味・飲み物中心で、昼食には数えません。'], transitDetail: { method: '徒歩・JRバス東北', route: '浄法寺歴史民俗資料館 → 滴生舎 → 天台寺停留所', specs: ['徒歩は資料館から滴生舎まで約5分、滴生舎から停留所まで約9分の経路推定。13:32便の旅行日運行を再確認。'] }, links: [{ label: '浄法寺歴史民俗資料館：岩手県公式観光サイト', href: 'https://iwatetabi.jp/spots/4380/' }, { label: 'Google Maps：資料館から滴生舎への徒歩経路', href: 'https://www.google.com/maps/dir/Johoji+Rekishiminzoku+Museum/%E6%BB%B4%E7%94%9F%E8%88%8E(Tekiseisya)/data=!4m8!4m7!1m2!1m1!19sChIJX36sXQDXhF8R0WoJwwmeCnU!1m2!1m1!19sChIJz9h_sajXhF8RRLkUz7N-X6w!3e2' }, { label: 'Google Maps：滴生舎から天台寺停留所への徒歩経路', href: 'https://www.google.com/maps/dir/%E6%BB%B4%E7%94%9F%E8%88%8E(Tekiseisya)/%E5%A4%A9%E5%8F%B0%E5%AF%BA%EF%BC%88%E3%83%90%E3%82%B9%EF%BC%89/data=!4m8!4m7!1m1!19sChIJz9h_sajXhF8RRLkUz7N-X6w!1m2!1m1!19sChIJw7AfMKrXhF8RDmVXgEY-7u0!3e2' }, { label: '滴生舎公式：営業時間・アクセス', href: 'https://urushi-joboji.com/life/access/access_tekiseisha' }, { label: 'JRバス東北：週末便', href: 'https://www.jrbustohoku.co.jp/route/14/173/' }] },
+    { title: '二戸駅14:00着のバスから帰路列車へ', points: ['週末13:32発・二戸14:00着のバス例を使います。ホテルへ荷物を預けた場合は徒歩約12分でホテルへ戻って受け取り、駅に戻ります。15:19発の参考列車なら駅到着後に約45分の余裕を取れる計算ですが、荷物の受取に10分以上かかる場合やバスが遅れた場合は、さらに後の列車を選んでください。', '「はやぶさ28号」二戸15:19発は2026年12月の参考例です。旅行日と「どこかにビューーン！」で決まった列車を確認してください。'], transitDetail: { method: 'JRバス東北・徒歩・東北新幹線', route: '天台寺停留所13:32発 → 二戸駅14:00着 → ホテルで荷物回収 → 二戸駅15:19発（参考例）', specs: ['バスは週末便、列車は2026年12月時刻例。ホテルの荷物預かりと受取時刻、当日ダイヤ、割当列車を確認。'] }, links: [{ label: 'JRバス東北：週末便', href: 'https://www.jrbustohoku.co.jp/route/14/173/' }, { label: '二戸パークホテル公式：アクセス', href: 'https://www.ninohe-parkhotel.jp/' }, { label: 'JR東日本：はやぶさ28号（二戸停車時刻・2026年12月）', href: 'https://timetables.jreast.co.jp/2612/train/010/010094.html' }] }
+  ]}
 ]} />
 
-## 費用と行程を選ぶ条件
+## 申込み・予約前に確認
 
-- JRバス東北：二戸駅〜天台寺停留所、片道730円。往復1,460円。
-- 天台寺：大人の拝観料500円。シビックセンターのデザイン館・科学館共通券：一般・高校生360円。
-- **確認できる現地交通・入館料は合計2,320円**です。駅ロッカー代、新幹線の「どこかにビューーン！」の必要ポイント、宿泊、食事、買い物、予約体験は含みません。ロッカー代は利用時に駅の表示で確認してください。宿泊料金は旅行日・人数・食事条件で変わるため、二戸パークホテルの予約画面で確認してください。
-- 浄法寺側で昼食を取る計画にはしていません。周辺店の営業案内が一致しないため、帰りのバスで二戸駅へ戻ってから、NewDaysミニで遅めの昼食を買う時間を確保しています。
-- この行程の徒歩は、停留所から天台寺までの上り約44分、天台寺から滴生舎まで約28分、滴生舎から停留所まで約10分で、合計約82分です。天台寺公式の徒歩目安25分を使った場合も、片道の道は坂と参道を含みます。歩行負荷に不安がある方には向きません。
-- 旅程は1泊2日で成立する便を基準にしています。2泊目を加えると余裕は増えますが、現地での追加体験や交通上の必然性を確認できていないため、このコースでは延泊を勧めません。
+- <strong>どこかにビューーン！</strong>：往路・復路の時間帯を申込時に選択し、行先と列車は申込後3日以内に決定。確定後の利用者都合の列車変更はできません。泊数も申込時に決めます。2泊3日案を使う場合は、列車が決まった後に延泊できる前提にせず、最初から2泊で申し込んでください。ホテルで荷物を受け取る場合は駅〜ホテルの往復後、二戸駅に戻ってから列車まで45分以上の余裕を確保してください。掲載例の15:19発は、荷物を速やかに受け取れる場合の参考です。
+- **バスとガイド**：平日・週末ダイヤ、運行日、運賃、乗降場所を旅行日に再確認。2日目は平日08:22発・08:45着の便を使い、停留所から天台寺まで徒歩約44分を見込んで10:00開始の参道ガイドを7日前までに予約します。予約時に集合場所・所要時間・料金・実施可否を確定してください。
+- **宿と食事**：二戸パークホテルのチェックイン15:00／アウト10:00、朝食7:00〜9:00は予約プランで再確認。朝食が早朝便に間に合うこと、チェックアウト後の荷物預かりと受取時刻を確認し、不可なら適合する駅ロッカーを確保します。なにゃーとのとりっぷ亭、かつら庵、宿の夕食は旅行日の営業・提供内容を確認してください。
+- **食事**：現地で確実な昼食を組めない時間帯があります。前日に買える軽食を確認するか持参し、かつら庵の甘味・飲み物を昼食扱いしないでください。
+- **2泊3日案の荷物・復路**：3日目はチェックアウトと荷物預けを08:37発バスに乗る前に済ませます。掲載例は13:32発・二戸14:00着です。ホテルで荷物を受け取る場合は、駅〜ホテルの往復後に二戸駅へ戻ってから列車まで45分以上確保できる便を選んでください。15:19発の列車は2026年12月の参考例です。
+- **季節・歩行**：天台寺参道には坂道・石段があります。天候、積雪、施設の臨時休業、バス運休を旅行直前に確認し、歩行や運行条件が合わない場合は適用しないでください。
 
-## 予約前に確認
+### 出典・確認日
 
-1. 「どこかにビューーン！」で案内された往復の新幹線が、二戸駅での往復バスと接続するかを照合します。記事中のはやぶさ3号・28号は2026年12月掲載時刻の例です。
-2. JRバス東北の土日祝ダイヤで8:37発・13:32発を確認します。平日は便が異なります。旅行日、運休日、変更情報をJRバス東北の該当ページで再確認してください。
-3. 滴生舎の火曜・年末年始休業を避けます。2026年4月から営業時間は9:00〜17:00です。
-4. 徒歩経路は公式案内の25分とGoogle Mapsの44分に差があります。坂道を歩ける靴で出かけ、雨・積雪時はこの参考時間どおりに進めない場合があります。
-5. NewDaysの商品在庫は店舗・時間帯によって異なります。浄法寺へ持っていく朝食と帰りの軽食は、二戸駅で購入できない場合に備えて用意します。
+2026年12月13日に確認した公開情報をもとにしています。2026年12月の列車例と、掲載中のバス時刻は2027年の旅行日を保証しません。
+
+- **バス・アクセス**：[JRバス東北 平日便](https://www.jrbustohoku.co.jp/route/14/172/)、[JRバス東北 週末便](https://www.jrbustohoku.co.jp/route/14/173/)、[天台寺公式アクセス](https://www.tendaiji.or.jp/access.html)、[天台寺あるきマップ](https://www.ninohe-kanko.com/archive/tendaiji_map.pdf)。
+- **天台寺・ガイド・滴生舎**：[岩手県観光協会：天台寺ガイド](https://iwatetabi.jp/volunteerguide/9303/)、[参道ガイド案内](https://www.ninohe-kanko.com/wp-content/themes/ninohe-kanko/data/tendaiji_about_n.pdf)、[滴生舎公式](https://urushi-joboji.com/life/access/access_tekiseisha)、[かつら庵](https://tendainoyu.co.jp/342/)、[浄法寺歴史民俗資料館](https://iwatetabi.jp/spots/4380/)。
+- **宿・駅前**：[二戸パークホテル公式](https://www.ninohe-parkhotel.jp/)、[楽天トラベル掲載ページ（ホテルNo.32073）](https://travel.rakuten.co.jp/HOTEL/32073/32073.html)、[なにゃーと公式](https://nanyato-sisetu.com/)、[IGR掲載のとりっぷ亭情報（2024年10月）](https://igr.jp/wp-content/uploads/2024/03/one_two_yutai1001.pdf)。
+- **列車・商品条件**：[はやぶさ1号（2026年12月）](https://timetables.jreast.co.jp/2612/train/030/033852.html)、[はやぶさ28号（2026年12月）](https://timetables.jreast.co.jp/2612/train/010/010094.html)、[二戸駅東京方面時刻表（2026年12月）](https://timetables.jreast.co.jp/2612/timetable/tt1185/1185020.html)、[どこかにビューーン！](https://dokokani-eki-net.com/)、[商品案内](https://www.eki-net.com/top/product/shinkansen/e-dokokani.html)、[行先・列車の決定時期](https://jreastfaq.jreast.co.jp/faq/show/3627?category_id=19&site_domain=default)、[列車の変更](https://jreastfaq.jreast.co.jp/faq/show/3154?category_id=19&site_domain=default)。
+- **写真**：[天台寺本堂：saitohswebpage / Wikimedia Commons（パブリックドメイン）](https://commons.wikimedia.org/wiki/File:091103tendai.jpg)、[なにゃーとの展望塔：Yauchi / Wikimedia Commons（CC BY-SA 4.0）](https://commons.wikimedia.org/wiki/File:Nanyato_Observation_Tower_160716.jpg)。ホテル写真は二戸パークホテル（No.32073）の楽天トラベル掲載画像、天台寺の写真は[天台寺観光写真](https://kanko.travel.rakuten.co.jp/iwate/spot/S3000087_photo.html)です。
 
 <TransitBookingHub destination="二戸" station="二戸駅" pref="iwate" ticketType="dokokani" />
 

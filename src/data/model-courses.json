@@ -222,7 +222,7 @@
   {
     "id": "iwate-dokokani-ninohe-tendaiji-1night-2days",
     "stationId": "ninohe",
-    "nights": 1,
+    "nights": 2,
     "transportModes": [
       "shinkansen",
       "bus",
