@@ -1,0 +1,184 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getPublishedModelCourses } from '../../utils/modelCourses';
+
+const title = 'どこかにビューーン！酒蔵巡り・日本酒とご当地の食を楽しむ2泊3日';
+const description = 'どこかにビューーン！の候補駅から、酒蔵見学や地酒とご当地の食を楽しむ2泊3日モデルコースを新幹線の路線別に紹介。レンタカーを使わず、到着駅から先の電車・バス移動も組み込みます。';
+
+const publishedCourses = await getPublishedModelCourses();
+const sakeCourses = publishedCourses.filter(({ id, data }) =>
+  id.includes('dokokani') &&
+  data.nights === 2 &&
+  data.themes.some((theme) => /酒|日本酒|地酒/.test(theme)),
+);
+if (sakeCourses.length === 0) {
+  throw new Error('公開済みのどこかにビューーン！酒コースが見つかりません。');
+}
+
+const sakeLines = [
+  {
+    id: 'tohoku', name: '東北', color: '#00746f', accent: '#00958f', tint: '#e7f5f3',
+    stations: ['nasushiobara', 'shinshirakawa', 'koriyama', 'fukushima', 'shiroishizao', 'sendai', 'furukawa', 'kurikomakogen', 'ichinoseki', 'mizusawaesashi', 'kitakami', 'shinhanamaki', 'morioka', 'iwatenumakunai', 'ninohe', 'hachinohe', 'shichinohe-towada', 'shinaomori'],
+  },
+  {
+    id: 'akita', name: '秋田', color: '#b3003b', accent: '#d10044', tint: '#fcecf1',
+    stations: ['shizukuishi', 'tazawako', 'kakunodate', 'omagari', 'akita'],
+  },
+  {
+    id: 'yamagata', name: '山形', color: '#3c2f81', accent: '#3c2f81', tint: '#f0eef9',
+    stations: ['yonezawa', 'takahata', 'akayu', 'kaminoyama-onsen', 'yamagata', 'tendo', 'sakuranbo-higashine', 'murayama', 'oishida', 'shinjo'],
+  },
+  {
+    id: 'joetsu', name: '上越', color: '#805326', accent: '#ab743b', tint: '#f9f1e8',
+    stations: ['jomorekogen', 'echigoyuzawa', 'gala-yuzawa', 'urasa', 'nagaoka', 'tsubamesanjo', 'niigata'],
+  },
+  {
+    id: 'hokuriku', name: '北陸', color: '#00299f', accent: '#00299f', tint: '#edf1fc',
+    stations: ['annakaharuna', 'karuizawa', 'sakudaira', 'ueda', 'nagano', 'iiyama', 'joetsumyoko'],
+  },
+];
+
+const stationNames = new Map([
+  ['hachinohe', '八戸'], ['ninohe', '二戸'], ['shichinohe-towada', '七戸十和田'], ['shinaomori', '新青森'],
+  ['ichinoseki', '一ノ関'], ['kitakami', '北上'], ['mizusawaesashi', '水沢江刺'], ['morioka', '盛岡'],
+  ['shinhanamaki', '新花巻'], ['furukawa', '古川'], ['kurikomakogen', 'くりこま高原'], ['sendai', '仙台'],
+  ['shiroishizao', '白石蔵王'], ['fukushima', '福島'], ['koriyama', '郡山'], ['shinshirakawa', '新白河'],
+  ['nasushiobara', '那須塩原'], ['shizukuishi', '雫石'], ['iwatenumakunai', 'いわて沼宮内'], ['tazawako', '田沢湖'], ['kakunodate', '角館'], ['omagari', '大曲'],
+  ['akita', '秋田'], ['yonezawa', '米沢'], ['takahata', '高畠'], ['akayu', '赤湯'], ['yamagata', '山形'],
+  ['sakuranbo-higashine', 'さくらんぼ東根'], ['kaminoyama-onsen', 'かみのやま温泉'], ['murayama', '村山'],
+  ['oishida', '大石田'], ['shinjo', '新庄'], ['tendo', '天童'], ['echigoyuzawa', '越後湯沢'], ['gala-yuzawa', 'ガーラ湯沢'],
+  ['joetsumyoko', '上越妙高'], ['nagaoka', '長岡'], ['niigata', '新潟'], ['tsubamesanjo', '燕三条'],
+  ['urasa', '浦佐'], ['annakaharuna', '安中榛名'], ['jomorekogen', '上毛高原'], ['iiyama', '飯山'],
+  ['karuizawa', '軽井沢'], ['nagano', '長野'], ['sakudaira', '佐久平'], ['ueda', '上田'],
+]);
+const knownStationIds = new Set(sakeLines.flatMap((line) => line.stations));
+const unmappedStationIds = sakeCourses
+  .filter(({ data }) => !data.stationId || !knownStationIds.has(data.stationId) || !stationNames.has(data.stationId))
+  .map(({ id }) => id);
+if (unmappedStationIds.length > 0) {
+  throw new Error('どこかにビューーン！酒コースの路線が未設定です: ' + [...new Set(unmappedStationIds)].join(', '));
+}
+
+const lineGroups = sakeLines.map((line) => ({
+  ...line,
+  courses: sakeCourses
+    .filter(({ data }) => line.stations.includes(data.stationId ?? ''))
+    .sort((a, b) => line.stations.indexOf(a.data.stationId ?? '') - line.stations.indexOf(b.data.stationId ?? '')),
+})).filter((line) => line.courses.length > 0);
+---
+
+<Layout title={title} description={description}>
+  <article class="page" id="top">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <a href="/">トップ</a><span aria-hidden="true"> / </span><a href="/special/dokokanibyun/">どこかにビューーン！駅別ガイド</a><span aria-hidden="true"> / </span><span>酒蔵巡り・日本酒の食旅</span>
+    </nav>
+
+    <header class="hero">
+      <p class="eyebrow">SAKE & LOCAL FOOD JOURNEYS</p>
+      <h1>どこかにビューーン！で<br />酒蔵巡りと日本酒の食旅</h1>
+      <p class="lead">候補駅ごとに、酒蔵見学や地酒とご当地の食を楽しむ2泊3日の旅を紹介します。到着駅から先も電車やバスで移動しながら、レンタカーを使わずに巡るコースを集めました。</p>
+      <div class="hero-meta" aria-label="特集の概要">
+        <span><strong>{sakeCourses.length}</strong>コース</span>
+        <span>すべて2泊3日</span>
+        <span>路線別に掲載</span>
+      </div>
+    </header>
+
+    <section class="guide-note" aria-label="旅程と宿の見方">
+      <p><strong>移動：</strong>鉄道・バス・徒歩を基本にしています。コースにより予約タクシーや観光タクシーを使う区間があります。運行日や予約条件は各記事で確認してください。</p>
+      <p><strong>宿：</strong>旅先に合う宿の選択肢を各記事に掲載しています。多くの記事では、宿のジャンルを比較カルーセルで見比べられます。</p>
+    </section>
+
+    <nav class="line-nav" aria-label="新幹線の路線別コース">
+      {lineGroups.map((line) => (
+        <a href={'#line-' + line.id} style={'--line-color: ' + line.color + '; --line-tint: ' + line.tint + ';'}>
+          <span>{line.name}新幹線</span><small>{line.courses.length}コース</small>
+        </a>
+      ))}
+    </nav>
+
+    <p class="order-note">記事化した候補駅を、東京方面からの順に並べています。複数の候補駅をまとめたコースは、記事タイトルに対象駅を記載しています。</p>
+
+    {lineGroups.map((line) => (
+      <section class="line-section" id={'line-' + line.id} aria-labelledby={'heading-' + line.id} style={'--line-color: ' + line.color + '; --line-accent: ' + line.accent + '; --line-tint: ' + line.tint + ';'}>
+        <header class="line-heading">
+          <div><p class="eyebrow">SHINKANSEN ROUTE</p><h2 id={'heading-' + line.id}>{line.name}新幹線</h2></div>
+          <span>{line.courses.length}コース</span>
+        </header>
+        <ol class="course-list">
+          {line.courses.map((course) => {
+            const stationName = stationNames.get(course.data.stationId ?? '');
+            const usesTaxi = course.data.transportModes.includes('taxi');
+            const isConditionalFestival = course.id.includes('kurikomakogen');
+            return (
+              <li class="course-card">
+                <p class="station-label">{stationName ?? '候補駅'}駅から</p>
+                <h3><a href={course.url}>{course.article.data.title}</a></h3>
+                <p class="description">{course.article.data.description}</p>
+                <div class="course-tags" aria-label="コース条件">
+                  <span>2泊3日</span><span>レンタカーなし</span>
+                  <span>{usesTaxi ? '一部タクシー利用' : '鉄道・バス・徒歩'}</span>
+                </div>
+                {isConditionalFestival && <p class="conditional-note">酒フェスの日程や主催者指定の宿泊条件に応じて調整する条件付きコースです。</p>}
+                <a class="course-link" href={course.url}>行程と宿の選択肢を見る <span aria-hidden="true">→</span></a>
+              </li>
+            );
+          })}
+        </ol>
+        <a class="back-to-top" href="#top">路線一覧へ戻る ↑</a>
+      </section>
+    ))}
+
+    <footer class="page-note">
+      <p>行程・酒蔵の受け入れ・店舗営業・交通の運行条件は変更されることがあります。旅行日を決める前に、各記事から公式情報をご確認ください。</p>
+      <p>本ページはtavi-navi（タビナビ）の独自編集企画です。JR東日本および「どこかにビューーン！」の公式ページではありません。</p>
+      <a href="https://dokokani-eki-net.com/" target="_blank" rel="noopener noreferrer">どこかにビューーン！公式サイト ↗</a>
+    </footer>
+  </article>
+</Layout>
+
+<style>
+  .page { max-width: 900px; margin: 0 auto; padding: 0 20px 64px; color: #172b3a; }
+  .breadcrumbs { padding: 16px 0; font-size: 12px; color: #526676; }
+  .breadcrumbs a { color: #35647a; }
+  .hero { padding: 32px 24px; background: #eaf4f7; border-radius: 12px; }
+  .eyebrow { margin: 0 0 8px; color: #12627c; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+  .hero h1 { margin: 0 0 14px; color: #123d50; font-size: clamp(27px, 6vw, 40px); line-height: 1.35; }
+  .lead { max-width: 680px; margin: 0; font-size: 15px; line-height: 1.85; }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+  .hero-meta span { padding: 8px 12px; background: #fff; border: 1px solid #d4e4e8; border-radius: 999px; color: #315566; font-size: 13px; }
+  .hero-meta strong { margin-right: 4px; color: #123d50; font-size: 17px; }
+  .guide-note { display: grid; gap: 4px; margin: 20px 0 28px; padding: 16px 20px; background: #f2f6f7; border-radius: 10px; }
+  .guide-note p, .page-note p { margin: 0; font-size: 13px; line-height: 1.8; }
+  .line-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 20px 0 12px; }
+  .line-nav a { display: flex; min-height: 56px; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 14px; color: var(--line-color); background: var(--line-tint); border-radius: 8px; font-size: 14px; font-weight: 700; text-decoration: none; }
+  .line-nav small { flex: none; font-size: 11px; font-weight: 500; }
+  .order-note { margin: 0; color: #526676; font-size: 12px; line-height: 1.7; }
+  .line-section { padding-top: 36px; scroll-margin-top: 72px; }
+  .line-heading { display: flex; align-items: end; justify-content: space-between; padding-bottom: 12px; border-bottom: 2px solid var(--line-accent); }
+  .line-heading .eyebrow { margin-bottom: 4px; }
+  .line-heading h2 { margin: 0; color: #172b3a; font-size: 23px; line-height: 1.3; }
+  .line-heading > span { color: #526676; font-size: 12px; }
+  .course-list { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 14px 0 0; padding: 0; list-style: none; }
+  .course-card { display: flex; flex-direction: column; align-items: flex-start; padding: 18px; border: 1px solid #dce5e9; border-left: 4px solid var(--line-color); border-radius: 9px; }
+  .station-label { margin: 0 0 7px; color: var(--line-color); font-size: 12px; font-weight: 700; }
+  .course-card h3 { margin: 0; font-size: 17px; line-height: 1.55; }
+  .course-card h3 a { color: #173f56; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .description { margin: 8px 0 12px; color: #526676; font-size: 13px; line-height: 1.7; }
+  .course-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .course-tags span { padding: 4px 8px; background: #f2f6f7; border-radius: 999px; color: #405e6d; font-size: 11px; line-height: 1.5; }
+  .conditional-note { margin: 0 0 12px; padding: 8px 10px; background: #fff8e7; border-radius: 6px; color: #624f27; font-size: 12px; line-height: 1.65; }
+  .course-link { margin-top: auto; color: #125c75; font-size: 13px; font-weight: 700; }
+  .back-to-top { display: inline-block; margin-top: 12px; color: #526676; font-size: 12px; }
+  .page-note { display: grid; gap: 10px; margin-top: 40px; padding: 18px; background: #f2f6f7; border-radius: 10px; }
+  .page-note a { color: #125c75; font-size: 13px; font-weight: 700; }
+  a:focus-visible { outline: 3px solid #12627c; outline-offset: 3px; }
+  .line-nav a:hover, .course-card h3 a:hover { text-decoration: underline; }
+  @media (min-width: 680px) {
+    .hero { padding: 42px; }
+    .line-nav { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .line-nav a { min-height: 72px; align-items: flex-start; flex-direction: column; justify-content: center; }
+    .course-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .course-card { min-height: 250px; }
+  }
+</style>
