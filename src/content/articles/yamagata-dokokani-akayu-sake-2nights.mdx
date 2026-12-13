@@ -18,6 +18,8 @@ draft: false
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import akayuFootbath from '../blog/yamagata-dokokani-akayu-sake-2nights/course-01.webp';
+import akayuFootbathMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/course-01.webp.source.json';
 import kumanoTaisha from '../blog/yamagata-dokokani-akayu-sake-2nights/course-02.webp';
 import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/course-02.webp.source.json';
 
@@ -46,6 +48,7 @@ import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/cours
         time: '11:15〜11:30',
         leadHeading: '山形新幹線で赤湯駅に到着',
         title: '東京から赤湯へ',
+        transitDetail: { method: '徒歩', route: '赤湯駅 → 龍上海赤湯本店', specs: ['通常約17分、冬道を見込んで35分枠'] },
         points: [
           '確認した列車は東京9:00発、赤湯11:15着のつばさ129号。駅で帰りの乗り場とフラワー長井線の改札を確認してから昼食へ向かいます。初日の朝食は乗車前に済ませます。',
           '駅構内の荷物預けやコインロッカーの空きは前提にしません。2泊分を運べる小さな荷物で。'
@@ -57,6 +60,7 @@ import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/cours
         time: '12:05〜13:30',
         leadHeading: '赤湯からみそを、まずはスープから味わう',
         title: '龍上海赤湯本店',
+        transitDetail: { method: '徒歩', route: '龍上海赤湯本店 → 赤湯駅周辺 → 結城酒店 赤湯温泉店', specs: ['冬道を見込んで60分枠。店間の実測所要は未確認'] },
         points: [
           '赤湯からみそラーメンの掲載価格は1,050円。最初はスープを味わい、からみそを少しずつ溶かす食べ方を提案します。価格改定や当日の営業を確認してください。',
           '11:30〜19:00、水曜休の案内です。12月21日（月）は営業予定日ですが、行列や臨時休業を見込んで入店を保証しない時間枠にしています。'
@@ -71,9 +75,12 @@ import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/cours
         time: '13:30〜15:05',
         leadHeading: '蔵元の取扱店で、東の麓の酒を選ぶ',
         title: '結城酒店 赤湯温泉店',
+        transitDetail: { method: '徒歩', route: '結城酒店 赤湯温泉店 → 御殿守', specs: ['受付を含め45分枠。店から宿までの実測所要は未確認'] },
+        image: akayuFootbath,
+        imageMetadata: akayuFootbathMeta,
         points: [
           '13:30〜14:30は龍上海から赤湯駅経由で歩く60分枠。店間の実測所要は未確認です。近道に入らず、現地の歩道状況を優先してください。',
-          '14:30〜15:05に結城酒店で酒を選びます。店が掲載する「結城弥右衛門 逸撰 特別本醸造 無濾過生原酒」720ml・1,650円は参考例。店頭在庫、試飲、保管・配送は未確認です。生酒を常温で持ち歩かず、扱いを店に相談します。'
+          '写真は夏の赤湯温泉街の足湯で、酒店の写真ではありません。14:30〜15:05に結城酒店で酒を選びます。店が掲載する「結城弥右衛門 逸撰 特別本醸造 無濾過生原酒」720ml・1,650円は参考例。店頭在庫、試飲、保管・配送は未確認です。生酒を常温で持ち歩かず、扱いを店に相談します。'
         ],
         incomingTransitDetail: { method: '徒歩', route: '龍上海赤湯本店 → 赤湯駅周辺 → 結城酒店 赤湯温泉店', specs: ['13:30〜14:30の60分枠。通常の地図表示と酒店の駅からの徒歩案内を基準に冬道の余裕を含めています。'] },
         links: [
@@ -86,6 +93,7 @@ import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/cours
         time: '15:05〜15:50',
         leadHeading: '荷物を置き、夜は温泉旅館で過ごす',
         title: '1泊目は上杉の御湯 御殿守',
+        transitDetail: { method: '館内移動', route: '御殿守・客室 → 浴場・夕食会場' },
         categoryLabel: '温泉旅館',
         hotelData: { hotelNo: '18448' },
         imageLayout: 'carousel',
@@ -150,6 +158,7 @@ import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/cours
         time: '10:55〜11:50',
         leadHeading: '蔵見学を前提にせず、宮内の酒造と町を歩く',
         title: '東の麓酒造周辺｜外観と販売窓口は要確認',
+        transitDetail: { method: '徒歩', route: '酒造周辺 → 宮内駅経由 → icho cafe', specs: ['冬道を見込んで45分枠'] },
         points: [
           '酒造は南陽市宮内2557。宮内駅から通常徒歩約8分の案内に冬道の余裕を加えて25分枠で向かいます。見学は電話予約制で、現場の仕事により受け入れ不可の日があります。12月22日の蔵内見学は予約・受入確認が済まない限り行程に含めません。',
           '公道から町並みと蔵の外観を見ます。酒造の敷地や作業場へ入らず、販売窓口は営業・利用可否を事前確認できたときだけ立ち寄ります。試飲は必須にせず、無料とも有料とも断定しません。'
@@ -164,6 +173,7 @@ import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/cours
         time: '11:50〜13:35',
         leadHeading: '熊野大社の境内カフェで昼食',
         title: 'icho cafe｜はちみつドライカレー',
+        transitDetail: { method: '徒歩', route: 'icho cafe → 熊野大社の境内', specs: ['境内のカフェから参拝へ'] },
         points: [
           '酒造周辺から宮内駅経由で熊野大社へ向かう歩行を含め、45分枠。宮内駅から神社までは通常約13分の案内があり、冬の歩道を見込んでいます。',
           '12:35頃から、南陽市・板垣養蜂園のはちみつと山形県産つや姫を使うはちみつドライカレー1,100円の掲載例。売切れ時の候補はナポリタン1,100円。臨時休業・当日の提供を出発前に確認してください。'
@@ -312,6 +322,7 @@ import kumanoTaishaMeta from '../blog/yamagata-dokokani-akayu-sake-2nights/cours
         time: '10:45〜12:00',
         leadHeading: '冬のショップで高畠のワインとぶどうジュースを選ぶ',
         title: '高畠ワイナリー',
+        transitDetail: { method: '施設内移動', route: 'ワイナリーショップ → ゴッツォナーレ高畠' },
         points: [
           '製造現場の見学ではなくショップを訪問。12月の案内は10:00〜16:30、店内無料試飲は16:00まで。2026高畠デラウェアやノンアルコールのロゼジュース2025などの掲載例がありますが、試飲は任意で、在庫・銘柄は変わる場合があります。',
           '水曜は土日祝限定のスパークリングとシードルを候補から外します。雪道の歩行とその後の列車移動があるため、ロゼジュースを第一候補に。冬の試飲・商品の提供状況は当日確認してください。'
