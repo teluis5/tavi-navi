@@ -15,7 +15,7 @@ import stationPhoto11 from "../content/blog/iwate-dokokani-shizukuishi-koiwai-1n
 import stationPhoto12 from "../content/blog/iwate-dokokani-shizukuishi-oshuku-1night-2days/find47_mMKai.jpg";
 import stationPhoto13 from "../content/blog/iwate-dokokani-shizukuishi-amihari-1night-2days/find47_mMKai.jpg";
 import stationPhoto14 from "../content/blog/iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg";
-import stationPhoto15 from "../content/blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/find47_mMKai.jpg";
+import stationPhoto15 from "../content/blog/iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg";
 import stationPhoto16 from "../content/blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/find47_mMKai.jpg";
 import stationPhoto17 from "../content/blog/iwate-dokokani-kitakami-tenshochi-1night-2days/find47_Xvpfi.jpg";
 import stationPhoto18 from "../content/blog/iwate-dokokani-kitakami-oni-1night-2days/oninoyakata-exhibit-5-20230325.jpg";
@@ -77,7 +77,7 @@ export const coursePhotos: Record<string, { image: ImageMetadata; title: string;
   "/iwate/dokokani-shizukuishi-oshuku-1night-2days/": { image: stationPhoto12, title: "盛岡市玉山から9月に撮影した岩手山。撮影場所はこの行程に含まれません。", credit: "岩手山、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/mMKai.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/iwate/dokokani-shizukuishi-amihari-1night-2days/": { image: stationPhoto13, title: "盛岡市玉山から9月に撮影した岩手山。撮影場所はこの行程に含まれません。", credit: "岩手山、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/mMKai.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/iwate/dokokani-iwatenumakunai-art-1night-2days/": { image: stationPhoto14, title: "道の駅石神の丘（2014年10月撮影）", credit: "写真：アラツク（Wikimedia Commons、CC BY-SA 4.0）", sourceUrl: "https://commons.wikimedia.org/wiki/File:Michinoeki_Ishigami_no_Oka.JPG", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
-  "/iwate/dokokani-iwatenumakunai-yuhazu-1night-2days/": { image: stationPhoto15, title: "盛岡市玉山から9月に撮影した岩手山。撮影地は弓弭の泉の行程に含まれません。", credit: "岩手山、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/mMKai.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
+  "/iwate/dokokani-iwatenumakunai-yuhazu-1night-2days/": { image: stationPhoto15, title: "道の駅石神の丘（2014年10月撮影）", credit: "写真：アラツク（Wikimedia Commons、CC BY-SA 4.0）", sourceUrl: "https://commons.wikimedia.org/wiki/File:Michinoeki_Ishigami_no_Oka.JPG", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
   "/iwate/dokokani-iwatenumakunai-okunakayama-1night-2days/": { image: stationPhoto16, title: "盛岡市玉山から9月に撮影した岩手山。撮影地は奥中山の行程に含まれません。", credit: "岩手山、©intiraymi7、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/mMKai.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/iwate/dokokani-kitakami-tenshochi-1night-2days/": { image: stationPhoto17, title: "北上・みちのく芸能まつりの写真。まつりはこの行程に含まれません。", credit: "北上・みちのく芸能まつり、©北上市、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】（サイズ調整）", sourceUrl: "https://find47.jp/ja/i/Xvpfi.html", licenseUrl: "https://creativecommons.org/licenses/by/4.0/deed.ja" },
   "/iwate/dokokani-kitakami-oni-1night-2days/": { image: stationPhoto18, title: "北上市立鬼の館に展示されている鬼面。2023年3月撮影。", credit: "鬼の館の展示、Kyotohippie / Wikimedia Commons、CC BY-SA 4.0", sourceUrl: "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B9_5.jpg", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" },
@@ -280,8 +280,8 @@ export const stationAccess: Record<string, { href: string; route: string; method
     },
     {
       "href": "/iwate/dokokani-iwatenumakunai-yuhazu-1night-2days/",
-      "route": "いわて沼宮内駅 → 旅館笹相",
-      "method": "徒歩"
+      "route": "いわて沼宮内駅 → 御堂駅 → 弓弭の泉",
+      "method": "IGRいわて銀河鉄道・徒歩（5〜10月）"
     },
     {
       "href": "/iwate/dokokani-iwatenumakunai-okunakayama-1night-2days/",

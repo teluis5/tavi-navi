@@ -1,51 +1,161 @@
 ---
-title: "どこかにビューーン！いわて沼宮内駅から北上川源泉を訪ねる1泊2日"
-description: "駅近くに泊まり、御堂観音の弓弭の泉を訪ねる水辺の旅。"
+title: "どこかにビューーン！岩手町で石神の丘と弓弭の泉へ｜1泊2日"
+description: "いわて沼宮内駅から徒歩とIGRで、石神の丘美術館と北上川の源泉とされる弓弭の泉を巡る1泊2日。参考時刻と徒歩約60分の条件を先に確認します。"
 pubDate: 2026-12-05
+updatedDate: 2026-12-13
+heroImageAsset: "iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg"
+heroImageAlt: "道の駅石神の丘の建物と駐車場（2014年10月撮影）"
 lang: "ja"
 pref: "iwate"
 category: "モデルコース"
-season: "通年"
+season: "5〜10月（雪のない時期を想定）"
 departure: "tokyo"
 duration: "1泊2日"
-tags: ["どこかにビューーン！", "いわて沼宮内駅", "北上川", "弓弭の泉"]
+tags: ["どこかにビューーン！", "いわて沼宮内駅", "石神の丘美術館", "御堂駅", "弓弭の泉", "1泊2日", "車なし"]
 draft: false
 ---
-import TourismPhoto from '../../components/TourismPhoto.astro';
-import regionalPhoto from '../blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/find47_mMKai.jpg';
+import michinoekiPhoto from '../blog/iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg';
+import michinoekiPhotoMeta from '../blog/iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg.source.json';
+import yuhazuPhoto from '../blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/yuhazu-spring.jpg';
+import yuhazuPhotoMeta from '../blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/yuhazu-spring.jpg.source.json';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 
-東北を流れる北上川の源泉とされる弓弭の泉へ。御堂観音の境内で水の流れと地域に伝わる物語に触れます。
+いわて沼宮内駅を起点に、1日目は石神の丘美術館と道の駅、2日目はIGRで御堂駅へ移動して弓弭の泉を訪ねる徒歩中心の1泊2日です。東京07:32発・いわて沼宮内10:00着、帰路15:32発という**2026年12月時点の参考列車**なら行程を組めます。実際の「どこかにビューーン！」の指定列車や旅行日の時刻を保証するものではありません。
 
-<TourismPhoto src={regionalPhoto} alt="盛岡市玉山から望む岩手山" caption="盛岡市玉山から9月に撮影した岩手山。撮影地は弓弭の泉の行程に含まれません。" credit="岩手山／intiraymi7（FIND/47・リサイズ）" creditUrl="https://find47.jp/ja/i/mMKai.html" />
+<TrainCondition title="この1泊2日コースの成立条件" text="参考時刻は2026年12月に確認した現行ダイヤです。2027年5〜10月の新幹線・IGR時刻と指定列車は未確認です。御堂駅から泉まではGoogle マップの徒歩経路を参考に片道約60分を見込みます。指定列車の到着・帰路やIGRの接続が合わない場合は、無理に詰めず旅行日を変えるか2泊3日を検討してください。積雪・荒天時は徒歩を強行しません。" />
 
-写真は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) に基づき、サイズを調整しています。
+## 1泊2日の行程
 
-<TrainCondition text="東京〜いわて沼宮内は指定された直通新幹線。御堂駅まではIGRいわて銀河鉄道の別運賃が必要です。御堂駅から泉までは徒歩約30分。往復の列車時刻と天候を確認し、積雪時はタクシーも検討します。" />
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: "東京駅 → いわて沼宮内駅 → 石神の丘美術館 → 宿",
+    subtitle: "以下は2026年12月に確認した参考時刻です。実際の指定列車で置き換えてください。",
+    steps: [
+      {
+        title: "東京からいわて沼宮内へ",
+        time: "参考例：東京07:32発 → いわて沼宮内10:00着（はやぶさ3号）",
+        icon: "🚄",
+        points: ["到着後はまず荷物を駅のコインロッカーへ。ロッカーはIGRの駅設備にありますが、空きとサイズは当日確認してください。使えない場合に備え、宿にチェックイン前の荷物預かりを頼めるか事前に問い合わせます。"],
+        links: [{ label: "JR東日本・はやぶさ3号の停車駅時刻", href: "https://timetables.jreast.co.jp/2612/train/110/111131.html" }, { label: "IGR・いわて沼宮内駅の設備", href: "https://igr.jp/station/iwatenumakunai/" }],
+        transitDetail: {
+          method: "徒歩",
+          route: "いわて沼宮内駅 → 道の駅石神の丘",
+          specs: ["徒歩約20分の計画。駅からの所要時間は案内元により約10〜20分の差があります"],
+          links: [{ label: "岩手町・道の駅へのアクセス", href: "https://town.iwate.iwate.jp/town/accessmap/michinoeki/" }, { label: "岩手県公式観光サイト・道の駅石神の丘", href: "https://iwatetabi.jp/spots/5938/" }]
+        }
+      },
+      {
+        title: "道の駅石神の丘で早めの昼食",
+        time: "10:00着の例：駅から徒歩約20分、10:30以降に食事",
+        icon: "🍴",
+        image: michinoekiPhoto,
+        imageCredit: "写真提供：アラツク／Wikimedia Commons（CC BY-SA 4.0、2014年撮影）",
+        imageMetadata: michinoekiPhotoMeta,
+        points: ["岩手町案内は駅から徒歩約10分、県観光サイトは約20分と案内しています。この記事では歩道や信号待ちの余裕を含め、片道約20分で計画します。レストランは10:30〜18:00、ラストオーダー17:30。春みどり塩ラーメン、やまと豚、岩手めんこい黒牛などが公式に紹介されていますが、提供品は来店日に確認してください。", "夕食・翌朝食もここで必ず買えるとは限りません。宿周辺の店は限られるため、素泊まりプランなら営業中の食事先を事前に確保するか、食料を準備してからチェックインします。"],
+        transitDetail: {
+          method: "徒歩",
+          route: "道の駅石神の丘 → 石神の丘美術館",
+          specs: ["隣接施設間を徒歩で移動。屋外展示の園路は起伏や天候に合わせて歩く"],
+          links: [{ label: "石神の丘美術館・開館時間と観覧料", href: "https://ishigami-iwate.jp/aboutus/access" }, { label: "花とアートの森・散策マップ", href: "https://ishigami-iwate.jp/flower-and-art-forest-map" }]
+        }
+      },
+      {
+        title: "石神の丘美術館〈花とアートの森〉",
+        time: "11:30〜13:45（約2時間15分の計画枠）",
+        icon: "🖼️",
+        points: ["館内の企画展示と屋外展示を鑑賞します。〈花とアートの森〉を一周する目安は20〜60分、1〜1.5km。展示替え中は企画ギャラリーが休室するため、訪問日の展示を確認してください。", "美術館は9:00〜17:00、最終入館16:30。月曜休館（月曜が祝日の場合は翌日休館）、年末年始休。4〜10月の〈花とアートの森〉は一般500円で、支払いは現金のみです。"],
+        transitDetail: {
+          method: "徒歩",
+          route: "石神の丘美術館 → いわて沼宮内駅 → モビリタコート岩手",
+          specs: ["13:45ごろ出発。美術館から駅へ徒歩約20分、荷物回収に5〜10分、駅から宿へ徒歩約15分。14:30ごろ到着し、15:00のチェックインまで約30分の余裕を計画"],
+          links: [{ label: "モビリタコート岩手・施設案内", href: "https://www.iwate.mobilita-court.com/facility/" }, { label: "モビリタコート岩手・予約方法", href: "https://www.iwate.mobilita-court.com/howtouse/" }, { label: "楽天トラベル・宿の基本情報", href: "https://travel.rakuten.co.jp/HOTEL/184732/184732_std.html" }]
+        }
+      },
+      {
+        title: "モビリタコート岩手にチェックイン",
+        time: "14:30ごろ到着見込み。チェックインは15:00から",
+        icon: "🧳",
+        points: ["モビリタコート岩手はチェックイン15:00〜、チェックアウト10:00。予約は公式サイトから行えます。", "楽天トラベル掲載の素泊まりプランを選ぶ場合、夕食・朝食は付きません。客室には冷蔵庫や電子レンジ、調理器具があります。食事の調達先が少ないため、夕食・翌朝食を前もって手配してください。"],
 
-岩手町、IGR、宿の案内をもとにしています（2026年12月5日確認）。
+      }
+    ]
+  },
+  {
+    dayNumber: 2,
+    title: "モビリタコート岩手 → 御堂駅 → 弓弭の泉 → 東京駅",
+    subtitle: "御堂駅から泉までは片道約60分の徒歩計画。5〜10月の、日没までに往復できる日を想定しています。",
+    steps: [
+      {
+        title: "宿からいわて沼宮内駅を経て御堂駅へ",
+        time: "チェックアウト10:00まで。参考例：IGR いわて沼宮内10:48発 → 御堂10:53着",
+        icon: "🎒",
+        points: ["朝食を済ませ、荷物を持って駅へ。素泊まりなら前日までに食事を用意します。", "IGRの運賃は新幹線と別です。行きは、いわて沼宮内駅で御堂までの乗車券を用意してください。IGR線ではICカードを使えず、御堂駅に自動券売機もありません。帰りの御堂14:43発はワンマン列車の例です。乗車時に整理券を取り、いわて沼宮内駅で降りるときに現金で精算します。小銭を準備し、降車方法は車内放送に従ってください。"],
+        transitDetail: {
+          method: "徒歩",
+          route: "御堂駅 → 御堂観音堂・弓弭の泉",
+          specs: ["10:53着後、11:10ごろ出発。片道約4.1km・約60分を見込む計画"],
+          links: [{ label: "岩手町・弓弭の泉アクセス", href: "https://town.iwate.iwate.jp/town/accessmap/yuhazunoizumi/" }, { label: "Google マップ・御堂駅からの徒歩経路", href: "https://www.google.com/maps/dir/?api=1&origin=%E5%BE%A1%E5%A0%82%E9%A7%85&destination=%E5%BC%93%E5%BC%AD%E3%81%AE%E6%B3%89" }, { label: "IGR・御堂駅の設備と時刻表", href: "https://igr.jp/station/mido/" }]
+        }
+      },
+      {
+        title: "御堂駅から御堂観音堂・弓弭の泉へ歩く",
+        time: "11:10ごろ出発 → 12:10ごろ到着（片道約60分の計画）",
+        icon: "🚶",
+        points: ["岩手町の案内では駅から徒歩約30分ですが、Google マップの徒歩経路では約4.1km・約59分です。この記事は長い方を採用し、約60分で計画します。", "御堂駅にタクシー乗り場はありません。積雪・凍結・荒天時は歩かず、訪問時期を変更してください。"],
+        imageLayout: "native",
+        images: [{ image: yuhazuPhoto, alt: "木の手すりに囲まれた弓弭の泉と周囲の緑", imageCredit: "写真提供：楽天トラベル", imageMetadata: yuhazuPhotoMeta }],
 
-## 1日目：いわて沼宮内に泊まる
+      },
+      {
+        title: "御堂観音堂と弓弭の泉を見学",
+        time: "12:10〜12:55（45分の見学枠）",
+        icon: "💧",
+        points: ["御堂観音堂の境内にある泉を訪ねます。源義家が弓弭で岩を突いたところ清水が湧いたという話は、町に伝わる伝承として紹介されています。", "飲料水と軽食は御堂駅を出る前に準備してください。見学後は徒歩約60分で御堂駅へ戻ります。"],
+        links: [{ label: "岩手町・北上川源泉の紹介", href: "https://town.iwate.iwate.jp/town/towninfo/about-iwatemachi/" }],
+        transitDetail: {
+          method: "徒歩・IGRいわて銀河鉄道",
+          route: "弓弭の泉 → 御堂駅 → いわて沼宮内駅",
+          specs: ["12:55ごろ泉を出発し、徒歩約60分で御堂駅へ。14:43発 → いわて沼宮内14:47着の参考例。列車まで約48分、到着から新幹線までは45分を計画"],
+          links: [{ label: "IGR・御堂駅", href: "https://igr.jp/station/mido/" }, { label: "IGR時刻表（2026年3月14日改正）", href: "https://igr.jp/wp-content/themes/igr/assets/pdf/20260314timetable.pdf" }, { label: "IGR・無人駅から乗るときの案内", href: "https://igr.jp/help/qanda/" }, { label: "IGR・ワンマン列車の利用案内", href: "https://igr.jp/guide/" }]
+        }
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → いわて沼宮内駅 → 旅館笹相', steps: [
-  { title: '指定新幹線でいわて沼宮内駅へ', points: ['翌日のIGR往復と新幹線の接続を確認。'], transitDetail: { method: '徒歩', route: 'いわて沼宮内駅 → 旅館笹相', specs: ['徒歩約3分。'] }, links: [{ label: '岩手町：旅館笹相', href: 'https://town.iwate.iwate.jp/town/accessmap/sasaso-2/' }] },
-  { title: '旅館笹相に宿泊', points: ['空き・食事条件を予約時に確認。'] }
-]}]} />
+      },
 
-## 2日目：北上川の源泉へ
+      {
+        title: "いわて沼宮内駅から東京へ",
+        time: "参考例：はやぶさ28号 いわて沼宮内15:32発 → 東京18:04着",
+        icon: "🚄",
+        points: ["IGR到着から新幹線発車までは45分の接続例です。IGRの遅延、旅行日の新幹線指定列車、発車時刻を実際の乗車日で確認してください。"],
+        links: [{ label: "JR東日本・はやぶさ28号の停車駅時刻", href: "https://timetables.jreast.co.jp/2612/train/010/010091.html" }]
 
-<TravelTimeline days={[{ dayNumber: 2, title: 'いわて沼宮内駅 → 御堂駅 → 弓弭の泉 → いわて沼宮内駅', steps: [
-  { title: 'IGRで御堂駅へ', points: ['指定新幹線とは別の鉄道を利用し、帰りの列車を先に確認します。'], transitDetail: { method: 'IGRいわて銀河鉄道・徒歩', route: 'いわて沼宮内駅 → 御堂駅 → 弓弭の泉', specs: ['御堂駅から徒歩約30分。IGRは別運賃。'] }, links: [{ label: '岩手町：弓弭の泉の交通', href: 'https://town.iwate.iwate.jp/town/accessmap/yuhazunoizumi/' }, { label: 'IGR：御堂駅', href: 'https://igr.jp/station/mido/' }] },
-  { title: '御堂観音と弓弭の泉', duration: '散策の目安 45分', points: ['観音堂の境内にある泉を訪ね、源義家にまつわる伝承を知ります。参拝や見学の案内に従います。'], transitDetail: { method: '徒歩・IGRいわて銀河鉄道', route: '弓弭の泉 → 御堂駅 → いわて沼宮内駅', specs: ['歩行と列車待ちを見込み、指定新幹線に余裕を取る。'] }, links: [{ label: '岩手町：北上川源泉の紹介', href: 'https://town.iwate.iwate.jp/town/towninfo/about-iwatemachi/' }] },
-  { title: 'いわて沼宮内駅から指定列車で帰る', points: ['宿に荷物を預けた場合は受け取り時間を確保。'] }
-]}]} />
+      }
+    ]
+  }
+]} />
 
-## 費用と条件
+## この行程で確認しておきたいこと
 
-新幹線のJRE POINTに加え、IGR往復、宿泊・食事代が必要です。悪天候や列車が合わない場合はタクシーの往復と料金を事前に相談します。
+- **対象時期**：徒歩区間の安全を考え、雪のない5〜10月を想定しています。積雪・凍結・強い雨・暑さがある日は泉まで歩かず、日程を変更してください。
+- **美術館**：月曜（祝日の場合は翌日）と年末年始は休館です。展示替えで企画ギャラリーが休むこともあります。休館日に当たる場合はこの1泊2日案をそのまま使わないでください。
+- **道のり**：御堂駅から泉までの徒歩時間には、町の案内「約30分」とGoogle マップの「約59分」で差があります。この記事は約60分を採用しています。道路・歩道を事前確認し、歩行に不安があれば訪問を見送ってください。
+- **駅の設備**：御堂駅にタクシー乗り場・コインロッカーはありません。徒歩往復を前提にできない場合、予約なしのタクシーを代替案にしないでください。
+- **宿と食事**：モビリタコート岩手のチェックインは15:00から、チェックアウトは10:00まで。素泊まりプランでは朝夕食の用意が必要です。予約時に最新の食事・設備・受付方法を確認してください。
+- **列車と泊数**：本文の列車は時刻の考え方を示す参考例です。実際の指定列車・IGR時刻で乗り継げない場合、行程を詰めず、旅行日を変えるか2泊3日を検討してください。泊数を増やす場合もIGRの運行日と泉までの徒歩条件を再確認します。
+- **費用**：新幹線の「どこかにビューーン！」に加え、IGRの往復運賃、宿泊費、食事代、美術館観覧料が必要です。IGR運賃・宿泊料金は旅行日と予約条件で変わるため、合計額は記載していません。
 
-<TransitBookingHub destination="岩手町" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" />
+## 公式情報・参考時刻
+
+各ページは2026年12月13日に確認しました。時刻は2026年12月時点の参考例で、2027年5〜10月の列車・指定便を保証しません。
+
+- 新幹線：[はやぶさ3号（東京→いわて沼宮内）](https://timetables.jreast.co.jp/2612/train/110/111131.html)、[はやぶさ28号（いわて沼宮内→東京）](https://timetables.jreast.co.jp/2612/train/010/010091.html)
+- IGR：[いわて沼宮内駅](https://igr.jp/station/iwatenumakunai/)、[御堂駅](https://igr.jp/station/mido/)、[2026年3月14日改正時刻表](https://igr.jp/wp-content/themes/igr/assets/pdf/20260314timetable.pdf)
+- 徒歩・施設：[岩手町・弓弭の泉アクセス](https://town.iwate.iwate.jp/town/accessmap/yuhazunoizumi/)、[岩手町・弓弭の泉の紹介](https://town.iwate.iwate.jp/town/towninfo/about-iwatemachi/)、[石神の丘美術館](https://ishigami-iwate.jp/aboutus/access)、[道の駅石神の丘](https://isigaminooka.jp/guide/guidance/)
+- 宿：[モビリタコート岩手・施設案内](https://www.iwate.mobilita-court.com/facility/)、[公式予約方法](https://www.iwate.mobilita-court.com/howtouse/)、[楽天トラベル掲載情報](https://travel.rakuten.co.jp/HOTEL/184732/184732_std.html)
+- 写真：[弓弭の泉の写真・楽天トラベル](https://kanko.travel.rakuten.co.jp/iwate/spot/S3000076_photo.html)。写真提供：楽天トラベル。
+
+<TransitBookingHub destination="岩手町" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" transportType="transit" showExperience={false} />
 
 [いわて沼宮内駅ガイドへ戻る](/special/dokokanibyun/station/iwatenumakunai/)

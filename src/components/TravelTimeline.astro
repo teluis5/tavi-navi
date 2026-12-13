@@ -27,6 +27,7 @@ export interface TimelineTransitDetail {
 
 export interface TimelinePhotoItem {
   image: string | ImageMetadata;
+  alt?: string;
   caption?: string;
   imageCredit?: string;
   imageMetadata?: PhotoMetadata;
@@ -60,7 +61,7 @@ export interface TimelineStep {
   video?: { youtubeId: string; title: string };
   imageCredit?: string;   // 写真クレジット提供元（例: "秋田県観光連盟"）
   images?: (string | ImageMetadata | TimelinePhotoItem)[]; // 単一箇所での複数写真
-  imageLayout?: 'carousel' | 'grid-2' | 'grid-3' | 'pip'; // 写真のレイアウト形式（pip: ピクチャーインピクチャ、メイン大＋右上に子写真小）
+  imageLayout?: 'native' | 'carousel' | 'grid-2' | 'grid-3' | 'pip'; // native: 元画像の大きさを保って表示
   desc?: string;
   points?: string[];      // 箇条書きポイント（最大2〜3行）
   links?: { label: string; href: string }[];

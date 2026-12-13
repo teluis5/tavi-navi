@@ -1,0 +1,55 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "rakuten_yuhazu_spring_3000076_3252_1",
+  "creator": "楽天トラベル",
+  "creditText": "写真提供：楽天トラベル",
+  "sourceUrl": "https://kanko.travel.rakuten.co.jp/iwate/spot/S3000076_photo.html",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/kanko/thumb/3000076_3252_1.jpg",
+  "retrievedAt": "2026-12-13",
+  "provider": {
+    "official_url": "https://kanko.travel.rakuten.co.jp/iwate/spot/S3000076_photo.html",
+    "nameJa": "楽天トラベル"
+  },
+  "subject": {
+    "prefecture": "岩手県",
+    "region": "岩手町",
+    "photographedAt": null,
+    "titleJa": "北上川源泉・弓弭の泉",
+    "city": "岩手町"
+  },
+  "specs": {
+    "width": 200,
+    "fileSizeBytes": 17054,
+    "sha256": "6E01A306638150C4B79F5B196638B11A26C0B5010F5698CA5A5507272A59681A",
+    "filename": "yuhazu-spring.jpg",
+    "height": 150
+  },
+  "rights": {
+    "creditNotice": "写真提供：楽天トラベル",
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "authorizationBasis": "ユーザーの明示指示（2026-12-13）：楽天の写真はすべて許諾済みとして扱う",
+    "creditRequired": true
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "terms_url": "https://travel.rakuten.co.jp/",
+    "purpose": "弓弭の泉の現地写真として岩手町のモデルコース記事に掲載"
+  },
+  "blogCredit": {
+    "policyVerifiedAt": "2026-12-13",
+    "policyVerified": true,
+    "policyNotes": "ユーザーの明示指示（2026-12-13）：楽天の写真はすべて許諾済みとして扱う。",
+    "needsReview": false,
+    "usageAuthorizationVerified": true,
+    "requiredNotice": "写真提供：楽天トラベル"
+  },
+  "i18n": {
+    "ja": {
+      "caption": "御堂観音堂の境内にある弓弭の泉（写真提供：楽天トラベル）",
+      "credit": "楽天トラベル",
+      "alt": "木の手すりに囲まれた弓弭の泉と周囲の緑"
+    }
+  }
+}

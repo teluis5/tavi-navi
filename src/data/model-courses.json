@@ -1385,5 +1385,16 @@
     "storeIds": [],
     "hotelIds": [],
     "routeIds": []
+  },
+  {
+    "id": "iwate-dokokani-iwatenumakunai-yuhazu-1night-2days",
+    "stationId": "iwatenumakunai",
+    "nights": 1,
+    "transportModes": ["shinkansen", "train", "walk"],
+    "themes": ["自然", "地域史", "伝承", "水源", "車なし", "1泊2日"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": [],
+    "routeIds": []
   }
 ]
