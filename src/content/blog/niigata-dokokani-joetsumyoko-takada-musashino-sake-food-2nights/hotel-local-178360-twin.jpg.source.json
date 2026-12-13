@@ -1,0 +1,43 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "rakuten_hotel_178360_twin",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/178360/gallery.html",
+  "imageSourceUrl": "https://trvimg.r10s.jp/share/image_up/178360/origin/edb40bd5570b739a6d2a7e39eb45f46d0af4b256.47.9.26.3.jpg?fit=inside%7C888:498",
+  "retrievedAt": "2026-12-14",
+  "provider": {
+    "nameJa": "楽天トラベル",
+    "official_url": "https://travel.rakuten.co.jp/HOTEL/178360/gallery.html"
+  },
+  "subject": {
+    "titleJa": "スーパーホテル上越妙高駅西口のツインルーム"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "楽天トラベルの全宿泊施設写真について利用許諾取得済みとのユーザー確認"
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "対象宿泊施設の紹介",
+    "terms_url": "https://travel.rakuten.co.jp/HOTEL/178360/gallery.html"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false,
+    "policyVerifiedAt": "2026-12-14",
+    "policyNotes": "楽天トラベルの施設番号178360と写真一覧「部屋」の16番を照合。楽天トラベル画像の利用承認を確認済み。"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "スーパーホテル上越妙高駅西口の幅100cmのベッドを2台備えたツインルーム",
+      "caption": "ツインルームの客室例。幅100cmのベッドが2台並びます（写真提供：楽天トラベル）",
+      "credit": "楽天トラベル"
+    }
+  }
+}

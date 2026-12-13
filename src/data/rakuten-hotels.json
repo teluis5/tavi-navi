@@ -1922,5 +1922,26 @@
       "src/content/blog/yamagata-dokokani-yonezawa-sake-1night-2days/hotel-local-27911-sake.jpg"
     ],
     "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "178360",
+    "name": "天然温泉　関山の湯　スーパーホテル上越妙高駅西口",
+    "categories": [
+      "天然温泉ホテル",
+      "ビジネスホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00910744/",
+    "jalanUrl": "https://www.jalan.net/yad387098/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/178360/178360.jpg",
+    "localImagePaths": [
+      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-178360-twin.jpg",
+      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-178360-bath.jpg",
+      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-178360-breakfast.jpg"
+    ],
+    "imageLayout": "carousel"
   }
 ]
