@@ -4,13 +4,13 @@ displayTitle: "三内丸山遺跡"
 subtitle: "6本の柱を見上げて、足元に残る穴から縄文の建物を考える。"
 description: "青森の三内丸山遺跡で、大型掘立柱建物と竪穴建物、縄文ビッグウォールを写真で紹介。40分・70分の見学例、冬季に見られない遺構、観覧料、新青森駅と青森駅からのバスをまとめました。"
 tags: ["青森市", "三内丸山遺跡", "縄文時遊館", "さんまるミュージアム", "新青森駅", "世界遺産", "車なし"]
-heroImageAlt: "三内丸山遺跡の草地に立つ6本の太い柱を横木でつないだ復元建物と、奥に見える草ぶきの建物"
+heroImageAlt: "三内丸山遺跡で、草地の左に6本の柱を組んだ復元建物、右に大きな草ぶきの建物が並んでいる"
 pubDate: 2026-12-14
 lang: "ja"
 pref: "aomori"
 category: "観光スポット"
 season: "通年"
-heroImageAsset: "aomori-sannai-maruyama/aomori_7254.webp"
+heroImageAsset: "aomori-sannai-maruyama/aomori_7250.webp"
 draft: false
 ---
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -21,6 +21,8 @@ import SpotFaq from '../../components/SpotFaq.astro';
 import SpotInfoBox from '../../components/SpotInfoBox.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import ConclusionBox from '../../components/ConclusionBox.astro';
+import pillars from '../blog/aomori-sannai-maruyama/aomori_7254.webp';
+import pillarCredit from '../blog/aomori-sannai-maruyama/aomori_7254.webp.source.json';
 import photo1 from '../blog/aomori-sannai-maruyama/aomori_7253.webp';
 import credit1 from '../blog/aomori-sannai-maruyama/aomori_7253.webp.source.json';
 import photo2 from '../blog/aomori-sannai-maruyama/aomori_7251.webp';
@@ -38,7 +40,11 @@ import credit3 from '../blog/aomori-sannai-maruyama/aomori_7255.webp.source.json
 
 ## 6本の柱は、何を支えていたのか
 
-「時遊トンネル」を抜けて屋外へ。大きな柱が目に入ったら、まずは柱と柱の間にどれだけ空間があるかに注目してみてください。
+<SpotEditorial layout="wide" photos={[
+  { src: pillars, credit: pillarCredit.creditText, creditUrl: pillarCredit.sourceUrl, alt: "足元から見上げた大型掘立柱建物。太い柱の間を横木がつなぎ、その上に細い木が隙間なく並んでいる", caption: "近くから見上げると、横木を重ねた様子や、柱の太さがよく分かります。" }
+]}>
+  <p>「時遊トンネル」を抜けて屋外へ。少し離れたところからは、隣の草ぶき屋根と高さを比べてみましょう。柱のそばまで来たら、今度は柱と柱の間に広がる空間に注目です。</p>
+</SpotEditorial>
 
 発掘で見つかった柱穴は、直径も深さも約2m。穴の間隔は4.2mずつで、中には太さが直径約1mもあるクリの柱が残っていました。この規模と並び方を手がかりに、6本の柱を長方形に配した建物の姿が復元されています。
 
