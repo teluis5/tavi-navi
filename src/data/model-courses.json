@@ -553,6 +553,17 @@
     "routeIds": []
   },
   {
+    "id": "iwate-dokokani-mizusawaesashi-space-2nights-3days",
+    "stationId": "mizusawaesashi",
+    "nights": 2,
+    "transportModes": ["shinkansen", "taxi", "walk"],
+    "themes": ["天文", "宇宙", "観測史", "車なし", "タクシー事前予約"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["147636"],
+    "routeIds": []
+  },
+  {
     "id": "iwate-dokokani-morioka-asabiraki-2nights-3days",
     "stationId": "morioka",
     "nights": 2,

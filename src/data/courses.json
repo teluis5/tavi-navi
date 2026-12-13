@@ -266,10 +266,10 @@
   {
     "id": "station-course-mizusawaesashi-3",
     "stationId": "mizusawaesashi",
-    "nights": 1,
-    "title": "奥州宇宙遊学館を訪ねる",
-    "description": "1泊2日・バスまたはタクシー",
-    "url": "/iwate/dokokani-mizusawaesashi-space-1night-2days/",
+    "nights": 2,
+    "title": "奥州宇宙遊学館と観測の歴史をたどる",
+    "description": "2泊3日・往復タクシーの事前確約が条件",
+    "url": "/iwate/dokokani-mizusawaesashi-space-2nights-3days/",
     "order": 3
   },
   {

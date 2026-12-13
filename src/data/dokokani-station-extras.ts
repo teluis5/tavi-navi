@@ -335,9 +335,9 @@ export const stationAccess: Record<string, { href: string; route: string; method
       "method": "路線バスまたはタクシー"
     },
     {
-      "href": "/iwate/dokokani-mizusawaesashi-space-1night-2days/",
-      "route": "水沢江刺駅 → 水沢駅周辺",
-      "method": "路線バスまたはタクシー"
+      "href": "/iwate/dokokani-mizusawaesashi-space-2nights-3days/",
+      "route": "水沢江刺駅 → ホテルルートイン奥州",
+      "method": "往復タクシーを事前確約"
     }
   ],
   "kurikomakogen": [
