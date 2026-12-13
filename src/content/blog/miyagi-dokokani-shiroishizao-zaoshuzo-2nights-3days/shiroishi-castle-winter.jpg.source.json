@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "miyagi_050058-2",
+  "creator": "宮城県観光戦略課",
+  "creditText": "写真提供：宮城県観光戦略課",
+  "sourceUrl": "https://digi-photo.pref.miyagi.jp/photo/050058-2/",
+  "provider": {
+    "nameJa": "宮城県観光戦略課",
+    "libraryName": "みやぎデジタルフォトライブラリー",
+    "official_url": "https://digi-photo.pref.miyagi.jp/photo/050058-2/"
+  },
+  "license": "みやぎデジタルフォトライブラリー利用規約",
+  "licenseUrl": "https://digi-photo.pref.miyagi.jp/privacypolicy/",
+  "derivative": "公式原本のJPEGを無加工で掲載。リサイズ・切り抜き・色調補正・再圧縮なし。",
+  "caption": "雪をかぶった白石城の天守と石垣",
+  "subjectTitle": "No.050058 白石城（冬）",
+  "originalPath": "photos/miyagi/miyagi_050058-2.jpg",
+  "specs": {
+    "filename": "miyagi_050058-2.jpg",
+    "width": 2560,
+    "height": 1920,
+    "fileSizeBytes": 2163050,
+    "sha256": "458098a1b2c58b801a790a5f545041cc6c863f07848acef9da8652a0e5f1ad34"
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "miyagi/miyagi_050058-2.jpg",
+    "sizeBytes": 2163050,
+    "modifiedTimeNs": 1795579758095000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "usageAuthorizationVerified": true,
+  "rights": {
+    "termsUrl": "https://digi-photo.pref.miyagi.jp/privacypolicy/",
+    "purposeRestriction": "宮城県の観光PR目的のみ",
+    "creditRequired": true,
+    "editingRequiresReview": true,
+    "repeatedUseRequiresRedownload": true,
+    "creditNotice": "写真提供：宮城県観光戦略課"
+  },
+  "rightsEvidence": {
+    "checkedAt": "2026-12-14",
+    "sourceFilePage": "https://digi-photo.pref.miyagi.jp/photo/050058-2/",
+    "downloadUrl": "https://digi-photo.pref.miyagi.jp/wp-content/uploads/2023/03/050058.jpg",
+    "downloadedOn": "2026-12-14",
+    "sourceSha256": "458098a1b2c58b801a790a5f545041cc6c863f07848acef9da8652a0e5f1ad34",
+    "usageScope": "tavi-naviの白石蔵王駅から白石市内の観光を紹介する記事での1回の掲載。",
+    "reuse": "再使用はその都度ダウンロード。加工時は事前に宮城県観光戦略課の掲載内容確認が必要。",
+    "verification": "2026-12-13の利用承認の個別JSONと固定台帳で原本の相対パス・バイト数・更新日時が一致。記事掲載用に再ダウンロードし、利用承認済みの原本とのバイト単位の同一性、SHA-256、個別詳細、出典表記を確認。"
+  },
+  "notes": "宮城県白石市。冬の景観例。訪問日の積雪を保証しない。 画像の直下に「写真提供：宮城県観光戦略課」と表示すること。"
+}
