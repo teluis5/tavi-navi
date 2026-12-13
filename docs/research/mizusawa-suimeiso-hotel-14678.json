@@ -1,0 +1,154 @@
+{
+  "checkedOn": "2026-12-14",
+  "scope": "水沢江刺の2泊3日記事で連泊する宿の登録準備。recordは宿台帳の1行、priceRecordは共通価格のhotels[\"14678\"]用。実台帳・記事は今回の作業の対象外。",
+  "record": {
+    "hotelNo": "14678",
+    "name": "水沢　翠明荘＜岩手県＞",
+    "categories": [
+      "大浴場付きホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00901745/",
+    "jalanUrl": "https://www.jalan.net/yad315326/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14678/14678.jpg",
+    "localImagePaths": [
+      "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-room.jpg",
+      "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-hatto.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  "identity": {
+    "address": "〒023-0053 岩手県奥州市水沢大手町5-33",
+    "phone": "0197-25-3311",
+    "facilityUrl": "https://travel.rakuten.co.jp/HOTEL/14678/14678.html",
+    "detail": "https://hotel.travel.rakuten.co.jp/hinfo/14678/detail/",
+    "municipality": "https://www.city.oshu.iwate.jp/kanko/osusume/1/3/1984.html",
+    "association": "https://www.iwate-navi.jp/961",
+    "associationBranch": "https://oshu-yado.net/suimeiso/",
+    "yahooAccess": "https://travel.yahoo.co.jp/00901745/access/",
+    "jalanAccess": "https://www.jalan.net/yad315326/access/",
+    "check": "楽天の施設詳細と奥州市・県旅館ホテル生活衛生同業組合の所在地・電話番号が一致。Yahoo!とじゃらんは個別施設ページで宿名と所在地が一致。一休の個別施設は未確認のためnull。",
+    "category": "県旅館ホテル生活衛生同業組合と奥州支部は旅館、楽天の宿の注目ポイントはビジネスホテル。共通8分類では大浴場付きホテル。記事では畳に布団を敷く和室、共同浴場・共同トイレ、はっと汁の朝食を紹介し、天然温泉とは表記しない。"
+  },
+  "primaryPhoto": {
+    "url": "https://img.travel.rakuten.co.jp/share/HOTEL/14678/14678.jpg",
+    "httpStatus": 200,
+    "format": "JPEG",
+    "width": 534,
+    "height": 713,
+    "sizeBytes": 76990,
+    "sha256": "84e41b70fd1f82023933462b788c2fbcfc6afeb10dd5cd0a874a67b5235c1b40",
+    "credit": "楽天トラベル",
+    "authorizationBasis": "楽天トラベルの全宿泊施設写真について利用許諾を取得済みとのユーザー確認",
+    "visualCheck": "施設番号と外壁の翠明荘の看板が一致。予約サイトの写真を共通台帳から直接表示。"
+  },
+  "photoSource": "https://travel.rakuten.co.jp/HOTEL/14678/gallery.html",
+  "localPhotos": [
+    {
+      "url": "https://trvimg.r10s.jp/share/image_up/14678/origin/3e0667222abe07f8eaf9977a495901a564de5f24.47.1.26.2.jpg?fit=inside%7C888:498",
+      "httpStatus": 200,
+      "format": "JPEG",
+      "width": 664,
+      "height": 498,
+      "sizeBytes": 169109,
+      "sha256": "d443d45b31d5a97e9d18a781fb6265786533f42cb949262765a32018fd54e0be",
+      "path": "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-room.jpg",
+      "metadataPath": "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-room.jpg.source.json",
+      "metadataSha256": "343d965ed2f8c65b5fc795b3d63f3d08fd55a5fb503437f488587610a348f5ad",
+      "sourceLabel": "和室６畳",
+      "credit": "楽天トラベル",
+      "visualCheck": "対象の朝食付きプラン3929012の禁煙和室6畳（wa6）と画像識別子が一致。窓・机・座布団の配置も一致。号室の指定はできない。"
+    },
+    {
+      "url": "https://trvimg.r10s.jp/share/image_up/14678/origin/be8b8c30935c149e26b2e7eb13efded60fc01f76.47.1.26.2.jpg?fit=inside%7C888:498",
+      "httpStatus": 200,
+      "format": "JPEG",
+      "width": 498,
+      "height": 498,
+      "sizeBytes": 164772,
+      "sha256": "acc607060aa9dd1e70d21a6d42947221d9b2504a890bc2fba3ef1cc8c41b30cb",
+      "path": "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-hatto.jpg",
+      "metadataPath": "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-hatto.jpg.source.json",
+      "metadataSha256": "91daf25401d29170666b64adf55580c5eacef59d89e7e9485d8ffddaa9e7349d",
+      "sourceLabel": "具沢山の岩手県郷土料理「はっと汁」",
+      "credit": "楽天トラベル",
+      "visualCheck": "同館の料理欄のはっと汁を目視し、対象プランの朝食内容と照合。器や一人分の分量、連泊中の献立を保証しない。"
+    }
+  ],
+  "priceRecord": {
+    "twoMeals": {
+      "weekday": 6820,
+      "weekend": 7590
+    },
+    "noMeals": {
+      "weekday": 3960,
+      "weekend": 4730
+    },
+    "sampledAt": "2026-12-14T05:46:13.164239+09:00",
+    "samplePeriod": {
+      "start": "2026-12-16",
+      "end": "2027-03-03"
+    }
+  },
+  "priceEvidence": {
+    "api": "楽天トラベル VacantHotelSearch 20170426",
+    "source": "scripts/update-hotel-prices.py --hotel-id 14678",
+    "method": "2026-12-14に同スクリプトで14678だけをメモリ上の仮レコードとして取り込み、書き込み直前まで実行。共通価格の対象期間に収まる水曜・土曜のみ。既存の全体確認時刻と期間は変更しない。",
+    "sharedCheckedAt": "2026-12-11T14:30:45.581755+09:00",
+    "sharedPeriod": {
+      "start": "2026-12-11",
+      "end": "2027-03-05"
+    },
+    "adults": 2,
+    "rooms": 1,
+    "nights": 1,
+    "unit": "1人1泊の最低額目安（円）。weekdayは水曜、weekendは土曜。朝食だけが付く実際の2連泊の料金と区別する。"
+  },
+  "itineraryPrice": {
+    "url": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/14678?f_nen1=2026&f_tuki1=12&f_hi1=22&f_nen2=2026&f_tuki2=12&f_hi2=24&f_otona_su=2&f_heya_su=1&f_page_no=1",
+    "planId": "3929012",
+    "roomId": "wa6",
+    "plan": "朝ごはんフェスティバル・はっと汁と前沢牛カレー付き朝食",
+    "room": "和室6畳（禁煙）、バス・トイレなし、定員2人",
+    "checkin": "2026-12-22",
+    "checkout": "2026-12-24",
+    "adults": 2,
+    "rooms": 1,
+    "nights": 2,
+    "breakfast": true,
+    "dinner": false,
+    "totalIncludingTaxBeforeDiscountJpy": 21560,
+    "perAdultTwoNightsJpy": 10780,
+    "terms": "入館14〜22時、退館11時。チェックイン時に精算、22〜翌7時は精算不可。朝食は6時開始、8時半最終入店。原則バイキング、個別配膳の場合あり。宿泊人数と料金を最終画面で再確認。",
+    "cancellation": "この検索では12/19 23:59まで取消無料。宿の基本規定では2日前10％、前日50％、当日と無連絡100％。予約画面が優先。",
+    "evidenceFolder": "visualizations/2026/12/12/01a26a1d-970b-76a3-8acc-a9fa4577de7b/mizusawaesashi-lodging-20261214",
+    "evidenceFiles": {
+      "14678-conditions.png": "2c63761418514833850eb4c1d075b783b61144652bf7a60c77b88111d62a01c1",
+      "14678-plan.png": "3d3efbd302b8477259e1b2fe17708cd596080c3360dfbc39b62b47bb966d6b7e",
+      "14678-room.png": "ca0077e6697c056c7a9c1778d45282ad0fd4b098304d94b21602a10b921d4e67",
+      "14678.html": "d9244d162645dfc119b0ab7054c6a19d133c88feae5ebcc36b71f96a86e015f7",
+      "14678.url.txt": "7a8744a230651e6dcf1800b42c25b8fd976a08c751b2ee9a9b8f2ce3811fae98"
+    },
+    "check": "条件・プラン・禁煙6畳の明細・URL・同一画面HTMLを照合。喫煙室、素泊まり、割引案内19,560円は採用しない。空室の確保はしていない。"
+  },
+  "validation": {
+    "rules": [
+      "docs/hotel-catalog.md",
+      ".github/workflows/deploy.yml",
+      "src/data/hotel-local-photos.ts",
+      "src/components/SpotUnit.astro",
+      "src/components/HotelPortalHub.astro",
+      "src/utils/affiliate.ts"
+    ],
+    "layout": "縦長の外観、横長の6畳和室、正方形のはっと汁をこの順にcarouselで表示。記事の宿カードにimage・images・imageLayoutを上書きしない。画像ごとに楽天トラベルと表示。",
+    "booking": "HotelPortalHubがhotelNoから楽天の個別施設リンクを生成し、Yahoo!とじゃらんは実在施設URLを共通変換。外部予約リンクはsponsored。広告リンクをクリックしていない。",
+    "checks": "候補ID重複なし。元画像のURL・施設番号・ハッシュ・形式・被写体・個別出典・クレジット・権利を照合。実際に保存した写真2枚と各source.json、carousel、価格の確認日時と4区分の正値を検証。",
+    "pending": [
+      "実台帳と価格への追加。確認済みの共有期間・日時が変わっていれば再取得。",
+      "記事のカードで番号を参照し、ビルド後に3枚の画像と各出典、スマホ・PCの表示、宿候補切替・予約導線を確認。"
+    ]
+  }
+}

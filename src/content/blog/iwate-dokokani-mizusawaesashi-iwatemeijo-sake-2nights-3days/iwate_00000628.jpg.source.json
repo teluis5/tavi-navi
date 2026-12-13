@@ -1,0 +1,207 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00000628",
+  "asset_id": "iwate_00000628",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00000628",
+    "photoId": "00000628"
+  },
+  "subject": {
+    "photoId": "00000628",
+    "titleJa": "岩手県の郷土料理・はっと汁（すいとん）",
+    "titleEn": "Iwate's Traditional Suiton / Hatto-jiru Dumpling Soup",
+    "title_ja": "すいとん（はっと汁）",
+    "title_en": "すいとん（はっと汁）",
+    "prefecture": "岩手県",
+    "city": "岩手県",
+    "cityEn": "岩手県",
+    "region": "",
+    "area": "岩手県",
+    "categories": [
+      "食・物産品"
+    ],
+    "category": "食・物産品",
+    "declared_size": "jpg:332.31 KB",
+    "rawTitleJa": "すいとん（はっと汁）",
+    "season": "winter",
+    "months": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "gourmet",
+    "environment": "indoor",
+    "primaryEntities": [
+      "はっと汁",
+      "すいとん",
+      "箸",
+      "郷土料理"
+    ],
+    "tags": [
+      "はっと汁",
+      "すいとん",
+      "岩手県",
+      "郷土料理",
+      "ご当地グルメ",
+      "冬の味覚",
+      "汁物",
+      "東北グルメ"
+    ],
+    "tagsEn": [
+      "hattojiru",
+      "suiton",
+      "Iwate",
+      "local cuisine",
+      "Japanese food",
+      "dumpling soup"
+    ]
+  },
+  "specs": {
+    "width": 634,
+    "height": 425,
+    "orientation": "landscape",
+    "aspectRatio": "1.49:1",
+    "fileSizeBytes": 340283,
+    "sha256": "3331747989b7f08ddade959b701fd7f43ab6a3617cc18a1d4382b5c1a136459c",
+    "filename": "iwate_00000628.jpg",
+    "originalFilename": "00000628.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "岩手県の郷土料理・はっと汁（すいとん）（岩手県）- ツルッとした食感のはっと（すいとん）を持ち上げるシズル感あふれる岩手の郷土料理・はっと汁。",
+      "caption": "ツルッとした食感のはっと（すいとん）を持ち上げるシズル感あふれる岩手の郷土料理・はっと汁。（写真提供：公益財団法人 岩手県観光協会）",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Iwate's Traditional Suiton / Hatto-jiru Dumpling Soup - A close-up of smooth and chewy Hatto dumplings being lifted with chopsticks in Iwate's traditional warm soup.",
+      "caption": "A close-up of smooth and chewy Hatto dumplings being lifted with chopsticks in Iwate's traditional warm soup.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00000628.webp",
+    "format": "webp",
+    "width": 634,
+    "height": 425,
+    "fileSizeBytes": 23786,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "ツルッとした食感のはっと（すいとん）を持ち上げるシズル感あふれる岩手の郷土料理・はっと汁。",
+    "descriptionEn": "A close-up of smooth and chewy Hatto dumplings being lifted with chopsticks in Iwate's traditional warm soup.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "close_up",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "bottom",
+      "left"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "appetizing",
+      "nostalgic",
+      "serene"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "ご当地グルメ・郷土料理の紹介",
+      "冬の温かい料理特集",
+      "岩手県の食魅力解説"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "公開規約に指定クレジットの記載を確認できない。著作権は協会または提供者に帰属するため個別に確認。登録・用途・加工条件も別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "iwate/iwate_00000628.jpg",
+    "sizeBytes": 340283,
+    "modifiedTimeNs": 1794236216951000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：公益財団法人 岩手県観光協会",
+  "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+  "derivative": "Original JPEG copied without changes.",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\iwate\\iwate_00000628.jpg"
+}

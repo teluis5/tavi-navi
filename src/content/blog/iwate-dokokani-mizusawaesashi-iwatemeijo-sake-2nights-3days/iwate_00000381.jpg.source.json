@@ -1,0 +1,213 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00000381",
+  "asset_id": "iwate_00000381",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00000381",
+    "photoId": "00000381"
+  },
+  "subject": {
+    "photoId": "00000381",
+    "titleJa": "前沢牛の焼き肉",
+    "titleEn": "Maesawa Beef Yakiniku",
+    "title_ja": "前沢牛１",
+    "title_en": "前沢牛１",
+    "prefecture": "岩手県",
+    "city": "奥州市",
+    "cityEn": "奥州 City",
+    "region": "県南エリア",
+    "area": "県南エリア",
+    "categories": [
+      "食・物産品"
+    ],
+    "category": "食・物産品",
+    "declared_size": "jpg:527.34 KB",
+    "rawTitleJa": "前沢牛１",
+    "season": "all_year",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "gourmet",
+    "environment": "indoor",
+    "primaryEntities": [
+      "前沢牛",
+      "牛肉",
+      "焼肉",
+      "野菜"
+    ],
+    "tags": [
+      "前沢牛",
+      "岩手グルメ",
+      "奥州市",
+      "ブランド牛",
+      "焼肉",
+      "肉料理",
+      "和牛",
+      "ご当地グルメ"
+    ],
+    "tagsEn": [
+      "Maesawa Beef",
+      "Iwate Gourmet",
+      "Wagyu",
+      "Yakiniku",
+      "Japanese Beef"
+    ]
+  },
+  "specs": {
+    "width": 1280,
+    "height": 1024,
+    "orientation": "landscape",
+    "aspectRatio": "5:4",
+    "fileSizeBytes": 539993,
+    "sha256": "d0034e2c83d273d21d62b79c1ff2b789dbfc54230ade01cbdae4eefba91a9ea6",
+    "filename": "iwate_00000381.jpg",
+    "originalFilename": "00000381.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "前沢牛の焼き肉（岩手県）- 見事な霜降りが美しい岩手の誇る高級ブランド牛「前沢牛」。ジューシーで極上の味わいが楽しめる焼肉のひとコマ。",
+      "caption": "見事な霜降りが美しい岩手の誇る高級ブランド牛「前沢牛」。ジューシーで極上の味わいが楽しめる焼肉のひとコマ。（写真提供：公益財団法人 岩手県観光協会）",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Maesawa Beef Yakiniku - A mouth-watering plate of premium Maesawa Beef, Iwate's famous brand of exquisitely marbled Wagyu, ready for yakiniku.",
+      "caption": "A mouth-watering plate of premium Maesawa Beef, Iwate's famous brand of exquisitely marbled Wagyu, ready for yakiniku.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00000381.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 614,
+    "fileSizeBytes": 132776,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "見事な霜降りが美しい岩手の誇る高級ブランド牛「前沢牛」。ジューシーで極上の味わいが楽しめる焼肉のひとコマ。",
+    "descriptionEn": "A mouth-watering plate of premium Maesawa Beef, Iwate's famous brand of exquisitely marbled Wagyu, ready for yakiniku.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "close_up",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "appetizing",
+      "luxury",
+      "vibrant"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "岩手のグルメ紹介",
+      "高級ブランド牛の特集",
+      "焼肉・肉料理の魅力紹介"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "公開規約に指定クレジットの記載を確認できない。著作権は協会または提供者に帰属するため個別に確認。登録・用途・加工条件も別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "iwate/iwate_00000381.jpg",
+    "sizeBytes": 539993,
+    "modifiedTimeNs": 1794232294143000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：公益財団法人 岩手県観光協会",
+  "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+  "derivative": "Original JPEG copied without changes.",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\iwate\\iwate_00000381.jpg"
+}

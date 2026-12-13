@@ -1,5 +1,24 @@
 [
   {
+    "hotelNo": "14678",
+    "name": "水沢　翠明荘＜岩手県＞",
+    "categories": [
+      "大浴場付きホテル"
+    ],
+    "yahooUrl": "https://travel.yahoo.co.jp/00901745/",
+    "jalanUrl": "https://www.jalan.net/yad315326/",
+    "ikyuUrl": null,
+    "sourceArticles": [
+      "src/content/articles/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days.mdx"
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14678/14678.jpg",
+    "localImagePaths": [
+      "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-room.jpg",
+      "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-hatto.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
     "hotelNo": "128566",
     "name": "角館温泉　花葉館",
     "categories": [
