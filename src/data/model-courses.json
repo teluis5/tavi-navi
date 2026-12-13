@@ -188,13 +188,12 @@
     "themes": [
       "酒蔵",
       "地酒",
-      "城跡",
       "温泉",
       "食事"
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["8656", "162796"],
+    "hotelIds": ["8656"],
     "routeIds": []
   },
   {
