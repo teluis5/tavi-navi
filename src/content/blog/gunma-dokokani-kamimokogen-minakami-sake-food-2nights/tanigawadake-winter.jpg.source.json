@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_u4MQg",
+  "provider": {
+    "nameJa": "iwashi",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/u4MQg.html"
+  },
+  "subject": {
+    "titleJa": "谷川岳",
+    "sourceFields": {
+      "photoNo": "NO.00002127",
+      "h1Raw": "群馬県 谷川岳",
+      "area": "kanto-koshinetsu",
+      "areaNameJa": "関東甲信越",
+      "description": "冬の谷川岳\n\n冬の稜線は夏と違って厳しい環境だが、美しい。",
+      "photographerUrl": "https://app.find47.jp/ja/u/MzFLK",
+      "shootingProfile": {
+        "カメラ": "NIKON CORPORATION NIKON Z 6",
+        "レンズ": "NIKON NIKKOR Z 24-70mm f/4 S",
+        "撮影日時": "2020-02-15 12:49:29 +0900",
+        "ISO感度": "200",
+        "露出時間": "1/6400",
+        "露光補正値": "0",
+        "絞り": "8.0",
+        "焦点距離": "40 mm",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 146,
+      "downloads": 2461,
+      "latitude": 36.8345934,
+      "longitude": 138.9301544,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=36.8345934,138.9301544&ll=36.8345934,138.9301544&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 852 px | 240 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/127/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1278 px | 240 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/127/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "群馬県"
+  },
+  "specs": {
+    "filename": "find47_u4MQg.jpg",
+    "width": 1920,
+    "height": 1278,
+    "fileSizeBytes": 1716404,
+    "sha256": "f848673486e966a62f6b4236c43b4c12800ddc2b6cbc76048bd8af37a85057b8"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 谷川岳、©iwashi、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "谷川岳（©iwashi、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/u4MQg.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=kanto-koshinetsu%26page=19.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/002/127/m.jpg",
+    "retrievedAt": "2026-11-30T07:11:38.603302+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 谷川岳、©iwashi、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "谷川岳、©iwashi、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "谷川岳、©iwashi、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "谷川岳、©iwashi、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "谷川岳（©iwashi、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/u4MQg.html"
+      },
+      "en": {
+        "text": "谷川岳, ©iwashi, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 谷川岳 (©iwashi, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/u4MQg.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 谷川岳、©iwashi、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "creditText": "谷川岳／iwashi（FIND/47）",
+  "sourceUrl": "https://find47.jp/ja/i/u4MQg.html",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象の既存写真について tavi-navi 商用掲載の承認取得済みと確認。共有承認台帳で原本を照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\find47\\find47_u4MQg.jpg"
+}

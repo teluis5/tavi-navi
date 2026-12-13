@@ -19,6 +19,9 @@ import TrainCondition from '../../components/TrainCondition.astro';
 import CourseBudget from '../../components/CourseBudget.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
+import PhotoCredit from '../../components/PhotoCredit.astro';
+import imgTanigawadakeWinter from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/tanigawadake-winter.jpg';
+import metaTanigawadakeWinter from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/tanigawadake-winter.jpg.source.json';
 import imgMinakamiStreet from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/minakami-onsen-street.webp';
 import metaMinakamiStreet from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/minakami-onsen-street.webp.source.json';
 import imgMinakamiOnsen from '../blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/minakami-onsen.webp';
@@ -33,6 +36,11 @@ import metaMinakamiOnsen from '../blog/gunma-dokokani-kamimokogen-minakami-sake-
 ## 1日目｜水上駅前で舞茸そばと「谷川岳」
 
 上毛高原駅でバスに乗り換えて水上温泉へ。駅前で地酒と舞茸そばを味わい、温泉街を歩いて宿へ向かいます。
+
+<figure>
+  <img src={imgTanigawadakeWinter.src} alt="雪に覆われた冬の谷川岳の稜線" loading="lazy" />
+  <figcaption>冬の谷川岳の風景。山への訪問はこのコースに含みません。 <PhotoCredit metadata={metaTanigawadakeWinter} /></figcaption>
+</figure>
 
 <TravelTimeline days={[
   { dayNumber: 1, title: "上毛高原駅から水上温泉へ。そばと地酒で旅を始める", steps: [
