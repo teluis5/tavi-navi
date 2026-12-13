@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_955",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "955",
+    "titleJa": "秋田市民市場の賑わう惣菜・珍味売り場",
+    "titleEn": "Vibrant Food Stalls at Akita Citizen's Market",
+    "prefecture": "秋田県",
+    "city": "秋田市",
+    "cityEn": "秋田 City",
+    "season": "all_year",
+    "genre": "食 観光施設",
+    "rawTitleJa": "05秋田市民市場",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "gourmet",
+    "environment": "indoor",
+    "primaryEntities": [
+      "秋田市民市場",
+      "惣菜・佃煮のトレイ",
+      "市場の買い物客",
+      "伝統的な珍味"
+    ],
+    "tags": [
+      "秋田市民市場",
+      "秋田市",
+      "市場巡り",
+      "郷土の味",
+      "佃煮",
+      "ご当地グルメ",
+      "食べ歩き",
+      "秋田観光"
+    ],
+    "tagsEn": [
+      "Akita Citizens Market",
+      "Akita City",
+      "Local Food Market",
+      "Japanese Delicacies",
+      "Street Market",
+      "Culinary Travel"
+    ]
+  },
+  "specs": {
+    "width": 2912,
+    "height": 4368,
+    "orientation": "portrait",
+    "aspectRatio": "2:3",
+    "fileSizeBytes": 4627919,
+    "sha256": "8de69517076188027f573513264c8dabe60315f385aa98addd15fee6a710cc23",
+    "filename": "05秋田市民市場.jpg",
+    "originalFilename": "05秋田市民市場.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "秋田市民市場の賑わう惣菜・珍味売り場（秋田県）- 「秋田の台所」として親しまれる秋田市民市場。ずらりと並ぶ手作りの惣菜や珍味に、買い物客が行き交う活気と人情味あふれる日常が息づいています。",
+      "caption": "「秋田の台所」として親しまれる秋田市民市場。ずらりと並ぶ手作りの惣菜や珍味に、買い物客が行き交う活気と人情味あふれる日常が息づいています。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "© 秋田県観光連盟",
+      "creditShort": "秋田県観光連盟",
+      "credits": [
+        "秋田県観光連盟"
+      ]
+    },
+    "en": {
+      "alt": "Vibrant Food Stalls at Akita Citizen's Market - A vibrant array of traditional prepared dishes and delicacies filling the stalls of Akita Citizen's Market, welcoming locals and travelers alike.",
+      "caption": "A vibrant array of traditional prepared dishes and delicacies filling the stalls of Akita Citizen's Market, welcoming locals and travelers alike. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "© Akita Prefecture Tourism Federation",
+      "creditShort": "Akita Prefecture Tourism Federation",
+      "credits": [
+        "Akita Prefecture Tourism Federation"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-09T18:10:02+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/05秋田市民市場.webp",
+    "format": "webp",
+    "width": 512,
+    "height": 768,
+    "fileSizeBytes": 78172,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "「秋田の台所」として親しまれる秋田市民市場。ずらりと並ぶ手作りの惣菜や珍味に、買い物客が行き交う活気と人情味あふれる日常が息づいています。",
+    "descriptionEn": "A vibrant array of traditional prepared dishes and delicacies filling the stalls of Akita Citizen's Market, welcoming locals and travelers alike.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": true,
+    "peopleStyle": "crowd_lively",
+    "dominantColor": "warm",
+    "mood": [
+      "vibrant",
+      "nostalgic",
+      "appetizing"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "秋田市民市場の魅力・見どころ紹介",
+      "秋田の地元グルメ・お土産探訪記事",
+      "秋田市内モデルコースの朝活・立ち寄りスポット"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": null,
+    "requiredNoticeOrigin": null,
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "クレジットは任意だが、表記する場合は規約の指定名称を使用。使用目的ごとの申請が必要。完成後の制作過程デジタルデータの消去条件も確認。©の追加は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/05秋田市民市場.jpg",
+    "sizeBytes": 4627919,
+    "modifiedTimeNs": 1794215400659000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：一般社団法人 秋田県観光連盟「あきたファン」",
+  "sourceUrl": "https://akita-fun.jp/photo_gallery",
+  "caption": "秋田市民市場の惣菜売り場の撮影例",
+  "derivative": "共有原本から長辺1600px以下に縮小しWebPへ変換。切り抜きなし。",
+  "authorizationConfirmation": "2026-12-13 ユーザーが対象既存写真の tavi-navi 商用掲載の承認取得済みと確認。固定台帳で原本のパス・サイズ・更新日時が対象と照合済み。",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\akita\\05秋田市民市場.jpg"
+}
