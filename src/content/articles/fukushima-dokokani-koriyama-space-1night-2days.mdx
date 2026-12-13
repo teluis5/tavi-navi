@@ -1,14 +1,17 @@
 ---
-title: "どこかにビューーン！郡山駅から科学館と駅前を楽しむ1泊2日"
-description: "郡山駅近くに泊まり、ふれあい科学館の展示やプラネタリウムを楽しむ徒歩中心の旅です。"
+title: "どこかにビューーン！郡山で科学とまち歩きを楽しむ1泊2日"
+description: "郡山駅から徒歩で安積国造神社と如宝寺を巡り、翌日はスペースパークへ。2026年12月の列車例と時間条件を示す車なしの1泊2日です。"
+heroImageAsset: "fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days/route-01.webp"
+heroImageAlt: "東北新幹線から見た福島県郡山市街"
 pubDate: 2026-12-05
+updatedDate: 2026-12-14
 lang: "ja"
 pref: "fukushima"
 category: "モデルコース"
-season: "通年"
+season: "通年（本文の時刻・料金例は2026年12月）"
 departure: "tokyo"
 duration: "1泊2日"
-tags: ["どこかにビューーン！", "郡山駅", "スペースパーク", "車なし"]
+tags: ["どこかにビューーン！", "郡山駅", "スペースパーク", "安積国造神社", "車なし"]
 draft: false
 ---
 import DokokaniHotelChoices from '../../components/DokokaniHotelChoices.astro';
@@ -16,37 +19,145 @@ import rakutenHotels from '../../data/hotel-catalog';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
 import TransitBookingHub from '../../components/TransitBookingHub.astro';
+表紙には東北新幹線から撮影された郡山市街の写真を使っています。神社・寺・スペースパークに一致する写真素材は確認できなかったため、宿の写真を除き、立ち寄り先の写真は掲載していません。
+{/* tavi-audit: no-photo reason="神社・寺・スペースパークに一致する既存写真を確認できず、別施設の写真を使わないため" */}
 
-福島県中部の交通の結節点、郡山駅へ。駅前の高層ビルにある科学館で宇宙展示やプラネタリウムに触れ、街の食事を楽しむ1泊2日です。
+※この記事には宿泊予約の広告リンクを含みます。
 
-<TrainCondition text="科学館の休館日、プラネタリウムの投映時刻・販売状況と復路新幹線を確認してください。展示と投映を両方楽しめる時間が必要です。" />
+2026年12月22日（火）〜23日（水）の平日例です。大人2人・車なしで、初日は郡山駅近くの神社と寺を歩き、2日目は駅直結の高柳電設工業スペースパークへ。12月の現行列車では1泊2日で回れますが、「どこかにビューーン！」の指定列車は選べません。この記事の時間条件に合う列車が割り当てられた場合の行程です。
 
-郡山市、科学館と宿の公式案内に基づく計画です（2026年12月5日確認）。開館・投映条件は旅行日に再確認してください。
+<TrainCondition title="1泊2日の成立条件" text="2026年12月の平日参考例は、初日がなすの255号（東京9:16発→郡山10:51着）、帰路がやまびこ144号（郡山15:30発→東京16:48着）です。初日は郡山11:00ごろまでの到着、2日目は15:30以降の出発が条件です。列車は選べないため、指定便が条件に合わなければ同じ行程を使わず、旅行日を変えてください。2027年3月13日以降は改正後の時刻表を確認してください。" />
 
-## 1日目：郡山駅周辺で夕食
+公式の時刻表・施設案内を基に、旅程を2026年12月14日に確認しました。予約、列車の指定、飲食店の席確保はしていません。
 
-<TravelTimeline days={[{ dayNumber: 1, title: '東京駅 → 郡山駅 → 駅周辺 → 駅前泊', steps: [
-  { title: '東京駅から指定列車で郡山駅へ', points: ['駅周辺で夕食を選び、翌日の科学館のプログラムを確認します。'], transitDetail: { method: '徒歩約4分', route: '郡山駅 → ホテルグローバルビュー郡山' }, links: [{ label: 'ホテル公式：アクセス', href: 'https://www.rio-hotels.co.jp/koriyama/details.html' }] },
-  { title: 'ホテルグローバルビュー郡山に宿泊', image: rakutenHotels.hotel53174.imageUrl, imageCredit: '楽天トラベル', hotelData: rakutenHotels.hotel53174, points: ['郡山駅から徒歩約4分の宿。翌日は駅前を歩いて科学館へ向かえます。宿泊費、朝食、荷物の扱いは予約時に確認。'], links: [{ label: 'ホテル公式', href: 'https://www.rio-hotels.co.jp/koriyama/' }] }
-]}]} />
+## 1日目：安積国造神社と如宝寺を歩いて郡山泊
 
-
-<DokokaniHotelChoices hotels={[
-  { ...rakutenHotels.hotel158751, note: '郡山駅西口から徒歩約1分。駅前で宿を選びたいときの候補です。' },
-  { ...rakutenHotels.hotel51245, note: '郡山駅東口から徒歩約2分、改札からは徒歩約8分。移動に余裕を持ちましょう。' }
+<TravelTimeline days={[
+  {
+    dayNumber: 1,
+    title: '東京駅 → 郡山駅 → 安積国造神社 → 如宝寺 → 郡山駅前泊',
+    subtitle: '2026年12月22日の参考例。指定列車が郡山10:51ごろ着の場合です。',
+    steps: [
+      {
+        title: 'なすの255号で郡山へ。先にホテルへ荷物を預ける',
+        time: '東京9:16発 → 郡山10:51着。ホテルで荷物を預けた後、11:20ごろ散策開始',
+        points: ['JR東日本の12月時刻表にある平日例です。指定列車そのものを選べるという意味ではありません。', 'ホテルグローバルビュー郡山はチェックイン15:00、チェックアウト10:00。宿泊日当日のチェックイン前とチェックアウト当日の夜まで、フロントで荷物を預かる案内があります。貴重品は預けず、別の宿を選ぶ場合は荷物の扱いを確認してください。'],
+        transitDetail: { method: '東北新幹線・徒歩', route: '東京駅 → 郡山駅 → ホテルグローバルビュー郡山', specs: ['郡山駅西口からホテルまでは徒歩約4分。チェックイン前に荷物を預けてから歩きます。'] },
+        links: [
+          { label: 'なすの255号・JR東日本時刻表', href: 'https://timetables.jreast.co.jp/2612/train/020/022121.html' },
+          { label: 'ホテル公式：チェックイン・アクセス', href: 'https://rio-hotels.co.jp/koriyama/details.html' },
+          { label: 'ホテルの荷物預かり案内', href: 'https://travel.rakuten.co.jp/HOTEL/53174/CUSTOM/GW53174240430152005.html' }
+        ]
+      },
+      {
+        title: '安積国造神社に参拝',
+        time: '11:20〜12:00',
+        points: ['境内は自由に参拝でき、社務所は9:00〜17:00です。神社の由緒や安積艮斎に関する案内を見ながら、郡山の中心街を歩き始めます。', 'ホテルからはGoogle マップの徒歩経路で約300m・約5分。信号待ちや歩道の状況を見て、余裕を取ってください。'],
+        transitDetail: { method: '徒歩', route: 'ホテルグローバルビュー郡山 → 安積国造神社', specs: ['Google マップの徒歩経路は約297m・約5分。郡山市観光協会の散策案内も参照。'], links: [{ label: 'ホテルから安積国造神社への徒歩ルート', href: 'https://www.google.com/maps/dir/Hotel+Global+View+Koriyama/Asakakunitsuko+Shrine/data=!4m8!4m7!1m2!1m1!19sChIJOxcCooZsIGARzbpqAcE-n40!1m2!1m1!19sChIJt009n4VsIGARiEAyYB5A81w!3e2' }] },
+        links: [{ label: '郡山市観光協会：まちなかウォーキングコース', href: 'https://www.kanko-koriyama.gr.jp/course/detail.php?TIME_NO=1&course_no=64' }]
+      },
+      {
+        title: 'エスパル郡山で昼食',
+        time: '12:10〜13:10',
+        points: ['郡山駅直結の「食と地酒 もりっしゅ」は福島県内の食材を使った食事と地酒を案内しています。営業時間は11:00〜20:30、ラストオーダー20:00。混雑や臨時変更があるため、当日の営業を確認してください。'],
+        transitDetail: { method: '徒歩', route: '安積国造神社 → 郡山駅・エスパル郡山', specs: ['郡山駅と神社の間は地図上約600m・約9分。昼食時間に余裕を取ります。'] },
+        links: [
+          { label: 'エスパル郡山：レストラン・営業時間', href: 'https://www.s-pal.jp/koriyama/restaurant/' },
+          { label: '安積国造神社から郡山駅への徒歩経路', href: 'https://www.google.com/maps/dir/Asakakunitsuko+Shrine/Koriyama+Station/data=!4m8!4m7!1m2!1m1!19sChIJt009n4VsIGARiEAyYB5A81w!1m2!1m1!19sChIJD7UWS4dsIGAReX7vnHwZN0s!3e2' }
+        ]
+      },
+      {
+        title: '如宝寺を拝観してホテルへ',
+        time: '13:30〜14:40',
+        points: ['如宝寺の拝観時間は9:00〜16:00。郡山駅からの徒歩経路は約1.1km・約16分です。境内を見学した後、ホテルへ戻ります。', 'ホテル到着後は15:00のチェックインまで休憩。寺の行事や当日の拝観条件は現地で確認してください。'],
+        transitDetail: { method: '徒歩', route: 'エスパル郡山 → 如宝寺 → ホテルグローバルビュー郡山', specs: ['駅から如宝寺はGoogle マップの徒歩経路で約1.1km・約16分。如宝寺からホテルまでは約800m・約11分。'] },
+        links: [
+          { label: '如宝寺の拝観時間・郡山駅からのアクセス（観光マップ）', href: 'https://www.kanko-koriyama.gr.jp/assets/files/pamphlet/24.pdf#page=1' },
+          { label: '郡山駅から如宝寺への徒歩ルート', href: 'https://www.google.com/maps/dir/Koriyama+Station/%E5%A6%82%E5%AE%9D%E5%AF%BA/data=!4m8!4m7!1m2!1m1!19sChIJD7UWS4dsIGAReX7vnHwZN0s!1m2!1m1!19sChIJrXbK0oRsIGARLh00i3dVF2Y!3e2' },
+          { label: '如宝寺からホテルへの徒歩ルート', href: 'https://www.google.com/maps/dir/%E5%A6%82%E5%AE%9D%E5%AF%BA/Hotel+Global+View+Koriyama/data=!4m8!4m7!1m2!1m1!19sChIJrXbK0oRsIGARLh00i3dVF2Y!1m2!1m1!19sChIJOxcCooZsIGARzbpqAcE-n40!3e2' }
+        ]
+      },
+      {
+        title: 'ホテルグローバルビュー郡山に宿泊',
+        time: '15:00以降チェックイン',
+        image: rakutenHotels.hotel53174.imageUrl,
+        imageCredit: '楽天トラベル',
+        hotelData: rakutenHotels.hotel53174,
+        points: ['郡山駅西口から徒歩約4分。料金、朝食、浴場の利用条件は選ぶプランで確認してください。', '駅前の別ホテルを選ぶ場合は、チェックイン前後の荷物預かりと、2日目の科学館までの移動を確認します。'],
+        links: [{ label: 'ホテル公式：施設・宿泊案内', href: 'https://www.rio-hotels.co.jp/koriyama/' }]
+      }
+    ]
+  }
 ]} />
 
-## 2日目：駅前の科学館を見学
+<DokokaniHotelChoices hotels={[
+  { ...rakutenHotels.hotel158751, note: '郡山駅西口から徒歩約1分。選択時はチェックイン前後の荷物預かりを確認してください。' },
+  { ...rakutenHotels.hotel51245, note: '郡山駅東口側。改札からの徒歩時間と荷物の扱いを確認してください。' }
+]} />
 
-<TravelTimeline days={[{ dayNumber: 2, title: '駅前の宿 → 郡山市ふれあい科学館 → 郡山駅', steps: [
-  { title: '朝食後、科学館のあるビッグアイへ', points: ['郡山駅前のビッグアイに入り、科学館の利用案内と投映時間を確認します。'], transitDetail: { method: '徒歩', route: '駅前の宿 → ビッグアイ内の科学館' }, links: [{ label: '郡山市：ふれあい科学館', href: 'https://www.city.koriyama.lg.jp/site/kosodate/1246.html' }] },
-  { title: '高柳電設工業スペースパーク（郡山市ふれあい科学館）', duration: '展示・投映の目安 2時間', points: ['展示ゾーンや宇宙劇場で、科学と宇宙を楽しみます。番組と投映開始は日によって異なります。', '郡山市の案内では月曜休館、祝日の場合は翌日。臨時休館・料金と当日の開館時間を確認。'], links: [{ label: '科学館公式：利用案内', href: 'https://space-park.jp/guide/' }], transitDetail: { method: '徒歩', route: 'ビッグアイ → 郡山駅周辺' } },
-  { title: '郡山駅周辺で昼食・買い物、指定列車で帰路へ', points: ['荷物を預けた場合は回収時間を取り、新幹線の発車前に改札へ。'] }
-]}]} />
+## 2日目：スペースパークとプラネタリウム
 
-## 費用と条件
+<TravelTimeline days={[
+  {
+    dayNumber: 2,
+    title: 'ホテル → 高柳電設工業スペースパーク → 郡山駅 → 東京駅',
+    subtitle: '2026年12月23日（水）の投映例と平日列車の参考時刻です。',
+    steps: [
+      {
+        title: 'チェックアウトしてビッグアイへ',
+        time: '9:40ごろホテル発 → 10:00開館',
+        points: ['10:00までにチェックアウトし、ホテルのフロントに荷物を預けます。宿泊施設の案内では当日の夜まで預かり可能です。', 'スペースパークは郡山駅前のビッグアイ20〜24階。宇宙劇場の個人券は当日販売で、上映開始15分前から入場できます。展示より先に11:30の回の券を購入してください。'],
+        transitDetail: { method: '徒歩・エレベーター', route: 'ホテルグローバルビュー郡山 → 郡山駅 → ビッグアイ', specs: ['ホテルから郡山駅西口は徒歩約4分。駅前のビッグアイへ移動します。'] },
+        links: [
+          { label: '高柳電設工業スペースパーク：利用案内', href: 'https://space-park.jp/guide/' },
+          { label: 'ホテルのチェックアウト後の荷物預かり案内', href: 'https://travel.rakuten.co.jp/HOTEL/53174/CUSTOM/GW53174240430152005.html' }
+        ]
+      },
+      {
+        title: '展示ゾーンを見学',
+        time: '10:00〜11:15',
+        duration: '見学の目安 75分',
+        points: ['展示ゾーンは10:00〜17:45（最終入館17:00）。月曜休館で、祝日の場合は翌日休館です。臨時休館と当日の展示を確認してください。'],
+       links: [{ label: 'スペースパーク公式：開館時間・休館日', href: 'https://space-park.jp/guide/' }]
+      },
+      {
+        title: '宇宙劇場の一般番組を鑑賞',
+        time: '11:30〜12:15',
+        duration: '投映 45分',
+        points: ['2026年12月23日（水）の参考例は11:30開始です。一般個人の席は予約できず、当日券を購入します。定員に達した場合や番組変更もあるため、来館時に最新の投映表を確認してください。途中入場はできません。'],
+        transitDetail: { method: '徒歩・館内移動', route: '宇宙劇場 → ビッグアイ → 郡山駅・エスパル郡山', specs: ['ビッグアイは郡山駅前。館内から駅ビルへ徒歩で移動します。'] },
+        links: [
+          { label: '2026年12月の投映スケジュール（公式PDF）', href: 'https://space-park.jp/cyber/uploads/2026/11/program_guide_2026_12.pdf' },
+          { label: '最新の投映スケジュール', href: 'https://space-park.jp/spacetheater/' }
+        ]
+      },
+      {
+        title: '郡山駅で昼食・買い物、預けた荷物を受け取る',
+        time: '12:25〜14:30',
+        points: ['ビッグアイから駅ビルへ戻り、営業中の店で昼食。エスパル郡山のレストラン一覧で営業時間を確認し、土産は郡山おみやげ館などで選べます。', '2026年12月の現行時刻では、帰路のやまびこ144号は郡山15:30発です。14:20ごろホテルへ荷物を取りに戻り、発車前に改札へ向かいます。'],
+        transitDetail: { method: '徒歩', route: 'ビッグアイ → エスパル郡山 → ホテル → 郡山駅', specs: ['ビッグアイと駅は隣接。ホテルへ往復して荷物を受け取り、列車には余裕を持って到着します。'] },
+        links: [
+          { label: 'エスパル郡山：レストラン・営業時間', href: 'https://www.s-pal.jp/koriyama/restaurant/' },
+          { label: '郡山おみやげ館：営業時間', href: 'https://www.stbl.co.jp/tohokugroup/fukushima/sc_02/' }
+        ]
+      },
+      {
+        title: 'やまびこ144号で東京へ',
+        time: '郡山15:30発 → 東京16:48着',
+        points: ['12月平日のJR時刻表にある参考例です。列車割当が15:30より早い場合は、昼食・荷物回収・乗車の余裕が足りなくなるため、この行程をそのまま使わないでください。'],
+        links: [{ label: 'やまびこ144号・JR東日本時刻表', href: 'https://timetables.jreast.co.jp/2612/train/030/030232.html' }]
+      }
+    ]
+  }
+]} />
 
-新幹線のJRE POINTとは別に、展示・宇宙劇場の料金、宿泊費、食事代が必要です。投映時間に加え、入場・展示見学、食事と荷物受取を見込み、帰りの列車に間に合うか確認します。
+## 費用と利用条件
+
+2026年12月の一般（65歳未満）料金は、展示ゾーン400円と宇宙劇場400円で合計800円／人です。ホテル代、食事代、往復の「どこかにビューーン！」ポイントは別に必要で、宿泊料金は日・部屋・プランで変わります。2027年4月以降の施設料金は改定後の公式案内で確認してください。徒歩経路は地図サービスの目安で、歩道・信号・天候によって所要時間が変わります。
+
+- 初日に郡山駅へ11:00ごろまでに到着し、2日目に15:30以降の列車で帰る平日例です。指定列車の条件を満たさなければ、日程をずらしてください。
+- スペースパークは月曜休館（祝日の場合は翌日）です。上映時刻・番組・料金は旅行日に確認してください。
+- 時刻例は2026年12月のものです。2027年3月13日のダイヤ改正以降は、[JR東日本のダイヤ改正案内](https://www.jreast.co.jp/press/2026/timetable/)で新時刻を確認し、「どこかにビューーン！」の指定列車を照合してください。
 
 <TransitBookingHub destination="郡山" station="郡山駅" pref="fukushima" ticketType="dokokani" />
 

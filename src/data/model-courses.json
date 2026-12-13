@@ -800,6 +800,17 @@
     "routeIds": []
   },
   {
+    "id": "fukushima-dokokani-koriyama-space-1night-2days",
+    "stationId": "koriyama",
+    "nights": 1,
+    "transportModes": ["shinkansen", "walk"],
+    "themes": ["科学館", "街歩き", "車なし", "1泊2日"],
+    "facilityIds": [],
+    "storeIds": [],
+    "hotelIds": ["53174", "158751", "51245"],
+    "routeIds": []
+  },
+  {
     "id": "fukushima-dokokani-koriyama-sasanokawa-sake-2nights-3days",
     "stationId": "koriyama",
     "nights": 2,
