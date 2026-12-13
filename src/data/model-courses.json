@@ -919,8 +919,7 @@
       "shinkansen",
       "train",
       "bus",
-      "walk",
-      "taxi"
+      "walk"
     ],
     "themes": [
       "日本酒",
@@ -1097,20 +1096,18 @@
     "nights": 2,
     "transportModes": [
       "shinkansen",
-      "train",
       "bus",
       "walk"
     ],
     "themes": [
       "日本酒",
-      "酒蔵",
       "地元の食",
       "温泉",
       "車なし"
     ],
     "facilityIds": [],
     "storeIds": [],
-    "hotelIds": ["1460", "6011"],
+    "hotelIds": ["38764", "6011"],
     "routeIds": []
   },
   {

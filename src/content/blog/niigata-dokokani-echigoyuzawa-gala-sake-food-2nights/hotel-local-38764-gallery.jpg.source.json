@@ -1,0 +1,43 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "assetId": "rakuten_hotel_38764_gallery",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://travel.rakuten.co.jp/HOTEL/38764/gallery.html",
+  "imageSourceUrl": "https://trvimg.r10s.jp/share/image_up/38764/origin/aa2e781fbf37065ac67ac0cf01213c9d8695ead6.47.9.26.3.jpg?fit=inside%7C888:498",
+  "retrievedAt": "2026-12-14",
+  "provider": {
+    "nameJa": "楽天トラベル",
+    "official_url": "https://travel.rakuten.co.jp/HOTEL/38764/gallery.html"
+  },
+  "subject": {
+    "titleJa": "越後湯沢温泉　湯沢グランドホテル＜新潟県＞の禁煙の和室二間（10畳と次の間6畳）"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "楽天トラベルの全宿泊施設写真について利用許諾取得済みとのユーザー確認"
+  },
+  "policy": {
+    "published_url": "https://tavi-navi.net",
+    "purpose": "対象宿泊施設の紹介",
+    "terms_url": "https://travel.rakuten.co.jp/HOTEL/38764/gallery.html"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false,
+    "policyVerifiedAt": "2026-12-14",
+    "policyNotes": "楽天トラベルの施設番号38764と写真一覧の被写体を照合。楽天トラベル画像の利用承認を確認済み。"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "湯沢グランドホテルの禁煙和室。10畳の座敷に6畳の次の間が続く",
+      "caption": "湯沢グランドホテルの禁煙の和室二間（10畳と次の間6畳）（写真提供：楽天トラベル）",
+      "credit": "楽天トラベル"
+    }
+  }
+}
