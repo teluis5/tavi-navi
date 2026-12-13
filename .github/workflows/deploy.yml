@@ -483,6 +483,7 @@ jobs:
           python3 "$RUNNER_TEMP/tavi_course_render_audit.py" "$@"
 
   deploy:
+    if: ${{ github.ref == 'refs/heads/main' }}
     needs: build
     runs-on: ubuntu-latest
     environment:
