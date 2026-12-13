@@ -1,0 +1,202 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00000316",
+  "asset_id": "iwate_00000316",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00000316",
+    "photoId": "00000316"
+  },
+  "subject": {
+    "photoId": "00000316",
+    "titleJa": "高野長英記念館",
+    "titleEn": "Takano Choei Memorial Museum",
+    "title_ja": "高野長英記念館",
+    "title_en": "高野長英記念館",
+    "prefecture": "岩手県",
+    "city": "奥州市",
+    "cityEn": "奥州 City",
+    "region": "県南エリア",
+    "area": "県南エリア",
+    "categories": [
+      "歴史・文化"
+    ],
+    "category": "歴史・文化",
+    "declared_size": "jpg:621.68 KB",
+    "rawTitleJa": "高野長英記念館",
+    "season": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "高野長英記念館",
+      "緑豊かな木々",
+      "史跡"
+    ],
+    "tags": [
+      "高野長英",
+      "記念館",
+      "奥州市",
+      "岩手県",
+      "歴史",
+      "観光",
+      "史跡",
+      "博物館"
+    ],
+    "tagsEn": [
+      "Takano Choei",
+      "Memorial Museum",
+      "Oshu",
+      "Iwate",
+      "history",
+      "sightseeing"
+    ]
+  },
+  "specs": {
+    "width": 1280,
+    "height": 1024,
+    "orientation": "landscape",
+    "aspectRatio": "5:4",
+    "fileSizeBytes": 636600,
+    "sha256": "8ef80364eb270377eacf644e65cf3e5c8452aa8a1ab18233f68d30880e63a0db",
+    "filename": "iwate_00000316.jpg",
+    "originalFilename": "00000316.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "高野長英記念館（岩手県）- 豊かな緑に囲まれた静寂な環境に佇む高野長英記念館。歴史の足跡をたどる落ち着いたスポットです。",
+      "caption": "豊かな緑に囲まれた静寂な環境に佇む高野長英記念館。歴史の足跡をたどる落ち着いたスポットです。（写真提供：公益財団法人 岩手県観光協会）",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Takano Choei Memorial Museum - The Takano Choei Memorial Museum stands quietly in a serene environment surrounded by lush green trees, offering a glimpse into history.",
+      "caption": "The Takano Choei Memorial Museum stands quietly in a serene environment surrounded by lush green trees, offering a glimpse into history.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00000316.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 614,
+    "fileSizeBytes": 156010,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "豊かな緑に囲まれた静寂な環境に佇む高野長英記念館。歴史の足跡をたどる落ち着いたスポットです。",
+    "descriptionEn": "The Takano Choei Memorial Museum stands quietly in a serene environment surrounded by lush green trees, offering a glimpse into history.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "green",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 3,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "奥州市の歴史スポット紹介",
+      "高野長英記念館の見どころ解説"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "公開規約に指定クレジットの記載を確認できない。著作権は協会または提供者に帰属するため個別に確認。登録・用途・加工条件も別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "iwate/iwate_00000316.jpg",
+    "sizeBytes": 636600,
+    "modifiedTimeNs": 1794233257192000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "creditText": "写真提供：公益財団法人 岩手県観光協会",
+  "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+  "derivative": "Original JPEG copied without changes.",
+  "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\iwate\\iwate_00000316.jpg"
+}

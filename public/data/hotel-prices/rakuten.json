@@ -8,6 +8,21 @@
   "rooms": 1,
   "nights": 1,
   "hotels": {
+    "14678": {
+      "twoMeals": {
+        "weekday": 6820,
+        "weekend": 7590
+      },
+      "noMeals": {
+        "weekday": 3960,
+        "weekend": 4730
+      },
+      "sampledAt": "2026-12-14T05:46:13.164239+09:00",
+      "samplePeriod": {
+        "start": "2026-12-16",
+        "end": "2027-03-03"
+      }
+    },
     "128566": {
       "twoMeals": {
         "weekday": 12100,
