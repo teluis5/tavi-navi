@@ -1,0 +1,208 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00000055-1",
+  "asset_id": "iwate_00000055-1",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00000055-1",
+    "photoId": "00000055-1"
+  },
+  "subject": {
+    "photoId": "00000055-1",
+    "titleJa": "天台寺の冬景色",
+    "titleEn": "Winter Scenery of Tendo-ji Temple in Iwate",
+    "title_ja": "天台寺の冬",
+    "title_en": "天台寺の冬",
+    "prefecture": "岩手県",
+    "city": "二戸市",
+    "cityEn": "二戸 City",
+    "region": "県北エリア",
+    "area": "県北エリア",
+    "categories": [
+      "歴史・文化"
+    ],
+    "category": "歴史・文化",
+    "declared_size": "jpg:379.91 KB",
+    "rawTitleJa": "天台寺の冬",
+    "season": "winter",
+    "months": [
+      1,
+      2,
+      3
+    ],
+    "seasonalHighlight": "snow_scape",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "天台寺",
+      "雪景色",
+      "日本の寺院",
+      "色とりどりの幟"
+    ],
+    "tags": [
+      "岩手県",
+      "二戸市",
+      "冬の風景",
+      "雪景色",
+      "歴史的建造物",
+      "日本の寺院",
+      "パワースポット",
+      "冬の旅"
+    ],
+    "tagsEn": [
+      "Iwate",
+      "Ninohe",
+      "Winter Scenery",
+      "Snowy Temple",
+      "Japanese Architecture",
+      "Traditional Japan"
+    ]
+  },
+  "specs": {
+    "width": 1280,
+    "height": 1024,
+    "orientation": "landscape",
+    "aspectRatio": "5:4",
+    "fileSizeBytes": 389030,
+    "sha256": "97fb45aecf290e9d86ff938400a4bcca124e7289f5a65e294016b74ceaaa73a1",
+    "filename": "iwate_00000055-1.jpg",
+    "originalFilename": "00000055-1.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "雪に覆われた天台寺の屋根と、鮮やかな幟が青空に映える、岩手県二戸市の静謐で美しい冬の風景。",
+      "caption": "天台寺の冬景色",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "A serene winter scene of Tendo-ji Temple in Ninohe, Iwate, featuring snow-covered roofs and vibrant banners against a clear blue sky.",
+      "caption": "Winter Scenery of Tendo-ji Temple in Iwate",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00000055-1.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 614,
+    "fileSizeBytes": 84368,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "雪に覆われた天台寺の屋根と、鮮やかな幟が青空に映える、岩手県二戸市の静謐で美しい冬の風景。",
+    "descriptionEn": "A serene winter scene of Tendo-ji Temple in Ninohe, Iwate, featuring snow-covered roofs and vibrant banners against a clear blue sky.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "bottom",
+      "top",
+      "left",
+      "right"
+    ],
+    "satoriTemplate": "feature_article",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "white",
+    "mood": [
+      "荘厳",
+      "静謐",
+      "幻想的",
+      "伝統的"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "family",
+      "solo",
+      "inbound",
+      "senior"
+    ],
+    "bestFor": [
+      "area_guide",
+      "season_feature"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "公開規約に指定クレジットの記載を確認できない。著作権は協会または提供者に帰属するため個別に確認。登録・用途・加工条件も別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "iwate/iwate_00000055-1.jpg",
+    "sizeBytes": 389030,
+    "modifiedTimeNs": 1794228023120000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "taviNaviStationUsage": {
+    "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\iwate\\iwate_00000055-1.jpg",
+    "authorization": "2026-12-13 ユーザー確認済みの既存写真として台帳照合済み",
+    "purpose": "駅ガイドのヒーロー画像"
+  }
+}

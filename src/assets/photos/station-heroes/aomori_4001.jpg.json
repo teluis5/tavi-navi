@@ -1,0 +1,204 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "aomori_4001",
+  "asset_id": "aomori_4001",
+  "provider": {
+    "id": "amazing_aomori",
+    "source_id": "amazing_aomori",
+    "nameJa": "公益社団法人 青森県観光国際交流機構",
+    "nameEn": "Aomori Prefectural Tourism and Local Products Association",
+    "source_name": "Amazing AOMORI フォトギャラリー",
+    "organization": "公益社団法人 青森県観光国際交流機構",
+    "libraryName": "Amazing AOMORI フォトライブラリー",
+    "official_url": "https://aomori-tourism.com/photos/detail_4001.html",
+    "sourceUrl": "https://aomori-tourism.com/photos/detail_4001.html",
+    "raw_id": "4001",
+    "photoId": "4001"
+  },
+  "subject": {
+    "photoId": "4001",
+    "titleJa": "天王神社のつつじ",
+    "titleEn": "Azaleas at Tenno Shrine",
+    "title_ja": "天王神社のつつじ",
+    "title_en": "天王神社のつつじ",
+    "prefecture": "青森県",
+    "city": "七戸町",
+    "cityEn": "七戸 Town",
+    "region": "南部",
+    "area": "南部",
+    "categories": [
+      "自然・景観"
+    ],
+    "category": "自然・景観",
+    "description": "七戸町の中心にある天王神社の境内には約500本の山ツツジがあり、最盛期の5月中旬にはあたり一面を赤く染める。神社は少し高台に建っているため、下から望むと天王神社と美しく咲き誇るツツジを一緒に眺めることができ、また夜にはツツジがライトアップされ、幻想的な世界も楽しむことができる。",
+    "orientation": "横",
+    "rawTitleJa": "天王神社のつつじ",
+    "season": "spring",
+    "months": [
+      5
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "鳥居",
+      "つつじ",
+      "石段",
+      "神社"
+    ],
+    "tags": [
+      "天王神社",
+      "つつじ",
+      "七戸町",
+      "青森県",
+      "神社仏閣",
+      "春の絶景",
+      "花の名所",
+      "日本の風景"
+    ],
+    "tagsEn": [
+      "Tenno Shrine",
+      "azaleas",
+      "Shichinohe",
+      "Aomori",
+      "shrine",
+      "spring flowers"
+    ]
+  },
+  "specs": {
+    "width": 5616,
+    "height": 3744,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 6591220,
+    "sha256": "357d9644319e689e718fb9ecf94bcb9f979227804ad5b98d25e3ea7f428fb372",
+    "filename": "aomori_4001.jpg",
+    "originalFilename": "4001_天王神社のつつじ.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": false,
+    "creditNotice": "© 青森県観光国際交流機構",
+    "termsUrl": "https://aomori-tourism.com/photos/index.html"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": false,
+    "credit_notice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "terms_url": "https://aomori-tourism.com/photos/index.html"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "天王神社のつつじ（青森県）- 鮮やかな赤いツツジが満開に咲き誇る、青森県七戸町の天王神社。鳥居と石段を彩る美しい春の風景。",
+      "caption": "鮮やかな赤いツツジが満開に咲き誇る、青森県七戸町の天王神社。鳥居と石段を彩る美しい春の風景。（写真提供：公益社団法人 青森県観光国際交流機構）",
+      "credit": "© 青森県観光国際交流機構",
+      "creditShort": "青森県観光国際交流機構",
+      "credits": [
+        "青森県観光国際交流機構"
+      ]
+    },
+    "en": {
+      "alt": "Azaleas at Tenno Shrine - Tenno Shrine in Shichinohe Town, Aomori Prefecture, adorned with vibrant red azaleas in full bloom along the torii gate and stone steps.",
+      "caption": "Tenno Shrine in Shichinohe Town, Aomori Prefecture, adorned with vibrant red azaleas in full bloom along the torii gate and stone steps.",
+      "credit": "© Aomori Prefectural Tourism and Local Products Association",
+      "creditShort": "Aomori Prefectural Tourism and Local Products Association",
+      "credits": [
+        "Aomori Prefectural Tourism and Local Products Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/aomori_4001.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 113532,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "鮮やかな赤いツツジが満開に咲き誇る、青森県七戸町の天王神社。鳥居と石段を彩る美しい春の風景。",
+    "descriptionEn": "Tenno Shrine in Shichinohe Town, Aomori Prefecture, adorned with vibrant red azaleas in full bloom along the torii gate and stone steps.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "colorful",
+    "mood": [
+      "serene",
+      "vibrant",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "青森県の春の観光スポット紹介",
+      "神社仏閣と花の見どころ",
+      "ツツジの名所案内"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://aomori-tourism.com/photos/detail_4001.html"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://aomori-tourism.com/photos/detail_4001.html"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益社団法人 青森県観光国際交流機構",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://aomori-tourism.com/terms/index.html",
+    "termsUrlEn": null,
+    "policyId": "aomori_amazing",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_required",
+    "policyNotes": "サイト規約上クレジットは不要。©による権利者の断定はしない。被写体・第三者の権利は別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "aomori/aomori_4001.jpg",
+    "sizeBytes": 6591220,
+    "modifiedTimeNs": 1794253433395000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "taviNaviStationUsage": {
+    "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\aomori\\aomori_4001.jpg",
+    "authorization": "2026-12-13 ユーザー確認済みの既存写真として台帳照合済み",
+    "purpose": "駅ガイドのヒーロー画像"
+  }
+}

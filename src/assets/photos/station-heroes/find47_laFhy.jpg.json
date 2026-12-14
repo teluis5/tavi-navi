@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_laFhy",
+  "provider": {
+    "nameJa": "SQUAREZERO",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/laFhy.html"
+  },
+  "subject": {
+    "titleJa": "種差海岸",
+    "sourceFields": {
+      "photoNo": "NO.00002520",
+      "h1Raw": "青森県 種差海岸",
+      "area": "tohoku",
+      "areaNameJa": "東北",
+      "description": "青森県八戸市の三陸復興国立公園内にある海岸。海岸段丘などを含めた風景の美しさが、多くの文人や画家を魅了したことで有名。荒波によってつくられた奇岩が見られる。\nまた、海岸の中央にある種差天然芝生地では、海沿いの岩礁と芝生の緑のコントラストが楽しめる。JR種差海岸駅から徒歩3分。",
+      "photographerUrl": "https://app.find47.jp/ja/u/MGBho",
+      "shootingProfile": {
+        "カメラ": "NIKON CORPORATION NIKON D700",
+        "レンズ": "17.0-35.0 mm f/2.8",
+        "撮影日時": "2012-08-19 15:23:35 +0900",
+        "ISO感度": "200",
+        "露出時間": "1/400",
+        "露光補正値": "0",
+        "絞り": "10.0",
+        "焦点距離": "17 mm",
+        "ホワイトバランス": "Manual"
+      },
+      "views": 114,
+      "downloads": 4647,
+      "latitude": 40.509144655143,
+      "longitude": 141.609877287402,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=40.509144655143,141.609877287402&ll=40.509144655143,141.609877287402&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 852 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/520/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1278 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/520/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2334 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/520/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "4256 x 2832 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/002/520/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "青森県"
+  },
+  "specs": {
+    "filename": "find47_laFhy.jpg",
+    "width": 4256,
+    "height": 2832,
+    "fileSizeBytes": 5044547,
+    "sha256": "2a4ab5ac77cdb2a28aae5b9c8c630ae5484871e2b23e0bcf56736ae21cf2e03e"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 種差海岸、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "種差海岸（©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/laFhy.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=tohoku%26page=8.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/002/520/xl.jpg",
+    "retrievedAt": "2026-11-30T06:54:49.511778+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 種差海岸、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "種差海岸、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "種差海岸、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "種差海岸、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "種差海岸（©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/laFhy.html"
+      },
+      "en": {
+        "text": "種差海岸, ©SQUAREZERO, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 種差海岸 (©SQUAREZERO, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/laFhy.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 種差海岸、©SQUAREZERO、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "find47/find47_laFhy.jpg",
+    "sizeBytes": 5044547,
+    "modifiedTimeNs": 1796021689526000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "taviNaviStationUsage": {
+    "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\find47\\find47_laFhy.jpg",
+    "authorization": "2026-12-13 ユーザー確認済みの既存写真として台帳照合済み",
+    "purpose": "駅ガイドのヒーロー画像"
+  }
+}

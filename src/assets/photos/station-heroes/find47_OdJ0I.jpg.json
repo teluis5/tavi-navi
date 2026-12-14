@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_OdJ0I",
+  "provider": {
+    "nameJa": "RUI",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/OdJ0I.html"
+  },
+  "subject": {
+    "titleJa": "日本海",
+    "sourceFields": {
+      "photoNo": "NO.00005095",
+      "h1Raw": "新潟県 日本海",
+      "area": "kanto-koshinetsu",
+      "areaNameJa": "関東甲信越",
+      "description": "新潟市にある日和浜。\n夕日と波の音に癒されます。",
+      "photographerUrl": "https://app.find47.jp/ja/u/UpklG",
+      "shootingProfile": {
+        "カメラ": "NIKON CORPORATION NIKON Z 6_2",
+        "レンズ": "35mm f/1.8G",
+        "撮影日時": "2023-08-14 18:39:18 +0900",
+        "ISO感度": "1600",
+        "露出時間": "1/160",
+        "露光補正値": "0",
+        "絞り": "8.0",
+        "焦点距離": "35 mm",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 0,
+      "downloads": 1312,
+      "latitude": 37.9161244,
+      "longitude": 139.0363708,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=37.9161244,139.0363708&ll=37.9161244,139.0363708&z=14",
+      "selectedSize": "XL",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 852 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/005/095/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1278 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/005/095/m.jpg"
+        },
+        {
+          "size": "L",
+          "info": "3508 x 2334 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/005/095/l.jpg"
+        },
+        {
+          "size": "XL",
+          "info": "5120 x 3407 px | 300 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/005/095/xl.jpg"
+        }
+      ]
+    },
+    "prefecture": "新潟県"
+  },
+  "specs": {
+    "filename": "find47_OdJ0I.jpg",
+    "width": 5120,
+    "height": 3407,
+    "fileSizeBytes": 9745182,
+    "sha256": "4662afee8a6fea711a6780551f40a560aa0978d4b1e0852fe9831b68b6de09d7"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 日本海、©RUI、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "日本海（©RUI、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/OdJ0I.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=kanto-koshinetsu%26page=54.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/005/095/xl.jpg",
+    "retrievedAt": "2026-11-30T07:31:46.796355+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 日本海、©RUI、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "日本海、©RUI、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "日本海、©RUI、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "日本海、©RUI、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "日本海（©RUI、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/OdJ0I.html"
+      },
+      "en": {
+        "text": "日本海, ©RUI, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 日本海 (©RUI, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/OdJ0I.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 日本海、©RUI、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "find47/find47_OdJ0I.jpg",
+    "sizeBytes": 9745182,
+    "modifiedTimeNs": 1796023906818000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "taviNaviStationUsage": {
+    "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\find47\\find47_OdJ0I.jpg",
+    "authorization": "2026-12-13 ユーザー確認済みの既存写真として台帳照合済み",
+    "purpose": "駅ガイドのヒーロー画像"
+  }
+}

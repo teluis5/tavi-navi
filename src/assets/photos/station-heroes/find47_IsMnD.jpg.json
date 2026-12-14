@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_IsMnD",
+  "provider": {
+    "nameJa": "Yasuyuki_Kawano",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/IsMnD.html"
+  },
+  "subject": {
+    "titleJa": "白糸の滝 遊歩道",
+    "sourceFields": {
+      "photoNo": "NO.00003259",
+      "h1Raw": "長野県 白糸の滝　遊歩道",
+      "area": "kanto-koshinetsu",
+      "areaNameJa": "関東甲信越",
+      "description": "長野県軽井沢にある白糸の滝は、冬期間限定でライトアップイベントが開催されます。\n滝までの遊歩増もライトアップされとても幻想的な風景に包まれます。",
+      "photographerUrl": "https://app.find47.jp/ja/u/hB2HX",
+      "shootingProfile": {
+        "カメラ": "Canon Canon EOS 5D Mark II",
+        "レンズ": "EF17-40mm f/4L USM",
+        "撮影日時": "2021-01-09 17:28:15 +0900",
+        "ISO感度": "500",
+        "露出時間": "15",
+        "露光補正値": "0",
+        "絞り": "11.0",
+        "ホワイトバランス": "Auto"
+      },
+      "views": 122,
+      "downloads": 1776,
+      "latitude": 36.4103012,
+      "longitude": 138.5925141,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=36.4103012,138.5925141&ll=36.4103012,138.5925141&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 853 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/259/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1280 px | 350 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/003/259/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "長野県"
+  },
+  "specs": {
+    "filename": "find47_IsMnD.jpg",
+    "width": 1920,
+    "height": 1280,
+    "fileSizeBytes": 2707772,
+    "sha256": "4312d8584be51a13f94222920d9e9a5b2d30d384ab035f003f2e44e92b30c76f"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 白糸の滝 遊歩道、©Yasuyuki_Kawano、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "白糸の滝 遊歩道（©Yasuyuki_Kawano、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/IsMnD.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=kanto-koshinetsu%26page=31.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/003/259/m.jpg",
+    "retrievedAt": "2026-11-30T07:18:20.640304+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 白糸の滝 遊歩道、©Yasuyuki_Kawano、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "白糸の滝 遊歩道、©Yasuyuki_Kawano、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "白糸の滝 遊歩道、©Yasuyuki_Kawano、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "白糸の滝 遊歩道、©Yasuyuki_Kawano、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "白糸の滝 遊歩道（©Yasuyuki_Kawano、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/IsMnD.html"
+      },
+      "en": {
+        "text": "白糸の滝 遊歩道, ©Yasuyuki_Kawano, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 白糸の滝 遊歩道 (©Yasuyuki_Kawano, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/IsMnD.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 白糸の滝 遊歩道、©Yasuyuki_Kawano、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "find47/find47_IsMnD.jpg",
+    "sizeBytes": 2707772,
+    "modifiedTimeNs": 1796023100652000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "taviNaviStationUsage": {
+    "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\find47\\find47_IsMnD.jpg",
+    "authorization": "2026-12-13 ユーザー確認済みの既存写真として台帳照合済み",
+    "purpose": "駅ガイドのヒーロー画像"
+  }
+}

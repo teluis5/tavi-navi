@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "1.0",
+  "assetId": "find47_YmGB0",
+  "provider": {
+    "nameJa": "佐久市観光協会",
+    "libraryName": "FIND/47",
+    "official_url": "https://find47.jp/ja/i/YmGB0.html"
+  },
+  "subject": {
+    "titleJa": "新海三社神社 三重塔",
+    "sourceFields": {
+      "photoNo": "NO.00000037",
+      "h1Raw": "長野県 新海三社神社 三重塔",
+      "area": "kanto-koshinetsu",
+      "areaNameJa": "関東甲信越",
+      "description": "",
+      "photographerUrl": "",
+      "shootingProfile": {},
+      "views": 2048,
+      "downloads": 5556,
+      "latitude": 36.195909,
+      "longitude": 138.512196,
+      "googleMapsUrl": "https://www.google.co.jp/maps?q=36.195909,138.512196&ll=36.195909,138.512196&z=14",
+      "selectedSize": "M",
+      "availableSizes": [
+        {
+          "size": "S",
+          "info": "1280 x 720 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/037/s.jpg"
+        },
+        {
+          "size": "M",
+          "info": "1920 x 1080 px | 72 dpi",
+          "url": "https://find47.jp/uploads/image_file/content/000/000/037/m.jpg"
+        }
+      ]
+    },
+    "prefecture": "長野県"
+  },
+  "specs": {
+    "filename": "find47_YmGB0.jpg",
+    "width": 1920,
+    "height": 1080,
+    "fileSizeBytes": 2630851,
+    "sha256": "766928a5aee33e0fbc44f35a61cb0b3eddc129a340650e85c3ca3628f25c17b1"
+  },
+  "rights": {
+    "licenseId": "CC-BY-4.0",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "creditGuideUrl": "https://find47.jp/ja/credit/index.html",
+    "commercialUse": true,
+    "snsRepostAllowed": true,
+    "creditRequired": true,
+    "creditNotice": "© 新海三社神社 三重塔、©佐久市観光協会、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "creditNoticeModified": "新海三社神社 三重塔（©佐久市観光協会、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成"
+  },
+  "source": {
+    "detailUrl": "https://find47.jp/ja/i/YmGB0.html",
+    "listUrl": "https://search.find47.jp/ja/images%253Farea=kanto-koshinetsu%26page=2.html",
+    "downloadUrl": "https://find47.jp/uploads/image_file/content/000/000/037/m.jpg",
+    "retrievedAt": "2026-11-30T07:03:26.238176+00:00"
+  },
+  "i18n": {
+    "ja": {
+      "credit": "© 新海三社神社 三重塔、©佐久市観光協会、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "creditShort": "新海三社神社 三重塔、©佐久市観光協会、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+      "credits": [
+        "新海三社神社 三重塔、©佐久市観光協会、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】"
+      ]
+    },
+    "en": {}
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "新海三社神社 三重塔、©佐久市観光協会、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+        "modifiedText": "新海三社神社 三重塔（©佐久市観光協会、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】）を改変して作成",
+        "sourceUrl": "https://find47.jp/ja/i/YmGB0.html"
+      },
+      "en": {
+        "text": "新海三社神社 三重塔, ©佐久市観光協会, Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+        "modifiedText": "Created by modifying 新海三社神社 三重塔 (©佐久市観光協会, Creative Commons Attribution 4.0 International License (CC BY 4.0))",
+        "sourceUrl": "https://find47.jp/ja/i/YmGB0.html"
+      }
+    },
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrlKind": "source",
+    "requiredNotice": "© 新海三社神社 三重塔、©佐久市観光協会、クリエイティブ・コモンズ・ライセンス【表示4.0 国際】",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://find47.jp/ja/terms.html",
+    "termsUrlEn": "https://find47.jp/en/terms.html",
+    "policyId": "find47",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "required",
+    "policyNotes": "写真タイトル、個別に表示された権利者、CC BY 4.0の表記とライセンスリンクが必要。加工時は指定の改変表記を使う。個別ページと照合。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "find47/find47_YmGB0.jpg",
+    "sizeBytes": 2630851,
+    "modifiedTimeNs": 1796022206254000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "taviNaviStationUsage": {
+    "originalPath": "H:\\マイドライブ\\13_Assets\\photos\\find47\\find47_YmGB0.jpg",
+    "authorization": "2026-12-13 ユーザー確認済みの既存写真として台帳照合済み",
+    "purpose": "駅ガイドのヒーロー画像"
+  }
+}
