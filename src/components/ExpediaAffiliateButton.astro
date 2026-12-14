@@ -1,0 +1,66 @@
+---
+interface Props {
+  url: string;
+  hotelName: string;
+}
+
+const { url, hotelName } = Astro.props;
+---
+
+<div class="expedia-affiliate-cta">
+  <a href={url} target="_blank" rel="sponsored nofollow noopener" aria-label={`Expediaで${hotelName}の空室・料金を確認`}>
+    <span class="expedia-brand">Expedia</span>
+    <span class="expedia-cta-label">{hotelName}の空室・料金を確認</span>
+    <span class="expedia-arrow" aria-hidden="true">→</span>
+  </a>
+</div>
+
+<style>
+  .expedia-affiliate-cta {
+    margin: 12px 0 0;
+  }
+
+  .expedia-affiliate-cta a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 52px;
+    padding: 12px 16px;
+    border: 1px solid #0c4b91;
+    border-radius: 8px;
+    background: #1558a6;
+    box-shadow: 0 2px 6px rgb(21 88 166 / 20%);
+    color: #fff;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .expedia-affiliate-cta a:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgb(21 88 166 / 30%);
+  }
+
+  .expedia-affiliate-cta a:focus-visible {
+    outline: 3px solid #fbbf24;
+    outline-offset: 3px;
+  }
+
+  .expedia-brand {
+    flex: 0 0 auto;
+    padding-right: 12px;
+    border-right: 1px solid rgb(255 255 255 / 48%);
+    font-size: 0.9rem;
+  }
+
+  .expedia-cta-label {
+    flex: 1 1 auto;
+    font-size: 0.88rem;
+  }
+
+  .expedia-arrow {
+    flex: 0 0 auto;
+    font-size: 1.1rem;
+  }
+</style>

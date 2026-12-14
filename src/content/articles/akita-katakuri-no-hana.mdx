@@ -14,13 +14,37 @@ heroImageCreditUrl: "https://travel.rakuten.co.jp/HOTEL/162793/162793.html"
 tags: ["秋田", "仙北市", "田沢湖", "温泉旅館", "湖畔の宿", "宿泊ガイド"]
 ---
 import HotelPortalHub from '../../components/HotelPortalHub.astro';
+import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
+import TravelTimeline from '../../components/TravelTimeline.astro';
 import hotels from '../../data/rakuten-hotels.json';
+import katakuriOutdoorBath from '../blog/akita-katakuri-no-hana/katakuri-outdoor-bath.jpg';
+import katakuriOnsenBath from '../blog/akita-katakuri-no-hana/katakuri-onsen-bath.jpg';
+import katakuriLakeViewRoom from '../blog/akita-katakuri-no-hana/katakuri-lake-view-room.jpg';
+import katakuriDiningRoom from '../blog/akita-katakuri-no-hana/katakuri-dining-room.jpg';
+import katakuriWindowRoom from '../blog/akita-katakuri-no-hana/katakuri-window-room.jpg';
+import katakuriExterior from '../blog/akita-katakuri-no-hana/katakuri-exterior.jpg';
 
 export const hotel = hotels.find((item) => item.hotelNo === '162793');
 
 田沢湖畔に泊まり、湖を眺めながら温泉で過ごしたい人に向く宿が、秋田県仙北市の「湖畔浪漫の宿 かたくりの花」です。客室は全室レイクビュー。田沢湖駅からは、前日までの予約制で無料送迎を利用できます。
 
 この記事は宿の公式案内や予約サイトで確認できる情報をもとにまとめています。宿泊した感想ではありません。料金、食事内容、設備の稼働状況は予約するプランと訪問日により変わるため、最新情報を宿または予約先で確認してください。
+
+Expedia掲載の写真で、客室・温泉・食事会場・湖畔の雰囲気を紹介します。写真と同じ客室や設備が予約プランに含まれるとは限らないため、部屋タイプや設備の稼働状況は予約時に確認してください。
+
+<TravelTimeline steps={[{
+  title: '客室・温泉・食事・湖畔の写真',
+  images: [
+    { image: katakuriOutdoorBath, alt: '木製デッキにある湯船と山並み' },
+    { image: katakuriOnsenBath, alt: '石造りの湯船と木の壁がある温泉浴場' },
+    { image: katakuriLakeViewRoom, alt: '窓から水辺と木々を望む客室例' },
+    { image: katakuriWindowRoom, alt: '窓辺の椅子から水辺と木々を望む客室' },
+    { image: katakuriDiningRoom, alt: '畳の食事会場に並ぶテーブルと椅子' },
+    { image: katakuriExterior, alt: '田沢湖畔に建つ湖畔浪漫の宿 かたくりの花の外観' },
+  ],
+  imageLayout: 'carousel',
+  imageCredit: 'Expedia',
+}]} />
 
 ## かたくりの花はこんな旅に向く
 
@@ -67,7 +91,7 @@ export const hotel = hotels.find((item) => item.hotelNo === '162793');
 
 <HotelPortalHub hotelData={hotel} title="湖畔浪漫の宿 かたくりの花" showPrice={false} />
 
-<p><a href="https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C" rel="sponsored nofollow noopener" target="_blank">Expediaで湖畔浪漫の宿 かたくりの花を確認する</a></p>
+<ExpediaAffiliateButton url="https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C" hotelName="湖畔浪漫の宿 かたくりの花" />
 
 ## よくある質問
 
