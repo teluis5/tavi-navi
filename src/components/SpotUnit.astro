@@ -20,7 +20,7 @@ export interface Props {
   video?: { youtubeId: string; title: string };
   isImageSample?: boolean;
   points?: string[];
-  links?: { label: string; href: string }[];
+  links?: { label: string; href: string; rel?: string }[];
   linksInList?: boolean;
   businessHoursId?: string;
   hotelData?: any;
@@ -128,7 +128,6 @@ const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
     imageMetadata={displayImageMetadata}
     isImageSample={isImageSample}
     spotData={spotData}
-    hotelData={resolvedHotelData}
   /> : !hasVideo && <div class="spot-text-heading">{displayTitle}</div>}
 
   {hasVideo && video && <div class={`spot-video ${hasPhoto ? 'has-photo' : 'video-hero'}`}>
@@ -154,7 +153,7 @@ const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
               {links.map((link, index) => (
                 <>
                   {index > 0 && '（'}
-                  <a href={link.href} target="_blank" rel="noopener">{link.label}</a>
+                  <a href={link.href} target="_blank" rel={link.rel || 'noopener'}>{link.label}</a>
                   {index > 0 && '）'}
                 </>
               ))}
@@ -166,7 +165,7 @@ const hasVideo = Boolean(video && /^[A-Za-z0-9_-]{11}$/.test(video.youtubeId));
       {!businessHoursId && !linksInList && links && links.length > 0 && (
         <p class="spot-links">
           {links.map((link) => (
-            <a href={link.href} target="_blank" rel="noopener">{link.label}</a>
+            <a href={link.href} target="_blank" rel={link.rel || 'noopener'}>{link.label}</a>
           ))}
         </p>
       )}

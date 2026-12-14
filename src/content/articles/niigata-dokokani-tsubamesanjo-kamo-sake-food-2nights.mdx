@@ -21,6 +21,10 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 import RelatedCourseCards from '../../components/RelatedCourseCards.astro';
 import imgTsubameCenter from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/tsubame-center.webp';
 import metaTsubameCenter from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/tsubame-center.webp.source.json';
+import imgMinoyaBath from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/minoya-open-air-bath.jpg';
+import imgMinoyaRoom from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/minoya-room.jpg';
+import imgMinoyaExterior from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/minoya-exterior.jpg';
+import imgMinoyaDining from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/minoya-dining.jpg';
 import imgSakeBarrels from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/sake-barrels-sample.webp';
 import metaSakeBarrels from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/sake-barrels-sample.webp.source.json';
 import imgWorkshop from '../blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/niigata_3582.webp';
@@ -36,7 +40,6 @@ import { getRakutenHotelImageUrl } from '../../utils/affiliate';
 ※この記事には宿泊予約の広告リンクを含みます。
 
 export const aquaHotelImage = getRakutenHotelImageUrl(8673);
-export const minoyaImage = getRakutenHotelImageUrl(5284);
 
 <TrainCondition text="行程例は2026年12月20日（日）〜22日（火）。どこかにビューーン！は到着列車を選べないため、燕三条へ10時台前半までに着き、帰りは16:42以降に出る便が割り当てられる場合を想定しています。実際の割当列車がこの時間帯に合わないときは、この行程をそのまま使わず、燕三条市産業史料館または弥彦の滞在を調整してください。冬の積雪・遅延、各施設の臨時休業、食事付き宿の予約枠は旅行日ごとに確認してください。レンタカーは使わず、駅間はJR、駅から離れた史料館だけタクシーを使う想定です。" />
 
@@ -63,7 +66,7 @@ export const minoyaImage = getRakutenHotelImageUrl(5284);
     { time: "14:49→15:11", duration: "JR信越本線・弥彦線、東三条乗換", leadHeading: "燕三条駅前へ戻る", areaLabel: "加茂駅 → 燕三条駅", title: "加茂14:49発→東三条14:56着、15:05発→燕三条15:11着", categoryLabel: "鉄道", transitDetail: {"method":"宿泊先に合わせて駅前ホテルへ徒歩約1分、または16:09発の弥彦線で弥彦駅へ","route":"燕三条駅 → 駅前ホテル／弥彦駅 → 四季の宿みのや","specs":["駅前連泊は徒歩約1分。みのや泊は16:09発→弥彦17:05着の列車例を使い、駅から宿まで徒歩約10分です。"],"links":[{"label":"燕三条→弥彦 16:09発の時刻例（JR東日本）","href":"https://timetables.jreast.co.jp/2612/train/005/008871.html"}]}, points: ["2026年12月の時刻例では東三条で9分乗換。乗継が成立する場合の便です。遅延時は駅で次の列車を確認し、みのや泊は16:09発の弥彦線を利用できるか確認します。", "燕三条へ戻ったら、駅前連泊はチェックイン済みのホテルで休憩。温泉泊は駅構内で待ち合わせ、乗車までの荷物をまとめます。"], links: [{ label: "加茂→東三条 14:49発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/010/012001.html" }, { label: "東三条→燕三条 15:05発の時刻例", href: "https://timetables.jreast.co.jp/2612/train/005/009121.html" }] },
     { time: "15:20以降", duration: "宿を選択", leadHeading: "2泊目は駅前に連泊するか、弥彦温泉へ", areaLabel: "燕三条駅・弥彦温泉", title: "2泊目の宿を選ぶ", categoryLabel: "宿泊", alternatives: [
       { alternativeLabel: "駅前ホテル", time: "15:20〜18:00", title: "アクアホテル燕三条駅前店に連泊", categoryLabel: "ビジネスホテル", areaLabel: "燕三条駅から徒歩約1分", image: aquaHotelImage, imageCredit: "楽天トラベル", points: ["1泊目と同じ宿に戻って休憩。2泊とも朝食付きで1人合計約12,800円の掲載例です。", "18:00に三条口へ出て、駅から徒歩約5分のかきもとで夕食。煮込みと焼き鳥に地酒を合わせます。月曜17〜23時、定休日なしの案内ですが、営業・席を予約前に確認。吉乃川は飲み放題の掲載銘柄のため単品で必ず頼めるとは限りません。"], hotelData: { hotelNo: 8673, priceText: "2泊・朝食付きの掲載例 1人 約12,800円", features: ["駅から徒歩約1分", "10階展望風呂", "駅前で外食しやすい"] }, links: [{ label: "アクアホテル・楽天トラベル", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/8673" }, { label: "かきもと・店舗案内", href: "https://www.shinho-foods.jp/shop/detail/kakimoto/" }] },
-      { alternativeLabel: "弥彦温泉", time: "15:20〜17:20", title: "四季の宿みのやへ移動して温泉泊", categoryLabel: "温泉旅館", areaLabel: "燕三条駅からJRで弥彦駅へ、駅から徒歩約10分", image: minoyaImage, imageCredit: "楽天トラベル", points: ["燕三条16:09発→吉田16:21着、同じ列車が吉田で36分停車し、16:57発→弥彦17:05着の例。乗換はありません。駅から徒歩約10分、約17:20到着を見込みます。送迎は到着時刻と予約条件を宿に確認。", "冬の「月」会席・朝食付きプランの1人1泊21,450〜23,100円に入湯税150円を加算。夕食の提供時刻を予約時に伝え、17:20着が間に合うか必ず宿に確認してください。2日目夕食をこのプランに含めるため、かきもと夕食は加算しません。"], hotelData: { hotelNo: 5284, priceText: "2食付き掲載例 1人1泊 21,450〜23,100円＋入湯税", features: ["弥彦温泉", "最上階の露天風呂", "2食付きプラン"] }, links: [{ label: "四季の宿みのや・楽天トラベル", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/5284" }, { label: "みのや・アクセス", href: "https://www.minoya.net/contact/" }] }
+      { alternativeLabel: "弥彦温泉", time: "15:20〜17:20", title: "四季の宿みのやへ移動して温泉泊", categoryLabel: "温泉旅館", areaLabel: "燕三条駅からJRで弥彦駅へ、駅から徒歩約10分", images: [{ image: imgMinoyaBath, alt: "四季の宿みのやの露天風呂" }, { image: imgMinoyaRoom, alt: "四季の宿みのやの客室" }, { image: imgMinoyaExterior, alt: "四季の宿みのやの外観" }, { image: imgMinoyaDining, alt: "四季の宿みのやの食事" }], imageLayout: "carousel", imageCredit: "Expedia Creator Toolbox", points: ["燕三条16:09発→吉田16:21着、同じ列車が吉田で36分停車し、16:57発→弥彦17:05着の例。乗換はありません。駅から徒歩約10分、約17:20到着を見込みます。送迎は到着時刻と予約条件を宿に確認。", "冬の「月」会席・朝食付きプランの1人1泊21,450〜23,100円に入湯税150円を加算。夕食の提供時刻を予約時に伝え、17:20着が間に合うか必ず宿に確認してください。2日目夕食をこのプランに含めるため、かきもと夕食は加算しません。"], hotelData: { hotelNo: 5284, priceText: "2食付き掲載例 1人1泊 21,450〜23,100円＋入湯税", features: ["弥彦温泉", "最上階の露天風呂", "2食付きプラン"] }, links: [{ label: "四季の宿みのや・Expediaでプランを見る", href: "https://www.expedia.com/affiliates/sanjo-hotels-shiki-no-yado-minoya.q7EDrYV", rel: "sponsored nofollow noopener" }, { label: "四季の宿みのや・楽天トラベル", href: "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/5284" }, { label: "みのや・アクセス", href: "https://www.minoya.net/contact/" }] }
     ] }
   ]},
   { dayNumber: 3, title: "弥彦で参拝と酒を選び、燕三条から帰路へ", steps: [
@@ -84,7 +87,7 @@ export const minoyaImage = getRakutenHotelImageUrl(5284);
 | 過ごし方 | 駅前に泊まり、かきもとで外食。翌朝は列車で弥彦へ | 夕食と温泉を宿で楽しみ、翌朝は弥彦神社へ歩く |
 | 選び方 | 交通をシンプルにし、宿泊費を抑えたい人 | 2泊目の夕食・温泉を宿で完結させたい人 |
 
-価格は2026年12月13日に確認した掲載プラン例で、旅行日指定の空室・確定額ではありません。2人1室利用を想定した1人分です。みのやのプランは冬季「月」会席を含む例。夕食の開始時刻、到着時間との両立、送迎の要否を予約時に確認してください。宿泊候補の写真は楽天トラベル掲載画像です。
+価格は2026年12月13日に確認した掲載プラン例で、旅行日指定の空室・確定額ではありません。2人1室利用を想定した1人分です。みのやのプランは冬季「月」会席を含む例。夕食の開始時刻、到着時間との両立、送迎の要否を予約時に確認してください。アクアホテルの写真は楽天トラベル、みのやの写真はExpediaの施設ページから取得したものです。みのやの写真には、同施設のExpedia計測リンクを併記しています。
 
 ## 1人あたりの現地予算
 

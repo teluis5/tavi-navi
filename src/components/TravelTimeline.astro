@@ -64,7 +64,7 @@ export interface TimelineStep {
   imageLayout?: 'native' | 'carousel' | 'grid-2' | 'grid-3' | 'pip'; // native: 元画像の大きさを保って表示
   desc?: string;
   points?: string[];      // 箇条書きポイント（最大2〜3行）
-  links?: { label: string; href: string }[];
+  links?: { label: string; href: string; rel?: string }[];
   businessHoursId?: string;
   linksInList?: boolean;
   amenities?: SpotAmenity[]; // 設備情報
