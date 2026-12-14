@@ -8,6 +8,8 @@ export interface ExtraInfoItem {
 
 export interface Props {
   name: string;
+  title?: string;
+  nameLabel?: string;
   category?: string;
   address?: string;
   hours?: string;
@@ -24,6 +26,8 @@ export interface Props {
 
 const {
   name,
+  title,
+  nameLabel = 'スポット名',
   category,
   address,
   hours,
@@ -39,7 +43,7 @@ const {
 } = Astro.props;
 
 const rows: { label: string; value?: string; isBusinessHours?: boolean; isUrl?: boolean }[] = [
-  { label: 'スポット名', value: name },
+  { label: nameLabel, value: name },
   ...(address ? [{ label: '所在地', value: address }] : []),
   ...(businessHoursId
     ? [{ label: '営業時間', isBusinessHours: true }]
@@ -56,7 +60,8 @@ const rows: { label: string; value?: string; isBusinessHours?: boolean; isUrl?: 
 ];
 ---
 
-<section class="spot-info-card" aria-label={`${name}の基本データ`}>
+<section class="spot-info-card" aria-label={title ?? `${name}の基本データ`}>
+  {title && <h3 class="spot-info-heading">{title}</h3>}
   <dl class="spot-info-list">
     {rows.map((row) => (
       <div class="spot-info-row">
@@ -97,6 +102,15 @@ const rows: { label: string; value?: string; isBusinessHours?: boolean; isUrl?: 
   .spot-info-list {
     margin: 0;
     padding: 0 1.25rem;
+  }
+
+  .spot-info-heading {
+    margin: 0;
+    padding: 1rem 1.25rem 0.75rem;
+    border-bottom: 1px solid #f1f5f9;
+    color: #1f2937;
+    font-size: 1rem;
+    line-height: 1.5;
   }
 
   .spot-info-row {
@@ -147,6 +161,10 @@ const rows: { label: string; value?: string; isBusinessHours?: boolean; isUrl?: 
   @media (min-width: 600px) {
     .spot-info-list {
       padding: 0 1.5rem;
+    }
+
+    .spot-info-heading {
+      padding: 1rem 1.5rem 0.75rem;
     }
 
     .spot-info-row {
