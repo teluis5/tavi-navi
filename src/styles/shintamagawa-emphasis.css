@@ -1,0 +1,48 @@
+.prose mark.shintamagawa-marker {
+  color: inherit;
+  padding: 0;
+  border-radius: 0;
+  font-weight: 600;
+  background: linear-gradient(transparent 62%, #f5d58a 62%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.prose .shintamagawa-underline {
+  text-decoration: underline;
+  text-decoration-color: #a47331;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.prose .shintamagawa-water {
+  text-decoration-color: #448364;
+}
+
+.prose .shintamagawa-number {
+  font-size: 1.12em;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-decoration: underline;
+  text-decoration-color: #d18b44;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+.prose .shintamagawa-caution {
+  margin: 1.25rem 0;
+  padding: 0.875rem 1rem;
+  background: #fff1ed;
+  color: #743328;
+  border-radius: 6px;
+}
+
+.prose .shintamagawa-caution p {
+  margin: 0;
+}
+
+.prose .shintamagawa-caution strong {
+  color: inherit;
+}

@@ -18,6 +18,7 @@ import HotelGuidePhoto from '../../components/HotelGuidePhoto.astro';
 import HotelBookingLinks from '../../components/HotelBookingLinks.astro';
 import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
 import HotelRateGuide from '../../components/HotelRateGuide.astro';
+import '../../styles/shintamagawa-emphasis.css';
 import bath from '../blog/akita-shintamagawa-onsen/bath.webp';
 import woodBath from '../blog/akita-shintamagawa-onsen/wood-bath.webp';
 import dishes from '../blog/akita-shintamagawa-onsen/dishes.webp';
@@ -59,7 +60,7 @@ export const rooms = [
   comparison={{ title: '10タイプの広さと定員', planLabel: '広さ・寝具など', rooms }}
 >
 
-客室はA〜D館で広さと寝具が異なります。全タイプに洗浄機付きトイレがあります。浴槽付きの客室風呂はなく、**D館リニューアルワイドツインのみシャワーブース付き**です。
+客室はA〜D館で広さと寝具が異なります。全タイプに洗浄機付きトイレがあります。浴槽付きの客室風呂はなく、<mark className="shintamagawa-marker">D館リニューアルワイドツインのみシャワーブース付き</mark>です。
 
 [公式の客室案内](https://www.shintamagawa.jp/room/)（2026年12月15日確認）。
 
@@ -96,11 +97,11 @@ export const rooms = [
 
 ## 泉質と適応症｜源泉は強酸性
 
-新玉川温泉は玉川温泉と同じ源泉を引いています。泉質は**酸性・含二酸化炭素・鉄（Ⅱ）・アルミニウム－塩化物泉**。源泉は約98℃、pH約1.1と紹介される強酸性の湯です。数値は源泉のもので、浴槽ごとに加水や温度調整が行われます。
+新玉川温泉は玉川温泉と同じ源泉を引いています。泉質は<strong>酸性・含二酸化炭素・鉄（Ⅱ）・アルミニウム－塩化物泉</strong>。源泉は約98℃、<mark className="shintamagawa-marker">pH約1.1の強酸性</mark>の湯です。数値は源泉のもので、浴槽ごとに加水や温度調整が行われます。
 
 [仙北市の源泉案内](https://www.city.semboku.akita.jp/sightseeing/spot/01_t-onsen.html)・[JR東日本の泉質案内](https://www.jreast.co.jp/the-onsen/shintamagawa.html)
 
-日本温泉協会の施設情報では、泉質別の適応症として**冷え性、末梢循環障害、皮膚乾燥症、きりきず**などを掲載しています。疲労回復や筋肉・関節の慢性的な痛み・こわばりは一般的な適応症に挙げられています。適応症は効果を保証するものではありません。肌への刺激が気になる場合は、現地の掲示を確認し、持病がある方は主治医に相談してください。
+日本温泉協会の施設情報では、泉質別の適応症として<span className="shintamagawa-underline">冷え性、末梢循環障害、皮膚乾燥症、きりきず</span>などを掲載しています。疲労回復や筋肉・関節の慢性的な痛み・こわばりは一般的な適応症に挙げられています。適応症は効果を保証するものではありません。
 
 温浴には温熱、水圧、浮力による身体への作用があります。強酸性の湯は肌への刺激にも注意が必要です。
 
@@ -110,7 +111,7 @@ export const rooms = [
 
 <HotelGuidePhoto src={bath} alt="木の柱と梁が並ぶ新玉川温泉の大浴場" caption="大浴場には源泉100％、50％などの浴槽があります。" />
 
-青森ヒバ造りの大浴場には15種類の浴槽があります。<strong>源泉100％、50％、弱酸性湯（源泉1％）</strong>など、濃さを選べます。初めてなら薄めた湯で短時間から、館内の案内に従って入浴を。
+青森ヒバ造りの大浴場には15種類の浴槽があります。<mark className="shintamagawa-marker">源泉100％、50％、弱酸性湯（源泉1％）</mark>など、濃さを選べます。初めてなら薄めた湯で短時間から、館内の案内に従って入浴を。
 
 <HotelGuidePhoto src={woodBath} alt="青森ヒバの柱と梁に囲まれた大浴場" caption="大浴場は4:00〜24:00。源泉100％の浴槽も入浴用に温度調整されています。" />
 
@@ -120,27 +121,32 @@ export const rooms = [
 
 | 入浴設備 | どんな入り方？ |
 | --- | --- |
-| 蒸気湯 | 温泉の蒸気で体を温める浴室です。 |
-| 歩行湯 | 浴槽の中を歩く浴槽です。 |
+| <span className="shintamagawa-underline shintamagawa-water">蒸気湯</span> | 温泉の蒸気で体を温める浴室です。 |
+| <span className="shintamagawa-underline shintamagawa-water">歩行湯</span> | 浴槽の中を歩く浴槽です。 |
 | 打たせ湯・気泡湯 | 上から落ちる湯や、湯の中の気泡を楽しめます。 |
 | 寝湯・浸頭湯 | 横になって浸かる湯や、頭の一部を浸す湯です。利用方法は現地の案内に従ってください。 |
 | 飲泉所 | 指定の場所で、掲示された希釈方法と飲用上の注意を守ります。源泉をそのまま飲まないでください。 |
 
 ### 露天風呂と貸切浴場
 
-庭を眺める露天風呂は源泉30％の湯で、7:00〜24:00。貸切浴場は宿泊者限定で8:00〜20:40、**到着時にフロントで予約**します。電話での事前予約はできません。
+庭を眺める露天風呂は源泉30％の湯で、7:00〜24:00。貸切浴場は宿泊者限定で8:00〜20:40、<mark className="shintamagawa-marker">到着時にフロントで予約</mark>します。電話での事前予約はできません。
 
 ### 屋内岩盤浴
 
 <HotelGuidePhoto src={stoneBath} alt="御影石の床が並ぶ新玉川温泉の屋内岩盤浴" caption="屋内岩盤浴｜男女各14床。天候を気にせず利用できます。" />
 
-宿泊者限定で7:00〜20:50、一般使用料は800円。作務衣500円、バスタオル200円は別料金です。予約は到着時にフロントで受け付けます。
+宿泊者限定で7:00〜20:50、一般使用料は<span className="shintamagawa-number">800円</span>。作務衣500円、バスタオル200円は別料金です。予約は到着時にフロントで受け付けます。
 
 ### 入浴相談とトレーニング
 
 入浴相談室では入浴指導を受けられます。宿泊者限定で8:30〜16:30、到着後に要予約・不定休です。トレーニングルーム「健遊ひろば」は10:00〜21:00、500円。公式案内では油圧式マシン「Move・Y」を採用しています。
 
-入浴前後は水分を取り、めまいや肌の刺激が出たら入浴を中止して休みましょう。[宿公式の温泉案内](https://www.shintamagawa.jp/care/)・[館内施設](https://www.shintamagawa.jp/facility/)・[環境省の入浴上の注意](https://www.env.go.jp/nature/onsen/pdf/2-5_p_41.pdf)・[入浴の物理的作用](https://ondankataisaku.env.go.jp/decokatsu/warmbiz/info/20170214/)
+<aside className="shintamagawa-caution">
+  <p><strong>入浴の注意</strong></p>
+  <p>入浴前後は水分を取り、めまいや肌の刺激が出たら入浴を中止して休みましょう。肌への刺激が気になる場合は現地の掲示を確認し、持病がある方は主治医に相談してください。</p>
+</aside>
+
+[宿公式の温泉案内](https://www.shintamagawa.jp/care/)・[館内施設](https://www.shintamagawa.jp/facility/)・[環境省の入浴上の注意](https://www.env.go.jp/nature/onsen/pdf/2-5_p_41.pdf)・[入浴の物理的作用](https://ondankataisaku.env.go.jp/decokatsu/warmbiz/info/20170214/)
 
 ## 秋田の味をビュッフェで
 
@@ -154,7 +160,7 @@ export const rooms = [
 
 <HotelGuidePhoto src={sake} alt="館内に並ぶ秋田の地酒" caption="夕食には秋田の地酒も用意されています。" />
 
-夕食は17:30〜20:30（最終入場19:15）、朝食は7:00〜9:00（最終入場8:30）の案内です。食事付きプランを選ぶ際は到着時刻にも注意を。[公式の食事案内](https://www.shintamagawa.jp/meal/)
+夕食は17:30〜20:30（<span className="shintamagawa-underline">最終入場19:15</span>）、朝食は7:00〜9:00（最終入場8:30）の案内です。食事付きプランを選ぶ際は到着時刻にも注意を。[公式の食事案内](https://www.shintamagawa.jp/meal/)
 
 ## 食後は館内でひと休み
 
@@ -168,7 +174,7 @@ export const rooms = [
 
 ## 田沢湖駅からの行き方
 
-田沢湖駅前から羽後交通の路線バスで「新玉川温泉」下車。冬季の運賃は片道1,700円です。国道341号の一部は冬に一般車両が通行できません。[冬季バス時刻表](https://www.shintamagawa.jp/access/pdf/2026.12.1_bus_timetable.pdf)・[公式アクセス案内](https://www.shintamagawa.jp/access/)
+田沢湖駅前から羽後交通の路線バスで「新玉川温泉」下車。冬季の運賃は片道1,700円です。国道341号の一部は冬に<mark className="shintamagawa-marker">一般車両が通行できません</mark>。[冬季バス時刻表](https://www.shintamagawa.jp/access/pdf/2026.12.1_bus_timetable.pdf)・[公式アクセス案内](https://www.shintamagawa.jp/access/)
 
 ## 新玉川温泉の予約・基本情報
 
