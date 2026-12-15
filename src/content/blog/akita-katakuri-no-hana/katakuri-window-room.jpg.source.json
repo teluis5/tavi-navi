@@ -1,12 +1,17 @@
 {
   "creator": "Expedia",
   "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
-  "sourceTitle": "Katakuri no Hana - Expedia property photo (room with lake view)",
+  "sourceTitle": "湖畔浪漫の宿 かたくりの花｜田沢湖を望む窓辺",
   "license": "Expedia Creator Toolbox property photo; Expedia Group Help Center guidance says to use the image only to refer audiences to book the same property via an Expedia Group site.",
   "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
   "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
   "derivative": "Original JPEG downloaded from Expedia Creator Toolbox and retained unmodified; site build creates a WebP display derivative resized within 1600x1600 at quality 82.",
   "creditText": "",
   "creditRequired": false,
-  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C"
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C",
+  "originalFileName": "d78a241b.jpg",
+  "sha256": "299e6068a48b03729e6db6e4de643066e2438187a34a174673b7c3806a2636ce",
+  "galleryCategory": "Other",
+  "galleryCheckedAt": "2026-12-15",
+  "roomGallery": null
 }

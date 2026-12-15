@@ -1,6 +1,7 @@
 ---
-title: "田沢湖を望む温泉宿「湖畔浪漫の宿 かたくりの花」客室・温泉・料金"
-description: "田沢湖畔のかたくりの花を客室、温泉、食事の写真で紹介。朝夕食付きの参考料金、貸切風呂の条件、送迎、周辺の宿との違いをまとめます。"
+title: "田沢湖畔の「かたくりの花」全4タイプの客室と料金、温泉・貸切風呂の違い"
+displayTitle: "田沢湖畔の「かたくりの花」｜写真で選ぶ4タイプの客室と料金"
+description: "秋田・田沢湖畔の「湖畔浪漫の宿 かたくりの花」は全14室が湖向き。和室と和洋室の写真、1泊2食の料金、天然温泉と貸切展望風呂の違い、湖を望む食事処、田沢湖駅の無料送迎を紹介します。"
 pubDate: 2026-12-14
 updatedDate: 2026-12-15
 lang: "ja"
@@ -9,17 +10,19 @@ category: "宿泊ガイド"
 season: "通年"
 cities: ["senboku"]
 heroImageAsset: "akita-katakuri-no-hana/katakuri-window-room.jpg"
-heroImageAlt: "窓辺の椅子から田沢湖を望むかたくりの花の客室例"
+heroImageAlt: "かたくりの花の窓辺に並ぶ椅子と、その向こうの田沢湖"
 tags: ["秋田", "仙北市", "田沢湖", "温泉旅館", "湖畔の宿", "宿泊ガイド"]
 ---
 import HotelPortalHub from '../../components/HotelPortalHub.astro';
 import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
 import HotelGuidePhoto from '../../components/HotelGuidePhoto.astro';
 import ConclusionBox from '../../components/ConclusionBox.astro';
-import SpotInfoBox from '../../components/SpotInfoBox.astro';
 import hotels from '../../data/rakuten-hotels.json';
-import room from '../blog/akita-katakuri-no-hana/katakuri-lake-view-room.jpg';
-import windowRoom from '../blog/akita-katakuri-no-hana/katakuri-window-room.jpg';
+import japanese from '../blog/akita-katakuri-no-hana/katakuri-japanese-10.jpg';
+import hiroen from '../blog/akita-katakuri-no-hana/katakuri-japanese-10-hiroen.jpg';
+import twin from '../blog/akita-katakuri-no-hana/katakuri-twin.jpg';
+import lowTwin from '../blog/akita-katakuri-no-hana/katakuri-low-bed-twin.jpg';
+import lowTwinView from '../blog/akita-katakuri-no-hana/katakuri-lake-view-room.jpg';
 import diningRoom from '../blog/akita-katakuri-no-hana/katakuri-dining-room.jpg';
 import bath from '../blog/akita-katakuri-no-hana/katakuri-onsen-bath.jpg';
 import lakeBath from '../blog/akita-katakuri-no-hana/katakuri-outdoor-bath.jpg';
@@ -30,96 +33,94 @@ import lobby from '../blog/akita-katakuri-no-hana/katakuri-expedia-lakeside-spac
 export const hotel = hotels.find((item) => item.hotelNo === '162793');
 export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C';
 
-田沢湖を眺めて、湯につかり、秋田の郷土料理を味わう。かたくりの花は、湖畔でゆっくり過ごしたい日に選びたい全14室の宿です。
+「湖畔浪漫の宿 かたくりの花」は、**全14室が田沢湖向き**。夕暮れは貸切風呂で、朝は部屋の窓辺で、移り変わる湖の色を楽しめます。
 
-<ConclusionBox title="この宿が合う人">
-- 湖を望む客室でくつろぎたい
-- 天然温泉と、湖を眺める無料の貸切風呂を楽しみたい
-- 田沢湖駅から予約制の無料送迎を利用したい
-
-食事専用の個室を重視するなら、後半の「花心亭しらはま」も候補です。
+<ConclusionBox title="宿選びの決め手">
+- **天然温泉**は大浴場と男女別露天風呂。湖を望む無料の貸切風呂は温泉ではありません。
+- **車なしなら**田沢湖駅から無料送迎あり。最終17:15、前日までの予約制です。
+- **個室での食事を優先するなら**、隣の「花心亭しらはま」も候補です。
 </ConclusionBox>
 
-<SpotInfoBox
-  title="料金の目安"
-  name="15,840〜21,780円（税込）"
-  nameLabel="1人1泊"
-  extraItems={[
-    { label: '条件', value: '大人2名1室、朝夕食付き。和室10畳の楽天トラベル掲載例。' },
-    { label: '確認日', value: '2026年12月15日。宿泊日やプランで変動します。' },
-  ]}
-/>
+## 1泊2食付きの料金
 
-宿泊予約リンクには広告が含まれます。料金の掲載例は[楽天トラベルのプラン一覧](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/162793?f_camp_id=&f_teikei=groupkw)を参照しています。
+**大人2名1室**（消費税込み、入湯税は別途150円）
+
+| 部屋タイプ | 1人1泊 |
+| --- | --- |
+| 和室・広縁付き和室 | 17,600〜33,000円 |
+| 和洋室（ツイン2種） | 18,700〜34,100円 |
+
+[楽天トラベルのスタンダードプラン](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/162793?f_camp_id=&f_teikei=groupkw)の掲載例（2027年10月末までの宿泊分、2026年12月15日確認）。
+
+宿泊予約リンクには広告が含まれます。
 
 <ExpediaAffiliateButton url={expediaUrl} hotelName="湖畔浪漫の宿 かたくりの花" />
 
-## 客室から田沢湖を眺める
+## 和室と和洋室、どの部屋を選ぶ？
 
-全室レイクビュー。和室10畳、広縁付き和室、和洋室ツインなどがあります。ベッドを使いたい場合は和洋室が候補です。広縁付き和室は部屋タイプを指定できません。
+4タイプともトイレ付きで、**客室にバスルームはありません**。ベッドと布団に分かれて4人で泊まるなら、和洋室ツインが向いています。
 
-<HotelGuidePhoto src={room} alt="大きな窓越しに田沢湖を望む客室" caption="湖を望む客室の一例。写真の部屋と予約プランの対応は特定できていません。" />
+<HotelGuidePhoto src={japanese} alt="和室10畳の座卓と、畳の上に置かれた窓際の椅子" caption="和室10畳｜布団で最大4名・全5室" />
 
-<HotelGuidePhoto src={windowRoom} alt="田沢湖を望む窓辺に椅子が並ぶ客室" caption="窓辺の椅子から湖を眺める客室の一例。" />
+<HotelGuidePhoto src={hiroen} alt="畳の間と窓際の広縁がひと続きになった和室" caption="和室10畳＋広縁｜全2室。2種類の間取りは選べません。" />
 
-## 大浴場と貸切展望風呂の違い
+<HotelGuidePhoto src={twin} alt="ベッドの奥に畳の小上がりがある和洋室ツイン" caption="和洋室ツイン｜32㎡・最大4名。ベッド2台、3人目からは布団です。" />
 
-<HotelGuidePhoto src={bath} alt="木の壁に囲まれた浴場" caption="大浴場・男女別露天風呂には天然温泉を使用。庭園を眺めながら入浴できます。" />
+<HotelGuidePhoto src={lowTwin} alt="低いベッドが2台並び、窓際に座卓がある和洋室" caption="和洋室ローベッドツイン｜32㎡・最大3名。3人目は布団です。" />
 
-<SpotInfoBox
-  title="源泉・泉質"
-  name="田沢湖畔温泉「田沢の湯」"
-  nameLabel="温泉地の案内"
-  extraItems={[
-    { label: '泉質', value: 'ナトリウム-塩化物泉。宿泊プランではメタケイ酸を含むと案内。' },
-    { label: '入浴時間', value: '15:00〜23:00、5:30〜9:30' },
-  ]}
-/>
+<HotelGuidePhoto src={lowTwinView} alt="座卓の向こうに広がる木立と田沢湖" caption="和洋室ローベッドツインからの眺めの一例。" />
 
-<HotelGuidePhoto src={lakeBath} alt="湖を望む屋外の湯船" caption="3階の貸切展望風呂は田沢湖ビュー。宿泊者無料の30分制で、事前予約はできません。温泉ではありません。" />
+## 天然温泉と貸切展望風呂の違い
 
-**設備のお知らせ**　11月28日付で1階露天風呂の休止と客室エアコンの修繕が告知されました。予定は12月8日頃まで。復旧状況は[宿のお知らせ](https://katakurinohana.com/news/77/)または宿へお問い合わせください。
+**大浴場と男女別露天風呂**のお湯は、[田沢湖畔温泉「田沢の湯」](https://terme.jp/akita/tazawa_katakuri_shirahama.htm)です。
 
-## 夕食は秋田の郷土料理
+<HotelGuidePhoto src={bath} alt="木の塀に囲まれた石造りの露天風呂" caption="泉質はナトリウム-塩化物泉。入浴は15:00〜23:00、翌朝5:30〜9:30です。" />
 
-食事処からも田沢湖を眺められます。湖を見ながら朝食を楽しみたい人にも向いています。
+**3階の貸切展望風呂**は、温泉を使わない湖側の露天風呂です。
 
-<HotelGuidePhoto src={diningRoom} alt="田沢湖を望む窓際の食事席" caption="窓越しに田沢湖が見える食事席の一例。" />
+<HotelGuidePhoto src={lakeBath} alt="田沢湖を見渡せる3階の貸切展望風呂" caption="宿泊者無料・1回30分。事前予約不可。洗い場はなく、シャワールーム付きです。" />
 
-<HotelGuidePhoto src={dinner} alt="田沢湖畔の宿で提供される夕食の料理例" caption="夕食の料理例。秋田の郷土料理を楽しめます。" />
+**設備のお知らせ**　[1階露天風呂の休止と客室エアコンの修繕](https://katakurinohana.com/news/77/)は12月8日頃までの予定。2026年12月15日時点で復旧状況は未確認です。
 
-## 朝食は炊き立ての土鍋ごはん
+## 田沢湖を望む食事処「七彩木」
 
-<HotelGuidePhoto src={breakfast} alt="鍋や小鉢、ごはんが並ぶ朝食の例" caption="朝食の盛り付け例。ハーフバイキングが案内されています。" />
+<HotelGuidePhoto src={diningRoom} alt="仕切りのある窓際の食卓から見える夕暮れの田沢湖" caption="食事処は2階。和室に泊まると、夕食が部屋食になる場合があります。" />
 
-## 湖畔ラウンジで過ごす
+**夕食は比内地鶏のきりたんぽ鍋**
 
-1階の「Lake Side Lounge」は2026年4月に誕生。湖畔で本と珈琲を楽しむ滞在を提案しています。公式案内のラウンジ時間は9:00〜21:00です。
+<HotelGuidePhoto src={dinner} alt="鍋や肉のせいろ蒸し、刺身、小鉢が並ぶ夕食膳" caption="スタンダードプランには秋田錦牛のせいろ蒸しも。夕食の開始は18:00・18:30・19:00（最終受付）です。" />
 
-<HotelGuidePhoto src={lobby} alt="大きな窓越しに田沢湖を望む館内の席" caption="田沢湖を眺めながら館内でひと休み。" />
+**朝食はハーフバイキング**
 
-## 田沢湖周辺の宿と比べる
+<HotelGuidePhoto src={breakfast} alt="鍋と小鉢、ごはん、焼き魚が並ぶ朝食" caption="土鍋で炊いた「あきたこまち」は2名以上でひと組に一つ。朝食の受付は7:00〜8:00です。" />
 
-| 宿 | 選ぶ目安 |
+秋田錦牛のカレーも並びます。宿泊人数によっては和定食になります。
+
+## 夕食後はラウンジで本と珈琲を
+
+<HotelGuidePhoto src={lobby} alt="湖に向いた大きな窓と、館内のテーブル席" caption="1階「Lake Side Lounge」｜9:00〜21:00" />
+
+## 田沢湖周辺の3宿を食事で比べる
+
+| 宿 | 食事の決め手 |
 | --- | --- |
-| かたくりの花 | 全室レイクビュー。天然温泉と湖を望む貸切展望風呂を楽しみたい人に |
-| [花心亭しらはま](https://tazawako-kashintei.jp/) | 全室に専用ダイニング。食事をプライベートな空間で楽しみたい人に |
-| [天然温泉 田沢湖レイクリゾート](https://www.tazawako-lakeresort.com/) | 和洋中の夕食ビュッフェを選びたい人に |
+| かたくりの花 | 湖を望む食事処と比内地鶏のきりたんぽ鍋 |
+| [花心亭しらはま](https://tazawako-kashintei.jp/cuisine/) | 全室に専用の個室ダイニング |
+| [田沢湖レイクリゾート](https://www.tazawako-lakeresort.com/dish/) | 和洋中約60種類の夕食ビュッフェ |
 
 ## 田沢湖駅からの無料送迎
 
-| 乗車区間 | 時刻 |
+行きは田沢湖駅のロータリー、帰りは宿のフロントに集合します。
+
+| 出発場所 | 出発時刻 |
 | --- | --- |
-| 田沢湖駅 → 宿 | 15:15・16:15・17:15 |
-| 宿 → 田沢湖駅 | 8:45・9:45（冬季は8:40・9:40） |
+| 田沢湖駅発 | 15:15・16:15・17:15 |
+| 宿発 | 8:45・9:45 |
+| 宿発（冬季） | 8:40・9:40 |
 
-前日までの予約制です。駅ではロータリーに集合。車向けの無料駐車場もあります。
+路線バスなら「公園入口」で下車。車の場合は宿の無料駐車場を利用できます。
 
-## 予約前のチェック
-
-- 写真は客室・料理の一例です。部屋タイプ、食事の有無、キャンセル条件は選んだプランに従います。
-- 夕食付きの場合は到着時刻と食事開始時刻を照らし合わせましょう。
-- 送迎の予約と、露天風呂・暖房の稼働状況は宿へ確認してください。
+## かたくりの花の空室・料金
 
 宿泊予約リンクには広告が含まれます。
 
@@ -127,25 +128,11 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-kat
 
 <HotelPortalHub hotelData={hotel} title="湖畔浪漫の宿 かたくりの花" showPrice={false} />
 
-## 施設情報
-
-| 項目 | 内容 |
+| 基本情報 | [かたくりの花 公式サイト](https://katakurinohana.com/) |
 | --- | --- |
-| 施設名 | 湖畔浪漫の宿 かたくりの花 |
 | 所在地 | 秋田県仙北市田沢湖田沢字春山197 |
-| 電話 | 0187-43-1200 |
-| 公式サイト | [湖畔浪漫の宿 かたくりの花](https://katakurinohana.com/) |
-
-掲載内容確認日：2026年12月15日
-
-### 参考情報
-
-- [宿の公式サイト](https://katakurinohana.com/)
-- [楽天トラベルの宿泊プラン](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/162793)
-- [田沢湖畔温泉「田沢の湯」](https://terme.jp/akita/tazawa_katakuri_shirahama.htm)
-- [宿の設備に関するお知らせ](https://katakurinohana.com/news/77/)
-- [花心亭しらはま公式サイト](https://tazawako-kashintei.jp/)
-- [田沢湖レイクリゾート公式サイト](https://www.tazawako-lakeresort.com/)
+| 電話 | [0187-43-1200](tel:0187431200) |
+| [チェックイン・アウト](https://hotel.travel.rakuten.co.jp/hinfo/162793/detail/?f_jrdp=1&f_jrdpquery=l-id%3Djrtop_area_akita) | 15:00〜18:00／翌朝10:00 |
 
 ## 田沢湖周辺の旅行記事
 
