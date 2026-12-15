@@ -4,9 +4,13 @@
     padding: 0;
     border-radius: 0;
     font-weight: 600;
-    background: linear-gradient(transparent 62%, #f5d58a 62%);
+    background: linear-gradient(transparent 62%, var(--shintamagawa-marker-color, #f5d58a) 62%);
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
+  }
+
+  .prose .shintamagawa-water {
+    --shintamagawa-marker-color: #82dfad;
   }
 
   .prose .shintamagawa-underline {
@@ -16,10 +20,6 @@
     text-underline-offset: 0.22em;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
-  }
-
-  .prose .shintamagawa-water {
-    text-decoration-color: #448364;
   }
 
 </style>
