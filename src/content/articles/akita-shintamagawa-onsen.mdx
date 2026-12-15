@@ -1,8 +1,9 @@
 ---
-title: "新玉川温泉の宿泊ガイド｜木造の大浴場と屋内岩盤浴"
-displayTitle: "新玉川温泉｜木造の湯屋と秋田のビュッフェ"
-description: "秋田県仙北市の新玉川温泉を写真で紹介。木造の大浴場、和洋の客室、ビュッフェと冬のアクセスを案内します。"
+title: "新玉川温泉の宿泊ガイド｜写真で選ぶ客室と温泉、料金"
+displayTitle: "新玉川温泉｜客室・湯・秋田のビュッフェを写真で見る"
+description: "秋田・仙北の新玉川温泉。A〜D館の客室写真と定員、2食付き料金の目安、木造の大浴場、屋内岩盤浴、ビュッフェ、冬のバスアクセスを紹介します。"
 pubDate: 2026-12-15
+updatedDate: 2026-12-15
 lang: "ja"
 pref: "akita"
 category: "宿泊ガイド"
@@ -16,6 +17,7 @@ import HotelAmenities from '../../components/HotelAmenities.astro';
 import HotelGuidePhoto from '../../components/HotelGuidePhoto.astro';
 import HotelBookingLinks from '../../components/HotelBookingLinks.astro';
 import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
+import HotelRateGuide from '../../components/HotelRateGuide.astro';
 import bath from '../blog/akita-shintamagawa-onsen/bath.webp';
 import woodBath from '../blog/akita-shintamagawa-onsen/wood-bath.webp';
 import dishes from '../blog/akita-shintamagawa-onsen/dishes.webp';
@@ -26,12 +28,23 @@ import japaneseRoom from '../blog/akita-shintamagawa-onsen/japanese-room.webp';
 import terrace from '../blog/akita-shintamagawa-onsen/terrace.webp';
 import lobby from '../blog/akita-shintamagawa-onsen/lobby.webp';
 import sake from '../blog/akita-shintamagawa-onsen/sake.webp';
+import roomExample from '../blog/akita-shintamagawa-onsen/room-example.webp';
 
 export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-shintamagawa-onsen.jwt1RAc';
+export const rooms = [
+  { name: 'A館 シングル', capacity: 1, guests: 'シングル・17㎡' },
+  { name: 'A館 和モダンツイン', capacity: 2, guests: 'ツイン・49㎡' },
+  { name: 'A館 コンフォートツイン', capacity: 2, guests: 'ツイン・49㎡' },
+  { name: 'B館 ツイン', capacity: 2, guests: 'ツイン・22㎡' },
+  { name: 'B館 トリプル', capacity: 3, guests: 'トリプル・32㎡' },
+  { name: 'C館 和室ツイン', capacity: 2, guests: '和室にベッド2台・38㎡' },
+  { name: 'C館 和室（10帖）', capacity: 5, guests: '布団・38㎡' },
+  { name: 'D館 リニューアルワイドツイン', capacity: 2, guests: 'シャワーブース付き・33㎡' },
+  { name: 'D館 ワイドツイン', capacity: 2, guests: 'ツイン・33㎡' },
+  { name: 'D館 和室', capacity: 4, guests: '布団・33㎡' },
+];
 
 木の梁に包まれた大浴場、源泉の濃さを選べる湯、秋田の料理が並ぶ食事会場。仙北市の新玉川温泉を写真で巡ります。
-
-<HotelGuidePhoto src={terrace} alt="緑の庭に面した新玉川温泉のテラス" caption="庭を望むテラス。" />
 
 <HotelAmenities
   items={[
@@ -41,27 +54,33 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-shi
     { icon: 'privateBath', label: '貸切浴場', value: '到着時に予約', caution: true },
     { icon: 'shuttle', label: '田沢湖駅から', value: '路線バス', detail: '冬季は道路規制あり', caution: true },
   ]}
-/>
+  comparison={{ title: '10タイプの広さと定員', planLabel: '広さ・寝具など', rooms }}
+>
 
-宿泊日・人数・食事条件を選んで、料金と空室を確認できます。
+客室はA〜D館で広さと寝具が異なります。全タイプに洗浄機付きトイレがあります。浴槽付きの客室風呂はなく、**D館リニューアルワイドツインのみシャワーブース付き**です。
+
+[公式の客室案内](https://www.shintamagawa.jp/room/)（2026年12月15日確認）。
+
+</HotelAmenities>
+
+## 1泊2食付きの料金目安
+
+<HotelRateGuide
+  condition="大人2名1室・1泊2食付き"
+  taxNote="税込。宿泊日・プランで変動"
+  rates={[
+    { room: 'B館 ツイン', price: '14,850〜29,700円' },
+    { room: 'C館 和室ツイン', price: '18,150〜33,000円' },
+    { room: 'D館 和室', price: '15,152〜33,900円' },
+  ]}
+  sourceUrl="https://www.jtb.co.jp/kokunai-hotel/htl/2135002/plan/?dateunspecified=1&amp;displaymode=room&amp;room=1&amp;roomassign=m2&amp;staynight=1&amp;traveldays=2&amp;tycode=bath_fami"
+  sourceLabel="JTBの宿泊プラン"
+  sourceNote="日付未指定の販売価格帯・特典プランを含む。2026年12月15日確認"
+/>
 
 <HotelBookingLinks>
   <ExpediaAffiliateButton url={expediaUrl} hotelName="新玉川温泉" />
 </HotelBookingLinks>
-
-[宿公式の空室検索](https://www.489pro-x.com/ja/s/05000005/search/)
-
-## 木造の大浴場で、湯を選ぶ
-
-<HotelGuidePhoto src={bath} alt="木の柱と梁が並ぶ新玉川温泉の大浴場" caption="大浴場には源泉100％、50％などの浴槽があります。" />
-
-玉川温泉と同じ源泉を引く強酸性の湯。刺激が気になるときは、館内の案内に従って薄めた浴槽から無理なく入浴を。
-
-<HotelGuidePhoto src={woodBath} alt="木造の浴場に広がる湯船と高い天井" caption="木造浴場の別の角度。" />
-
-大浴場は4:00〜24:00、露天風呂は7:00〜24:00。貸切浴場は宿泊者限定で、到着時にフロントで予約します。
-
-**屋内岩盤浴**も宿泊者限定です。到着時に予約が必要で、一般使用料は800円。利用時間は7:00〜20:50です。[公式の温泉案内](https://www.shintamagawa.jp/care/)
 
 ## 畳の和室とベッドの洋室
 
@@ -69,7 +88,21 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-shi
 
 <HotelGuidePhoto src={westernRoom} alt="ベッドが2台並ぶ新玉川温泉の洋室" caption="洋室の一例。1名ならA館シングル、3名ならB館トリプルも候補です。" />
 
-和室ツインはC館にあります。シャワーブース付きと案内されているのはD館リニューアルワイドツインです。写真と同じ間取りが指定できるとは限りません。[公式の客室一覧](https://www.shintamagawa.jp/room/)
+<HotelGuidePhoto src={roomExample} alt="ソファとベッドを備えた新玉川温泉の客室例" caption="客室の一例。部屋タイプと棟はプランでお選びください。" />
+
+和室ツインはC館にもあります。写真はタイプを特定したものではありません。[客室の詳細](https://www.shintamagawa.jp/room/)
+
+## 木造の大浴場で、湯を選ぶ
+
+<HotelGuidePhoto src={bath} alt="木の柱と梁が並ぶ新玉川温泉の大浴場" caption="大浴場には源泉100％、50％などの浴槽があります。" />
+
+玉川温泉と同じ源泉を引く強酸性の湯。刺激が気になるときは、館内の案内に従って薄めた浴槽から無理なく入浴を。
+
+<HotelGuidePhoto src={woodBath} alt="青森ヒバの柱と梁に囲まれた大浴場" caption="青森ヒバ造りの浴場に、源泉割合の異なる15種類の浴槽。" />
+
+大浴場は4:00〜24:00、露天風呂は7:00〜24:00。貸切浴場は宿泊者限定で、到着時にフロントで予約します。
+
+**屋内岩盤浴**も宿泊者限定です。到着時に予約が必要で、一般使用料は800円。利用時間は7:00〜20:50です。[公式の温泉案内](https://www.shintamagawa.jp/care/)
 
 ## 秋田の味をビュッフェで
 
@@ -81,13 +114,19 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-shi
 
 <HotelGuidePhoto src={desserts} alt="果物やデザートが並ぶビュッフェ台" caption="果物やデザートの一例。" />
 
+<HotelGuidePhoto src={sake} alt="館内に並ぶ秋田の地酒" caption="夕食には秋田の地酒も用意されています。" />
+
 夕食は17:30〜20:30（最終入場19:15）、朝食は7:00〜9:00（最終入場8:30）の案内です。食事付きプランを選ぶ際は到着時刻にも注意を。[公式の食事案内](https://www.shintamagawa.jp/meal/)
 
 ## 食後は館内でひと休み
 
 <HotelGuidePhoto src={lobby} alt="椅子が並ぶ新玉川温泉のロビー" caption="館内のロビー。" />
 
-<HotelGuidePhoto src={sake} alt="館内に並ぶ酒瓶" caption="館内の酒瓶の陳列。" />
+<HotelGuidePhoto src={terrace} alt="緑の庭に面した新玉川温泉のテラス" caption="テラスの椅子席。" />
+
+## 玉川温泉と迷ったら
+
+館内の屋内岩盤浴を使いたい人、冬の宿泊を考えている人には新玉川温泉が候補です。姉妹館の玉川温泉は**2026年11月30日〜2027年4月15日が冬季休業**。天然岩盤浴や自然研究路を目的にする場合は、[玉川温泉の営業案内](https://www.tamagawa-onsen.jp/information/)も確認を。
 
 ## 田沢湖駅からの行き方
 
