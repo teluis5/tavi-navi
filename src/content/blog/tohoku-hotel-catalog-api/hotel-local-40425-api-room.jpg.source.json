@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-40425-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "40425",
+  "hotelName": "青森屋　ｂｙ　星野リゾート",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40425/40425_kan.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 500,
+    "height": 333,
+    "fileSizeBytes": 54276,
+    "sha256": "22ec181ed335d3b25009b4474be24d1159de1bac59ea03db6e67ce4aab18e365"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "青森屋　ｂｙ　星野リゾートの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "22ec181ed335d3b25009b4474be24d1159de1bac59ea03db6e67ce4aab18e365"
+}

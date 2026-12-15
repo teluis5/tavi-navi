@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-1701-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "1701",
+  "hotelName": "ホテルメトロポリタン山形",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1701/1701_sgl.jpg",
+  "retrievedAt": "2026-12-15T15:57:42+09:00",
+  "specs": {
+    "width": 500,
+    "height": 319,
+    "fileSizeBytes": 6965,
+    "sha256": "df6182e3fa067e293b10539a3ae7b614ec8cf5a8b3bc4e8110ae823ff37c8096"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルメトロポリタン山形の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "df6182e3fa067e293b10539a3ae7b614ec8cf5a8b3bc4e8110ae823ff37c8096"
+}

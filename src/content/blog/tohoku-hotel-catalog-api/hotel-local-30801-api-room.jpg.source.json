@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-30801-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "30801",
+  "hotelName": "雫石プリンスホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/30801/30801_kan1.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 35600,
+    "sha256": "908785f3fa2a7e095ab69e805a8f5c796b2adeb419bc1a44a4b365b002bec119"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "雫石プリンスホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "908785f3fa2a7e095ab69e805a8f5c796b2adeb419bc1a44a4b365b002bec119"
+}

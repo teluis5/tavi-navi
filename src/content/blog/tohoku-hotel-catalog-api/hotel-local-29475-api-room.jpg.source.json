@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-29475-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "29475",
+  "hotelName": "秋保温泉　ホテルニュー水戸屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29475/29475_bth.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 97422,
+    "sha256": "66a6ff28ca1cb6e8bf86f25b57bdf31a8c32b979d34e5539777c1ce792eb04dc"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "秋保温泉　ホテルニュー水戸屋の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "66a6ff28ca1cb6e8bf86f25b57bdf31a8c32b979d34e5539777c1ce792eb04dc"
+}

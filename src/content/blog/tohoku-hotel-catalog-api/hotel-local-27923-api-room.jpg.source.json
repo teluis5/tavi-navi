@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-27923-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "27923",
+  "hotelName": "かみのやま温泉　日本の宿　古窯",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/27923/27923_ky.jpg",
+  "retrievedAt": "2026-12-15T15:57:42+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 40919,
+    "sha256": "5bc0c4ccd8d9fc56037a5aa0b304316fb804bce92b50fc0f2254b732796bbf16"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "かみのやま温泉　日本の宿　古窯の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "5bc0c4ccd8d9fc56037a5aa0b304316fb804bce92b50fc0f2254b732796bbf16"
+}

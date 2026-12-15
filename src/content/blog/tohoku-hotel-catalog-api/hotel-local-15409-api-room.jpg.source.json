@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-15409-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "15409",
+  "hotelName": "ホテル　志ばたや",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15409/15409_room.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 195866,
+    "sha256": "abd967003bdd1cb29117cf1f36d9363be781c2d9b9f2d628c61fb0798e33e538"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテル　志ばたやの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "abd967003bdd1cb29117cf1f36d9363be781c2d9b9f2d628c61fb0798e33e538"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-196217-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "196217",
+  "hotelName": "ピースワン七戸十和田",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196217/196217.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 2000,
+    "height": 1333,
+    "fileSizeBytes": 930070,
+    "sha256": "280a86a0bd1023d7a7e985f0f306ce5170e72ad3dd5c00a687fe4e0d6056382f"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ピースワン七戸十和田の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "280a86a0bd1023d7a7e985f0f306ce5170e72ad3dd5c00a687fe4e0d6056382f"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-142671-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "142671",
+  "hotelName": "ユートリー　一般財団法人ＶＩＳＩＴはちのへ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/142671/142671_kya.jpg",
+  "retrievedAt": "2026-12-15T15:57:42+09:00",
+  "specs": {
+    "width": 472,
+    "height": 492,
+    "fileSizeBytes": 96782,
+    "sha256": "a2d714f9193d610ef6c4b7531cb40f09c6ac53594da7f2deea3c93bf7aa960c7"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ユートリー　一般財団法人ＶＩＳＩＴはちのへの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "a2d714f9193d610ef6c4b7531cb40f09c6ac53594da7f2deea3c93bf7aa960c7"
+}

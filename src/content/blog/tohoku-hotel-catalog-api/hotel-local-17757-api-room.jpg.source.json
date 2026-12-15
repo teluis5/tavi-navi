@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-17757-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "17757",
+  "hotelName": "ニューグランドホテル＜山形県新庄市＞",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/17757/17757_s.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 300,
+    "height": 172,
+    "fileSizeBytes": 10818,
+    "sha256": "52dcaea4f942609bb476799ebca7cfce0a6f2fc638b6e4a9bcd768e97ad55370"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ニューグランドホテル＜山形県新庄市＞の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "52dcaea4f942609bb476799ebca7cfce0a6f2fc638b6e4a9bcd768e97ad55370"
+}

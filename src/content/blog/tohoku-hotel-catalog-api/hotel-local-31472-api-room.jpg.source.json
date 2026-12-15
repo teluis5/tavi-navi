@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-31472-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "31472",
+  "hotelName": "東横ＩＮＮ米沢駅前",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31472/31472_s.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 375,
+    "fileSizeBytes": 34119,
+    "sha256": "b09d4f99a71466086f3e11595a4a0fbd6eb96049ecb6dd5fbd3910e8ebda57b6"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "東横ＩＮＮ米沢駅前の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "b09d4f99a71466086f3e11595a4a0fbd6eb96049ecb6dd5fbd3910e8ebda57b6"
+}

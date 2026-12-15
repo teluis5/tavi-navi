@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-42001-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "42001",
+  "hotelName": "ＪＲ東日本ホテルメッツ福島",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/42001/42001_si1.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 207190,
+    "sha256": "1aee245ad9007cb9632ab5f5658c29898136719285217f7c3be910a2301bff56"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ＪＲ東日本ホテルメッツ福島の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1aee245ad9007cb9632ab5f5658c29898136719285217f7c3be910a2301bff56"
+}

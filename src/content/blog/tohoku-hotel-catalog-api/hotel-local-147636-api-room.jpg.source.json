@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-147636-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "147636",
+  "hotelName": "ホテルルートイン奥州",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147636/147636_kan1.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 448,
+    "height": 299,
+    "fileSizeBytes": 44404,
+    "sha256": "95e2bb4cbec2b1de8ff20e1f80e81ee1955010849c566101fa67d2ffd8a6a67e"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルルートイン奥州の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "95e2bb4cbec2b1de8ff20e1f80e81ee1955010849c566101fa67d2ffd8a6a67e"
+}

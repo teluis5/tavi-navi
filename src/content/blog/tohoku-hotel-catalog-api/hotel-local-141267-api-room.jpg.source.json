@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-141267-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "141267",
+  "hotelName": "カーサホテル新白河",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/141267/141267_kya1.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 375,
+    "fileSizeBytes": 102853,
+    "sha256": "6d4e3c2005f9e26e7e7f720316312d715a4bbf7f8f9f26528ff070683c9e10e5"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "カーサホテル新白河の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "6d4e3c2005f9e26e7e7f720316312d715a4bbf7f8f9f26528ff070683c9e10e5"
+}

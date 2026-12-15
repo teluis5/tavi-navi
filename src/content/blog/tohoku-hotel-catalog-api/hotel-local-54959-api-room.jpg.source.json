@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-54959-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "54959",
+  "hotelName": "一関グリーンホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54959/54959_s.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 250,
+    "height": 177,
+    "fileSizeBytes": 14294,
+    "sha256": "126abc5ec915b600fe8184de6ab8361797e800bb6e172b5bc0dd82859886b81f"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "一関グリーンホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "126abc5ec915b600fe8184de6ab8361797e800bb6e172b5bc0dd82859886b81f"
+}

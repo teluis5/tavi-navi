@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-53094-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "53094",
+  "hotelName": "スマイルホテルさくらんぼ東根",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53094/53094.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 1206,
+    "height": 804,
+    "fileSizeBytes": 676044,
+    "sha256": "4c69ed2e11e00a74721f1fd497fd259edb2a1cf5d22dc392915e5cd5be99151e"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "スマイルホテルさくらんぼ東根の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "4c69ed2e11e00a74721f1fd497fd259edb2a1cf5d22dc392915e5cd5be99151e"
+}

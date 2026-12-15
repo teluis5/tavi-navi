@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-184477-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "184477",
+  "hotelName": "カダルテラス金田一",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/184477/184477.jpg",
+  "retrievedAt": "2026-12-15T15:57:42+09:00",
+  "specs": {
+    "width": 6000,
+    "height": 4000,
+    "fileSizeBytes": 1134874,
+    "sha256": "c9a2b98c333a50e62707f845d4c50ae4e80a35227bbd69740c39917966ef5560"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "カダルテラス金田一の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "c9a2b98c333a50e62707f845d4c50ae4e80a35227bbd69740c39917966ef5560"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-53746-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "53746",
+  "hotelName": "天童温泉　ほほえみの宿　滝の湯",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53746/53746_ro.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 250,
+    "height": 167,
+    "fileSizeBytes": 14103,
+    "sha256": "fcb4d7e19dae116f3320772cb068dd499fba10167b0c3b19cd65582299cf7924"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "天童温泉　ほほえみの宿　滝の湯の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "fcb4d7e19dae116f3320772cb068dd499fba10167b0c3b19cd65582299cf7924"
+}

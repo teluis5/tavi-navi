@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-5574-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "5574",
+  "hotelName": "水沢グリーンホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5574/5574_syo.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 493,
+    "height": 494,
+    "fileSizeBytes": 49268,
+    "sha256": "a0ace4f802198fd2bb75a7c82795bc3ffe709681ccd72b8e5007a8dadf0d3786"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "水沢グリーンホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "a0ace4f802198fd2bb75a7c82795bc3ffe709681ccd72b8e5007a8dadf0d3786"
+}

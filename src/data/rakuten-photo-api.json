@@ -1071,6 +1071,111 @@
       "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38467/38467.jpg",
       "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38467/38467_he1.jpg",
       "checkedAt": "2026-12-15T14:42:08+09:00"
+    },
+    "41009": {
+      "hotelNo": "41009",
+      "hotelName": "酸ヶ湯温泉旅館",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41009/41009.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41009/41009_ka.jpg",
+      "checkedAt": "2026-12-15T15:22:17+09:00"
+    },
+    "40425": {
+      "hotelNo": "40425",
+      "hotelName": "青森屋　ｂｙ　星野リゾート",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40425/40425.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40425/40425_kan.jpg",
+      "checkedAt": "2026-12-15T15:22:20+09:00"
+    },
+    "2617": {
+      "hotelNo": "2617",
+      "hotelName": "ホテル青森",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/2617/2617.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/2617/2617_sgl.jpg",
+      "checkedAt": "2026-12-15T15:34:30+09:00"
+    },
+    "9572": {
+      "hotelNo": "9572",
+      "hotelName": "フラワー＆ガーデン　ホテル森の風鶯宿",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9572/9572.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9572/9572_r.jpg",
+      "checkedAt": "2026-12-15T15:22:22+09:00"
+    },
+    "13482": {
+      "hotelNo": "13482",
+      "hotelName": "花巻温泉　佳松園",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13482/13482.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13482/13482_w.jpg",
+      "checkedAt": "2026-12-15T15:22:23+09:00"
+    },
+    "67442": {
+      "hotelNo": "67442",
+      "hotelName": "大沢温泉　山水閣",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67442/67442.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67442/67442_h.jpg",
+      "checkedAt": "2026-12-15T15:22:25+09:00"
+    },
+    "29234": {
+      "hotelNo": "29234",
+      "hotelName": "松島温泉　松島一の坊",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29234/29234.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29234/29234_roten.jpg",
+      "checkedAt": "2026-12-15T15:22:26+09:00"
+    },
+    "63615": {
+      "hotelNo": "63615",
+      "hotelName": "伝承千年の宿　佐勘",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/63615/63615.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/63615/63615_room.jpg",
+      "checkedAt": "2026-12-15T15:22:28+09:00"
+    },
+    "106227": {
+      "hotelNo": "106227",
+      "hotelName": "竹泉荘　ＣＨＩＫＵＳＥＮＳＯ　ＯＮＳＥＮ",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/106227/106227.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/106227/106227_ru.jpg",
+      "checkedAt": "2026-12-15T15:22:29+09:00"
+    },
+    "5723": {
+      "hotelNo": "5723",
+      "hotelName": "蔵王温泉　蔵王国際ホテル",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5723/5723.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5723/5723_war.jpg",
+      "checkedAt": "2026-12-15T15:35:24+09:00"
+    },
+    "78083": {
+      "hotelNo": "78083",
+      "hotelName": "白布温泉　湯滝の宿　西屋",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78083/78083.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78083/78083_ru.jpg",
+      "checkedAt": "2026-12-15T15:22:32+09:00"
+    },
+    "4623": {
+      "hotelNo": "4623",
+      "hotelName": "ホテルリッチ＆ガーデン酒田",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4623/4623.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4623/4623_twn.jpg",
+      "checkedAt": "2026-12-15T15:22:33+09:00"
+    },
+    "12682": {
+      "hotelNo": "12682",
+      "hotelName": "会津芦ノ牧温泉　大川荘",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12682/12682.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12682/12682_bath.jpg",
+      "checkedAt": "2026-12-15T15:22:35+09:00"
+    },
+    "56167": {
+      "hotelNo": "56167",
+      "hotelName": "水織音の宿　山水荘（旧：土湯温泉　ホテル山水荘）",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56167/56167.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56167/56167_si.jpg",
+      "checkedAt": "2026-12-15T15:22:36+09:00"
+    },
+    "8070": {
+      "hotelNo": "8070",
+      "hotelName": "スパリゾートハワイアンズ　ホテルハワイアンズ",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8070/8070.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8070/8070_furo.jpg",
+      "checkedAt": "2026-12-15T15:22:38+09:00"
     }
   }
 }

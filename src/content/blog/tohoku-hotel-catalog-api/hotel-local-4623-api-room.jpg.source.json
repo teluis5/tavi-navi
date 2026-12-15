@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-4623-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "4623",
+  "hotelName": "ホテルリッチ＆ガーデン酒田",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4623/4623_twn.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 64765,
+    "sha256": "8fa6ca726eb0e8de83197e51fd76b682009ccbdea1d93053da5318753cebd03d"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルリッチ＆ガーデン酒田の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "8fa6ca726eb0e8de83197e51fd76b682009ccbdea1d93053da5318753cebd03d"
+}

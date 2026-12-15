@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-395-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "395",
+  "hotelName": "ホテルメトロポリタン盛岡　本館",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/395/395_sgl.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 333,
+    "fileSizeBytes": 14112,
+    "sha256": "eae5d823ce3db639ffe3a91badcc34630ae4dc4e208b450ddf5dd985923549f8"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルメトロポリタン盛岡　本館の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "eae5d823ce3db639ffe3a91badcc34630ae4dc4e208b450ddf5dd985923549f8"
+}

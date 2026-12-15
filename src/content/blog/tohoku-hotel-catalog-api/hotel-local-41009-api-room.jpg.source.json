@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-41009-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "41009",
+  "hotelName": "酸ヶ湯温泉旅館",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41009/41009_ka.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 280,
+    "height": 240,
+    "fileSizeBytes": 37056,
+    "sha256": "b5df0a968007d1cc51421b5f7c81aa6ceb8e1e0b395daffd92fccfa14f3b2adc"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "酸ヶ湯温泉旅館の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "b5df0a968007d1cc51421b5f7c81aa6ceb8e1e0b395daffd92fccfa14f3b2adc"
+}

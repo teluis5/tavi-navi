@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-19279-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "19279",
+  "hotelName": "あったまりランド深堀「虹の館」",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19279/19279_heya.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 34457,
+    "sha256": "69350e6f8ababb273fbe36cd83c907255ec91fe2fa9c1cad3b616f79f79d80f8"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "あったまりランド深堀「虹の館」の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "69350e6f8ababb273fbe36cd83c907255ec91fe2fa9c1cad3b616f79f79d80f8"
+}

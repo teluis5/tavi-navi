@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-5723-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "5723",
+  "hotelName": "蔵王温泉　蔵王国際ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5723/5723_war.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 500,
+    "height": 333,
+    "fileSizeBytes": 110170,
+    "sha256": "40d5c937975bb2019dfec10562715b5b550c3b5dae7962029a67641af8af4a3a"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "蔵王温泉　蔵王国際ホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "40d5c937975bb2019dfec10562715b5b550c3b5dae7962029a67641af8af4a3a"
+}

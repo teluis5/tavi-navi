@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-78083-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "78083",
+  "hotelName": "白布温泉　湯滝の宿　西屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/78083/78083_ru.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 500,
+    "height": 375,
+    "fileSizeBytes": 53408,
+    "sha256": "2b37a81b464dcc86bc2ce9d8b243bb08b2b28fd830ac643cc09eb0a4da904813"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "白布温泉　湯滝の宿　西屋の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "2b37a81b464dcc86bc2ce9d8b243bb08b2b28fd830ac643cc09eb0a4da904813"
+}

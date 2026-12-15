@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-5323-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "5323",
+  "hotelName": "季節のこだわりバイキングと美肌の湯の宿　仙渓園　月岡ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5323/5323_war.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 333,
+    "fileSizeBytes": 127680,
+    "sha256": "71ce6965da30b4f2d2d508bceef1260a6b636ff4b7a41f65a23204e8703b506d"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "季節のこだわりバイキングと美肌の湯の宿　仙渓園　月岡ホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "71ce6965da30b4f2d2d508bceef1260a6b636ff4b7a41f65a23204e8703b506d"
+}

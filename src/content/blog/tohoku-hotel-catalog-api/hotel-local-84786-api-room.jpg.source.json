@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-84786-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "84786",
+  "hotelName": "岩手の名湯　侍の湯　おぼない",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/84786/84786_ka1.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 72653,
+    "sha256": "e3e4ff7b44c7cef3b14273afa308881f1d9141dd42a1f9874c06856e6543fbc1"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "岩手の名湯　侍の湯　おぼないの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "e3e4ff7b44c7cef3b14273afa308881f1d9141dd42a1f9874c06856e6543fbc1"
+}

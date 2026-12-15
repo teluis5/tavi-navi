@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-5954-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "5954",
+  "hotelName": "天童温泉　美味求真の宿　天童ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5954/5954_heya.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 450,
+    "height": 450,
+    "fileSizeBytes": 97616,
+    "sha256": "40275a247128127df3f3064bae6666f1a74e8fdf350207668e5193fab80ccd09"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "天童温泉　美味求真の宿　天童ホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "40275a247128127df3f3064bae6666f1a74e8fdf350207668e5193fab80ccd09"
+}

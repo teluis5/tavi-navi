@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-5363-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "5363",
+  "hotelName": "水沢グランドホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5363/5363_twn.jpg",
+  "retrievedAt": "2026-12-15T15:57:42+09:00",
+  "specs": {
+    "width": 300,
+    "height": 191,
+    "fileSizeBytes": 11292,
+    "sha256": "8037a04edbfa7610b98ad30fa0b0f0ea72863dd310e81a47760c61427e97d469"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "水沢グランドホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "8037a04edbfa7610b98ad30fa0b0f0ea72863dd310e81a47760c61427e97d469"
+}

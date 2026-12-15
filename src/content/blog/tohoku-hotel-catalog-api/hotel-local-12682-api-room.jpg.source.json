@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-12682-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "12682",
+  "hotelName": "会津芦ノ牧温泉　大川荘",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12682/12682_bath.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 498,
+    "height": 500,
+    "fileSizeBytes": 276330,
+    "sha256": "5c2406ec2a33f0727c64de00a99b11cb456392e276565045a082055c6f9011e9"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "会津芦ノ牧温泉　大川荘の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "5c2406ec2a33f0727c64de00a99b11cb456392e276565045a082055c6f9011e9"
+}

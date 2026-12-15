@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-67908-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "67908",
+  "hotelName": "リッチモンドホテル福島駅前",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67908/67908_lo.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 39632,
+    "sha256": "535434dca59c864bd76c2f0c9f6d5dfd26721993288015bea8a463586b39defd"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "リッチモンドホテル福島駅前の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "535434dca59c864bd76c2f0c9f6d5dfd26721993288015bea8a463586b39defd"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-53174-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "53174",
+  "hotelName": "ホテルグローバルビュー郡山",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53174/53174_t.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 300,
+    "height": 200,
+    "fileSizeBytes": 14630,
+    "sha256": "345aad4d9318e689a797c6ab84da0684bb38e1f2ccd307abd69682583eaccd24"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルグローバルビュー郡山の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "345aad4d9318e689a797c6ab84da0684bb38e1f2ccd307abd69682583eaccd24"
+}

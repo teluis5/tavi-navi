@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-13459-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "13459",
+  "hotelName": "山形座　瀧波",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13459/13459_room.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 1647,
+    "height": 1235,
+    "fileSizeBytes": 333968,
+    "sha256": "7a7e3455aec919450423bcf856e817e9f1eec5a6f6b36ea5667d6fb85f511c45"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "山形座　瀧波の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "7a7e3455aec919450423bcf856e817e9f1eec5a6f6b36ea5667d6fb85f511c45"
+}

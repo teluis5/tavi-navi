@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-67442-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "67442",
+  "hotelName": "大沢温泉　山水閣",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67442/67442_h.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 114188,
+    "sha256": "c514471b2313d78ca46b04aedb754431ea99c24ea0000b3fe27df8970e9e5183"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "大沢温泉　山水閣の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "c514471b2313d78ca46b04aedb754431ea99c24ea0000b3fe27df8970e9e5183"
+}

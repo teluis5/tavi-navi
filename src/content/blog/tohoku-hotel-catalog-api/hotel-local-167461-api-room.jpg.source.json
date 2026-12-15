@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-167461-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "167461",
+  "hotelName": "スーパーホテル山形・さくらんぼ東根駅前　天然温泉　桜桃の湯",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/167461/167461_kan1.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 534,
+    "height": 534,
+    "fileSizeBytes": 75752,
+    "sha256": "7f70d1cef52cd7b76abf4a89944584e4bc7d319d93e899ca548ae163351bf003"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "スーパーホテル山形・さくらんぼ東根駅前　天然温泉　桜桃の湯の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "7f70d1cef52cd7b76abf4a89944584e4bc7d319d93e899ca548ae163351bf003"
+}

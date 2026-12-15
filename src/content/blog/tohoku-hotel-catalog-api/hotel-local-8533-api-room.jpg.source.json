@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-8533-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "8533",
+  "hotelName": "ホテルグランシェール花巻",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8533/8533_sig.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 300,
+    "height": 211,
+    "fileSizeBytes": 39652,
+    "sha256": "6973e69000dee5baa7a0c5f221637b4d2f8409ff25c90fa67acda9e7730b1902"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルグランシェール花巻の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "6973e69000dee5baa7a0c5f221637b4d2f8409ff25c90fa67acda9e7730b1902"
+}

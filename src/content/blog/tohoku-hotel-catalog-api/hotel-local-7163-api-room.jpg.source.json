@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-7163-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "7163",
+  "hotelName": "スマイルホテル古川（旧プラザホテル古川）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7163/7163_sgl.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 300,
+    "height": 225,
+    "fileSizeBytes": 14027,
+    "sha256": "56c872d8d65e36d77fa3e431d3041a39d0944a13300d67a8d3e6a1c510e97b51"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "スマイルホテル古川（旧プラザホテル古川）の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "56c872d8d65e36d77fa3e431d3041a39d0944a13300d67a8d3e6a1c510e97b51"
+}

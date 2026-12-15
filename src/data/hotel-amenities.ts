@@ -70,7 +70,7 @@ export function getHotelAmenityFeatures(amenities: HotelAmenities) {
     roomOpenAir: bathFeature(t => linked(t) && t.setting === '露天'),
     roomOpenAirOnsen: bathFeature(t => linked(t) && t.setting === '露天' && onsen(t)),
     largeBath: tubs.some(t => t.largeBath) ? true : details.some(d => d.largeBath === false) ? false : null,
-    naturalOnsen: bathFeature(t => t.water === '天然温泉'),
+    naturalOnsen: details.some(d => d.naturalOnsen === true) ? true : bathFeature(t => t.water === '天然温泉'),
     privateBath: tubs.some(t => t.access === '貸切') ? true : details.some(d => d.privateUse === false) ? false : null,
     privateOnsen: bathFeature(t => t.access === '貸切' && onsen(t)),
   };

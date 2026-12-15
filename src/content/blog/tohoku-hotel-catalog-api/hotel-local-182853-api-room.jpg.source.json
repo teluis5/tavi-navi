@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-182853-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "182853",
+  "hotelName": "ダイワロイネットホテル山形駅前",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/182853/182853.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 2000,
+    "height": 1125,
+    "fileSizeBytes": 554391,
+    "sha256": "9104b924202d2f04333fdd51d658dcd2c2a000da43bc569b53ac12992faaeeb7"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ダイワロイネットホテル山形駅前の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "9104b924202d2f04333fdd51d658dcd2c2a000da43bc569b53ac12992faaeeb7"
+}

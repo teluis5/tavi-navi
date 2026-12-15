@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-2617-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "2617",
+  "hotelName": "ホテル青森",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/2617/2617_sgl.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 500,
+    "height": 375,
+    "fileSizeBytes": 127896,
+    "sha256": "395787fe09868bf2fd315b6158cea2894c3be9c98b4d9374e47641b9406c4988"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテル青森の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "395787fe09868bf2fd315b6158cea2894c3be9c98b4d9374e47641b9406c4988"
+}

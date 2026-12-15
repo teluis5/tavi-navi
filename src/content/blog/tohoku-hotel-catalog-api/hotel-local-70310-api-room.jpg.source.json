@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-70310-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "70310",
+  "hotelName": "休暇村　岩手網張温泉",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70310/70310_w.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 179812,
+    "sha256": "02a6b7a1edf5032a2a441d7cab94df196a58745a9633f8d42b26c95b3fdfda0e"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "休暇村　岩手網張温泉の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "02a6b7a1edf5032a2a441d7cab94df196a58745a9633f8d42b26c95b3fdfda0e"
+}

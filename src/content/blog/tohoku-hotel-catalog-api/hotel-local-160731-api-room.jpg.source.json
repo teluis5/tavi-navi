@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-160731-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "160731",
+  "hotelName": "ホテルメトロポリタン仙台イースト",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/160731/160731_kan1.jpg",
+  "retrievedAt": "2026-12-15T15:57:42+09:00",
+  "specs": {
+    "width": 801,
+    "height": 534,
+    "fileSizeBytes": 123624,
+    "sha256": "5a0de3f6a8cf543fd53396ac173e22ea0803e75fb3a366ad9cd54cc7fbe814f2"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルメトロポリタン仙台イーストの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "5a0de3f6a8cf543fd53396ac173e22ea0803e75fb3a366ad9cd54cc7fbe814f2"
+}

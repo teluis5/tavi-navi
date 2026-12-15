@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-9300-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "9300",
+  "hotelName": "鳴子温泉　源蔵の湯　鳴子観光ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9300/9300_room.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 300,
+    "height": 225,
+    "fileSizeBytes": 10043,
+    "sha256": "e3203b1661b94319af9f80f1b055bd6c586dfa70da0746325d9eaf59ef0e18e5"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "鳴子温泉　源蔵の湯　鳴子観光ホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "e3203b1661b94319af9f80f1b055bd6c586dfa70da0746325d9eaf59ef0e18e5"
+}

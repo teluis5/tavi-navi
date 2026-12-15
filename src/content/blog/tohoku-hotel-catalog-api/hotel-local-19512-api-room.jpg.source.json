@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-19512-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "19512",
+  "hotelName": "ホテルモントレ仙台",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19512/19512_b.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 394,
+    "height": 394,
+    "fileSizeBytes": 41273,
+    "sha256": "eaa873a5a0e0338056e825e243c1be7ede8695b10fb27b000ff3d5bed105a9bc"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルモントレ仙台の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "eaa873a5a0e0338056e825e243c1be7ede8695b10fb27b000ff3d5bed105a9bc"
+}

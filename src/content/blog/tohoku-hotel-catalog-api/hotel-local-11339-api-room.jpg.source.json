@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-11339-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "11339",
+  "hotelName": "さくらんぼ東根温泉　のゝか本郷館(ののか)",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11339/11339_room.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 242553,
+    "sha256": "da1d0f8e2e391d2d5d525929520b02ca3c06343aa648cc0a7ac9524ca22e2d60"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "さくらんぼ東根温泉　のゝか本郷館(ののか)の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "da1d0f8e2e391d2d5d525929520b02ca3c06343aa648cc0a7ac9524ca22e2d60"
+}

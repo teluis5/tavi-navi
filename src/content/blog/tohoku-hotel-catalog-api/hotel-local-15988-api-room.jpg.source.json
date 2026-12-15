@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-15988-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "15988",
+  "hotelName": "磐梯熱海温泉　ホテル華の湯",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15988/15988_kan.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 430,
+    "height": 430,
+    "fileSizeBytes": 39665,
+    "sha256": "dcc4a93ef9ae52d4452ee9654abe3fc11e67ac18877775880c7b3be668c1f156"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "磐梯熱海温泉　ホテル華の湯の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "dcc4a93ef9ae52d4452ee9654abe3fc11e67ac18877775880c7b3be668c1f156"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-8656-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "8656",
+  "hotelName": "天然温泉　黎明の湯　二戸シティホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8656/8656_sgl.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 243,
+    "height": 300,
+    "fileSizeBytes": 16179,
+    "sha256": "dfbe9e31241a93f6b01b01ec0f8ce31aad405f443f0ed79bb2fe33caf60cb7a7"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "天然温泉　黎明の湯　二戸シティホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "dfbe9e31241a93f6b01b01ec0f8ce31aad405f443f0ed79bb2fe33caf60cb7a7"
+}

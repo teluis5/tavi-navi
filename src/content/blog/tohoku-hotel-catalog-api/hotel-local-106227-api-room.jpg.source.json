@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-106227-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "106227",
+  "hotelName": "竹泉荘　ＣＨＩＫＵＳＥＮＳＯ　ＯＮＳＥＮ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/106227/106227_ru.jpg",
+  "retrievedAt": "2026-12-15T15:57:44+09:00",
+  "specs": {
+    "width": 500,
+    "height": 333,
+    "fileSizeBytes": 50048,
+    "sha256": "5e83b35d199ef640e64e03cf5d28db3d57caa2bcb49a864d431a673878caf57a"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "竹泉荘　ＣＨＩＫＵＳＥＮＳＯ　ＯＮＳＥＮの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "5e83b35d199ef640e64e03cf5d28db3d57caa2bcb49a864d431a673878caf57a"
+}

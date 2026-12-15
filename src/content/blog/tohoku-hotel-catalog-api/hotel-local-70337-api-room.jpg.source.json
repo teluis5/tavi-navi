@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-70337-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "70337",
+  "hotelName": "スマイルホテル白河",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70337/70337_ru.jpg",
+  "retrievedAt": "2026-12-15T15:57:43+09:00",
+  "specs": {
+    "width": 500,
+    "height": 348,
+    "fileSizeBytes": 13355,
+    "sha256": "08592d9fcf5b01c69201c27615be0c2f292df4b8b610c80396eee854ae9f369d"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "スマイルホテル白河の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "08592d9fcf5b01c69201c27615be0c2f292df4b8b610c80396eee854ae9f369d"
+}
