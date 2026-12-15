@@ -1,0 +1,20 @@
+---
+import type { ImageMetadata } from 'astro';
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  caption: string;
+  creditUrl?: string;
+}
+const { src, alt, caption, creditUrl } = Astro.props;
+---
+<figure class="hotel-guide-photo">
+  <img src={src.src} alt={alt} width={src.width} height={src.height} loading="lazy" decoding="async" />
+  <figcaption>{caption}{creditUrl && <> · <a href={creditUrl} target="_blank" rel="noopener noreferrer">写真提供：楽天トラベル</a></>}</figcaption>
+</figure>
+<style>
+  .hotel-guide-photo { margin: 1.5rem 0; }
+  .hotel-guide-photo img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  .hotel-guide-photo figcaption { margin-top: .5rem; color: #475569; font-size: .875rem; line-height: 1.6; }
+  .hotel-guide-photo a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>

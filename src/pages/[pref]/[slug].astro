@@ -211,7 +211,7 @@ if (props.pageType === 'article') {
               width="1200"
               height="630"
             />
-            {(heroPhotoMetadata || article.data.heroImageCredit) && (
+            {((heroPhotoMetadata && heroPhotoMetadata.creditRequired !== false) || article.data.heroImageCredit) && (
               <figcaption class="e-hero-credit">
                 {heroPhotoMetadata ? (
                   <PhotoCredit metadata={heroPhotoMetadata} />
