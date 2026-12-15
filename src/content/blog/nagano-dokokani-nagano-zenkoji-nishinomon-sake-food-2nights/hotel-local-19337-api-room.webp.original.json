@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-19337-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "19337",
+  "hotelName": "善光寺宿坊　淵之坊",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19337/19337_w.jpg",
+  "retrievedAt": "2026-12-15T14:11:46+09:00",
+  "specs": {
+    "width": 300,
+    "height": 223,
+    "fileSizeBytes": 15946,
+    "sha256": "e7ada1f5108103f1869a5d716acf589b1ad40c3727c50aae39824e84485676c1"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "善光寺宿坊　淵之坊の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

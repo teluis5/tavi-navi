@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-109519-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "109519",
+  "hotelName": "アパホテル〈軽井沢駅前〉軽井沢荘　（２０２６年５月リニューアル）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109519/109519_kya.jpg",
+  "retrievedAt": "2026-12-15T14:13:01+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 40150,
+    "sha256": "47c69d5a3bfe356ff5fcaa7a2594400ac785e1a492141756b6c8577f2f78ef1f"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "アパホテル〈軽井沢駅前〉軽井沢荘　（２０２６年５月リニューアル）の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-28283-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "28283",
+  "hotelName": "アパホテル〈高崎駅前〉",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28283/28283_spa.jpg",
+  "retrievedAt": "2026-12-15T14:11:55+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 42096,
+    "sha256": "1ab5b2b074ae517585697c8c524839926007a165c2f2647f7467ec39e292b920"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "アパホテル〈高崎駅前〉の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

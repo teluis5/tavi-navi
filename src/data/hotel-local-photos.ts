@@ -1,6 +1,9 @@
+import rakutenPhotoApi from './rakuten-photo-api.json';
+
 export interface HotelLocalPhoto {
   image: string;
   imageCredit?: string;
+  apiSourceUrl?: string;
   caption?: string;
   alt?: string;
   imageMetadata?: {
@@ -38,6 +41,15 @@ export function getHotelLocalPhotos(paths?: string[]): HotelLocalPhoto[] {
     if (!image) return [];
 
     const metadata = photoMetadata[`${key}.source.json`];
+    if (metadata?.creator === '楽天トラベル' || metadata?.provider?.nameJa === '楽天トラベル') {
+      const records = rakutenPhotoApi.hotels as Record<string, { hotelImageUrl: string | null; roomImageUrl: string | null }>;
+      const record = records[String(metadata.hotelNo)];
+      if (metadata.sourceMethod !== 'Rakuten Travel API' ||
+          !['hotelImageUrl', 'roomImageUrl'].includes(metadata.apiField) ||
+          !record || !metadata.imageSourceUrl ||
+          record[metadata.apiField as 'hotelImageUrl' | 'roomImageUrl'] !== metadata.imageSourceUrl) return [];
+    }
+
     const imageCredit = metadata?.blogCredit?.requiredNotice
       || metadata?.rights?.creditNotice
       || metadata?.i18n?.ja?.credit;
@@ -51,6 +63,7 @@ export function getHotelLocalPhotos(paths?: string[]): HotelLocalPhoto[] {
 
     return [{
       image,
+      apiSourceUrl: metadata?.sourceMethod === 'Rakuten Travel API' ? metadata.imageSourceUrl : undefined,
       imageCredit,
       caption: metadata?.galleryCaption || metadata?.i18n?.ja?.caption,
       alt: metadata?.i18n?.ja?.alt,

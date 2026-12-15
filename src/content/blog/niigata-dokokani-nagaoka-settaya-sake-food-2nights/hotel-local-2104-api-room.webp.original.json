@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-2104-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "2104",
+  "hotelName": "ホテルニューオータニ長岡",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/2104/2104_room.jpg",
+  "retrievedAt": "2026-12-15T14:10:52+09:00",
+  "specs": {
+    "width": 500,
+    "height": 332,
+    "fileSizeBytes": 19384,
+    "sha256": "2d1ee506118038a187769e3e07f2836da2eb034b819575b4b9a963438dc28bb6"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテルニューオータニ長岡の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

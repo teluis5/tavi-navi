@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-1460-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "1460",
+  "hotelName": "越後湯沢　ＨＡＴＡＧＯ井仙",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1460/1460_he.jpg",
+  "retrievedAt": "2026-12-15T14:10:43+09:00",
+  "specs": {
+    "width": 250,
+    "height": 188,
+    "fileSizeBytes": 12410,
+    "sha256": "2a291406080d9a9bdec40bf2fe4d848f82cdb3c74911019d25032e8402c67783"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "越後湯沢　ＨＡＴＡＧＯ井仙の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

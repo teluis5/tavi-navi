@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-6011-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "6011",
+  "hotelName": "越後湯沢温泉　ＮＡＳＰＡニューオータニ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6011/6011_room.jpg",
+  "retrievedAt": "2026-12-15T14:11:08+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 188238,
+    "sha256": "66ae0b2f390b124e6debe9aafd851dd02449459ec1e15246c02f28b67393fb71"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "越後湯沢温泉　ＮＡＳＰＡニューオータニの客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

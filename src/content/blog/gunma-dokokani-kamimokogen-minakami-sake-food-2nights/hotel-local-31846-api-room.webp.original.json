@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-31846-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "31846",
+  "hotelName": "水上温泉　おやど　松葉屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31846/31846_he.jpg",
+  "retrievedAt": "2026-12-15T14:12:06+09:00",
+  "specs": {
+    "width": 300,
+    "height": 209,
+    "fileSizeBytes": 10667,
+    "sha256": "22cd6985db975ad81d2cf54a3f1666a25d046a14a333726f02cff3287ae945a5"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "水上温泉　おやど　松葉屋の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

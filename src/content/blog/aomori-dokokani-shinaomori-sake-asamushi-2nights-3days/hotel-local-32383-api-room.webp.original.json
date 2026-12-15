@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-32383-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "32383",
+  "hotelName": "浅虫温泉　絶景の宿　浅虫さくら観光ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32383/32383_ky.jpg",
+  "retrievedAt": "2026-12-15T14:12:09+09:00",
+  "specs": {
+    "width": 270,
+    "height": 300,
+    "fileSizeBytes": 29968,
+    "sha256": "151d15d6759e4656edfb7666d157f35b9fcb83b9f888fc0c70846ff61f09f495"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "浅虫温泉　絶景の宿　浅虫さくら観光ホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-108127-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "108127",
+  "hotelName": "野沢温泉　旅館　さかや",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108127/108127_tu.jpg",
+  "retrievedAt": "2026-12-15T14:12:58+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 155178,
+    "sha256": "b9137c4b0ac7f9d96a3a2e5602f204113990f8e7dd0f3faca3e0c4d2a3cf64aa"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "野沢温泉　旅館　さかやの客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

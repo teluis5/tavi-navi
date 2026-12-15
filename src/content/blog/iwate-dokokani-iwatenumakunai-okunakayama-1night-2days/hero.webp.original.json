@@ -1,0 +1,35 @@
+{
+  "assetId": "rakuten-travel-164673-api-hotel",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "164673",
+  "hotelName": "ホテル奥中山高原",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/164673/164673.jpg",
+  "retrievedAt": "2026-12-15T14:13:21+09:00",
+  "specs": {
+    "width": 712,
+    "height": 534,
+    "fileSizeBytes": 155098,
+    "sha256": "5d3bbec52c36b36a538a68ed4f10660c715b45b93d9980786f8c97af7f565df7"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテル奥中山高原の施設写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

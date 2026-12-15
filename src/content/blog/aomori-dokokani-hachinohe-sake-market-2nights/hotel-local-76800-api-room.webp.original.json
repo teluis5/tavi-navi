@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-76800-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "76800",
+  "hotelName": "ダイワロイネットホテル八戸",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76800/76800_sin.jpg",
+  "retrievedAt": "2026-12-15T14:12:50+09:00",
+  "specs": {
+    "width": 468,
+    "height": 313,
+    "fileSizeBytes": 22872,
+    "sha256": "0baa20f946e5108d6c378541b94b44995be60a6be1e99e53ac351630939f68b8"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ダイワロイネットホテル八戸の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

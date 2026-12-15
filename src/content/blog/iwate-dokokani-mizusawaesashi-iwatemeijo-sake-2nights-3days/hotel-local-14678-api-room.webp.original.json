@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-14678-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "14678",
+  "hotelName": "水沢　翠明荘＜岩手県＞",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14678/14678_war.jpg",
+  "retrievedAt": "2026-12-15T14:11:31+09:00",
+  "specs": {
+    "width": 500,
+    "height": 375,
+    "fileSizeBytes": 47949,
+    "sha256": "cf28a6d4b8967c8a05aa536c3b5aff4b67c53ff6fc5e19f52660f9fbdd313cbb"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "水沢　翠明荘＜岩手県＞の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

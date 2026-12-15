@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-187968-api-hotel",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "187968",
+  "hotelName": "別所温泉　緑屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/187968/187968.jpg",
+  "retrievedAt": "2026-12-15T14:13:38+09:00",
+  "specs": {
+    "width": 2400,
+    "height": 1600,
+    "fileSizeBytes": 851747,
+    "sha256": "b2341fc9b26c6d6080bf14ea86afe0621ac9b51ffdee093ee86c958715eb4348"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "別所温泉　緑屋の施設写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

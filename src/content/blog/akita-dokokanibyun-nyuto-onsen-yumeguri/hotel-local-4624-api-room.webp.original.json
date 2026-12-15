@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-4624-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "4624",
+  "hotelName": "天然温泉　田沢湖レイクリゾート",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4624/4624_room.jpg",
+  "retrievedAt": "2026-12-15T14:10:53+09:00",
+  "specs": {
+    "width": 500,
+    "height": 375,
+    "fileSizeBytes": 25629,
+    "sha256": "7dd32b0df089cc588ea31d7167f6c10a1fb1015dba9ef637fe8cb617f8a85e04"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "天然温泉　田沢湖レイクリゾートの客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

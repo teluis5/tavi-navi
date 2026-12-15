@@ -4,8 +4,8 @@
 
 - `hotelNo`: 楽天トラベルの施設番号。文字列として保持する。
 - `name`: 宿名の表示元。宿カードは施設番号で台帳を引き、記事側に別の名前があっても台帳名を優先する。
-- `imageUrl`: 楽天トラベルAPI由来の施設写真。記事側に `image` / `images` の指定がない場合に共通画像として使い、画像クレジット「楽天トラベル」を自動設定する。記事側にローカル画像のimportや画像一覧があれば、そちらと指定クレジット・メタデータを優先する。
-- `localImagePaths`: `src/content/blog/<slug>/hotel-local-*` に保存した手元画像のパス配列。各画像に `.source.json` を添え、商用利用・掲載用途・クレジットの確認を済ませる。
+- `imageUrl`: 楽天トラベルAPI由来の施設写真。 `src/data/rakuten-photo-api.json` の施設番号別の `hotelImageUrl` と一致させる。API応答にない楽天画像や、施設ギャラリーから取得した画像は使用しない。記事側に `image` / `images` の指定がない場合に共通画像として使い、画像クレジット「楽天トラベル」を自動設定する。記事側にローカル画像のimportや画像一覧があれば、そちらと指定クレジット・メタデータを優先する。
+- `localImagePaths`: `src/content/blog/<slug>/hotel-local-*` に保存した手元画像のパス配列。各画像に `.source.json` を添える。楽天画像は `sourceMethod: "Rakuten Travel API"`、`hotelNo`、`apiField`、`imageSourceUrl` を記録し、API応答と一致させる。商用利用・掲載用途・クレジットの確認を済ませる。
 - `imageLayout`: 複数写真の表示方法。`carousel`、`grid-2`、`grid-3`、`pip` から選び、`SpotPhotoGallery` のレイアウトへ渡す。
 - `categories`: 既存の記事で使われていたジャンル。複数ある場合は両方を保持し、表示する分類は記事の目的に合わせて選ぶ。
 - `yahooUrl` / `jalanUrl` / `ikyuUrl`: 各サイトの施設詳細ページのURL。`null` は未確認を意味し、掲載なしとは限らない。一休は施設ページを確認したもののみ記録している。URLや施設番号を推測しない。
@@ -36,3 +36,7 @@
 `stars` は収集できた各サイトの5点満点の総合評価をサイト単位で均等に平均し、小数第一位を四捨五入した暫定の1〜5。`reviewAverage` は丸め前の平均、`sources` は元の評価・口コミ件数・URL、`checkedAt` は取得日を記録する。口コミ件数は記録するが加重には使わず、Yahoo!と一休の重複もあり得るため両者を独立したサイトとして二重計算しない。評価が取得できなかったサイトは推測で補完しない。
 
 検索サービス経由の取得にはキャッシュが含まれることがあり、`checkedAt` はサイトの最終更新日ではない。定期自動更新は未実装。これは口コミからの機械的な暫定指標であり、運営者が宿泊した体験や総合的な品質評価ではない。利用・比較時は掲載時点の口コミ、件数、宿泊条件と施設情報を再確認する。
+
+## 楽天写真の更新
+
+共有の `5_script/update_tavi_rakuten_photo_catalog.py` で HotelDetailSearch の応答を取得する。 `RAKUTEN_APP_ID` と `RAKUTEN_ACCESS_KEY` を環境変数または共有の `.env` から読み、`--project-root` と `--cache` を指定する。再取得時は `--refresh` を付ける。認証情報は出力しない。取得した写真URLの変更時は台帳と記事の参照も照合する。ビルド時に `validateRakutenPhotoPolicy` が未確認URLと楽天写真の出典を検査する。

@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-9676-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "9676",
+  "hotelName": "男鹿温泉　湯けむりリゾート　男鹿観光ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9676/9676_war.jpg",
+  "retrievedAt": "2026-12-15T14:11:17+09:00",
+  "specs": {
+    "width": 500,
+    "height": 434,
+    "fileSizeBytes": 210219,
+    "sha256": "df96c520f12017bbb63d9de8f1437779181bbbd82ad3c083fdcfbffab4803854"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "男鹿温泉　湯けむりリゾート　男鹿観光ホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

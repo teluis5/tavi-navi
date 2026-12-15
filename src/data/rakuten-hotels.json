@@ -13,8 +13,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14678/14678.jpg",
     "localImagePaths": [
-      "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-room.jpg",
-      "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-hatto.jpg"
+      "src/content/blog/iwate-dokokani-mizusawaesashi-iwatemeijo-sake-2nights-3days/hotel-local-14678-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -66,7 +65,12 @@
     "ikyuUrl": null,
     "sourceArticles": [
       "src/content/articles/akita-dokokani-kakunodate-bukeyashiki-daytrip.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/161208/161208.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokani-kakunodate-bukeyashiki-daytrip/hotel-local-161208-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "11222",
@@ -82,7 +86,12 @@
       "src/content/articles/akita-dokokanibyun-nyuto-onsen-yumeguri.mdx",
       "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx",
       "src/content/articles/akita-dynamic-rail-tazawako-no-car.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11222/11222.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokanibyun-nyuto-onsen-yumeguri/hotel-local-11222-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "4624",
@@ -96,7 +105,12 @@
     "sourceArticles": [
       "src/content/articles/akita-dokokanibyun-nyuto-onsen-yumeguri.mdx",
       "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4624/4624.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokanibyun-nyuto-onsen-yumeguri/hotel-local-4624-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "129680",
@@ -110,7 +124,12 @@
     "sourceArticles": [
       "src/content/articles/akita-dokokanibyun-nyuto-onsen-yumeguri.mdx",
       "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/129680/129680.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokanibyun-nyuto-onsen-yumeguri/hotel-local-129680-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "162793",
@@ -123,7 +142,12 @@
     "ikyuUrl": null,
     "sourceArticles": [
       "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/162793/162793.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokanibyun-tazawako-no-car/hotel-local-162793-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "70672",
@@ -136,7 +160,12 @@
     "ikyuUrl": "https://www.ikyu.com/00031054/",
     "sourceArticles": [
       "src/content/articles/akita-dokokanibyun-tazawako-no-car.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70672/70672.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokanibyun-tazawako-no-car/hotel-local-70672-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "15408",
@@ -230,7 +259,12 @@
       "src/content/articles/akita-dokokani-akita-city-1night-2days.mdx",
       "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
       "src/content/articles/akita-dokokani-gourmet-1night-2days.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/73983/73983.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokani-akita-city-1night-2days/hotel-local-73983-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "52102",
@@ -244,7 +278,12 @@
     "sourceArticles": [
       "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
       "src/content/articles/akita-dokokani-oga-onsen-1night-2days.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/52102/52102.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokani-akita-oga-2nights-3days/hotel-local-52102-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "9676",
@@ -258,7 +297,12 @@
     "sourceArticles": [
       "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
       "src/content/articles/akita-dokokani-oga-onsen-1night-2days.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9676/9676.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokani-akita-oga-2nights-3days/hotel-local-9676-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "20504",
@@ -272,7 +316,12 @@
     "sourceArticles": [
       "src/content/articles/akita-dokokani-akita-oga-2nights-3days.mdx",
       "src/content/articles/akita-dokokani-oga-onsen-1night-2days.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20504/20504.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-dokokani-akita-oga-2nights-3days/hotel-local-20504-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "16115",
@@ -386,7 +435,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16180/16180.jpg",
     "localImagePaths": [
-      "src/content/blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/hotel-local-16180-twin-room.jpg"
+      "src/content/blog/miyagi-dokokani-kurikomakogen-geopark-1night-2days/hotel-local-16180-api-room.webp"
     ],
     "imageLayout": "carousel",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2FHOTEL%2F16180%2F16180.html",
@@ -1262,7 +1311,12 @@
     "ikyuUrl": null,
     "sourceArticles": [
       "src/content/articles/aomori-dokokani-hachinohe-sake-market-2nights.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196698/196698.jpg",
+    "localImagePaths": [
+      "src/content/blog/aomori-dokokani-hachinohe-sake-market-2nights/hotel-local-196698-api-hotel.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "76800",
@@ -1275,7 +1329,12 @@
     "ikyuUrl": null,
     "sourceArticles": [
       "src/content/articles/aomori-dokokani-hachinohe-sake-market-2nights.mdx"
-    ]
+    ],
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/76800/76800.jpg",
+    "localImagePaths": [
+      "src/content/blog/aomori-dokokani-hachinohe-sake-market-2nights/hotel-local-76800-api-room.webp"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "184477",
@@ -1339,7 +1398,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5766/5766.jpg",
     "localImagePaths": [
-      "src/content/blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/hotel-local-5766-room.jpg"
+      "src/content/blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/hotel-local-5766-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1357,7 +1416,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31846/31846.jpg",
     "localImagePaths": [
-      "src/content/blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/hotel-local-31846-room.jpg"
+      "src/content/blog/gunma-dokokani-kamimokogen-minakami-sake-food-2nights/hotel-local-31846-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1376,7 +1435,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4792/4792.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/hotel-local-4792-room.jpg"
+      "src/content/blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/hotel-local-4792-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1395,7 +1454,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/188079/188079.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/hotel-local-188079-room.jpg"
+      "src/content/blog/nagano-dokokani-sakudaira-chikumanishiki-sake-food-2nights/hotel-local-188079-api-hotel.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1414,7 +1473,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8673/8673.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/hotel-local-8673-room.jpg"
+      "src/content/blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/hotel-local-8673-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1432,7 +1491,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5284/5284.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/hotel-local-5284-room.jpg"
+      "src/content/blog/niigata-dokokani-tsubamesanjo-kamo-sake-food-2nights/hotel-local-5284-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1450,7 +1509,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70848/70848.jpg",
     "localImagePaths": [
-      "src/content/blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/hotel-local-70848-gallery.jpg"
+      "src/content/blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/hotel-local-70848-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1468,7 +1527,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40434/40434.jpg",
     "localImagePaths": [
-      "src/content/blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/hotel-local-40434-gallery.jpg"
+      "src/content/blog/aomori-dokokani-shichinohetowada-hatomasa-sake-2nights-3days/hotel-local-40434-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1486,7 +1545,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32383/32383.jpg",
     "localImagePaths": [
-      "src/content/blog/aomori-dokokani-shinaomori-sake-asamushi-2nights-3days/hotel-local-32383-gallery.jpg"
+      "src/content/blog/aomori-dokokani-shinaomori-sake-asamushi-2nights-3days/hotel-local-32383-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1504,7 +1563,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147604/147604.jpg",
     "localImagePaths": [
-      "src/content/blog/yamagata-dokokani-higashine-sake-2nights/hotel-local-147604-gallery.jpg"
+      "src/content/blog/yamagata-dokokani-higashine-sake-2nights/hotel-local-147604-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1522,7 +1581,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/181081/181081.jpg",
     "localImagePaths": [
-      "src/content/blog/yamagata-dokokani-kaminoyama-sake-food-2nights-3days/hotel-local-181081-gallery.jpg"
+      "src/content/blog/yamagata-dokokani-kaminoyama-sake-food-2nights-3days/hotel-local-181081-api-hotel.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1540,7 +1599,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109376/109376.jpg",
     "localImagePaths": [
-      "src/content/blog/yamagata-dokokani-shinjo-hijiori-1night-2days/hotel-local-109376-gallery.jpg"
+      "src/content/blog/yamagata-dokokani-shinjo-hijiori-1night-2days/hotel-local-109376-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1556,7 +1615,7 @@
     "sourceArticles": [],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1460/1460.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-1460-gallery.jpg"
+      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-1460-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1574,7 +1633,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/6011/6011.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-6011-gallery.jpg"
+      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-6011-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1592,7 +1651,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1033/1033.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-1033-gallery.jpg"
+      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-1033-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1610,7 +1669,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67349/67349.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/hotel-local-67349-gallery.jpg"
+      "src/content/blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/hotel-local-67349-api-hotel.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1628,7 +1687,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/2104/2104.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/hotel-local-2104-gallery.jpg"
+      "src/content/blog/niigata-dokokani-nagaoka-settaya-sake-food-2nights/hotel-local-2104-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1646,7 +1705,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/141308/141308.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/hotel-local-141308-gallery.jpg"
+      "src/content/blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/hotel-local-141308-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1664,7 +1723,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16683/16683.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/hotel-local-16683-gallery.jpg"
+      "src/content/blog/niigata-dokokani-niigata-city-imayotsukasa-sake-food-2nights/hotel-local-16683-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1682,7 +1741,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5342/5342.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/hotel-local-5342-gallery.jpg"
+      "src/content/blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/hotel-local-5342-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1700,7 +1759,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/176999/176999.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/hotel-local-176999-gallery.jpg"
+      "src/content/blog/niigata-dokokani-urasa-uonuma-sake-2nights-3days/hotel-local-176999-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1718,7 +1777,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/29194/29194.jpg",
     "localImagePaths": [
-      "src/content/blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/hotel-local-29194-gallery.jpg"
+      "src/content/blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/hotel-local-29194-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1736,7 +1795,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28283/28283.jpg",
     "localImagePaths": [
-      "src/content/blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/hotel-local-28283-gallery.jpg"
+      "src/content/blog/gunma-dokokani-annakaharuna-isobe-sake-food-2nights-3days/hotel-local-28283-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1754,7 +1813,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67856/67856.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/hotel-local-67856-gallery.jpg"
+      "src/content/blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/hotel-local-67856-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1772,7 +1831,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108127/108127.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/hotel-local-108127-gallery.jpg"
+      "src/content/blog/nagano-dokokani-iiyama-mizuo-sasazushi-nozawa-onsen-2nights/hotel-local-108127-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1790,7 +1849,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109519/109519.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-karuizawa-hoshino-sake-2nights-3days/hotel-local-109519-gallery.jpg"
+      "src/content/blog/nagano-dokokani-karuizawa-hoshino-sake-2nights-3days/hotel-local-109519-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1808,7 +1867,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19337/19337.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights/hotel-local-19337-gallery.jpg"
+      "src/content/blog/nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights/hotel-local-19337-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1826,7 +1885,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/806/806.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights/hotel-local-806-gallery.jpg"
+      "src/content/blog/nagano-dokokani-nagano-zenkoji-nishinomon-sake-food-2nights/hotel-local-806-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1844,7 +1903,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/187968/187968.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/hotel-local-187968-gallery.jpg"
+      "src/content/blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/hotel-local-187968-api-hotel.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1862,7 +1921,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/516/516.jpg",
     "localImagePaths": [
-      "src/content/blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/hotel-local-516-gallery.jpg"
+      "src/content/blog/nagano-dokokani-ueda-okazaki-bessho-sake-food-2nights/hotel-local-516-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1880,7 +1939,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/54152/54152.jpg",
     "localImagePaths": [
-      "src/content/blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/hotel-local-54152-gallery.jpg"
+      "src/content/blog/miyagi-dokokani-kurikomakogen-sake-festival-2nights-3days/hotel-local-54152-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1898,7 +1957,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/53416/53416.jpg",
     "localImagePaths": [
-      "src/content/blog/yamagata-dokokani-shinjo-hijiori-1night-2days/hotel-local-53416-gallery.jpg"
+      "src/content/blog/yamagata-dokokani-shinjo-hijiori-1night-2days/hotel-local-53416-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1916,7 +1975,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/44888/44888.jpg",
     "localImagePaths": [
-      "src/content/blog/yamagata-dokokani-akayu-sake-2nights/hotel-local-44888-gallery.jpg"
+      "src/content/blog/yamagata-dokokani-akayu-sake-2nights/hotel-local-44888-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1934,8 +1993,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38764/38764.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-38764-gallery.jpg",
-      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-38764-sake.jpg"
+      "src/content/blog/niigata-dokokani-echigoyuzawa-gala-sake-food-2nights/hotel-local-38764-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1953,10 +2011,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/27911/27911.jpg",
     "localImagePaths": [
-      "src/content/blog/yamagata-dokokani-yonezawa-sake-1night-2days/hotel-local-27911-tsubaki.jpg",
-      "src/content/blog/yamagata-dokokani-yonezawa-sake-1night-2days/hotel-local-27911-bath.jpg",
-      "src/content/blog/yamagata-dokokani-yonezawa-sake-1night-2days/hotel-local-27911-dinner.jpg",
-      "src/content/blog/yamagata-dokokani-yonezawa-sake-1night-2days/hotel-local-27911-sake.jpg"
+      "src/content/blog/yamagata-dokokani-yonezawa-sake-1night-2days/hotel-local-27911-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1975,9 +2030,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/178360/178360.jpg",
     "localImagePaths": [
-      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-178360-twin.jpg",
-      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-178360-bath.jpg",
-      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-178360-breakfast.jpg"
+      "src/content/blog/niigata-dokokani-joetsumyoko-takada-musashino-sake-food-2nights/hotel-local-178360-api-room.webp"
     ],
     "imageLayout": "carousel"
   },
@@ -1995,10 +2048,7 @@
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19282/19282.jpg",
     "localImagePaths": [
-      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-kirinohana.jpg",
-      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-bath.jpg",
-      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-iwategyu.jpg",
-      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-sake.jpg"
+      "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-api-room.webp"
     ],
     "imageLayout": "carousel"
   }

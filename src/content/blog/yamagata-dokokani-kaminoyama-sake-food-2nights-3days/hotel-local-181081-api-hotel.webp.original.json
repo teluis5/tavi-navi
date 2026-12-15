@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-181081-api-hotel",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "181081",
+  "hotelName": "ステイインホテル材木栄屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/181081/181081.jpg",
+  "retrievedAt": "2026-12-15T14:13:30+09:00",
+  "specs": {
+    "width": 2173,
+    "height": 1125,
+    "fileSizeBytes": 480779,
+    "sha256": "8f1181355449488d7786b55b6860aff77a3d122247263591c7522219de10ac1c"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ステイインホテル材木栄屋の施設写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

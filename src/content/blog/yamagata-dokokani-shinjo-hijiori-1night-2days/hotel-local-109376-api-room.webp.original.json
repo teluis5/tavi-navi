@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-109376-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "109376",
+  "hotelName": "肘折温泉　丸屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/109376/109376_k.jpg",
+  "retrievedAt": "2026-12-15T14:13:00+09:00",
+  "specs": {
+    "width": 380,
+    "height": 260,
+    "fileSizeBytes": 59718,
+    "sha256": "ed7107ed255440b24c1a4eb6e97f52c7f5b4bbea7badbc9a71064157f17a8f55"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "肘折温泉　丸屋の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

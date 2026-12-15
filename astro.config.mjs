@@ -8,6 +8,9 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import icon from 'astro-icon';
 import { defineConfig, fontProviders } from 'astro/config';
+import { validateRakutenPhotoPolicy } from './src/utils/rakuten-photo-policy.mjs';
+
+validateRakutenPhotoPolicy();
 
 // Generate display derivatives only in the build output; original URLs remain valid.
 function optimizePublishedImages() {

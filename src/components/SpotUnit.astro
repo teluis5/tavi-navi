@@ -57,12 +57,13 @@ const catalogHotel = getHotelByNo(hotelData?.hotelNo ?? hotelData?.sourceHotelNo
 const resolvedHotelData = catalogHotel ? { ...hotelData, ...catalogHotel } : hotelData;
 const displayTitle = resolvedHotelData?.name?.trim() || title;
 const isCatalogHotel = Boolean(resolvedHotelData?.hotelNo || resolvedHotelData?.sourceHotelNo);
-const localHotelPhotos = getHotelLocalPhotos(resolvedHotelData?.localImagePaths);
+const articleImageSource = typeof image === 'string' ? image : image?.src;
+const localHotelPhotos = getHotelLocalPhotos(resolvedHotelData?.localImagePaths)
+  .filter((photo) => (!photo.apiSourceUrl || photo.apiSourceUrl !== resolvedHotelData?.imageUrl) && photo.image !== articleImageSource);
 const catalogHotelPhotos: PhotoItem[] = [
   ...(resolvedHotelData?.imageUrl ? [{ image: resolvedHotelData.imageUrl, imageCredit: '楽天トラベル' }] : []),
   ...localHotelPhotos,
 ];
-const articleImageSource = typeof image === 'string' ? image : image?.src;
 const articleImageIsInCatalog = Boolean(articleImageSource && articleImageSource === resolvedHotelData?.imageUrl);
 const articleHotelPhoto: PhotoItem[] = image && !articleImageIsInCatalog
   ? [{ image, imageCredit, imageMetadata, isSample: isImageSample }]

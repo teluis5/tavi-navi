@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-188079-api-hotel",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "188079",
+  "hotelName": "アクアホテルプレミアム",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/188079/188079.jpg",
+  "retrievedAt": "2026-12-15T14:13:39+09:00",
+  "specs": {
+    "width": 726,
+    "height": 484,
+    "fileSizeBytes": 127918,
+    "sha256": "00723d8796b49248e0a418cd23a0c8ac460dc6da5270908ff864b165005d561e"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "アクアホテルプレミアムの施設写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

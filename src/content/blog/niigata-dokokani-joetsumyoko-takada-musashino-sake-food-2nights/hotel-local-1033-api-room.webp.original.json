@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-1033-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "1033",
+  "hotelName": "アートホテル上越",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1033/1033_ky.jpg",
+  "retrievedAt": "2026-12-15T14:10:41+09:00",
+  "specs": {
+    "width": 300,
+    "height": 200,
+    "fileSizeBytes": 14526,
+    "sha256": "fa50c881d30055e473288ede85ee57788a6bf9cd1d3ef44b07c7d0c209520bae"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "アートホテル上越の客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

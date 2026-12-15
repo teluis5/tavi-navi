@@ -1,0 +1,36 @@
+{
+  "assetId": "rakuten-travel-67856-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "67856",
+  "hotelName": "ホテル　ほていや",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67856/67856_ky.jpg",
+  "retrievedAt": "2026-12-15T14:12:33+09:00",
+  "specs": {
+    "width": 230,
+    "height": 150,
+    "fileSizeBytes": 14303,
+    "sha256": "dc8b2b37c15b5397d64ccfa9b503f51129c397d7951deb22b105db2fd1118a80"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテル　ほていやの客室写真",
+      "credit": "楽天トラベル"
+    }
+  }
+}

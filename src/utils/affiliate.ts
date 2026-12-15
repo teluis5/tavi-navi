@@ -1,3 +1,5 @@
+import rakutenPhotoApi from '../data/rakuten-photo-api.json';
+
 /**
  * 旅行アフィリエイトリンク生成ユーティリティ（楽天トラベル / Yahoo!トラベル / じゃらんnet）
  */
@@ -259,9 +261,9 @@ export function buildJalanUrl(rawUrl: string): { url: string; trackingPixel: str
   };
 }
 
-/**
- * 楽天トラベル公式の高画質施設画像URLを取得
- */
+/** 楽天トラベルAPIの応答で確認した施設画像URLを返す。 */
 export function getRakutenHotelImageUrl(hotelNo: string | number): string {
-  return `https://img.travel.rakuten.co.jp/share/HOTEL/${hotelNo}/${hotelNo}.jpg`;
+  const record = (rakutenPhotoApi.hotels as Record<string, { hotelImageUrl: string | null }>)[String(hotelNo)];
+  if (!record?.hotelImageUrl) throw new Error('Rakuten API image not registered: ' + hotelNo);
+  return record.hotelImageUrl;
 }
