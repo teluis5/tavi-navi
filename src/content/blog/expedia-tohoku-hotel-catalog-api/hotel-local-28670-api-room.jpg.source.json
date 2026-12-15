@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-28670-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "28670",
+  "hotelName": "仙台・作並温泉　ゆづくしＳａｌｏｎ一の坊",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28670/28670_heya.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 300,
+    "height": 226,
+    "fileSizeBytes": 11897,
+    "sha256": "1228fb5fc64ab556f8ae535c5d898f14bd265426c658388c424d43d50fc6a594"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "仙台・作並温泉　ゆづくしＳａｌｏｎ一の坊の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1228fb5fc64ab556f8ae535c5d898f14bd265426c658388c424d43d50fc6a594"
+}

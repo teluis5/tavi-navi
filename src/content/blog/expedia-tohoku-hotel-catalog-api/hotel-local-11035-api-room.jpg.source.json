@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-11035-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "11035",
+  "hotelName": "岳温泉　陽日の郷(ゆいのさと)あづま館",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11035/11035_pu.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 127195,
+    "sha256": "5170cc20264717f01e4874b06e750ec3ce48b4ecfef6390d7fdc1c762b3c1fce"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "岳温泉　陽日の郷(ゆいのさと)あづま館の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "5170cc20264717f01e4874b06e750ec3ce48b4ecfef6390d7fdc1c762b3c1fce"
+}

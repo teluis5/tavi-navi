@@ -1176,6 +1176,195 @@
       "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8070/8070.jpg",
       "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8070/8070_furo.jpg",
       "checkedAt": "2026-12-15T15:22:38+09:00"
+    },
+    "79432": {
+      "hotelNo": "79432",
+      "hotelName": "八甲田城ヶ倉温泉　ホテル城ヶ倉－ＨＯＴＥＬ　Ｊｏｇａｋｕｒａ－",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79432/79432.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79432/79432_tw.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "41661": {
+      "hotelNo": "41661",
+      "hotelName": "鯵ヶ沢温泉　ホテルグランメール　山海荘",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41661/41661.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41661/41661_nukumori.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "40565": {
+      "hotelNo": "40565",
+      "hotelName": "酸ヶ湯温泉　八甲田ホテル",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40565/40565.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40565/40565_me.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "13755": {
+      "hotelNo": "13755",
+      "hotelName": "浅虫温泉　椿館",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13755/13755.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13755/13755_war.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "4696": {
+      "hotelNo": "4696",
+      "hotelName": "志戸平温泉　湯の杜　ホテル志戸平",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4696/4696.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4696/4696_heya.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "147544": {
+      "hotelNo": "147544",
+      "hotelName": "大船渡温泉",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147544/147544.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/147544/147544_kan1.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "16623": {
+      "hotelNo": "16623",
+      "hotelName": "ＡＮＡクラウンプラザリゾート安比高原　ｂｙ　ＩＨＧ",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16623/16623.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16623/16623_st.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "139889": {
+      "hotelNo": "139889",
+      "hotelName": "松島佐勘　松庵",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/139889/139889.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/139889/139889_ka1.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "4675": {
+      "hotelNo": "4675",
+      "hotelName": "松島温泉　小松館　好風亭",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4675/4675.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4675/4675_heya.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "8998": {
+      "hotelNo": "8998",
+      "hotelName": "メルキュール宮城蔵王リゾート＆スパ",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8998/8998.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8998/8998_war.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "38345": {
+      "hotelNo": "38345",
+      "hotelName": "秋保温泉　茶寮宗園",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38345/38345.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38345/38345_room.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "28670": {
+      "hotelNo": "28670",
+      "hotelName": "仙台・作並温泉　ゆづくしＳａｌｏｎ一の坊",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28670/28670.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28670/28670_heya.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "9469": {
+      "hotelNo": "9469",
+      "hotelName": "鳴子風雅",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9469/9469.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9469/9469_room.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "7332": {
+      "hotelNo": "7332",
+      "hotelName": "遠刈田温泉　かっぱの宿　旅館三治郎",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7332/7332.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7332/7332_war.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "7748": {
+      "hotelNo": "7748",
+      "hotelName": "ホテル松島大観荘",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7748/7748.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7748/7748_war.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "68102": {
+      "hotelNo": "68102",
+      "hotelName": "ブリーズベイ　シーサイドリゾート松島（ＢＢＨホテルグループ）",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/68102/68102.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/68102/68102_w.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "16423": {
+      "hotelNo": "16423",
+      "hotelName": "蔵王温泉　蔵王四季のホテル",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16423/16423.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16423/16423_r.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "8411": {
+      "hotelNo": "8411",
+      "hotelName": "蔵王温泉　五感の湯つるや＜山形県＞",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8411/8411.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8411/8411_war.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "12587": {
+      "hotelNo": "12587",
+      "hotelName": "蔵王温泉　蔵王・和歌（うた）の宿　わかまつや",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12587/12587.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12587/12587_war.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "38534": {
+      "hotelNo": "38534",
+      "hotelName": "深山荘　高見屋",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38534/38534.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38534/38534_room.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "12577": {
+      "hotelNo": "12577",
+      "hotelName": "温海温泉　萬国屋",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12577/12577.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12577/12577_heya.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "149014": {
+      "hotelNo": "149014",
+      "hotelName": "裏磐梯レイクリゾート　本館　五色の森（旧：裏磐梯猫魔ホテル）",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/149014/149014.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/149014/149014_kan1.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "167599": {
+      "hotelNo": "167599",
+      "hotelName": "ＹＵＭＯＲＩ　ＯＮＳＥＮ　ＨＯＳＴＥＬ",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/167599/167599.jpg",
+      "roomImageUrl": null,
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "16298": {
+      "hotelNo": "16298",
+      "hotelName": "会津・東山温泉　御宿　東鳳（オリックスホテルズ＆リゾーツ）",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16298/16298.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16298/16298_bt.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "5738": {
+      "hotelNo": "5738",
+      "hotelName": "会津東山温泉　庄助の宿　瀧の湯",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5738/5738.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5738/5738_yuka.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "11035": {
+      "hotelNo": "11035",
+      "hotelName": "岳温泉　陽日の郷(ゆいのさと)あづま館",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11035/11035.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11035/11035_pu.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
+    },
+    "16676": {
+      "hotelNo": "16676",
+      "hotelName": "メルキュール裏磐梯リゾート＆スパ",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16676/16676.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16676/16676_you.jpg",
+      "checkedAt": "2026-12-15T17:18:16+09:00"
     }
   }
 }

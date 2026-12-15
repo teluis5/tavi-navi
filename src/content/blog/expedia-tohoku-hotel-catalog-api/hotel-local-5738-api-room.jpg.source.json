@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-5738-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "5738",
+  "hotelName": "会津東山温泉　庄助の宿　瀧の湯",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/5738/5738_yuka.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 31779,
+    "sha256": "f0a97c291d700ac1f79f1ab35e938e0f61069682d3f8feffa5045045041b0153"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "会津東山温泉　庄助の宿　瀧の湯の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "f0a97c291d700ac1f79f1ab35e938e0f61069682d3f8feffa5045045041b0153"
+}

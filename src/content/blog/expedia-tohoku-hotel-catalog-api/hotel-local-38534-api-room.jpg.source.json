@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-38534-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "38534",
+  "hotelName": "深山荘　高見屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38534/38534_room.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 186262,
+    "sha256": "787d19649c6d4357099935e91c75b0b8c4f42476d119f68ee093a474ef6eb226"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "深山荘　高見屋の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "787d19649c6d4357099935e91c75b0b8c4f42476d119f68ee093a474ef6eb226"
+}

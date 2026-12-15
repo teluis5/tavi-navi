@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-16423-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "16423",
+  "hotelName": "蔵王温泉　蔵王四季のホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16423/16423_r.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 329,
+    "fileSizeBytes": 113785,
+    "sha256": "5d590b1f9f840292dbd2ec784f20a110126ff8e30d57f5cd66c54aa2fd79835c"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "蔵王温泉　蔵王四季のホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "5d590b1f9f840292dbd2ec784f20a110126ff8e30d57f5cd66c54aa2fd79835c"
+}

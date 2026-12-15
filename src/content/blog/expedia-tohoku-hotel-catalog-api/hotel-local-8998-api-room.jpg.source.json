@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-8998-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "8998",
+  "hotelName": "メルキュール宮城蔵王リゾート＆スパ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8998/8998_war.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 300,
+    "height": 178,
+    "fileSizeBytes": 21309,
+    "sha256": "077999295c26d2778fed7d9eea2dcd92b04dcd30b70ea78263963005ad311312"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "メルキュール宮城蔵王リゾート＆スパの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "077999295c26d2778fed7d9eea2dcd92b04dcd30b70ea78263963005ad311312"
+}

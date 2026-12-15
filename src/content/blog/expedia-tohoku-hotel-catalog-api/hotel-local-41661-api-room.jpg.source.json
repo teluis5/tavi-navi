@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-41661-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "41661",
+  "hotelName": "鯵ヶ沢温泉　ホテルグランメール　山海荘",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/41661/41661_nukumori.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 2000,
+    "height": 1125,
+    "fileSizeBytes": 528741,
+    "sha256": "78db5a595131603a49c43ea40c0139c2a48ed1a08878422bc662921724ad9d32"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "鯵ヶ沢温泉　ホテルグランメール　山海荘の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "78db5a595131603a49c43ea40c0139c2a48ed1a08878422bc662921724ad9d32"
+}

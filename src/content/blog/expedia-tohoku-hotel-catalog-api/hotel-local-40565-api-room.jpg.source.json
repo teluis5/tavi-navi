@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-40565-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "40565",
+  "hotelName": "酸ヶ湯温泉　八甲田ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40565/40565_me.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 180156,
+    "sha256": "4a58c048d2f951e61e57bf4851f8fa6d870573e6a3e72baeef3ae7a1d9a8b9f6"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "酸ヶ湯温泉　八甲田ホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "4a58c048d2f951e61e57bf4851f8fa6d870573e6a3e72baeef3ae7a1d9a8b9f6"
+}

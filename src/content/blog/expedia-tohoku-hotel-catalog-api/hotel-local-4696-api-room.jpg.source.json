@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-4696-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "4696",
+  "hotelName": "志戸平温泉　湯の杜　ホテル志戸平",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/4696/4696_heya.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 243268,
+    "sha256": "4ca3833cbc8fc61667c77e821717aa849a5edcbf29b4437c964fa1d69597ce90"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "志戸平温泉　湯の杜　ホテル志戸平の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "4ca3833cbc8fc61667c77e821717aa849a5edcbf29b4437c964fa1d69597ce90"
+}

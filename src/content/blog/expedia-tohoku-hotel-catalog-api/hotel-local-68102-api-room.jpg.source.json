@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-68102-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "68102",
+  "hotelName": "ブリーズベイ　シーサイドリゾート松島（ＢＢＨホテルグループ）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/68102/68102_w.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 280,
+    "height": 280,
+    "fileSizeBytes": 41608,
+    "sha256": "0d9c93c5cc5f76b86f1d29b308fa0e250639dc2f4738d56e80ca90fee1544fa2"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ブリーズベイ　シーサイドリゾート松島（ＢＢＨホテルグループ）の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "0d9c93c5cc5f76b86f1d29b308fa0e250639dc2f4738d56e80ca90fee1544fa2"
+}

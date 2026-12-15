@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-7332-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "7332",
+  "hotelName": "遠刈田温泉　かっぱの宿　旅館三治郎",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7332/7332_war.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 332,
+    "fileSizeBytes": 59913,
+    "sha256": "1776631a6fe7ec6ab3fe7cd56b327b9149e4d7bd6feff2957aefcb85705766d6"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "遠刈田温泉　かっぱの宿　旅館三治郎の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1776631a6fe7ec6ab3fe7cd56b327b9149e4d7bd6feff2957aefcb85705766d6"
+}

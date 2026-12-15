@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-16298-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "16298",
+  "hotelName": "会津・東山温泉　御宿　東鳳（オリックスホテルズ＆リゾーツ）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/16298/16298_bt.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 217924,
+    "sha256": "54261b1bfdf3dd9c304b30cf50f8f4818a7bd889e1f55428146561c8d8a3e36b"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "会津・東山温泉　御宿　東鳳（オリックスホテルズ＆リゾーツ）の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "54261b1bfdf3dd9c304b30cf50f8f4818a7bd889e1f55428146561c8d8a3e36b"
+}

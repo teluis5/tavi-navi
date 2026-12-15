@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-9469-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "9469",
+  "hotelName": "鳴子風雅",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9469/9469_room.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 150,
+    "height": 100,
+    "fileSizeBytes": 4346,
+    "sha256": "1a14cbd4f9de15ace5f32be54a024b68f674dbc97ca4a98cae2e50460674c528"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "鳴子風雅の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1a14cbd4f9de15ace5f32be54a024b68f674dbc97ca4a98cae2e50460674c528"
+}

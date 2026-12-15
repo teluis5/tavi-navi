@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-149014-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "149014",
+  "hotelName": "裏磐梯レイクリゾート　本館　五色の森（旧：裏磐梯猫魔ホテル）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/149014/149014_kan1.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 448,
+    "height": 299,
+    "fileSizeBytes": 89533,
+    "sha256": "d7ae39641d60ba8cdceca071ad06030400d2f5f426e8a8070c3b042c1a332c96"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "裏磐梯レイクリゾート　本館　五色の森（旧：裏磐梯猫魔ホテル）の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "d7ae39641d60ba8cdceca071ad06030400d2f5f426e8a8070c3b042c1a332c96"
+}

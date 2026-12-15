@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-12577-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "12577",
+  "hotelName": "温海温泉　萬国屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/12577/12577_heya.jpg",
+  "retrievedAt": "2026-12-15T17:18:16+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 58679,
+    "sha256": "c77fc02aa927ecdb2c95c73557dd5384affbc479b23ef17b0ada413d9f7b4d4e"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "温海温泉　萬国屋の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "c77fc02aa927ecdb2c95c73557dd5384affbc479b23ef17b0ada413d9f7b4d4e"
+}
