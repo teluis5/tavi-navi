@@ -19,6 +19,8 @@ import ConclusionBox from '../../components/ConclusionBox.astro';
 import SpotInfoBox from '../../components/SpotInfoBox.astro';
 import hotels from '../../data/rakuten-hotels.json';
 import room from '../blog/akita-katakuri-no-hana/katakuri-lake-view-room.jpg';
+import windowRoom from '../blog/akita-katakuri-no-hana/katakuri-window-room.jpg';
+import diningRoom from '../blog/akita-katakuri-no-hana/katakuri-dining-room.jpg';
 import bath from '../blog/akita-katakuri-no-hana/katakuri-onsen-bath.jpg';
 import lakeBath from '../blog/akita-katakuri-no-hana/katakuri-outdoor-bath.jpg';
 import dinner from '../blog/akita-katakuri-no-hana/katakuri-expedia-dinner.jpg';
@@ -58,6 +60,8 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-kat
 
 <HotelGuidePhoto src={room} alt="大きな窓越しに田沢湖を望む客室" caption="湖を望む客室の一例。写真の部屋と予約プランの対応は特定できていません。" />
 
+<HotelGuidePhoto src={windowRoom} alt="田沢湖を望む窓辺に椅子が並ぶ客室" caption="窓辺の椅子から湖を眺める客室の一例。" />
+
 ## 大浴場と貸切展望風呂の違い
 
 <HotelGuidePhoto src={bath} alt="木の壁に囲まれた浴場" caption="大浴場・男女別露天風呂には天然温泉を使用。庭園を眺めながら入浴できます。" />
@@ -77,6 +81,10 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-kat
 **設備のお知らせ**　11月28日付で1階露天風呂の休止と客室エアコンの修繕が告知されました。予定は12月8日頃まで。復旧状況は[宿のお知らせ](https://katakurinohana.com/news/77/)または宿へお問い合わせください。
 
 ## 夕食は秋田の郷土料理
+
+食事処からも田沢湖を眺められます。湖を見ながら朝食を楽しみたい人にも向いています。
+
+<HotelGuidePhoto src={diningRoom} alt="田沢湖を望む窓際の食事席" caption="窓越しに田沢湖が見える食事席の一例。" />
 
 <HotelGuidePhoto src={dinner} alt="田沢湖畔の宿で提供される夕食の料理例" caption="夕食の料理例。秋田の郷土料理を楽しめます。" />
 
