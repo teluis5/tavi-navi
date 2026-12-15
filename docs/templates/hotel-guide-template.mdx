@@ -1,0 +1,77 @@
+---
+title: "宿名｜客室・料金・温泉"
+description: "地域と宿の特徴、客室や温泉の選び方"
+pubDate: 2026-12-15
+draft: true
+lang: "ja"
+pref: "akita"
+category: "宿泊ガイド"
+season: "通年"
+cities: []
+heroImageAsset: "akita-example-inn/room.jpg"
+heroImageAlt: "客室の特徴"
+tags: ["宿泊ガイド"]
+---
+{/* 宿個別ページの下書き用。記事ディレクトリへ複製し、仮の値と画像パスを確認済みの情報に置き換える。 */}
+import HotelAmenities from '../../components/HotelAmenities.astro';
+import HotelRateGuide from '../../components/HotelRateGuide.astro';
+import HotelGuidePhoto from '../../components/HotelGuidePhoto.astro';
+import HotelBookingLinks from '../../components/HotelBookingLinks.astro';
+import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
+import room from '../blog/akita-example-inn/room.jpg';
+import bath from '../blog/akita-example-inn/bath.jpg';
+
+export const expediaUrl = 'https://example.invalid/replace-with-verified-affiliate-url';
+export const rooms = [{ name: '客室タイプ', capacity: 2, guests: '1〜2名' }];
+
+{/* 宿名と、その宿を選ぶ理由を短く書く。 */}
+<HotelAmenities
+  items={[
+    { icon: 'roomStyle', label: '客室', value: '客室の種類', detail: '確認済みの条件' },
+    { icon: 'largeBath', label: '大浴場', value: '確認済みの情報' },
+  ]}
+  comparison={{ title: '客室別の定員とバス・トイレ', rooms }}
+/>
+
+## 1泊2食付きの料金
+
+<HotelRateGuide
+  condition="大人2名1室"
+  taxNote="税・別料金の条件"
+  rates={[{ room: '客室タイプ', price: '確認した料金' }]}
+  sourceUrl="https://example.invalid/verified-plan"
+  sourceLabel="確認した販売元とプラン名"
+  sourceNote="対象期間、確認日"
+/>
+
+<HotelBookingLinks>
+  <ExpediaAffiliateButton url={expediaUrl} hotelName="宿名" />
+</HotelBookingLinks>
+
+## 客室の選び方
+
+{/* 写真ごとに、タイプの違いや予約時に選べる条件を書く。 */}
+<HotelGuidePhoto src={room} alt="客室の特徴" caption="客室タイプと選ぶ際の条件" />
+
+## 温泉と貸切風呂
+
+{/* 源泉名・泉質と各浴槽の利用条件を確認して記載する。 */}
+<HotelGuidePhoto src={bath} alt="浴槽の特徴" caption="浴槽の種類と利用条件" />
+
+## 食事と館内での過ごし方
+
+{/* 夕食・朝食・館内の写真を話題に合わせて配置する。 */}
+
+## 周辺の宿と比べる
+
+{/* 比較は選ぶ理由になる違いに絞る。 */}
+
+## アクセス
+
+{/* 送迎の時刻・予約期限など、判断に必要な情報を記載する。 */}
+
+## 空室・料金
+
+<HotelBookingLinks>
+  <ExpediaAffiliateButton url={expediaUrl} hotelName="宿名" />
+</HotelBookingLinks>

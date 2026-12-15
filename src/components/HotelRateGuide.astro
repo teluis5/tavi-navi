@@ -1,0 +1,25 @@
+---
+interface Props {
+  condition: string;
+  taxNote?: string;
+  unit?: string;
+  rates: { room: string; price: string }[];
+  sourceUrl: string;
+  sourceLabel: string;
+  sourceNote: string;
+}
+const { condition, taxNote, unit = '1人1泊', rates, sourceUrl, sourceLabel, sourceNote } = Astro.props;
+---
+<div class="hotel-rate-guide">
+  <p><strong>{condition}</strong>{taxNote && <>（{taxNote}）</>}</p>
+  <table>
+    <thead><tr><th scope="col">部屋タイプ</th><th scope="col">{unit}</th></tr></thead>
+    <tbody>
+      {rates.map(({ room, price }) => <tr><th scope="row">{room}</th><td>{price}</td></tr>)}
+    </tbody>
+  </table>
+  <small><a href={sourceUrl}>{sourceLabel}</a>の掲載例（{sourceNote}）。</small>
+</div>
+<style>
+  .hotel-rate-guide small { display: block; font-size: .85rem; color: #475569; line-height: 1.6; }
+</style>
