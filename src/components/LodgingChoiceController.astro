@@ -42,6 +42,9 @@
       const active = tabs.findIndex((tab) => tab.getAttribute('aria-pressed') === 'true');
       const next = active === 1 ? 'tama' : 'shin';
       if (next === selected) return;
+      // 行きの接続表を開いていても、切替中の宿のカードは同じ位置に保つ。
+      const before = choice.getBoundingClientRect();
+      const keepPosition = selected && before.top < window.innerHeight && before.bottom > 0;
       selected = next;
       if (name) name.textContent = next === 'tama' ? '玉川温泉' : '新玉川温泉';
       document.querySelectorAll<HTMLElement>('[data-lodging-only]').forEach((el) => {
@@ -59,6 +62,10 @@
       if (outboundTitle) outboundTitle.textContent = `田沢湖駅前 → ${next === 'tama' ? '玉川温泉' : '新玉川温泉'}（バス）`;
       const returnRoute = returning?.querySelector<HTMLElement>('.transit-route-flow');
       if (returnRoute) returnRoute.textContent = `${next === 'tama' ? '玉川温泉' : '新玉川温泉'} → 田沢湖駅前`;
+      if (keepPosition) {
+        const shift = choice.getBoundingClientRect().top - before.top;
+        if (Math.abs(shift) > 1) window.scrollBy({ top: shift, behavior: 'instant' });
+      }
       updateBar();
     };
     const observer = new MutationObserver(update);
@@ -71,10 +78,11 @@
 
 <style is:global>
   [data-lodging-only][hidden], .lodging-selection-bar[hidden] { display: none !important; }
-  .lodging-transit-options { display: grid; }
-  .lodging-transit-options > * { grid-area: 1 / 1; min-width: 0; align-self: start; }
-  .lodging-transit-options > [aria-hidden="true"] { visibility: hidden; }
-  #lodging-choice { scroll-margin-top: 145px; }
+  .lodging-transit-options > [aria-hidden="true"] { display: none; }
+  #lodging-choice { scroll-margin-top: 4px; }
+  @media (max-width: 767px) {
+    #lodging-choice .swipe-tab-btn { min-height: 44px; font-size: .875rem; padding-inline: 16px; }
+  }
   [data-lodging-alt-bus] { margin: .75rem 0; font-size: .9rem; line-height: 1.65; }
 </style>
 <style>

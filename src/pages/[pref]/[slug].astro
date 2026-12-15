@@ -353,7 +353,7 @@ if (props.pageType === 'article') {
       <!-- メイン本文カラム -->
       <article class="e-article google-anno-skip">
         <div class="prose google-anno-skip">
-          <ContentComponent />
+          <ContentComponent articleMeta={{ data: article.data, heroImage, prefName, hubHref }} />
         </div>
 
         <!-- 読了後の回遊用：都道府県トップ案内 ＆ 類似・関連モデルコース -->

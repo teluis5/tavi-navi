@@ -1,9 +1,9 @@
 ---
-title: "秋田・新玉川温泉の宿泊ガイド｜pH約1.1の強酸性泉と15種類の湯、客室と料金"
+title: "秋田・新玉川温泉の宿泊ガイド｜pH約1.1の強酸性泉と岩盤浴、客室・食事・料金"
 displayTitle: "秋田・新玉川温泉｜pH約1.1の強酸性泉と15種類の湯"
 description: "秋田県仙北市の新玉川温泉で、青森ヒバの大浴場と朝風呂を楽しむ一泊。源泉の濃さ、箱蒸湯、貸切浴場、屋内岩盤浴を写真で紹介。畳にベッドの和室ツイン、1泊2食の料金例、冬の田沢湖駅発の最終バスも分かります。"
 pubDate: 2026-12-15
-updatedDate: 2026-12-15
+updatedDate: 2026-12-16
 lang: "ja"
 pref: "akita"
 category: "宿泊ガイド"
@@ -19,6 +19,8 @@ import HotelBookingLinks from '../../components/HotelBookingLinks.astro';
 import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
 import HotelRateGuide from '../../components/HotelRateGuide.astro';
 import ShintamagawaEmphasisStyles from '../../components/ShintamagawaEmphasisStyles.astro';
+import StayCourseNavigation from '../../components/StayCourseNavigation.astro';
+import { shintamagawa } from '../../data/shintamagawa';
 import bath from '../blog/akita-shintamagawa-onsen/bath.webp';
 import exterior from '../blog/akita-shintamagawa-onsen/exterior.webp';
 import sourceBath from '../blog/akita-shintamagawa-onsen/source-bath.webp';
@@ -38,7 +40,7 @@ import sake from '../blog/akita-shintamagawa-onsen/sake.webp';
 import boxSteam from '../blog/akita-shintamagawa-onsen/box-steam.webp';
 import stoneBath from '../blog/akita-shintamagawa-onsen/indoor-stone-bath.webp';
 
-export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-shintamagawa-onsen.jwt1RAc';
+export const { expedia: expediaUrl, rate } = shintamagawa;
 export const rooms = [
   { name: 'A館 シングル', capacity: 1, guests: 'シングル・17㎡' },
   { name: 'A館 和モダンツイン', capacity: 2, guests: 'ツイン・49㎡' },
@@ -54,7 +56,11 @@ export const rooms = [
 
 <ShintamagawaEmphasisStyles />
 
+<StayCourseNavigation meta={props.articleMeta} page="hotel" trip={shintamagawa}>
+
 秋田・八幡平の新玉川温泉は、<mark className="shintamagawa-marker">pH約1.1の強酸性泉</mark>を引く宿です。青森ヒバの大浴場で湯の濃さを選び、木箱の中で温泉の蒸気を浴びる。泊まれば<mark className="shintamagawa-marker shintamagawa-water">朝4時からの湯浴み</mark>も楽しめます。
+
+東京から車なしで行くなら、[田沢湖駅での新幹線とバスの乗り継ぎ](/akita/dokokanibyun-shintamagawa-onsen/#lodging-outbound)から旅の予定を立てられます。
 
 <HotelAmenities
   items={[
@@ -64,26 +70,34 @@ export const rooms = [
   ]}
 />
 
+<section id="rates">
+
 ## 1泊2食付きの料金目安
 
 <HotelRateGuide
   condition="大人2名1室・夕朝食付き"
   taxNote="消費税込み、日付未指定"
   rates={[
-    { room: 'B館 ツイン', price: '14,850〜29,700円' },
+    { room: rate.room, price: `${rate.min.toLocaleString('ja-JP')}〜${rate.max.toLocaleString('ja-JP')}円` },
     { room: 'C館 和室ツイン', price: '18,150〜33,000円' },
     { room: 'D館 和室', price: '15,950〜30,800円' },
   ]}
-  sourceUrl={'https://www.jtb.co.jp/kokunai-hotel/htl/2135002/plan/?dateunspecified=1&displaymode=room&room=1&roomassign=m2&staynight=1&traveldays=2&tycode=bath_fami'}
-  sourceLabel="JTBの屋内岩盤浴半額プラン"
-  sourceNote="ネット限定・特典は大人のみ。2026年12月15日確認"
+  sourceUrl={rate.url}
+  sourceLabel={rate.plan}
+  sourceNote={`ネット限定・特典は大人のみ。${rate.checked}確認`}
 />
 
-[入湯税](https://www.shintamagawa.jp/pdf/terms.pdf)は別途、大人1人150円です。Expediaでは料金や特典が異なるため、宿泊日を入れて食事条件と合計額をご確認ください。
+[入湯税](https://www.shintamagawa.jp/pdf/terms.pdf)は別途、大人1人{rate.bathTax}円です。Expediaでは料金や特典が異なるため、宿泊日を入れて食事条件と合計額をご確認ください。
 
 <HotelBookingLinks>
   <ExpediaAffiliateButton url={expediaUrl} hotelName="新玉川温泉" />
 </HotelBookingLinks>
+
+バス代と食事代を含めた[新玉川温泉1泊2日の旅費を見る](/akita/dokokanibyun-shintamagawa-onsen/#trip-budget)
+
+</section>
+
+<section id="baths">
 
 ## 青森ヒバの大浴場で、強酸性の湯を入り比べる
 
@@ -139,6 +153,10 @@ export const rooms = [
 
 </details>
 
+</section>
+
+<section id="rooms">
+
 ## 和室とツイン、どの部屋を選ぶ？
 
 <HotelGuidePhoto src={tatamiBeds} alt="畳の上にベッドが2台並び、窓際に椅子がある客室例" caption="和室にベッドを置いた客室の一例。客室写真は、寝具やしつらえの参考に。" />
@@ -164,6 +182,10 @@ export const rooms = [
 <HotelGuidePhoto src={japaneseRoom} alt="座卓と座椅子のある和室の一例" caption="布団で眠る和室は、4人ならD館、5人ならC館の10帖が候補です。ベッド3台ならB館トリプルもあります。" />
 
 <HotelGuidePhoto src={singleBed} alt="ベッド1台と窓際のデスクがある洋室の一例" caption="ひとり旅でベッドを希望するなら、A館シングルは17㎡です。" />
+
+</section>
+
+<section id="dinner">
 
 ## 夕食はきりたんぽ鍋、朝はあきたこまち
 
@@ -193,6 +215,12 @@ export const rooms = [
 
 姉妹館の玉川温泉は、[2026年11月30日〜2027年4月15日が冬季休業](https://www.tamagawa-onsen.jp/information/page.php?id=80)です。雪の季節に泊まって屋内岩盤浴を楽しむなら新玉川温泉へ。天然岩盤浴や自然研究路が目当てなら、[玉川温泉の営業案内](https://www.tamagawa-onsen.jp/information/)を確認して旅の時期を選びましょう。
 
+[新玉川温泉と玉川温泉、泊まる宿を切り替えて旅程を比べる](/akita/dokokanibyun-shintamagawa-onsen/#lodging-choice)
+
+</section>
+
+<section id="access">
+
 ## 冬の田沢湖駅からのバスと駐車場
 
 <HotelGuidePhoto src={exterior} alt="紅葉した木々の向こうに建つ新玉川温泉の玄関" caption="秋の新玉川温泉。冬は国道341号の一部が通行止めになり、一般車で宿まで行くことはできません。" />
@@ -206,11 +234,21 @@ export const rooms = [
 | 11:15 | 12:19 |
 | 12:35（最終） | 13:39 |
 
-新幹線が遅れてもバスは定刻に出発します。最終便に乗る場合は乗り換えに余裕を。帰りは、10時のチェックアウト後なら新玉川温泉11:10発、田沢湖駅前12:14着の便があります。[羽後交通の往復時刻表](https://ugokotsu.co.jp/wp-content/jikoku/latest/shintamagawa2026.pdf)
+<strong>宿でお昼を食べるなら、田沢湖駅前11:15発が便利です。</strong> 定刻なら12:19に着き、[館内レストランの昼食](https://www.shintamagawa.jp/meal/#lunch)の最終入場13:00まで約40分。12:35発の最終便なら、駅前で食べてからバスに乗るのがおすすめです。昼食の営業時間は季節や宿泊人数で変わります。
+
+新幹線が遅れてもバスは定刻に出発します。[東京からのこまちと行きのバスの接続を見る](/akita/dokokanibyun-shintamagawa-onsen/#lodging-outbound)
+
+帰りは、10時のチェックアウト後なら新玉川温泉11:10発、田沢湖駅前12:14着の便があります。[帰りのバスと東京行きの新幹線の接続を見る](/akita/dokokanibyun-shintamagawa-onsen/#lodging-return) ／ [羽後交通の往復時刻表](https://ugokotsu.co.jp/wp-content/jikoku/latest/shintamagawa2026.pdf)
 
 車で来る場合は、田沢湖駅近くの新玉川温泉駐車場に駐車します。そこから徒歩約4分、シャディ マルサンサラダ館田沢湖店の前にある「小中学校角」から同じ路線バスに乗ります。[冬の駐車場とバス停の地図](https://www.shintamagawa.jp/access/#winter)
 
+</section>
+
+<section id="booking">
+
 ## 新玉川温泉の予約・基本情報
+
+[1泊2食の料金と部屋別の目安を見る](#rates)
 
 <HotelBookingLinks>
   <ExpediaAffiliateButton url={expediaUrl} hotelName="新玉川温泉" />
@@ -221,4 +259,8 @@ export const rooms = [
 予約センター [0187-58-3000](tel:0187583000)<br />
 通常の客室利用は15:00〜翌10:00。上記のJTBプランは14:00からチェックインできます。
 
-[田沢湖駅から新玉川温泉へ向かう車なし1泊2日](/akita/dokokanibyun-shintamagawa-onsen/)も参考にどうぞ。施設・交通情報は2026年12月15日に確認しました。
+[田沢湖駅から新玉川温泉へ向かう車なし1泊2日](/akita/dokokanibyun-shintamagawa-onsen/)も参考にどうぞ。施設・交通情報は2026年12月15日、冬のバスと昼食の営業時間は12月16日に確認しました。
+
+</section>
+
+</StayCourseNavigation>
