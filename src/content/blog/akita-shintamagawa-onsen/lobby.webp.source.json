@@ -1,0 +1,39 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information",
+  "sourceTitle": "新玉川温泉｜ロビー",
+  "license": "Expedia Creator Toolbox property photo. Use to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "Downloaded from Expedia Creator Toolbox and resized to WebP.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-shintamagawa-onsen.jwt1RAc",
+  "sourceMethod": "Expedia Creator Toolbox",
+  "retrievedDate": "2026-12-15",
+  "termsAcceptedOn": "2026-12-15",
+  "termsAcceptanceBasis": "User confirmed in conversation",
+  "galleryPosition": 48,
+  "hotelOfficialSite": "https://www.shintamagawa.jp/",
+  "assetId": "expedia-shintamagawa-lobby",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "新玉川温泉｜ロビー",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "新玉川温泉"
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "fileSizeBytes": 448584,
+    "sha256": "2c013dbea0b46db6c8785317f6be2b570bbab36da0b25bd402d183ce2332b5b6"
+  },
+  "originalSha256": "2c013dbea0b46db6c8785317f6be2b570bbab36da0b25bd402d183ce2332b5b6",
+  "assetOriginal": "photos/expedia/akita/senboku/shintamagawa-onsen/lobby.jpg",
+  "sha256": "18fcb3f9885412aa4c28161fa8cd2483ea5fb5ad8fc34b9cfea145e8d4387ec1"
+}

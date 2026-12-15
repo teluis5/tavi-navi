@@ -1,7 +1,7 @@
 ---
-title: "新玉川温泉の宿泊ガイド｜強酸性の湯と屋内岩盤浴、客室の選び方"
-displayTitle: "新玉川温泉｜青森ヒバの大浴場と屋内岩盤浴を楽しむ宿"
-description: "秋田県仙北市の新玉川温泉を紹介。源泉の濃さが異なる浴槽、貸切浴場と岩盤浴の予約方法、棟別の客室、食事と冬の田沢湖駅からのアクセスを確認できます。"
+title: "新玉川温泉の宿泊ガイド｜木造の大浴場と屋内岩盤浴"
+displayTitle: "新玉川温泉｜木造の湯屋と秋田のビュッフェ"
+description: "秋田県仙北市の新玉川温泉を写真で紹介。木造の大浴場、和洋の客室、ビュッフェと冬のアクセスを案内します。"
 pubDate: 2026-12-15
 lang: "ja"
 pref: "akita"
@@ -17,89 +17,83 @@ import HotelGuidePhoto from '../../components/HotelGuidePhoto.astro';
 import HotelBookingLinks from '../../components/HotelBookingLinks.astro';
 import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
 import bath from '../blog/akita-shintamagawa-onsen/bath.webp';
-import buffet from '../blog/akita-shintamagawa-onsen/buffet.webp';
+import woodBath from '../blog/akita-shintamagawa-onsen/wood-bath.webp';
+import dishes from '../blog/akita-shintamagawa-onsen/dishes.webp';
+import desserts from '../blog/akita-shintamagawa-onsen/desserts.webp';
+import cooking from '../blog/akita-shintamagawa-onsen/cooking.webp';
 import westernRoom from '../blog/akita-shintamagawa-onsen/western-room.webp';
 import japaneseRoom from '../blog/akita-shintamagawa-onsen/japanese-room.webp';
+import terrace from '../blog/akita-shintamagawa-onsen/terrace.webp';
+import lobby from '../blog/akita-shintamagawa-onsen/lobby.webp';
+import sake from '../blog/akita-shintamagawa-onsen/sake.webp';
 
 export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-shintamagawa-onsen.jwt1RAc';
 
-秋田県仙北市の新玉川温泉は、玉川温泉と同じ源泉を引く山あいの宿。**源泉の濃さを選べる大浴場**に加え、天候を気にせず利用できる屋内岩盤浴があります。
+木の梁に包まれた大浴場、源泉の濃さを選べる湯、秋田の料理が並ぶ食事会場。仙北市の新玉川温泉を写真で巡ります。
+
+<HotelGuidePhoto src={terrace} alt="緑の庭に面した新玉川温泉のテラス" caption="庭を望むテラス。" />
 
 <HotelAmenities
   items={[
-    { icon: 'roomStyle', label: '客室', value: '和室・洋室', detail: 'A〜D館でタイプが異なります' },
-    { icon: 'capacity', label: '1室の定員', value: '最大5名', detail: 'C館和室の場合' },
-    { icon: 'largeBath', label: '大浴場・露天', value: '温泉', detail: '浴槽ごとに源泉の割合が異なります' },
-    { icon: 'privateBath', label: '貸切浴場', value: '宿泊者限定', detail: '到着時にフロントで予約', caution: true },
-    { icon: 'shuttle', label: '田沢湖駅から', value: '路線バス', detail: '冬季は一般車両の通行規制あり', caution: true },
+    { icon: 'roomStyle', label: '客室', value: '和室・洋室' },
+    { icon: 'capacity', label: '1室の定員', value: '最大5名', detail: 'C館和室' },
+    { icon: 'largeBath', label: '大浴場・露天', value: '温泉' },
+    { icon: 'privateBath', label: '貸切浴場', value: '到着時に予約', caution: true },
+    { icon: 'shuttle', label: '田沢湖駅から', value: '路線バス', detail: '冬季は道路規制あり', caution: true },
   ]}
 />
 
-## 宿泊料金と空室の調べ方
-
-料金は宿泊日、人数、棟、食事条件で変わります。まず日付と人数を入力し、**夕朝食付きか、客室にシャワーがあるか**をプランごとに確認しましょう。
+宿泊日・人数・食事条件を選んで、料金と空室を確認できます。
 
 <HotelBookingLinks>
   <ExpediaAffiliateButton url={expediaUrl} hotelName="新玉川温泉" />
 </HotelBookingLinks>
 
-[宿公式の空室検索](https://www.489pro-x.com/ja/s/05000005/search/)でも料金とプランを確認できます。
+[宿公式の空室検索](https://www.489pro-x.com/ja/s/05000005/search/)
 
-## 客室は人数と寝具で選ぶ
+## 木造の大浴場で、湯を選ぶ
 
-一人ならA館のシングル、3人ならB館のトリプルが候補です。畳で過ごしたい場合は、ベッドのあるC館和室ツインと、布団で休むC館和室を見比べてください。
+<HotelGuidePhoto src={bath} alt="木の柱と梁が並ぶ新玉川温泉の大浴場" caption="大浴場には源泉100％、50％などの浴槽があります。" />
 
-| 客室タイプ | 広さ | 定員 |
-| --- | --- | --- |
-| A館 シングル | 17㎡ | 1名 |
-| A館 和モダンツイン・コンフォートツイン | 各49㎡ | 各2名 |
-| B館 ツイン | 22㎡ | 2名 |
-| B館 トリプル | 32㎡ | 3名 |
-| C館 和室ツイン | 38㎡ | 2名 |
-| C館 和室10帖 | 38㎡ | 1〜5名 |
-| D館 リニューアルワイドツイン | 33㎡ | 2名 |
-| D館 ワイドツイン | 33㎡ | 2名 |
-| D館 和室 | 33㎡ | 1〜4名 |
+玉川温泉と同じ源泉を引く強酸性の湯。刺激が気になるときは、館内の案内に従って薄めた浴槽から無理なく入浴を。
 
-宿公式の案内では、全タイプに洗浄機付きトイレ、冷蔵庫、Wi-Fiがあります。**シャワーブース付き**と明記されているのはD館リニューアルワイドツインです。客室の詳細は[公式の客室一覧](https://www.shintamagawa.jp/room/)へ。
+<HotelGuidePhoto src={woodBath} alt="木造の浴場に広がる湯船と高い天井" caption="木造浴場の別の角度。" />
 
-<HotelGuidePhoto src={westernRoom} alt="ベッドが2台並び、窓際に椅子がある洋室" caption="洋室の一例。棟や部屋タイプは予約時に確認してください。" />
+大浴場は4:00〜24:00、露天風呂は7:00〜24:00。貸切浴場は宿泊者限定で、到着時にフロントで予約します。
 
-<HotelGuidePhoto src={japaneseRoom} alt="畳の部屋に座卓と座椅子が置かれた和室" caption="和室の一例。人数に合う定員の部屋を選びましょう。" />
+**屋内岩盤浴**も宿泊者限定です。到着時に予約が必要で、一般使用料は800円。利用時間は7:00〜20:50です。[公式の温泉案内](https://www.shintamagawa.jp/care/)
 
-## 源泉100％から露天風呂まで
+## 畳の和室とベッドの洋室
 
-<HotelGuidePhoto src={bath} alt="木の柱と梁に囲まれた新玉川温泉の大浴場" caption="木造の大浴場。源泉100％や50％、弱酸性の浴槽があります。" />
+<HotelGuidePhoto src={japaneseRoom} alt="座卓と座椅子を備えた新玉川温泉の和室" caption="和室の一例。C館和室10帖は最大5名まで。" />
 
-玉川温泉と同じ源泉を引く強酸性の湯です。大浴場は4:00〜24:00。刺激が気になる人は、館内の案内を読み、薄めた浴槽から無理のない範囲で入浴してください。
+<HotelGuidePhoto src={westernRoom} alt="ベッドが2台並ぶ新玉川温泉の洋室" caption="洋室の一例。1名ならA館シングル、3名ならB館トリプルも候補です。" />
 
-露天風呂は7:00〜24:00。公式案内では源泉30％です。
+和室ツインはC館にあります。シャワーブース付きと案内されているのはD館リニューアルワイドツインです。写真と同じ間取りが指定できるとは限りません。[公式の客室一覧](https://www.shintamagawa.jp/room/)
 
-**貸切浴場は宿泊者限定**で、8:00〜20:40の利用案内です。予約は到着時にフロントで申し込みます。電話での事前予約は受け付けていません。中浴場には源泉100％と50％、小浴場には50％の浴槽があります。料金や空きは[公式の温泉案内](https://www.shintamagawa.jp/care/)で確認してください。
+## 秋田の味をビュッフェで
 
-## 屋内岩盤浴は到着時に予約
+<HotelGuidePhoto src={dishes} alt="ビュッフェ台に並ぶ新玉川温泉の料理" caption="ビュッフェの料理例。献立は日によって変わります。" />
 
-館内の屋内岩盤浴は宿泊者限定で、男女各14床。公式案内では7:00〜20:50、一般使用料は800円です。作務衣500円、バスタオル200円は別料金で、会員料金も設定されています。**到着時のフロント予約**が必要です。
+夕食にはきりたんぽ鍋や比内地鶏の鉄板焼きなどが登場します。
 
-屋外の天然岩盤浴を考えている人は、玉川温泉園地の自然研究路の利用情報も確認しましょう。熊への注意が必要な場所です。立入規制と宿の案内に従い、熊鈴を携行し、できるだけ複数人で行動してください。
+<HotelGuidePhoto src={cooking} alt="フライパンで卵料理を調理する様子" caption="調理風景の一例。" />
 
-## 夕食と朝食は「ぶなの四季」のビュッフェ
+<HotelGuidePhoto src={desserts} alt="果物やデザートが並ぶビュッフェ台" caption="果物やデザートの一例。" />
 
-<HotelGuidePhoto src={buffet} alt="新玉川温泉のビュッフェ台に並ぶ料理" caption="料理の一例。献立は日替わりです。" />
+夕食は17:30〜20:30（最終入場19:15）、朝食は7:00〜9:00（最終入場8:30）の案内です。食事付きプランを選ぶ際は到着時刻にも注意を。[公式の食事案内](https://www.shintamagawa.jp/meal/)
 
-夕食にはきりたんぽ鍋や比内地鶏の鉄板焼き、いぶりがっこなどが登場します。朝食にはあきたこまちのごはんやヨーグルトなど。料理は季節や日によって変わります。
+## 食後は館内でひと休み
 
-公式案内の夕食は17:30〜20:30、最終入場19:15。朝食は7:00〜9:00、最終入場8:30です。時期や宿泊人数で変更される場合があります。遅い到着なら、夕食付きプランの受付時刻を予約先に確認しましょう。
+<HotelGuidePhoto src={lobby} alt="椅子が並ぶ新玉川温泉のロビー" caption="館内のロビー。" />
 
-## 冬は田沢湖駅から路線バスへ
+<HotelGuidePhoto src={sake} alt="館内に並ぶ酒瓶" caption="館内の酒瓶の陳列。" />
 
-JR田沢湖駅前から羽後交通の路線バスで「新玉川温泉」下車。冬季の公式時刻表では、田沢湖駅〜新玉川温泉の運賃は片道1,700円です。2026年12月1日〜2027年4月15日用の[冬季時刻表](https://www.shintamagawa.jp/access/pdf/2026.12.1_bus_timetable.pdf)で往復の便を確認できます。
+## 田沢湖駅からの行き方
 
-冬は国道341号の一部が一般車両通行止めになります。車の場合は田沢湖駅近くの新玉川温泉駐車場に停め、バス停「小中学校角」から路線バスを利用する案内です。夏季も春・秋の道路開通前後には夜間通行止めがあります。[公式アクセス案内](https://www.shintamagawa.jp/access/)で規制期間を確認してください。
+田沢湖駅前から羽後交通の路線バスで「新玉川温泉」下車。冬季の運賃は片道1,700円です。国道341号の一部は冬に一般車両が通行できません。[冬季バス時刻表](https://www.shintamagawa.jp/access/pdf/2026.12.1_bus_timetable.pdf)・[公式アクセス案内](https://www.shintamagawa.jp/access/)
 
-## 玉川温泉と迷ったら
-
-館内の屋内岩盤浴や冬の滞在を重視するなら新玉川温泉が候補です。自然研究路に近い宿を選びたい場合は、姉妹館の[玉川温泉](https://www.tamagawa-onsen.jp/)も比較できます。玉川温泉には冬季休館期間があるため、営業日と交通を確認しましょう。
+自然研究路を訪ねたい場合は、姉妹館の[玉川温泉](https://www.tamagawa-onsen.jp/)も候補です。冬季は休館期間があります。
 
 ## 新玉川温泉の予約・基本情報
 
@@ -110,8 +104,6 @@ JR田沢湖駅前から羽後交通の路線バスで「新玉川温泉」下車
 **[新玉川温泉 公式サイト](https://www.shintamagawa.jp/)**<br />
 〒014-1205 秋田県仙北市田沢湖玉川<br />
 電話 [0187-58-3000](tel:0187583000)<br />
-客室利用時間 15:00〜翌10:00（[宿泊約款](https://www.shintamagawa.jp/pdf/terms.pdf)）
+客室利用時間 15:00〜翌10:00
 
-## 田沢湖駅からの旅行計画
-
-[田沢湖駅から新玉川温泉へ向かう車なし1泊2日](/akita/dokokanibyun-shintamagawa-onsen/)では、周辺の玉川温泉園地への移動も紹介しています。交通・施設情報は2026年12月15日に確認しました。
+[田沢湖駅から新玉川温泉へ向かう車なし1泊2日](/akita/dokokanibyun-shintamagawa-onsen/)も参考にどうぞ。施設・交通情報は2026年12月15日に確認しました。

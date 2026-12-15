@@ -1,0 +1,39 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information",
+  "sourceTitle": "新玉川温泉｜ビュッフェの料理盛り合わせ",
+  "license": "Expedia Creator Toolbox property photo. Use to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "Downloaded from Expedia Creator Toolbox and resized to WebP.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-shintamagawa-onsen.jwt1RAc",
+  "sourceMethod": "Expedia Creator Toolbox",
+  "retrievedDate": "2026-12-15",
+  "termsAcceptedOn": "2026-12-15",
+  "termsAcceptanceBasis": "User confirmed in conversation",
+  "galleryPosition": 41,
+  "hotelOfficialSite": "https://www.shintamagawa.jp/",
+  "assetId": "expedia-shintamagawa-dishes",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "新玉川温泉｜ビュッフェの料理盛り合わせ",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "新玉川温泉"
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "fileSizeBytes": 656739,
+    "sha256": "ece0e57041cd52338f05c3d44824ab60881f91f9454d1ff59141dbcf2fbcb5cd"
+  },
+  "originalSha256": "ece0e57041cd52338f05c3d44824ab60881f91f9454d1ff59141dbcf2fbcb5cd",
+  "assetOriginal": "photos/expedia/akita/senboku/shintamagawa-onsen/dishes.jpg",
+  "sha256": "edeb0206a8d9ef1dfe8e6708399f2391d734f758183e4dda2c21f9fb0cc1de64"
+}
