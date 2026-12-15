@@ -14,6 +14,10 @@ duration: "1泊2日"
 tags: ["どこかにビューーン！", "いわて沼宮内駅", "石神の丘美術館", "御堂駅", "弓弭の泉", "1泊2日", "車なし"]
 draft: false
 ---
+import stationPhoto from '../blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/iwatenumakunai-station.webp';
+import stationMeta from '../blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/iwatenumakunai-station.webp.source.json';
+import midoPhoto from '../blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/mido-kannon.webp';
+import midoMeta from '../blog/iwate-dokokani-iwatenumakunai-yuhazu-1night-2days/mido-kannon.webp.source.json';
 import michinoekiPhoto from '../blog/iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg';
 import michinoekiPhotoMeta from '../blog/iwate-dokokani-iwatenumakunai-art-1night-2days/michinoeki-ishigami-no-oka.jpg.source.json';
 import TrainCondition from '../../components/TrainCondition.astro';
@@ -34,6 +38,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
     steps: [
       {
         title: "東京からいわて沼宮内へ",
+        image: stationPhoto,
+        imageMetadata: stationMeta,
         time: "参考例：東京07:32発 → いわて沼宮内10:00着（はやぶさ3号）",
         icon: "🚄",
         points: ["到着後はまず荷物を駅のコインロッカーへ。ロッカーはIGRの駅設備にありますが、空きとサイズは当日確認してください。使えない場合に備え、宿にチェックイン前の荷物預かりを頼めるか事前に問い合わせます。"],
@@ -113,6 +119,8 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
       },
       {
         title: "御堂観音堂と弓弭の泉を見学",
+        image: midoPhoto,
+        imageMetadata: midoMeta,
         time: "12:10〜12:55（45分の見学枠）",
         icon: "💧",
         points: ["御堂観音堂の境内にある泉を訪ねます。源義家が弓弭で岩を突いたところ清水が湧いたという話は、町に伝わる伝承として紹介されています。", "飲料水と軽食は御堂駅を出る前に準備してください。見学後は徒歩約60分で御堂駅へ戻ります。"],
@@ -156,7 +164,6 @@ import TransitBookingHub from '../../components/TransitBookingHub.astro';
 - IGR：[いわて沼宮内駅](https://igr.jp/station/iwatenumakunai/)、[御堂駅](https://igr.jp/station/mido/)、[2026年3月14日改正時刻表](https://igr.jp/wp-content/themes/igr/assets/pdf/20260314timetable.pdf)
 - 徒歩・施設：[岩手町・弓弭の泉アクセス](https://town.iwate.iwate.jp/town/accessmap/yuhazunoizumi/)、[岩手町・弓弭の泉の紹介](https://town.iwate.iwate.jp/town/towninfo/about-iwatemachi/)、[石神の丘美術館](https://ishigami-iwate.jp/aboutus/access)、[道の駅石神の丘](https://isigaminooka.jp/guide/guidance/)
 - 宿：[モビリタコート岩手・施設案内](https://www.iwate.mobilita-court.com/facility/)、[公式予約方法](https://www.iwate.mobilita-court.com/howtouse/)、[楽天トラベル掲載情報](https://travel.rakuten.co.jp/HOTEL/184732/184732_std.html)
-- 写真：[弓弭の泉の写真・楽天トラベル](https://kanko.travel.rakuten.co.jp/iwate/spot/S3000076_photo.html)。写真提供：楽天トラベル。
 
 <TransitBookingHub destination="岩手町" station="いわて沼宮内駅" pref="iwate" ticketType="dokokani" transportType="transit" showExperience={false} />
 

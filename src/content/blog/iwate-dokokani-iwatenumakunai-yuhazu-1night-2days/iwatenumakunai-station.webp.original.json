@@ -1,0 +1,197 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00000048-1",
+  "asset_id": "iwate_00000048-1",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00000048-1",
+    "photoId": "00000048-1"
+  },
+  "subject": {
+    "photoId": "00000048-1",
+    "titleJa": "岩手広域交流センター プラザあい（いわて沼宮内駅）",
+    "titleEn": "Iwate Wide-Area Exchange Center Plaza Ai (Iwate-Numakunai Station)",
+    "title_ja": "岩手広域交流センタープラザあい",
+    "title_en": "岩手広域交流センタープラザあい",
+    "prefecture": "岩手県",
+    "city": "岩手町",
+    "cityEn": "岩手 Town",
+    "region": "県央エリア",
+    "area": "県央エリア",
+    "categories": [
+      "食・物産品"
+    ],
+    "category": "食・物産品",
+    "declared_size": "jpg:331.82 KB",
+    "rawTitleJa": "岩手広域交流センタープラザあい",
+    "season": "summer",
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "seasonalHighlight": "fresh_green",
+    "sceneType": "facility",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "いわて沼宮内駅",
+      "プラザあい",
+      "岩手広域交流センター",
+      "駅前広場"
+    ],
+    "tags": [
+      "岩手広域交流センター",
+      "プラザあい",
+      "いわて沼宮内駅",
+      "岩手町",
+      "駅舎",
+      "公共施設",
+      "東北新幹線",
+      "観光案内"
+    ],
+    "tagsEn": [
+      "IwateNumakunaiStation",
+      "PlazaAi",
+      "IwateTown",
+      "TrainStation",
+      "PublicFacility"
+    ]
+  },
+  "specs": {
+    "width": 1280,
+    "height": 1024,
+    "orientation": "landscape",
+    "aspectRatio": "5:4",
+    "fileSizeBytes": 339784,
+    "sha256": "8d9c43b9b6dff08a451586ef7621d49f2728d345937691f5c3b1821c3c017f11",
+    "filename": "iwate_00000048-1.jpg",
+    "originalFilename": "00000048-1.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "岩手広域交流センター プラザあい（いわて沼宮内駅）（岩手県）- 東北新幹線のいわて沼宮内駅に隣接する「岩手広域交流センター プラザあい」。青空の下、モダンで清潔感のある外観が印象的です。",
+      "caption": "東北新幹線のいわて沼宮内駅に隣接する「岩手広域交流センター プラザあい」。青空の下、モダンで清潔感のある外観が印象的です。（写真提供：公益財団法人 岩手県観光協会）",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Iwate Wide-Area Exchange Center Plaza Ai (Iwate-Numakunai Station) - Iwate Wide-Area Exchange Center Plaza Ai adjacent to Iwate-Numakunai Station under a clear blue sky, featuring a modern and clean exterior.",
+      "caption": "Iwate Wide-Area Exchange Center Plaza Ai adjacent to Iwate-Numakunai Station under a clear blue sky, featuring a modern and clean exterior.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00000048-1.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 614,
+    "fileSizeBytes": 71372,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "東北新幹線のいわて沼宮内駅に隣接する「岩手広域交流センター プラザあい」。青空の下、モダンで清潔感のある外観が印象的です。",
+    "descriptionEn": "Iwate Wide-Area Exchange Center Plaza Ai adjacent to Iwate-Numakunai Station under a clear blue sky, featuring a modern and clean exterior.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "split_right",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "blue",
+    "mood": [
+      "serene"
+    ],
+    "appealScore": 3,
+    "bestRole": "h2_main",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "family",
+      "inbound"
+    ],
+    "bestFor": [
+      "いわて沼宮内駅のアクセス紹介",
+      "岩手町の観光拠点案内",
+      "公共施設・駅舎の紹介"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "公開規約に指定クレジットの記載を確認できない。著作権は協会または提供者に帰属するため個別に確認。登録・用途・加工条件も別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "iwate/iwate_00000048-1.jpg",
+    "sizeBytes": 339784,
+    "modifiedTimeNs": 1794228169185000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  }
+}

@@ -14,6 +14,10 @@ heroImageAlt: "奥中山高原の宿・奥中山高原温泉の施設写真。"
 tags: ["どこかにビューーン！", "いわて沼宮内駅", "奥中山高原", "スキー", "スノーボード", "温泉", "車なし", "2泊3日"]
 draft: false
 ---
+import roomPhoto from '../blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/hotel-local-164673-api-room.webp';
+import roomMeta from '../blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/hotel-local-164673-api-room.webp.source.json';
+import bathPhoto from '../blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/kosei-no-yu.webp';
+import bathMeta from '../blog/iwate-dokokani-iwatenumakunai-okunakayama-1night-2days/kosei-no-yu.webp.source.json';
 import rakutenHotels from '../../data/hotel-catalog';
 import TrainCondition from '../../components/TrainCondition.astro';
 import TravelTimeline from '../../components/TravelTimeline.astro';
@@ -93,6 +97,8 @@ import ConclusionBox from '../../components/ConclusionBox.astro';
       {
         leadHeading: "温泉のある宿に2連泊",
         title: "ホテル奥中山高原に宿泊",
+        image: roomPhoto,
+        imageMetadata: roomMeta,
         time: "チェックイン開始15:00",
         icon: "🏨",
         desc: "県北バスは14:54にスキー場前へ到着します。ホテルはスキー場に併設し、チェックインは15:00から。着いたらフロントで手続きをして、客室に荷物を置いて休みます。",
@@ -104,7 +110,6 @@ import ConclusionBox from '../../components/ConclusionBox.astro';
         links: [
           { label: "ホテル奥中山高原・宿泊案内", href: "https://www.okunakayamakogen.jp/stay/" },
           { label: "ホテル奥中山高原・アクセス", href: "https://www.okunakayamakogen.jp/access/" },
-          { label: "楽天トラベル・写真ギャラリー", href: "https://travel.rakuten.co.jp/HOTEL/164673/gallery.html" },
           { label: "IGR・2026–27 SNOW＊PASS", href: "https://igr.jp/ticket/snowpass/" }
         ]
       }
@@ -147,6 +152,8 @@ import ConclusionBox from '../../components/ConclusionBox.astro';
       },
       {
         title: "ホテルの温泉で温まり、2泊目",
+        image: bathPhoto,
+        imageMetadata: bathMeta,
         icon: "♨️",
         desc: "滑走後はホテルの温泉で温まり、夕食を取って2泊目。夕食の開始時刻と、温泉の当日営業を宿へ確認します。翌朝はチェックアウト後、宿泊用バッグを持って帰路につきます。",
         links: [{ label: "ホテル奥中山高原・宿泊案内", href: "https://www.okunakayamakogen.jp/stay/" }]

@@ -1,0 +1,199 @@
+{
+  "$schema": "https://teluis.com/schemas/licensed-image-v2.json",
+  "schemaVersion": "2.0",
+  "schema_version": "2.0.0",
+  "assetId": "iwate_00001339",
+  "asset_id": "iwate_00001339",
+  "provider": {
+    "id": "iwatetabi",
+    "source_id": "iwatetabi",
+    "nameJa": "公益財団法人 岩手県観光協会",
+    "nameEn": "Iwate Tourism Association",
+    "source_name": "いわての旅 観光写真ダウンロード",
+    "organization": "公益財団法人 岩手県観光協会",
+    "libraryName": "観光写真ダウンロード",
+    "official_url": "https://iwatetabi.jp/downloadimage/",
+    "sourceUrl": "https://iwatetabi.jp/downloadimage/",
+    "raw_id": "00001339",
+    "photoId": "00001339"
+  },
+  "subject": {
+    "photoId": "00001339",
+    "titleJa": "御堂観音の山門と紅葉",
+    "titleEn": "Mido Kannon Gate and Autumn Foliage",
+    "title_ja": "御堂観音",
+    "title_en": "御堂観音",
+    "prefecture": "岩手県",
+    "city": "岩手町",
+    "cityEn": "岩手 Town",
+    "region": "県央エリア",
+    "area": "県央エリア",
+    "categories": [
+      "歴史・文化"
+    ],
+    "category": "歴史・文化",
+    "declared_size": "jpg:454.48 KB",
+    "rawTitleJa": "御堂観音",
+    "season": "autumn",
+    "months": [
+      10,
+      11
+    ],
+    "seasonalHighlight": "autumn_leaves",
+    "sceneType": "historic",
+    "environment": "outdoor",
+    "primaryEntities": [
+      "御堂観音",
+      "山門",
+      "石段",
+      "紅葉"
+    ],
+    "tags": [
+      "御堂観音",
+      "岩手町",
+      "岩手県",
+      "寺社仏閣",
+      "紅葉",
+      "山門",
+      "石段",
+      "歴史散策"
+    ],
+    "tagsEn": [
+      "Mido Kannon",
+      "Iwate",
+      "Temple",
+      "Autumn Leaves",
+      "Historic Gate",
+      "Stone Steps"
+    ]
+  },
+  "specs": {
+    "width": 960,
+    "height": 1280,
+    "orientation": "portrait",
+    "aspectRatio": "3:4",
+    "fileSizeBytes": 465387,
+    "sha256": "aedac6a4f500134422692be3be82edc35022a4b744fd20c7236359e9fa20ee1e",
+    "filename": "iwate_00001339.jpg",
+    "originalFilename": "00001339.jpg"
+  },
+  "rights": {
+    "licenseType": "terms_accepted_free",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "© 岩手県観光協会",
+    "termsUrl": "https://iwatetabi.jp/usage/"
+  },
+  "policy": {
+    "terms_type": "terms_accepted_free",
+    "commercial_use": "permitted_with_conditions",
+    "credit_required": true,
+    "credit_notice": "写真提供：公益財団法人 岩手県観光協会",
+    "terms_url": "https://iwatetabi.jp/usage/",
+    "published_url": "https://tavi-navi.net",
+    "purpose": "季節や行事など旬な情報を届ける旅行サイト「タビナビ」（https://tavi-navi.net）の観光記事に掲載するため"
+  },
+  "i18n": {
+    "ja": {
+      "alt": "御堂観音の山門と紅葉（岩手県）- 色づき始めた美しい紅葉に包まれた御堂観音の歴史ある山門と続く石段の風景。",
+      "caption": "色づき始めた美しい紅葉に包まれた御堂観音の歴史ある山門と続く石段の風景。（写真提供：公益財団法人 岩手県観光協会）",
+      "credit": "© 岩手県観光協会",
+      "creditShort": "岩手県観光協会",
+      "credits": [
+        "岩手県観光協会"
+      ]
+    },
+    "en": {
+      "alt": "Mido Kannon Gate and Autumn Foliage - The historic gate and stone steps of Mido Kannon surrounded by beautiful autumn foliage in Iwate.",
+      "caption": "The historic gate and stone steps of Mido Kannon surrounded by beautiful autumn foliage in Iwate.",
+      "credit": "© Iwate Tourism Association",
+      "creditShort": "Iwate Tourism Association",
+      "credits": [
+        "Iwate Tourism Association"
+      ]
+    }
+  },
+  "aiProxy": {
+    "path": "ai_thumbs/iwate_00001339.webp",
+    "format": "webp",
+    "width": 576,
+    "height": 768,
+    "fileSizeBytes": 164686,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "色づき始めた美しい紅葉に包まれた御堂観音の歴史ある山門と続く石段の風景。",
+    "descriptionEn": "The historic gate and stone steps of Mido Kannon surrounded by beautiful autumn foliage in Iwate.",
+    "timeOfDay": "daytime",
+    "weather": "sunny",
+    "composition": "medium",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "bottom"
+    ],
+    "satoriTemplate": "split_left",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "nostalgic"
+    ],
+    "appealScore": 4,
+    "bestRole": "h2_main",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "寺社仏閣巡りの見出し",
+      "岩手県の観光スポット紹介",
+      "秋の紅葉狩りスポット"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      },
+      "en": {
+        "text": null,
+        "modifiedText": null,
+        "sourceUrl": "https://iwatetabi.jp/downloadimage/"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": "写真提供：公益財団法人 岩手県観光協会",
+    "requiredNoticeOrigin": "existing_metadata_unverified",
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://iwatetabi.jp/usage/",
+    "termsUrlEn": null,
+    "policyId": "iwate_tourism",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "not_specified",
+    "policyNotes": "公開規約に指定クレジットの記載を確認できない。著作権は協会または提供者に帰属するため個別に確認。登録・用途・加工条件も別途確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "iwate/iwate_00001339.jpg",
+    "sizeBytes": 465387,
+    "modifiedTimeNs": 1794247170695000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  }
+}
