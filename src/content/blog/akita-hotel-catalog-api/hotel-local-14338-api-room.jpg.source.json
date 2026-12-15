@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-14338-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "14338",
+  "hotelName": "効能溢れる癒しの湯治宿　玉川温泉",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14338/14338_bath1.jpg",
+  "retrievedAt": "2026-12-15T14:42:10+09:00",
+  "specs": {
+    "width": 300,
+    "height": 240,
+    "fileSizeBytes": 11599,
+    "sha256": "2fe4fe6a059731d57f228a5454f4e0e172152d87512fa6483938333233dcf0db"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "効能溢れる癒しの湯治宿　玉川温泉の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "2fe4fe6a059731d57f228a5454f4e0e172152d87512fa6483938333233dcf0db"
+}

@@ -40,3 +40,24 @@
 ## 楽天写真の更新
 
 共有の `5_script/update_tavi_rakuten_photo_catalog.py` で HotelDetailSearch の応答を取得する。 `RAKUTEN_APP_ID` と `RAKUTEN_ACCESS_KEY` を環境変数または共有の `.env` から読み、`--project-root` と `--cache` を指定する。再取得時は `--refresh` を付ける。認証情報は出力しない。取得した写真URLの変更時は台帳と記事の参照も照合する。ビルド時に `validateRakutenPhotoPolicy` が未確認URLと楽天写真の出典を検査する。
+
+## 客室・浴場の設備情報
+
+台帳の任意項目 `amenities` に客室、浴槽、施設の補足情報を分けて記録する。秋田県の調査分から導入した。未調査の施設にはこの項目がない。
+
+- `rooms` は客室タイプごとの定員、和洋の区分、トイレ、浴槽などを記録する。定員は一室の人数とし、一棟や連結室、相部屋のベッドは `unit` で区別する。定員と大人の販売上限が異なる場合は `maxGuests` と `maxAdults` を分ける。
+- `tubs` は客室専用、共用、貸切を区別する。客室専用の浴槽は `roomId` で客室に結び付ける。浴槽の形状と水質はそれぞれ記録し、半露天や人工温泉、非温泉を区別する。大浴場の該当は `largeBath` に記録する。
+- `details` は送迎、駐車場、営業期間などの補足を記録する。料金や予約条件は調査時点の情報として扱う。
+- 各行の `sources` は同じ施設の `sources` にある根拠を参照する。公式案内を優先し、販売プラン等を使う場合は出典の種類、URL、確認日、確認箇所を残す。`issues` に不明点や注意事項を記録する。
+- `coverage` の `all` は全タイプ・全浴槽を確認できた場合に限る。確認した範囲が一部なら `partial`、未確認なら `unknown`。記載がない設備は原則として未確認として扱う。
+
+`src/data/hotel-amenities.ts` の `getHotelAmenitiesByNo` で施設番号から取得できる。`getHotelAmenityFeatures` は確認済みの有無を `true` / `false` / `null` で返す。全客室の定員を確認できない場合は最大同室人数を表示しない。客室露天温泉は同じ浴槽で条件を満たす場合に限る。`getHotelAmenityItems` は既存の `HotelAmenities` コンポーネント用の項目を生成する。記事への表示は個別に接続する。
+
+変更時は次の検査を実行する。
+
+```sh
+node scripts/validate-hotel-amenities.mjs
+node --test scripts/test-hotel-amenities.mjs
+```
+
+Node.js 24 を使用する。公開ワークフローでも設備情報を検査する。

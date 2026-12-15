@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-38467-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "38467",
+  "hotelName": "後生掛温泉",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38467/38467_he1.jpg",
+  "retrievedAt": "2026-12-15T14:42:11+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 110276,
+    "sha256": "c18ef3a2f5038a435d7bff7d5a8bb95f2fe751dd0bee8d518ed7bd323310ba78"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "後生掛温泉の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "c18ef3a2f5038a435d7bff7d5a8bb95f2fe751dd0bee8d518ed7bd323310ba78"
+}

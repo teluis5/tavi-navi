@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-15408-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "15408",
+  "hotelName": "日本の山岳温泉リゾート　新玉川温泉",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15408/15408_wa.jpg",
+  "retrievedAt": "2026-12-15T14:42:10+09:00",
+  "specs": {
+    "width": 300,
+    "height": 228,
+    "fileSizeBytes": 11218,
+    "sha256": "a6730f1d9b9aa36175c08acc9ed09dfc6aeb33ff3efa73307ec4d2e82afe717d"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "日本の山岳温泉リゾート　新玉川温泉の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "a6730f1d9b9aa36175c08acc9ed09dfc6aeb33ff3efa73307ec4d2e82afe717d"
+}

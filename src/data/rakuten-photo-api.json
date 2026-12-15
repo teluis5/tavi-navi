@@ -1050,6 +1050,27 @@
       "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/198329/198329.jpg",
       "roomImageUrl": null,
       "checkedAt": "2026-12-15T14:13:44+09:00"
+    },
+    "193363": {
+      "hotelNo": "193363",
+      "hotelName": "フォレストリゾート山の手ホテル",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/193363/193363.jpg",
+      "roomImageUrl": null,
+      "checkedAt": "2026-12-15T14:42:05+09:00"
+    },
+    "196272": {
+      "hotelNo": "196272",
+      "hotelName": "お宿Ｏｎｎ　大曲の花火",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196272/196272.jpg",
+      "roomImageUrl": null,
+      "checkedAt": "2026-12-15T14:42:07+09:00"
+    },
+    "38467": {
+      "hotelNo": "38467",
+      "hotelName": "後生掛温泉",
+      "hotelImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38467/38467.jpg",
+      "roomImageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38467/38467_he1.jpg",
+      "checkedAt": "2026-12-15T14:42:08+09:00"
     }
   }
 }

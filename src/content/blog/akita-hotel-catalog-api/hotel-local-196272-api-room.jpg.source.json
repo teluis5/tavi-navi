@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-196272-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "196272",
+  "hotelName": "お宿Ｏｎｎ　大曲の花火",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196272/196272.jpg",
+  "retrievedAt": "2026-12-15T14:42:11+09:00",
+  "specs": {
+    "width": 2000,
+    "height": 1125,
+    "fileSizeBytes": 386341,
+    "sha256": "6171d3aa700f2fd577bc229adac407bb056bd49e99be0d8e1daaea1a70fbd3f7"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーが楽天トラベルAPIで取得できる写真の利用を許可"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "お宿Ｏｎｎ　大曲の花火の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "6171d3aa700f2fd577bc229adac407bb056bd49e99be0d8e1daaea1a70fbd3f7"
+}

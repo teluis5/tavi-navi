@@ -33,7 +33,106 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokani-kakunodate-omagari-hideyoshi-sake-2nights-3days/hotel-local-128566-bath.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "partial",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://www.kayoukan.jp/03_kyakusitu.html",
+          "checkedAt": "2026-12-15",
+          "section": "客室のご案内"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://www.kayoukan.jp/02_onsen.html",
+          "checkedAt": "2026-12-15",
+          "section": "温泉のご案内"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "和室（2〜4名）",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 4,
+          "minGuests": 2
+        },
+        {
+          "id": "r2",
+          "name": "和室（4〜7名）",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 7,
+          "minGuests": 4
+        },
+        {
+          "id": "r3",
+          "name": "洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室"
+        },
+        {
+          "id": "r4",
+          "name": "和洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室"
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "温泉（詳細不明）",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true
+        },
+        {
+          "id": "b2",
+          "name": "露天風呂",
+          "access": "共用",
+          "setting": "露天",
+          "water": "温泉（詳細不明）",
+          "sources": [
+            "b"
+          ]
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "b"
+          ],
+          "sauna": "ミストサウナ",
+          "springQuality": "カルシウム・ナトリウム硫酸塩泉"
+        }
+      ],
+      "issues": [
+        "洋室・和洋室の定員と水回りは公式客室案内で未確認。"
+      ]
+    }
   },
   {
     "hotelNo": "1720",
@@ -52,7 +151,87 @@
     ],
     "legacyName": "ホテルＢ４Ｔ角館",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1720/1720.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1720"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1720",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "unknown"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://www.hotel-b4t.jp/kakunodate/",
+          "checkedAt": "2026-12-15",
+          "section": "ROOMS・STYLE"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "スタンダードツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 17,
+          "hasTub": true,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r2",
+          "name": "デラックスツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 4,
+          "minGuests": 1,
+          "areaSqm": 24,
+          "hasTub": true,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r3",
+          "name": "E6系こまちルーム",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 24,
+          "hasTub": true,
+          "smoking": "禁煙"
+        }
+      ],
+      "tubs": [],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "wifi": "全客室",
+          "parking": "無料・先着9台",
+          "walk": "JR角館駅隣接",
+          "checkIn": "15:00",
+          "checkOut": "10:00",
+          "payment": "キャッシュレス限定",
+          "breakfast": "館内提供なし"
+        }
+      ],
+      "issues": []
+    },
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-1720-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "161208",
@@ -70,7 +249,96 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokani-kakunodate-bukeyashiki-daytrip/hotel-local-161208-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "unknown"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://machiyahotel.jp/facilities/",
+          "checkedAt": "2026-12-15",
+          "section": "客室・施設情報一覧"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "minGuests": 1,
+          "areaSqm": 12,
+          "hasTub": true,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r2",
+          "name": "シングルダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "minGuests": 1,
+          "areaSqm": 12,
+          "hasTub": true,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r3",
+          "name": "ダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 2,
+          "areaSqm": 12,
+          "hasTub": true,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r4",
+          "name": "ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 18,
+          "hasTub": true,
+          "smoking": "禁煙",
+          "toilet": "室内専用"
+        }
+      ],
+      "tubs": [],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "wifi": "全客室無料",
+          "laundry": "コインランドリー",
+          "checkIn": "15:00",
+          "checkOut": "10:00",
+          "bedSharing": "12歳以下は添い寝無料。ベッド利用は大人と同料金。朝食は別料金。"
+        }
+      ],
+      "issues": []
+    }
   },
   {
     "hotelNo": "11222",
@@ -91,7 +359,185 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokanibyun-nyuto-onsen-yumeguri/hotel-local-11222-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://kamenoi-hotels.com/tazawako/room/",
+          "checkedAt": "2026-12-15",
+          "section": "客室一覧"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://kamenoi-hotels.com/tazawako/onsen/",
+          "checkedAt": "2026-12-15",
+          "section": "仙人の湯・涌寿の湯"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://kamenoi-hotels.com/tazawako/access/",
+          "checkedAt": "2026-12-15",
+          "section": "無料送迎・駐車場"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "本館 特別室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 10,
+          "areaSqm": 66.3,
+          "hasTub": true,
+          "separateToilet": "別室",
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r2",
+          "name": "東館 和洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 6,
+          "areaSqm": 49.5,
+          "hasTub": true
+        },
+        {
+          "id": "r3",
+          "name": "本館 和室10畳",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 5,
+          "areaSqm": 32.3,
+          "hasTub": true
+        },
+        {
+          "id": "r4",
+          "name": "西館 和室12.5畳",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 6,
+          "areaSqm": 36.5,
+          "hasTub": true
+        },
+        {
+          "id": "r5",
+          "name": "東館 ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 21.5,
+          "hasTub": true,
+          "bedCount": 2
+        },
+        {
+          "id": "r6",
+          "name": "本館 ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 32.3,
+          "hasTub": true
+        },
+        {
+          "id": "r7",
+          "name": "東館 和ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 2,
+          "areaSqm": 25.7,
+          "hasTub": true
+        },
+        {
+          "id": "r8",
+          "name": "東館 和シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 1,
+          "areaSqm": 16.5,
+          "hasTub": false,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r9",
+          "name": "やすらぎ館 和シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 1,
+          "areaSqm": 17.9,
+          "hasTub": true
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "仙人の湯 大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "hours": "15:00〜24:00 / 5:00〜10:00"
+        },
+        {
+          "id": "b2",
+          "name": "涌寿の湯 露天風呂",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "hours": "16:00〜24:00 / 5:00〜10:00",
+          "note": "金曜朝は9:00まで。洗い場なし。"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "shuttleRule": "田沢湖駅発15:30・16:30・17:30、ホテル発8:00・9:00・10:00。前日17時まで要予約、満席で終了。",
+          "parking": "無料・先着100台"
+        }
+      ],
+      "issues": []
+    }
   },
   {
     "hotelNo": "4624",
@@ -110,7 +556,196 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokanibyun-nyuto-onsen-yumeguri/hotel-local-4624-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "partial",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://tazawako-lakeresort.com/rooms/",
+          "checkedAt": "2026-12-15",
+          "section": "お部屋"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://tazawako-lakeresort.com/hotspring/",
+          "checkedAt": "2026-12-15",
+          "section": "温泉"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://tazawako-lakeresort.com/faq/",
+          "checkedAt": "2026-12-15",
+          "section": "よくあるご質問"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "別館 和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 5,
+          "minGuests": 1,
+          "areaSqm": 41
+        },
+        {
+          "id": "r2",
+          "name": "別館 和室ベッドスタイル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 3,
+          "minGuests": 1,
+          "areaSqm": 41
+        },
+        {
+          "id": "r3",
+          "name": "本館 スタンダード和洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 4,
+          "minGuests": 1,
+          "areaSqm": 42
+        },
+        {
+          "id": "r4",
+          "name": "本館 スーペリア和洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 5,
+          "minGuests": 1,
+          "areaSqm": 42
+        },
+        {
+          "id": "r5",
+          "name": "本館 スタンダードツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 21
+        },
+        {
+          "id": "r6",
+          "name": "本館 スーペリアツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 21
+        },
+        {
+          "id": "r7",
+          "name": "本館 デラックスツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 36
+        },
+        {
+          "id": "r8",
+          "name": "本館 プレミアツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 30
+        },
+        {
+          "id": "r9",
+          "name": "本館 セミダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 19
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "かたくりの湯・こまくさの湯 大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true
+        },
+        {
+          "id": "b2",
+          "name": "かたくりの湯・こまくさの湯 露天",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "note": "朝晩入替。壺湯は冬季に休止する場合あり。"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "b"
+          ],
+          "sauna": "15:00〜23:00",
+          "springQuality": "単純温泉"
+        },
+        {
+          "id": "d2",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "privateUse": false,
+          "pets": "小型犬専用客室あり",
+          "wifi": "全館",
+          "parking": "無料",
+          "checkIn": "15:00",
+          "checkOut": "10:00",
+          "bedSharing": "0〜2歳の食事なし添い寝は入館料1,650円。小学生以上の添い寝予約不可。",
+          "mealPlace": "レストランのみ"
+        }
+      ],
+      "issues": [
+        "ドッグフレンドリー客室の個別定員は未確認。"
+      ]
+    }
   },
   {
     "hotelNo": "129680",
@@ -129,7 +764,104 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokanibyun-nyuto-onsen-yumeguri/hotel-local-129680-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "partial",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://grand-tencoo.jp/roomsandplan/",
+          "checkedAt": "2026-12-15",
+          "section": "ルーム＆プラン"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://grand-tencoo.jp/floor-guide/",
+          "checkedAt": "2026-12-15",
+          "section": "館内案内"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://grand-tencoo.jp/access/",
+          "checkedAt": "2026-12-15",
+          "section": "アクセス"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "和室8畳",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室"
+        },
+        {
+          "id": "r2",
+          "name": "スタンダードツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室"
+        },
+        {
+          "id": "r3",
+          "name": "デラックスツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室"
+        },
+        {
+          "id": "r4",
+          "name": "和洋特別室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室"
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "天然温泉 露天風呂",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ]
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "b"
+          ],
+          "springQuality": "含硫黄 カルシウム・マグネシウム・ナトリウム硫酸塩・炭酸水素塩泉"
+        },
+        {
+          "id": "d2",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "shuttleRule": "冬季・悪天候などは事前電話でアルパこまくさバス停から迎えを相談。冬季スキー場送迎は問い合わせ。"
+        }
+      ],
+      "issues": [
+        "客室別の定員は未確認。"
+      ]
+    }
   },
   {
     "hotelNo": "162793",
@@ -147,7 +879,154 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokanibyun-tazawako-no-car/hotel-local-162793-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://katakurinohana.com/",
+          "checkedAt": "2026-12-15",
+          "section": "客室概要"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://katakurinohana.com/",
+          "checkedAt": "2026-12-15",
+          "section": "温泉・館内案内"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://katakurinohana.com/",
+          "checkedAt": "2026-12-15",
+          "section": "無料送迎"
+        },
+        "n": {
+          "kind": "official",
+          "url": "https://katakurinohana.com/news/77/",
+          "checkedAt": "2026-12-15",
+          "section": "2026年11月28日 設備修繕のお知らせ"
+        },
+        "p": {
+          "kind": "other",
+          "url": "https://travel.yahoo.co.jp/00917600/info/",
+          "checkedAt": "2026-12-15",
+          "section": "温泉・お風呂の基本情報・貸切露天は温泉ではない旨"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "和室10畳＋広縁",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 4,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "note": "タイプ選択不可"
+        },
+        {
+          "id": "r2",
+          "name": "和室10畳",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 4,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "note": ""
+        },
+        {
+          "id": "r3",
+          "name": "和洋室ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 4,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "bedCount": 2,
+          "areaSqm": 32,
+          "note": ""
+        },
+        {
+          "id": "r4",
+          "name": "和洋室ローベッドツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 3,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "bedCount": 2,
+          "areaSqm": 32,
+          "note": ""
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "大浴場 内風呂",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true
+        },
+        {
+          "id": "b2",
+          "name": "1階 露天風呂",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "note": "11月28日休止告知。復旧未確認。"
+        },
+        {
+          "id": "b3",
+          "name": "3階 貸切展望露天風呂",
+          "access": "貸切",
+          "setting": "露天",
+          "water": "非温泉",
+          "sources": [
+            "p"
+          ],
+          "minutes": 30,
+          "fee": "宿泊者無料",
+          "booking": "事前予約不可。チェックイン後に時間を予約。"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "shuttleRule": "田沢湖駅発15:15・16:15・17:15、ホテル発8:45・9:45（冬季8:40・9:40）。完全予約制。",
+          "parking": "無料"
+        }
+      ],
+      "issues": [
+        "11月28日告知の1階露天休止は12月8日頃までの予定。復旧日は未確認。"
+      ]
+    }
   },
   {
     "hotelNo": "70672",
@@ -165,7 +1044,81 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokanibyun-tazawako-no-car/hotel-local-70672-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "unknown"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://tazawako-hotel.jp/room/",
+          "checkedAt": "2026-12-15",
+          "section": "客室フロア案内"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://tazawako-hotel.jp/faq/",
+          "checkedAt": "2026-12-15",
+          "section": "よくある質問"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "エグゼクティブフロア ツイン・ダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 32.3
+        },
+        {
+          "id": "r2",
+          "name": "ファーストフロア ツイン・ダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 32.3
+        },
+        {
+          "id": "r3",
+          "name": "レギュラーフロア ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 32.3
+        }
+      ],
+      "tubs": [],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "shuttleRule": "田沢湖駅から予約制。到着時刻を事前連絡。",
+          "parking": "無料",
+          "wifi": "全館無料",
+          "checkIn": "15:00〜19:00",
+          "checkOut": "12:00",
+          "bedSharing": "小学生未満まで添い寝無料"
+        }
+      ],
+      "issues": [
+        "浴場の有無と湯の種類は今回確認できず。"
+      ]
+    }
   },
   {
     "hotelNo": "15408",
@@ -184,7 +1137,222 @@
     ],
     "legacyName": "日本の山岳温泉リゾート　新玉川温泉",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/15408/15408.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15408"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15408",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://www.shintamagawa.jp/room/",
+          "checkedAt": "2026-12-15",
+          "section": "客室一覧"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://www.shintamagawa.jp/care/",
+          "checkedAt": "2026-12-15",
+          "section": "大浴場・露天・貸切浴場"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://www.shintamagawa.jp/access/",
+          "checkedAt": "2026-12-15",
+          "section": "夏期・冬期アクセス"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "A館 シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "areaSqm": 17,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r2",
+          "name": "A館 和モダンツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "maxGuests": 2,
+          "areaSqm": 49,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r3",
+          "name": "A館 コンフォートツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 49,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r4",
+          "name": "B館 ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 22,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r5",
+          "name": "B館 トリプル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 3,
+          "areaSqm": 32,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r6",
+          "name": "C館 和室ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 2,
+          "areaSqm": 38,
+          "toilet": "室内専用",
+          "bedCount": 2
+        },
+        {
+          "id": "r7",
+          "name": "C館 和室10帖",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 5,
+          "minGuests": 1,
+          "areaSqm": 38,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r8",
+          "name": "D館 リニューアルワイドツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 33,
+          "toilet": "室内専用",
+          "shower": true
+        },
+        {
+          "id": "r9",
+          "name": "D館 ワイドツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 33,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r10",
+          "name": "D館 和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 4,
+          "minGuests": 1,
+          "areaSqm": 33,
+          "toilet": "室内専用"
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "note": "源泉100％・50％など浴槽で異なる。",
+          "hours": "4:00〜24:00"
+        },
+        {
+          "id": "b2",
+          "name": "露天風呂",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "hours": "7:00〜24:00",
+          "note": "源泉30％"
+        },
+        {
+          "id": "b3",
+          "name": "貸切浴場",
+          "access": "貸切",
+          "setting": null,
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "booking": "宿泊者限定。到着時フロントで予約。電話での事前予約不可。",
+          "hours": "8:00〜20:40",
+          "note": "浴槽により源泉50％・100％"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "wifi": "客室共通備品"
+        },
+        {
+          "id": "d2",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "parking": "冬季は田沢湖駅近くの専用駐車場を利用。一般車通行規制あり。",
+          "accessRule": "冬季は田沢湖駅から路線バスを利用。道路規制の最新情報を確認。"
+        }
+      ],
+      "issues": []
+    },
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-15408-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "14338",
@@ -203,7 +1371,226 @@
     ],
     "legacyName": "効能溢れる癒しの湯治宿　玉川温泉",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/14338/14338.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14338"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14338",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://www.tamagawa-onsen.jp/room/",
+          "checkedAt": "2026-12-15",
+          "section": "旅館部・自炊部 客室一覧"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://www.tamagawa-onsen.jp/care/",
+          "checkedAt": "2026-12-15",
+          "section": "大浴場・貸切浴場"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://www.tamagawa-onsen.jp/access/",
+          "checkedAt": "2026-12-15",
+          "section": "冬期休館・アクセス"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "旅館部 リニューアル西館洋室ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 21,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r2",
+          "name": "旅館部 シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r3",
+          "name": "旅館部 南館DXツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 20,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r4",
+          "name": "旅館部 南館洋室ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 16,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r5",
+          "name": "旅館部 南館6.5帖和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 3,
+          "minGuests": 1,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r6",
+          "name": "旅館部 南館6.0帖和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r7",
+          "name": "旅館部 本館・東館和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 4,
+          "minGuests": 1
+        },
+        {
+          "id": "r8",
+          "name": "旅館部 東館和ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 2,
+          "minGuests": 1
+        },
+        {
+          "id": "r9",
+          "name": "旅館部 東館和シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 1
+        },
+        {
+          "id": "r10",
+          "name": "自炊部 リニューアル洋室シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1
+        },
+        {
+          "id": "r11",
+          "name": "自炊部 7.5帖",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 4,
+          "minGuests": 2
+        },
+        {
+          "id": "r12",
+          "name": "自炊部 6.0帖",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 2,
+          "minGuests": 1
+        },
+        {
+          "id": "r13",
+          "name": "自炊部 4.5帖和シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 1
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "hours": "3:00〜24:00",
+          "note": "源泉100％・50％など浴槽で異なる。"
+        },
+        {
+          "id": "b2",
+          "name": "貸切浴場",
+          "access": "貸切",
+          "setting": null,
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "booking": "宿泊者限定・要予約",
+          "hours": "7:00〜21:00",
+          "note": "源泉50％"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "seasonalClosure": "冬期休館。営業期間は公式アクセス案内を確認。冬期は新玉川温泉を案内。"
+        }
+      ],
+      "issues": []
+    },
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-14338-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "1476",
@@ -223,7 +1610,160 @@
       "hotel1476"
     ],
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1476/1476.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1476"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1476",
+    "amenities": {
+      "coverage": {
+        "rooms": "partial",
+        "tubs": "unknown"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://akita.metropolitan.jp/stay/rooms/index.html",
+          "checkedAt": "2026-12-15",
+          "section": "本館客室一覧"
+        },
+        "n": {
+          "kind": "official",
+          "url": "https://akita.metropolitan.jp/stay/rooms/northwing/concept_corner_twin_standard_floor.html",
+          "checkedAt": "2026-12-15",
+          "section": "ノースウイング コンセプトコーナーツイン"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://akita.metropolitan.jp/access/",
+          "checkedAt": "2026-12-15",
+          "section": "アクセス・駐車場"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "本館 シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "areaSqm": 15.2
+        },
+        {
+          "id": "r2",
+          "name": "本館 デラックスシングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "areaSqm": 19.4
+        },
+        {
+          "id": "r3",
+          "name": "本館 ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 23
+        },
+        {
+          "id": "r4",
+          "name": "本館 デラックスツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 27.3
+        },
+        {
+          "id": "r5",
+          "name": "本館 トリプル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 3,
+          "areaSqm": 27.3
+        },
+        {
+          "id": "r6",
+          "name": "本館 ダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 27.2
+        },
+        {
+          "id": "r7",
+          "name": "本館 エグゼクティブツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 30
+        },
+        {
+          "id": "r8",
+          "name": "本館 ジュニアスイート",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 46
+        },
+        {
+          "id": "r9",
+          "name": "ノースウイング コンセプトコーナーツイン",
+          "unit": "個室",
+          "sources": [
+            "n"
+          ],
+          "style": "洋室",
+          "maxGuests": 4,
+          "areaSqm": 35.6,
+          "bedCount": 2,
+          "hasTub": true,
+          "shower": true,
+          "toilet": "室内専用",
+          "separateToilet": "別室",
+          "smoking": "禁煙",
+          "note": "4名利用は布団マットレス追加"
+        }
+      ],
+      "tubs": [],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "walk": "秋田駅から徒歩1分",
+          "parking": "1泊1,000円・先着順。第1・第2駐車場"
+        }
+      ],
+      "issues": [
+        "全棟の客室定員は未照合。ノースウイングの他客室を要確認。"
+      ]
+    },
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-1476-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "50775",
@@ -244,7 +1784,120 @@
     ],
     "legacyName": "中通温泉　こまちの湯　ドーミーイン秋田（ドーミーイン・御宿野乃　ホテルズグループ）",
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/50775/50775.jpg",
-    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D50775"
+    "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D50775",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://dormy-hotels.com:443/dormyinn/hotels/akita/rooms/",
+          "checkedAt": "2026-12-15",
+          "section": "客室タイプ・共通設備"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://dormy-hotels.com/dormyinn/hotels/akita/spa/",
+          "checkedAt": "2026-12-15",
+          "section": "大浴場・サウナ"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "toilet": "室内専用",
+          "shower": true
+        },
+        {
+          "id": "r2",
+          "name": "ダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 18,
+          "toilet": "室内専用",
+          "shower": true
+        },
+        {
+          "id": "r3",
+          "name": "ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "toilet": "室内専用",
+          "shower": true
+        },
+        {
+          "id": "r4",
+          "name": "和洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 4,
+          "areaSqm": 30,
+          "toilet": "室内専用",
+          "shower": true
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "中通温泉 こまちの湯 内湯",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "hours": "15:00〜翌10:00"
+        },
+        {
+          "id": "b2",
+          "name": "中通温泉 こまちの湯 露天",
+          "access": "共用",
+          "setting": "露天",
+          "water": null,
+          "sources": [
+            "b"
+          ]
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "b"
+          ],
+          "sauna": "高温ドライ・水風呂あり。サウナは1:00〜5:00休止。",
+          "springQuality": "ナトリウム塩化物炭酸水素塩泉",
+          "restrictions": "入れ墨・タトゥー等は入浴不可"
+        }
+      ],
+      "issues": []
+    },
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-50775-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "73983",
@@ -264,7 +1917,139 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokani-akita-city-1night-2days/hotel-local-73983-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "unknown"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://richmondhotel.jp/akita/rooms/",
+          "checkedAt": "2026-12-15",
+          "section": "客室タイプ一覧・共通設備"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://richmondhotel.jp/akita/access/",
+          "checkedAt": "2026-12-15",
+          "section": "アクセス・駐車場"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "minGuests": 1,
+          "areaSqm": 18.5,
+          "toilet": "室内専用",
+          "hasTub": true,
+          "shower": true
+        },
+        {
+          "id": "r2",
+          "name": "スタンダードダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 2,
+          "areaSqm": 18.5,
+          "toilet": "室内専用",
+          "hasTub": true,
+          "shower": true
+        },
+        {
+          "id": "r3",
+          "name": "コンパクトツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 2,
+          "areaSqm": 21,
+          "toilet": "室内専用",
+          "hasTub": true,
+          "shower": true
+        },
+        {
+          "id": "r4",
+          "name": "スタンダードツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 3,
+          "minGuests": 1,
+          "areaSqm": 23,
+          "toilet": "室内専用",
+          "hasTub": true,
+          "shower": true,
+          "note": "一部エキストラベッド追加で3名"
+        },
+        {
+          "id": "r5",
+          "name": "コンフォートツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 4,
+          "minGuests": 1,
+          "areaSqm": 33,
+          "toilet": "室内専用",
+          "hasTub": true,
+          "shower": true
+        },
+        {
+          "id": "r6",
+          "name": "ユニバーサルツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 2,
+          "areaSqm": 33,
+          "toilet": "室内専用"
+        }
+      ],
+      "tubs": [],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "bedSharing": "コンフォートツインは添い寝を含め最大8名の案内。ベッド1台につき小学生以下1名まで無料。"
+        },
+        {
+          "id": "d2",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "walk": "秋田駅西口から徒歩7分",
+          "parking": "46台・1泊1,000円、到着順。車両制限あり。"
+        }
+      ],
+      "issues": []
+    }
   },
   {
     "hotelNo": "52102",
@@ -283,7 +2068,150 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokani-akita-oga-2nights-3days/hotel-local-52102-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "partial",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://oga-seiko.com/room/",
+          "checkedAt": "2026-12-15",
+          "section": "客室案内"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://oga-seiko.com/spa/",
+          "checkedAt": "2026-12-15",
+          "section": "温泉・利用時間"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "ビューバス貴賓室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r2",
+          "name": "和室12畳＋リビングスイート",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r3",
+          "name": "本館 和モダン洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r4",
+          "name": "南館 和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r5",
+          "name": "南館 和洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r6",
+          "name": "本館 リラックスツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "areaSqm": 36,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r7",
+          "name": "本館 和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r8",
+          "name": "本館 和洋室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "toilet": "室内専用"
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "温泉大浴場 内風呂",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "flow": "かけ流し",
+          "note": "季節により加水・加温、塩素系薬剤で消毒。循環なし。"
+        },
+        {
+          "id": "b2",
+          "name": "露天風呂",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ]
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "b"
+          ],
+          "sauna": "15:00〜22:00 / 7:00〜9:00",
+          "bathHours": "15:00〜24:00 / 5:00〜9:00。日中清掃で入浴不可。",
+          "springQuality": "ナトリウム塩化物泉"
+        }
+      ],
+      "issues": [
+        "全12タイプの客室別定員は未確認。"
+      ]
+    }
   },
   {
     "hotelNo": "9676",
@@ -302,7 +2230,105 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokani-akita-oga-2nights-3days/hotel-local-9676-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "partial",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://oga-kanko.com/room/",
+          "checkedAt": "2026-12-15",
+          "section": "客室案内"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://oga-kanko.com/spa/",
+          "checkedAt": "2026-12-15",
+          "section": "展望大浴場・露天浴場"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "和室10畳",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "toilet": "室内専用",
+          "hasTub": true,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r2",
+          "name": "和洋室6畳＋ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "toilet": "室内専用",
+          "hasTub": true,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r3",
+          "name": "和室ベッドタイプ10畳＋ベッド2台",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "toilet": "室内専用",
+          "hasTub": true,
+          "smoking": "禁煙"
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "満天の湯 展望大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "flow": "かけ流し",
+          "note": "加水・加温・消毒あり。"
+        },
+        {
+          "id": "b2",
+          "name": "樹海の湯 露天浴場",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "flow": "かけ流し"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "b"
+          ],
+          "bathHours": "15:00〜24:00 / 5:00〜9:00。日中清掃で入浴不可。",
+          "springQuality": "ナトリウム塩化物泉"
+        }
+      ],
+      "issues": [
+        "客室別定員は未確認。"
+      ]
+    }
   },
   {
     "hotelNo": "20504",
@@ -321,7 +2347,198 @@
     "localImagePaths": [
       "src/content/blog/akita-dokokani-akita-oga-2nights-3days/hotel-local-20504-api-room.webp"
     ],
-    "imageLayout": "carousel"
+    "imageLayout": "carousel",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://ogaonsen.jp/rooms/",
+          "checkedAt": "2026-12-15",
+          "section": "お部屋・定員・設備"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://ogaonsen.jp/hotsprings/",
+          "checkedAt": "2026-12-15",
+          "section": "内湯・露天・共用浴場"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "SPA SUITE こたつリビングA",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 5,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "bedCount": 3,
+          "shower": true
+        },
+        {
+          "id": "r2",
+          "name": "SPA SUITE こたつリビングB",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 4,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "bedCount": 2,
+          "shower": true
+        },
+        {
+          "id": "r3",
+          "name": "SPA SUITE 畳リビング",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 4,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "bedCount": 2,
+          "shower": true
+        },
+        {
+          "id": "r4",
+          "name": "あきたびじょんルーム",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 2,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "shower": true
+        },
+        {
+          "id": "r5",
+          "name": "和モダン海側",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 3,
+          "minGuests": 2,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "bedCount": 2,
+          "hasTub": true
+        },
+        {
+          "id": "r6",
+          "name": "和室海側14.5畳",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 6,
+          "minGuests": 5,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "hasTub": true
+        },
+        {
+          "id": "r7",
+          "name": "和室海側10畳",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 4,
+          "minGuests": 2,
+          "smoking": "禁煙",
+          "toilet": "室内専用",
+          "hasTub": true
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "SPA SUITE こたつリビングA 客室露天",
+          "access": "客室専用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "r"
+          ],
+          "roomId": "r1",
+          "flow": "かけ流し"
+        },
+        {
+          "id": "b2",
+          "name": "SPA SUITE こたつリビングB 客室露天",
+          "access": "客室専用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "r"
+          ],
+          "roomId": "r2",
+          "flow": "かけ流し"
+        },
+        {
+          "id": "b3",
+          "name": "SPA SUITE 畳リビング 客室露天",
+          "access": "客室専用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "r"
+          ],
+          "roomId": "r3",
+          "flow": "かけ流し"
+        },
+        {
+          "id": "b4",
+          "name": "鹿の湯 内湯",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "温泉（詳細不明）",
+          "sources": [
+            "b"
+          ],
+          "springQuality": "ナトリウム塩化物泉"
+        },
+        {
+          "id": "b5",
+          "name": "男鹿錦温泉 露天風呂",
+          "access": "共用",
+          "setting": "露天",
+          "water": "温泉（詳細不明）",
+          "sources": [
+            "b"
+          ]
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "b"
+          ],
+          "sauna": "男性大浴場のみ",
+          "restrictions": "共用浴場は入れ墨・タトゥー（シール含む）不可"
+        }
+      ],
+      "issues": []
+    }
   },
   {
     "hotelNo": "16115",
@@ -500,7 +2717,125 @@
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/8538/8538.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D8538",
     "yahooUrl": "https://travel.yahoo.co.jp/00081476/",
-    "jalanUrl": "https://www.jalan.net/yad358762/"
+    "jalanUrl": "https://www.jalan.net/yad358762/",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://yokote.co.jp/plaza-h/room/",
+          "checkedAt": "2026-12-15",
+          "section": "お部屋・駐車場"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://yokote.co.jp/plaza-h/onsen/",
+          "checkedAt": "2026-12-15",
+          "section": "別館ホテルプラザ迎賓の温泉利用"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "areaSqm": 11,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r2",
+          "name": "シングル（セミダブル）",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "areaSqm": 11,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r3",
+          "name": "ダブル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "toilet": "室内専用"
+        },
+        {
+          "id": "r4",
+          "name": "ツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 17,
+          "toilet": "室内専用"
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "別館ホテルプラザ迎賓 大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "note": "当館宿泊者はカードキー提示で無料。徒歩1分。"
+        },
+        {
+          "id": "b2",
+          "name": "別館ホテルプラザ迎賓 露天",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "note": "別館利用"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "b"
+          ],
+          "sauna": "別館ホテルプラザ迎賓にあり。利用時間は公式案内参照。"
+        },
+        {
+          "id": "d2",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "parking": "無料250台・先着順",
+          "wifi": "利用可"
+        }
+      ],
+      "issues": []
+    },
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-8538-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "196217",
@@ -977,7 +3312,115 @@
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/55778/55778.jpg",
     "rakutenUrl": "https://hb.afl.rakuten.co.jp/hgc/5a39a069.732141c2.5a39a06a.f9ab64de/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D55778",
     "yahooUrl": "https://travel.yahoo.co.jp/00001299/",
-    "jalanUrl": "https://www.jalan.net/yad302794/"
+    "jalanUrl": "https://www.jalan.net/yad302794/",
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://yokote.co.jp/annex/rooms",
+          "checkedAt": "2026-12-15",
+          "section": "客室・利用案内"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://yokote.co.jp/annex/natural-hot-spring",
+          "checkedAt": "2026-12-15",
+          "section": "別館ホテルプラザ迎賓 天然温泉"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "源泉掛け流し個室露天風呂付き客室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "maxGuests": 3,
+          "note": "3名時はソファベッド"
+        },
+        {
+          "id": "r2",
+          "name": "シングル",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1
+        },
+        {
+          "id": "r3",
+          "name": "シングルテラス",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "minGuests": 1,
+          "note": "ダブル利用可"
+        },
+        {
+          "id": "r4",
+          "name": "ユニバーサルデザインツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 2,
+          "areaSqm": 25
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "源泉掛け流し個室露天風呂",
+          "access": "客室専用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "r"
+          ],
+          "roomId": "r1",
+          "flow": "かけ流し",
+          "note": "8室限定"
+        },
+        {
+          "id": "b2",
+          "name": "別館ホテルプラザ迎賓 大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "note": "渡り廊下で連結。宿泊者無料。"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "wifi": "利用可",
+          "mealPlace": "露天付き客室の会席夕食・和朝食は食事専用個室。部屋食ではない。"
+        }
+      ],
+      "issues": []
+    },
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-55778-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
   },
   {
     "hotelNo": "78228",
@@ -2049,6 +4492,469 @@
     "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19282/19282.jpg",
     "localImagePaths": [
       "src/content/blog/iwate-dokokani-kitakami-sake-food-2nights-3days/hotel-local-19282-api-room.webp"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "38467",
+    "name": "後生掛温泉",
+    "categories": [
+      "温泉旅館"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [],
+    "amenities": {
+      "coverage": {
+        "rooms": "partial",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://www.goshougake.com/guestroom.html",
+          "checkedAt": "2026-12-15",
+          "section": "新館・本館客室"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://www.goshougake.com/hotspring.html",
+          "checkedAt": "2026-12-15",
+          "section": "大浴場・ぶなの湯・貸切条件"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://www.goshougake.com/access.html",
+          "checkedAt": "2026-12-15",
+          "section": "季節別アクセス"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "新館 和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "toilet": "室内専用",
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r2",
+          "name": "新館 和洋室（ツイン＋10畳）",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "bedCount": 2
+        },
+        {
+          "id": "r3",
+          "name": "本館 山側 和洋室（ツイン＋8畳）",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 4,
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "bedCount": 2
+        },
+        {
+          "id": "r4",
+          "name": "本館 山側 和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "toilet": "室内専用",
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r5",
+          "name": "本館 建物側 和洋室（ツイン＋3畳）",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "bedCount": 2
+        },
+        {
+          "id": "r6",
+          "name": "本館 建物側 和室（8畳）",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "toilet": "室内専用",
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r7",
+          "name": "本館 建物側 洋室（シングル）",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "洋室",
+          "maxGuests": 1,
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "bedCount": 1
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "後生掛大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "flow": "かけ流し",
+          "note": "火曜は清掃時間が長い。シャワー設備なし。"
+        },
+        {
+          "id": "b2",
+          "name": "後生掛大浴場 露天",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "flow": "かけ流し",
+          "note": "冬季は落雪等で休止の場合あり。"
+        },
+        {
+          "id": "b3",
+          "name": "ぶなの湯",
+          "access": "貸切",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "flow": "かけ流し",
+          "minutes": 45,
+          "fee": "1回2,000円",
+          "booking": "旅館宿泊者限定。15〜18時の指定枠、公式サイトまたは電話で予約。",
+          "note": "18時以降等は男女別の共用内湯。"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "wifi": "無料",
+          "seasonalClosure": "湯治部は期間限定・不定期営業。旅館部と条件が異なる。"
+        },
+        {
+          "id": "d2",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "shuttleRule": "冬季は旅館宿泊者限定、JR鹿角花輪駅から1日1便の無料送迎。事前予約、運行日・時刻は公式告知を確認。",
+          "accessRule": "冬季は道路規制により鹿角八幡平IC方面から。"
+        }
+      ],
+      "issues": [
+        "客室の全タイプの定員は未確認。"
+      ]
+    },
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38467/38467.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-38467-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "196272",
+    "name": "お宿Ｏｎｎ　大曲の花火",
+    "categories": [
+      "ビジネスホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [],
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "unknown"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://onn-oomagari-no-hanabi.com/",
+          "checkedAt": "2026-12-15",
+          "section": "客室・よくある質問"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://onn-oomagari-no-hanabi.com/",
+          "checkedAt": "2026-12-15",
+          "section": "無料送迎・駐車場"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "ツインルーム",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "maxGuests": 3,
+          "minGuests": 1,
+          "areaSqm": 19,
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "shower": true
+        },
+        {
+          "id": "r2",
+          "name": "リラックスツインルーム",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "maxGuests": 3,
+          "minGuests": 1,
+          "areaSqm": 23,
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "hasTub": true
+        },
+        {
+          "id": "r3",
+          "name": "コンフォートツインルーム",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "maxGuests": 4,
+          "minGuests": 1,
+          "areaSqm": 27,
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "hasTub": true,
+          "note": "一部は3名定員"
+        },
+        {
+          "id": "r4",
+          "name": "グループルーム",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "maxGuests": 6,
+          "minGuests": 1,
+          "areaSqm": 34,
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "shower": true,
+          "note": "1室限定"
+        },
+        {
+          "id": "r5",
+          "name": "ユニバーサルツイン",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "maxGuests": 2,
+          "minGuests": 1,
+          "areaSqm": 23,
+          "toilet": "室内専用",
+          "smoking": "禁煙",
+          "hasTub": true,
+          "note": "1室限定"
+        }
+      ],
+      "tubs": [],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "largeBath": false,
+          "checkIn": "15:00",
+          "checkOut": "10:00",
+          "buffet": "朝食ビュッフェ"
+        },
+        {
+          "id": "d2",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "shuttleRule": "JR大曲駅西口から無料、約5分。予約不要・定刻発、5名乗り。ホテルから駅方面も運行。",
+          "parking": "無料・予約不要"
+        }
+      ],
+      "issues": [
+        "大曲の花火開催期間は一般宿泊不可。春・秋の章は販売客室に制限あり。"
+      ]
+    },
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196272/196272.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-196272-api-room.jpg"
+    ],
+    "imageLayout": "carousel"
+  },
+  {
+    "hotelNo": "193363",
+    "name": "フォレストリゾート 山の手ホテル",
+    "categories": [
+      "天然温泉ホテル"
+    ],
+    "yahooUrl": null,
+    "jalanUrl": null,
+    "ikyuUrl": null,
+    "sourceArticles": [],
+    "amenities": {
+      "coverage": {
+        "rooms": "all",
+        "tubs": "partial"
+      },
+      "sources": {
+        "r": {
+          "kind": "official",
+          "url": "https://yamanote-hotel.jp/rooms/",
+          "checkedAt": "2026-12-15",
+          "section": "客室・設備"
+        },
+        "b": {
+          "kind": "official",
+          "url": "https://yamanote-hotel.jp/hotspring/",
+          "checkedAt": "2026-12-15",
+          "section": "大浴場・露天"
+        },
+        "a": {
+          "kind": "official",
+          "url": "https://yamanote-hotel.jp/access/",
+          "checkedAt": "2026-12-15",
+          "section": "アクセス"
+        }
+      },
+      "rooms": [
+        {
+          "id": "r1",
+          "name": "ジュニアスイート",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 6,
+          "minGuests": 1,
+          "toilet": "室内専用",
+          "bedCount": 2,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r2",
+          "name": "2間和室2ベッドルーム",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和洋室",
+          "maxGuests": 6,
+          "minGuests": 1,
+          "areaSqm": 77,
+          "toilet": "室内専用",
+          "bedCount": 2,
+          "smoking": "禁煙"
+        },
+        {
+          "id": "r3",
+          "name": "スタンダード和室",
+          "unit": "個室",
+          "sources": [
+            "r"
+          ],
+          "style": "和室",
+          "maxGuests": 4,
+          "minGuests": 1,
+          "areaSqm": 40,
+          "toilet": "室内専用",
+          "smoking": "禁煙"
+        }
+      ],
+      "tubs": [
+        {
+          "id": "b1",
+          "name": "大浴場",
+          "access": "共用",
+          "setting": "内風呂",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "largeBath": true,
+          "hours": "15:00〜24:00 / 5:00〜9:00"
+        },
+        {
+          "id": "b2",
+          "name": "露天風呂",
+          "access": "共用",
+          "setting": "露天",
+          "water": "天然温泉",
+          "sources": [
+            "b"
+          ],
+          "flow": "かけ流し",
+          "note": "源泉100％"
+        }
+      ],
+      "details": [
+        {
+          "id": "d1",
+          "unit": "宿",
+          "sources": [
+            "r"
+          ],
+          "parking": "無料20台・予約不要",
+          "checkIn": "15:00",
+          "checkOut": "10:00"
+        },
+        {
+          "id": "d2",
+          "unit": "宿",
+          "sources": [
+            "a"
+          ],
+          "accessRule": "大曲駅から車で約15分"
+        }
+      ],
+      "issues": []
+    },
+    "imageUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/193363/193363.jpg",
+    "localImagePaths": [
+      "src/content/blog/akita-hotel-catalog-api/hotel-local-193363-api-room.jpg"
     ],
     "imageLayout": "carousel"
   }
