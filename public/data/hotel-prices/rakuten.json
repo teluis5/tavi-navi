@@ -2920,17 +2920,17 @@
     },
     "142919": {
       "twoMeals": {
-        "weekday": null,
-        "weekend": null
+        "weekday": 21300,
+        "weekend": 38600
       },
       "noMeals": {
         "weekday": null,
         "weekend": null
       },
-      "sampledAt": "2026-12-16T00:05:28.963045+09:00",
+      "sampledAt": "2026-12-16T00:31:05.353755+09:00",
       "samplePeriod": {
-        "start": "2026-12-16",
-        "end": "2027-03-10"
+        "start": "2027-04-09",
+        "end": "2027-05-16"
       }
     },
     "111202": {
