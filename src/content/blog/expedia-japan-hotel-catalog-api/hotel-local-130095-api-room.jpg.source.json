@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-130095-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "130095",
+  "hotelName": "上諏訪温泉　しんゆ（親湯）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130095/130095_war.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 333,
+    "fileSizeBytes": 50548,
+    "sha256": "f7375cc00a5175adfd06c2dd1ab252b3eefeaf9cf31cdd7312309a929db63030"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "上諏訪温泉　しんゆ（親湯）の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "f7375cc00a5175adfd06c2dd1ab252b3eefeaf9cf31cdd7312309a929db63030"
+}

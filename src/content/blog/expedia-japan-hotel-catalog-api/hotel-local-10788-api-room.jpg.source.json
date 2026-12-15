@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-10788-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "10788",
+  "hotelName": "道後温泉　道後舘",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/10788/10788_war.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 422,
+    "fileSizeBytes": 50995,
+    "sha256": "0ab9f3847dcfa5b20f47cefc48bd5ecba78a8c4037c2ee347a9b17176aab27de"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "道後温泉　道後舘の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "0ab9f3847dcfa5b20f47cefc48bd5ecba78a8c4037c2ee347a9b17176aab27de"
+}

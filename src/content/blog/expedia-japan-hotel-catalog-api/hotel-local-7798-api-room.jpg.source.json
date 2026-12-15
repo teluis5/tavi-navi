@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-7798-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "7798",
+  "hotelName": "玉造温泉　佳翠苑　皆美",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7798/7798_wa.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 61066,
+    "sha256": "bef3b47d95310c9eaec770ec74ce79e0e1e2a8cb7600a2725d977b72fcd94e71"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "玉造温泉　佳翠苑　皆美の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "bef3b47d95310c9eaec770ec74ce79e0e1e2a8cb7600a2725d977b72fcd94e71"
+}

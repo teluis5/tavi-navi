@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-179808-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "179808",
+  "hotelName": "ふふ　奈良",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/179808/179808.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 808,
+    "height": 455,
+    "fileSizeBytes": 316735,
+    "sha256": "33c1783b9b8658dcaf9d102663f60a17937162ab6d2eb80f9abd426d0c6ac4d3"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ふふ　奈良の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "33c1783b9b8658dcaf9d102663f60a17937162ab6d2eb80f9abd426d0c6ac4d3"
+}

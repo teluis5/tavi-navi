@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-56159-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "56159",
+  "hotelName": "甲州牛の宿　石和温泉　石和常磐ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56159/56159_k.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 375,
+    "fileSizeBytes": 25161,
+    "sha256": "237b437cef6a837506f0328ace3d05b1487af2a22c1d68157c49aaba88dd136b"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "甲州牛の宿　石和温泉　石和常磐ホテルの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "237b437cef6a837506f0328ace3d05b1487af2a22c1d68157c49aaba88dd136b"
+}

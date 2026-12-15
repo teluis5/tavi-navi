@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-145042-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "145042",
+  "hotelName": "彦根キャッスル　リゾート＆スパ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/145042/145042_room.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 390,
+    "fileSizeBytes": 207814,
+    "sha256": "ff8e49430a5e2c3026370e963932e2314dee6ac07cdfa6e86497268cb92247ae"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "彦根キャッスル　リゾート＆スパの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "ff8e49430a5e2c3026370e963932e2314dee6ac07cdfa6e86497268cb92247ae"
+}

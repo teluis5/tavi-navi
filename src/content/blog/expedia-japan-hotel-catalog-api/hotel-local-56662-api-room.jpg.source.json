@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-56662-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "56662",
+  "hotelName": "シギラベイサイドスイート　アラマンダ　＜宮古島＞",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/56662/56662_kya.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 95104,
+    "sha256": "f79078a4a80039f35e33adae5e9b6bddc0bd40aefcf684bb649e98299642486e"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "シギラベイサイドスイート　アラマンダ　＜宮古島＞の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "f79078a4a80039f35e33adae5e9b6bddc0bd40aefcf684bb649e98299642486e"
+}

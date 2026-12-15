@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-13987-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "13987",
+  "hotelName": "下呂温泉　冨岳（ふがく）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13987/13987_lob.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 157411,
+    "sha256": "fd2c04d0231e0188dbc2c765038e2a9e1c0b5d0deb455140588c0f06563f65a6"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "下呂温泉　冨岳（ふがく）の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "fd2c04d0231e0188dbc2c765038e2a9e1c0b5d0deb455140588c0f06563f65a6"
+}

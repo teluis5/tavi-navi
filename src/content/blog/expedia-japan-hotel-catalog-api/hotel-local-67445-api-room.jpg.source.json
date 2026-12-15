@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-67445-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "67445",
+  "hotelName": "秋月温泉　料亭旅館　清流庵",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67445/67445.jpg",
+  "retrievedAt": "2026-12-16T00:13:26+09:00",
+  "specs": {
+    "width": 765,
+    "height": 430,
+    "fileSizeBytes": 136726,
+    "sha256": "2f6c73ca42f648acf9838ba6d75d67a19c5d657bbaf6aa8eb4d86c40b24d5553"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "秋月温泉　料亭旅館　清流庵の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "2f6c73ca42f648acf9838ba6d75d67a19c5d657bbaf6aa8eb4d86c40b24d5553"
+}

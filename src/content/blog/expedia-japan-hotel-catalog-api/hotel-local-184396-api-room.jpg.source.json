@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-184396-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "184396",
+  "hotelName": "ラビスタ函館ベイＡＮＮＥＸ（共立リゾート）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/184396/184396.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 1200,
+    "height": 675,
+    "fileSizeBytes": 256219,
+    "sha256": "4f0c17fd2eaa23c893058e87e3a9d1ff7c84c57550a61ce75d551058ea275cfe"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ラビスタ函館ベイＡＮＮＥＸ（共立リゾート）の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "4f0c17fd2eaa23c893058e87e3a9d1ff7c84c57550a61ce75d551058ea275cfe"
+}

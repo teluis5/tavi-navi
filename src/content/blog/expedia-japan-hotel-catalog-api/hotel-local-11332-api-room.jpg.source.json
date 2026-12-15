@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-11332-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "11332",
+  "hotelName": "道後温泉　ふなや",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/11332/11332_war.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 129013,
+    "sha256": "e6c42aa0adcfc8943c3e78ce973b011580ce09226878d0804bf40286774fece9"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "道後温泉　ふなやの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "e6c42aa0adcfc8943c3e78ce973b011580ce09226878d0804bf40286774fece9"
+}

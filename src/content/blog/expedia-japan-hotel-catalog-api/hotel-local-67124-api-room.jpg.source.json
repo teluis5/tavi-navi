@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-67124-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "67124",
+  "hotelName": "山中温泉　吉祥やまなか",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67124/67124_gen.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 280,
+    "height": 280,
+    "fileSizeBytes": 90312,
+    "sha256": "f7d5b497aa336b9a94280ff5b565a9f6caec3932da9a914c2be9506b55286606"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "山中温泉　吉祥やまなかの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "f7d5b497aa336b9a94280ff5b565a9f6caec3932da9a914c2be9506b55286606"
+}

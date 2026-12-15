@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-196757-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "196757",
+  "hotelName": "リゾナーレ下関",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/196757/196757.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 5000,
+    "height": 2813,
+    "fileSizeBytes": 2801772,
+    "sha256": "c5e091f09613705dac314203d8c179d750e1969b3cf376c7b5b22526f87dfecd"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "リゾナーレ下関の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "c5e091f09613705dac314203d8c179d750e1969b3cf376c7b5b22526f87dfecd"
+}

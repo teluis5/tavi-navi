@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-67210-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "67210",
+  "hotelName": "蔵王温泉　たかみや瑠璃倶楽リゾート　‐ＲＵＲＩＫＵＲＡ　ＲＥＳＯＲＴ‐",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/67210/67210_room.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 183132,
+    "sha256": "56767f30a55c0ad1a5a97e8167feaf38c95ab3417f8016c489e57bd9f4d2ef5c"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "蔵王温泉　たかみや瑠璃倶楽リゾート　‐ＲＵＲＩＫＵＲＡ　ＲＥＳＯＲＴ‐の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "56767f30a55c0ad1a5a97e8167feaf38c95ab3417f8016c489e57bd9f4d2ef5c"
+}

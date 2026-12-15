@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-108619-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "108619",
+  "hotelName": "天然温泉　浜辺の宿あさひや",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/108619/108619_kya.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 317,
+    "fileSizeBytes": 30972,
+    "sha256": "b7efe3047998788661c322223e974ca859517d7483c1998a09a0a3581313f623"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "天然温泉　浜辺の宿あさひやの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "b7efe3047998788661c322223e974ca859517d7483c1998a09a0a3581313f623"
+}

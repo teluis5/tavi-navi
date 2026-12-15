@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-134902-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "134902",
+  "hotelName": "東京　奥多摩温泉　おくたま路　（２０２６年７月リニューアルオープン）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/134902/134902_ru.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 300,
+    "height": 221,
+    "fileSizeBytes": 10110,
+    "sha256": "194f7c6593bcb88e49f875b4bd3ff851badf1420d4a6d928fbd5fa4be94546ec"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "東京　奥多摩温泉　おくたま路　（２０２６年７月リニューアルオープン）の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "194f7c6593bcb88e49f875b4bd3ff851badf1420d4a6d928fbd5fa4be94546ec"
+}

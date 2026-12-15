@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-176808-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "176808",
+  "hotelName": "道後温泉　ホテル古湧園　遥",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/176808/176808.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 2924,
+    "height": 3141,
+    "fileSizeBytes": 1473483,
+    "sha256": "20490f4724c7d3c998db0e1e6a42bc8a528348ff00c94f3a024c88d35c713de8"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "道後温泉　ホテル古湧園　遥の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "20490f4724c7d3c998db0e1e6a42bc8a528348ff00c94f3a024c88d35c713de8"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-80672-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "80672",
+  "hotelName": "悠湯の郷ゆさ＆おふろｃａｆｅ　ｙｕｓａ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/80672/80672_wa.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 75006,
+    "sha256": "7d186cbfd9825b9fe31835a780d0321ea6dee12480d6c809d881e6a0a5b01082"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "悠湯の郷ゆさ＆おふろｃａｆｅ　ｙｕｓａの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "7d186cbfd9825b9fe31835a780d0321ea6dee12480d6c809d881e6a0a5b01082"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-38761-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "38761",
+  "hotelName": "伊豆高原温泉　客室露天風呂付リゾートホテル　コルテラルゴ伊豆高原",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/38761/38761_su.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 243293,
+    "sha256": "6fe1a869c948ba29696fa915aba7adae17ea0ec1fa3648aa87c122b3642c9b56"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "伊豆高原温泉　客室露天風呂付リゾートホテル　コルテラルゴ伊豆高原の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "6fe1a869c948ba29696fa915aba7adae17ea0ec1fa3648aa87c122b3642c9b56"
+}

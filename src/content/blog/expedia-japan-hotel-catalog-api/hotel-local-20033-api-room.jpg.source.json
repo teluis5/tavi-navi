@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-20033-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "20033",
+  "hotelName": "石和温泉　糸柳こやど　ゆわ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20033/20033_room.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 2000,
+    "height": 1125,
+    "fileSizeBytes": 417381,
+    "sha256": "24c40de305ff92fcd6c8fa526189db346f651f72cad1c20f3ec21dc9537555ce"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "石和温泉　糸柳こやど　ゆわの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "24c40de305ff92fcd6c8fa526189db346f651f72cad1c20f3ec21dc9537555ce"
+}

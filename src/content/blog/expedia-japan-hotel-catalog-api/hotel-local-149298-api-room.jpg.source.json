@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-149298-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "149298",
+  "hotelName": "神戸みなと温泉　蓮",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/149298/149298_kan1.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 384,
+    "height": 290,
+    "fileSizeBytes": 32318,
+    "sha256": "b74668e5e4fd28b8ecfbbf67838e3e6ff9476d84a7a43a95548d1c49f6a1a19d"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "神戸みなと温泉　蓮の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "b74668e5e4fd28b8ecfbbf67838e3e6ff9476d84a7a43a95548d1c49f6a1a19d"
+}

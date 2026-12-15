@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-1939-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "1939",
+  "hotelName": "三朝温泉　三朝館",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/1939/1939_ber.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 480,
+    "height": 480,
+    "fileSizeBytes": 79369,
+    "sha256": "721eae3e4b3faa6ae18a564f8a299357fc4ec35ccb8f9a3383c6d3666915925a"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "三朝温泉　三朝館の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "721eae3e4b3faa6ae18a564f8a299357fc4ec35ccb8f9a3383c6d3666915925a"
+}

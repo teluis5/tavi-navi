@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-72071-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "72071",
+  "hotelName": "夕日ヶ浦温泉　佳松苑　別邸ふうか",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72071/72071_w1.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 150154,
+    "sha256": "1af21d9e3fc0309d39c7f50af697ff95c738d976bf12594111ed8d29d45e2088"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "夕日ヶ浦温泉　佳松苑　別邸ふうかの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1af21d9e3fc0309d39c7f50af697ff95c738d976bf12594111ed8d29d45e2088"
+}

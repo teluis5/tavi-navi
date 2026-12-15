@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-166515-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "166515",
+  "hotelName": "ガーデンテラス佐賀ホテル＆リゾート",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/166515/166515.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 2000,
+    "height": 1125,
+    "fileSizeBytes": 2195641,
+    "sha256": "3ac6ba89ae44049c27446b9362ea903e82ff8db048a21add5959e2efebdbfc30"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ガーデンテラス佐賀ホテル＆リゾートの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "3ac6ba89ae44049c27446b9362ea903e82ff8db048a21add5959e2efebdbfc30"
+}

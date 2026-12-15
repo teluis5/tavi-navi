@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-173183-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "173183",
+  "hotelName": "伊豆長岡温泉　富嶽はなぶさ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/173183/173183_kan1.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 791,
+    "height": 534,
+    "fileSizeBytes": 166012,
+    "sha256": "a14e590a971065fbedeef7e927ff328aff1165bcd45b9feb94a73696c6bf79d7"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "伊豆長岡温泉　富嶽はなぶさの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "a14e590a971065fbedeef7e927ff328aff1165bcd45b9feb94a73696c6bf79d7"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-130072-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "130072",
+  "hotelName": "湯谷温泉　はづ木",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/130072/130072_ru.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 44669,
+    "sha256": "22a567a57f3db58fb56a285e8a4e6db7c9cff7c9eaa3da5cb693a0a24ce6be0e"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "湯谷温泉　はづ木の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "22a567a57f3db58fb56a285e8a4e6db7c9cff7c9eaa3da5cb693a0a24ce6be0e"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-13487-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "13487",
+  "hotelName": "あてま温泉　当間高原リゾート　ベルナティオ",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/13487/13487_fro.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 39954,
+    "sha256": "5bc077359378585c99dbb9557cbff93e61ea1cfc2420a34315484a975c707b37"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "あてま温泉　当間高原リゾート　ベルナティオの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "5bc077359378585c99dbb9557cbff93e61ea1cfc2420a34315484a975c707b37"
+}

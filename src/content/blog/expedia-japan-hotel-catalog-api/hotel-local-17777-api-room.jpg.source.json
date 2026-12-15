@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-17777-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "17777",
+  "hotelName": "高知城下の天然温泉　三翠園（さんすいえん）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/17777/17777_war.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 51789,
+    "sha256": "dece49aae90adeb4aaf21626f63d17867d86b39f448063e17f863947a0f3eebc"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "高知城下の天然温泉　三翠園（さんすいえん）の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "dece49aae90adeb4aaf21626f63d17867d86b39f448063e17f863947a0f3eebc"
+}

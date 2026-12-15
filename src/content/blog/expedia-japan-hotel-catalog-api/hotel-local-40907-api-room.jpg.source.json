@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-40907-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "40907",
+  "hotelName": "奥日田温泉　うめひびき",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/40907/40907_wayo.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 333,
+    "fileSizeBytes": 21206,
+    "sha256": "975daebb7cf70f599424da2bdbbd89b7fb961a27da5369c8a15ad6c0a7ac4af7"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "奥日田温泉　うめひびきの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "975daebb7cf70f599424da2bdbbd89b7fb961a27da5369c8a15ad6c0a7ac4af7"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-142809-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "142809",
+  "hotelName": "いにしえの宿　伊久（共立リゾート）（２０２６年４月１日リニューアルオープン）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/142809/142809_kya.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 450,
+    "height": 450,
+    "fileSizeBytes": 200449,
+    "sha256": "6b85422bedd5becfb8bd03a55163008b52bca3e800044f6e6823ffec01a92c9b"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "いにしえの宿　伊久（共立リゾート）（２０２６年４月１日リニューアルオープン）の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "6b85422bedd5becfb8bd03a55163008b52bca3e800044f6e6823ffec01a92c9b"
+}

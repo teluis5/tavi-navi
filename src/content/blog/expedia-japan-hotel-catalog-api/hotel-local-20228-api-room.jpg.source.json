@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-20228-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "20228",
+  "hotelName": "新祖谷温泉　ホテルかずら橋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/20228/20228_h.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 428,
+    "height": 349,
+    "fileSizeBytes": 107138,
+    "sha256": "18cc6ac57fb242f54297e9c0938f5542041734c52fd27c01ac2f38ea79f453d8"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "新祖谷温泉　ホテルかずら橋の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "18cc6ac57fb242f54297e9c0938f5542041734c52fd27c01ac2f38ea79f453d8"
+}

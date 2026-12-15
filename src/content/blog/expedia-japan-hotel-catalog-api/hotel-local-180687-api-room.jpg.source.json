@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-180687-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "180687",
+  "hotelName": "ＨＩＹＯＲＩオーシャンリゾート沖縄",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/180687/180687.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 2048,
+    "height": 1152,
+    "fileSizeBytes": 613855,
+    "sha256": "a495180f83a4511be7ce0183946f8c021760b865bd1157453224e9d8ed1e769c"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ＨＩＹＯＲＩオーシャンリゾート沖縄の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "a495180f83a4511be7ce0183946f8c021760b865bd1157453224e9d8ed1e769c"
+}

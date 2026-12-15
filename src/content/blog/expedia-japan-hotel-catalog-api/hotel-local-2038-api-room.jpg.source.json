@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-2038-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "2038",
+  "hotelName": "皆生温泉　華水亭",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/2038/2038_heya.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 400,
+    "height": 400,
+    "fileSizeBytes": 18515,
+    "sha256": "61d64b8fd443c964b5a07aedc0eb788906afcca5f0c2e23253f66feb6dbe18c6"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "皆生温泉　華水亭の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "61d64b8fd443c964b5a07aedc0eb788906afcca5f0c2e23253f66feb6dbe18c6"
+}

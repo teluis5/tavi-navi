@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-178289-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "178289",
+  "hotelName": "秩父長瀞温泉　大人の隠れ癒し宿　花湯別邸",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/178289/178289_kan1.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 801,
+    "height": 534,
+    "fileSizeBytes": 340588,
+    "sha256": "e02f282ce6524d2bf72dd68c4088c22211c75903a3bdad6538a6a290ba53e5e5"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "秩父長瀞温泉　大人の隠れ癒し宿　花湯別邸の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "e02f282ce6524d2bf72dd68c4088c22211c75903a3bdad6538a6a290ba53e5e5"
+}

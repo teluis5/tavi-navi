@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-28448-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "28448",
+  "hotelName": "ホテル椿山荘東京",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28448/28448_lob.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 334,
+    "fileSizeBytes": 167675,
+    "sha256": "61fca46f02e13a72146ad48cb5926c7089d5458b2d029800d9098e50d8ceae86"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "ホテル椿山荘東京の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "61fca46f02e13a72146ad48cb5926c7089d5458b2d029800d9098e50d8ceae86"
+}

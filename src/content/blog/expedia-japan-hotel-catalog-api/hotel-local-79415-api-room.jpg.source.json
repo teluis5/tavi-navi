@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-79415-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "79415",
+  "hotelName": "城崎温泉　あさぎり荘",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/79415/79415_ru.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 280,
+    "height": 210,
+    "fileSizeBytes": 20257,
+    "sha256": "fca2b6db0d574a932ec988a485c5b70b004b28f239a8954e854fc68ec134f974"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "城崎温泉　あさぎり荘の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "fca2b6db0d574a932ec988a485c5b70b004b28f239a8954e854fc68ec134f974"
+}

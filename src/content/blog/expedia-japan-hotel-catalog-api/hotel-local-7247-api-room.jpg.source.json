@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-7247-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "7247",
+  "hotelName": "こんぴら温泉　琴平花壇",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7247/7247_room.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 740,
+    "height": 416,
+    "fileSizeBytes": 331006,
+    "sha256": "907812a156b0610c4eb95063a798d15e5aa014281a36c8f7e2132d3628a24a17"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "こんぴら温泉　琴平花壇の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "907812a156b0610c4eb95063a798d15e5aa014281a36c8f7e2132d3628a24a17"
+}

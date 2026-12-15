@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-107756-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "107756",
+  "hotelName": "湯宿　季の庭（共立リゾート）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/107756/107756_ki.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 450,
+    "height": 450,
+    "fileSizeBytes": 69992,
+    "sha256": "deec623dec193b57fcc3fdc1fd8637b7b6f2447902aa58bd846c320ba305a5a0"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "湯宿　季の庭（共立リゾート）の客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "deec623dec193b57fcc3fdc1fd8637b7b6f2447902aa58bd846c320ba305a5a0"
+}

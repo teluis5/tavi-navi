@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-18768-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "18768",
+  "hotelName": "わたらせ温泉　ホテルささゆり",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/18768/18768_wy.jpg",
+  "retrievedAt": "2026-12-16T00:10:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 161177,
+    "sha256": "7a74ac637467e25c29190626db8fe4b1d67932625efc1d9fa0d0342a84aa4681"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "わたらせ温泉　ホテルささゆりの客室写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "7a74ac637467e25c29190626db8fe4b1d67932625efc1d9fa0d0342a84aa4681"
+}
