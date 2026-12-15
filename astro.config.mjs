@@ -1,3 +1,4 @@
+import rakutenAffiliateIds from './src/data/rakuten-affiliate-build.mjs';
 // @ts-check
 
 import fs from 'node:fs';
@@ -146,7 +147,7 @@ export default defineConfig({
 	build: {
 		inlineStylesheets: 'auto',
 	},
-	integrations: [
+	integrations: [rakutenAffiliateIds(), 
 		mdx(),
 		optimizePublishedImages(),
 		sitemap({

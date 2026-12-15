@@ -33,7 +33,7 @@ const targetSlot = slot || POSITION_SLOTS[position] || '4644769398';
 
 // アフィリエイトID
 const AMAZON_TAG = 'teluis-22';
-const RAKUTEN_AFF_ID = '59cee293.4a6c5500.59cee294.af50e2ea';
+const RAKUTEN_AFF_ID = import.meta.env.RAKUTEN_AFFILIATE_ID;
 
 // 楽天買いまわりイベント訴求の自動判定・生成
 function getRakutenCampaign(customText?: string, customLink?: string) {
@@ -157,7 +157,7 @@ if (type === 'rakuten') {
 const selectedAmazon = AMAZON_DATA[0];
 
 // 楽天モーションウィジェットのiframe URL
-const rakutenWidgetIframeUrl = `https://static.affiliate.rakuten.co.jp/widget/html/smartphone_pcview_468x160.html?rakuten_design=slide&rakuten_affiliateId=302ef99f.f5c905be.302ef9a0.b3121be5&rakuten_items=ctsmatch&rakuten_genreId=0&rakuten_size=468x160&rakuten_target=_blank&rakuten_theme=gray&rakuten_border=off&rakuten_auto_mode=on&rakuten_genre_title=off&rakuten_recommend=on&rakuten_ts=1794185538992`;
+const rakutenWidgetIframeUrl = `https://static.affiliate.rakuten.co.jp/widget/html/smartphone_pcview_468x160.html?rakuten_design=slide&rakuten_affiliateId=${import.meta.env.RAKUTEN_WIDGET_AFFILIATE_ID}&rakuten_items=ctsmatch&rakuten_genreId=0&rakuten_size=468x160&rakuten_target=_blank&rakuten_theme=gray&rakuten_border=off&rakuten_auto_mode=on&rakuten_genre_title=off&rakuten_recommend=on&rakuten_ts=1794185538992`;
 ---
 
 <!-- 1. AdSense 表示 -->
