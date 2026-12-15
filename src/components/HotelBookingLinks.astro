@@ -1,0 +1,29 @@
+<div class="hotel-booking-links" role="group" aria-label="宿泊予約（広告）">
+  <small>PR</small>
+  <slot />
+</div>
+
+<style>
+  .hotel-booking-links {
+    margin-block: 12px 16px;
+  }
+
+  .hotel-booking-links small {
+    display: block;
+    width: fit-content;
+    margin-inline-start: auto;
+    padding: 0 6px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    color: #475569;
+    background: #f8fafc;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.45;
+    letter-spacing: 0.04em;
+  }
+
+  .hotel-booking-links > :global(.expedia-affiliate-cta) {
+    margin-top: 4px;
+  }
+</style>

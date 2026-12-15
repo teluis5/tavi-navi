@@ -13,6 +13,7 @@ heroImageAsset: "akita-katakuri-no-hana/katakuri-window-room.jpg"
 heroImageAlt: "かたくりの花の窓辺に並ぶ椅子と、その向こうの田沢湖"
 tags: ["秋田", "仙北市", "田沢湖", "温泉旅館", "湖畔の宿", "宿泊ガイド"]
 ---
+import HotelBookingLinks from '../../components/HotelBookingLinks.astro';
 import HotelPortalHub from '../../components/HotelPortalHub.astro';
 import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
 import HotelGuidePhoto from '../../components/HotelGuidePhoto.astro';
@@ -70,9 +71,9 @@ export const rooms = [
 
 [楽天トラベルのスタンダードプラン](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/162793?f_camp_id=&f_teikei=groupkw)の掲載例（2027年10月末までの宿泊分、2026年12月15日確認）。
 
-宿泊予約リンクには広告が含まれます。
-
-<ExpediaAffiliateButton url={expediaUrl} hotelName="湖畔浪漫の宿 かたくりの花" />
+<HotelBookingLinks>
+  <ExpediaAffiliateButton url={expediaUrl} hotelName="湖畔浪漫の宿 かたくりの花" />
+</HotelBookingLinks>
 
 ## 和室と和洋室、どの部屋を選ぶ？
 
@@ -140,11 +141,10 @@ export const rooms = [
 
 ## かたくりの花の空室・料金
 
-宿泊予約リンクには広告が含まれます。
-
-<ExpediaAffiliateButton url={expediaUrl} hotelName="湖畔浪漫の宿 かたくりの花" />
-
-<HotelPortalHub hotelData={hotel} title="湖畔浪漫の宿 かたくりの花" showPrice={false} />
+<HotelBookingLinks>
+  <ExpediaAffiliateButton url={expediaUrl} hotelName="湖畔浪漫の宿 かたくりの花" />
+  <HotelPortalHub hotelData={hotel} title="湖畔浪漫の宿 かたくりの花" showPrice={false} />
+</HotelBookingLinks>
 
 **[湖畔浪漫の宿 かたくりの花（公式サイト）](https://katakurinohana.com/)**<br />
 秋田県仙北市田沢湖田沢字春山197<br />
