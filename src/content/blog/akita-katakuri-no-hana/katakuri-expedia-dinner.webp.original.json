@@ -1,0 +1,32 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "sourceTitle": "Katakuri no Hana - 夕食の料理例",
+  "license": "Expedia Creator Toolbox property photo. Expedia permits use only to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "Original JPEG retained without visual edits.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C",
+  "retrievedDate": "2026-12-15",
+  "sha256": "44861a93aa1f4f4bda6b3ac0ddd698a7c1fe8b4c848a6abc4f0792b57740ca33",
+  "assetId": "expedia-katakuri-no-hana-katakuri-expedia-dinner",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "Katakuri no Hana - 夕食の料理例",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "湖畔浪漫の宿 かたくりの花"
+  },
+  "specs": {
+    "width": 3840,
+    "height": 2560,
+    "fileSizeBytes": 1307924,
+    "sha256": "44861a93aa1f4f4bda6b3ac0ddd698a7c1fe8b4c848a6abc4f0792b57740ca33"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "sourceTitle": "湖畔浪漫の宿 かたくりの花｜和室10畳",
+  "license": "Expedia Creator Toolbox property photo; Expedia Group Help Center guidance says to use the image only to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "WebP generated from the 13_Assets original by prepare_article_images.py; original retained without visual edits.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C",
+  "originalFileName": "e4fa1b14.jpg",
+  "sha256": "359a7b8414bab98300f8cb4d94e4d3e5dccd190a9cebbc3375d8aa46d6e14c32",
+  "sourceMethod": "Expedia Creator Toolbox",
+  "roomGallery": "Japanese-style room",
+  "roomGalleryPosition": 2,
+  "roomGalleryDate": "2026-12-15",
+  "roomTypeSource": "https://www.expedia.co.jp/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "hotelOfficialSite": "https://katakurinohana.com/",
+  "alt": "畳の部屋に座卓と窓際の椅子がある和室",
+  "retrievedDate": "2026-12-15",
+  "assetId": "expedia-katakuri-no-hana-katakuri-japanese-10",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "湖畔浪漫の宿 かたくりの花｜和室10畳",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "湖畔浪漫の宿 かたくりの花"
+  },
+  "specs": {
+    "width": 3840,
+    "height": 2859,
+    "fileSizeBytes": 1744671,
+    "sha256": "9e81021ef4c3299b0516b8bcbe0aa465978ab7665f9fb2cf5638da74b9b3796d"
+  },
+  "originalSha256": "9e81021ef4c3299b0516b8bcbe0aa465978ab7665f9fb2cf5638da74b9b3796d",
+  "assetOriginal": "photos/expedia/akita/senboku/katakuri-no-hana/katakuri-japanese-10.jpg"
+}

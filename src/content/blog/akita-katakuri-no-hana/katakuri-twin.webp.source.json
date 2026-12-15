@@ -1,0 +1,42 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "sourceTitle": "湖畔浪漫の宿 かたくりの花｜和洋室ツイン",
+  "license": "Expedia Creator Toolbox property photo; Expedia Group Help Center guidance says to use the image only to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "WebP generated from the 13_Assets original by prepare_article_images.py; original retained without visual edits.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C",
+  "originalFileName": "0e981bec.jpg",
+  "sha256": "a32e47e8540d60f404db8baeaafc1c7c367b16996c1085e3ea8308e685019d63",
+  "sourceMethod": "Expedia Creator Toolbox",
+  "roomGallery": "Japanese/Western style twin room",
+  "roomGalleryPosition": 1,
+  "roomGalleryDate": "2026-12-15",
+  "roomTypeSource": "https://www.expedia.co.jp/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "hotelOfficialSite": "https://katakurinohana.com/",
+  "alt": "手前にベッド2台、奥の窓際に畳の小上がりがある和洋室",
+  "retrievedDate": "2026-12-15",
+  "assetId": "expedia-katakuri-no-hana-katakuri-twin",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "湖畔浪漫の宿 かたくりの花｜和洋室ツイン",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "湖畔浪漫の宿 かたくりの花"
+  },
+  "specs": {
+    "width": 3840,
+    "height": 2559,
+    "fileSizeBytes": 1820485,
+    "sha256": "fe71dda5be46369a4632f38da852944df7a42f74cc93110a443b5581de8c97b9"
+  },
+  "originalSha256": "fe71dda5be46369a4632f38da852944df7a42f74cc93110a443b5581de8c97b9",
+  "assetOriginal": "photos/expedia/akita/senboku/katakuri-no-hana/katakuri-twin.jpg"
+}

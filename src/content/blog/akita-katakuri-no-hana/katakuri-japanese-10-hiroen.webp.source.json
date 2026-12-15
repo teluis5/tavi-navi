@@ -1,0 +1,42 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "sourceTitle": "湖畔浪漫の宿 かたくりの花｜和室10畳＋広縁",
+  "license": "Expedia Creator Toolbox property photo; Expedia Group Help Center guidance says to use the image only to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "WebP generated from the 13_Assets original by prepare_article_images.py; original retained without visual edits.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C",
+  "originalFileName": "499bf471.jpg",
+  "sha256": "b98b57751bfbdcde136c774cc23c7b27883f971aa7010706178aa037b0b7bb96",
+  "sourceMethod": "Expedia Creator Toolbox",
+  "roomGallery": "Japanese-style room, large tatami room",
+  "roomGalleryPosition": 5,
+  "roomGalleryDate": "2026-12-15",
+  "roomTypeSource": "https://www.expedia.co.jp/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "hotelOfficialSite": "https://katakurinohana.com/",
+  "alt": "和室の奥に広縁が続き、窓際に椅子が並ぶ客室",
+  "retrievedDate": "2026-12-15",
+  "assetId": "expedia-katakuri-no-hana-katakuri-japanese-10-hiroen",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "湖畔浪漫の宿 かたくりの花｜和室10畳＋広縁",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "湖畔浪漫の宿 かたくりの花"
+  },
+  "specs": {
+    "width": 3840,
+    "height": 2859,
+    "fileSizeBytes": 1717870,
+    "sha256": "310e0b8205247fb641238b7cb076012ff6411ed181d1b3a476c26192c579f34e"
+  },
+  "originalSha256": "310e0b8205247fb641238b7cb076012ff6411ed181d1b3a476c26192c579f34e",
+  "assetOriginal": "photos/expedia/akita/senboku/katakuri-no-hana/katakuri-japanese-10-hiroen.jpg"
+}

@@ -1,0 +1,33 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "sourceTitle": "Katakuri no Hana - Expedia property photo (onsen bath)",
+  "license": "Expedia Creator Toolbox property photo; Expedia Group Help Center guidance says to use the image only to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "WebP generated from the 13_Assets original by prepare_article_images.py; original retained without visual edits.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C",
+  "sha256": "22e792caccd3a59336038806f8a3ea2551d3c8e3f1b3040a69c43580e483c0da",
+  "assetId": "expedia-katakuri-no-hana-katakuri-onsen-bath",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "Katakuri no Hana - Expedia property photo (onsen bath)",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "湖畔浪漫の宿 かたくりの花"
+  },
+  "specs": {
+    "width": 3840,
+    "height": 2859,
+    "fileSizeBytes": 3864677,
+    "sha256": "b217f52dadccdbc1422ad04bc222470963b98f1b354a1c524ae3ec1c8ce78b41"
+  },
+  "originalSha256": "b217f52dadccdbc1422ad04bc222470963b98f1b354a1c524ae3ec1c8ce78b41",
+  "assetOriginal": "photos/expedia/akita/senboku/katakuri-no-hana/katakuri-onsen-bath.jpg"
+}

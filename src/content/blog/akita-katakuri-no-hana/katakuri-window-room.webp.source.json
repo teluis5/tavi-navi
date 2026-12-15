@@ -1,0 +1,37 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information",
+  "sourceTitle": "湖畔浪漫の宿 かたくりの花｜田沢湖を望む窓辺",
+  "license": "Expedia Creator Toolbox property photo; Expedia Group Help Center guidance says to use the image only to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "WebP generated from the 13_Assets original by prepare_hero_images.py; original retained without visual edits.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C",
+  "originalFileName": "d78a241b.jpg",
+  "sha256": "8fccc04510301a894595f8ab3c186744b06ea282b6f2b97b0515ce78eb97aa20",
+  "galleryCategory": "Other",
+  "galleryCheckedAt": "2026-12-15",
+  "roomGallery": null,
+  "assetId": "expedia-katakuri-no-hana-katakuri-window-room",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Katakuri-No-Hana.h101179784.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "湖畔浪漫の宿 かたくりの花｜田沢湖を望む窓辺",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "湖畔浪漫の宿 かたくりの花"
+  },
+  "specs": {
+    "width": 3840,
+    "height": 2559,
+    "fileSizeBytes": 1777509,
+    "sha256": "299e6068a48b03729e6db6e4de643066e2438187a34a174673b7c3806a2636ce"
+  },
+  "originalSha256": "299e6068a48b03729e6db6e4de643066e2438187a34a174673b7c3806a2636ce",
+  "assetOriginal": "photos/expedia/akita/senboku/katakuri-no-hana/katakuri-window-room.jpg"
+}
