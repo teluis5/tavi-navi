@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-70807-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "70807",
+  "hotelName": "草津温泉　奈良屋",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/70807/70807_h.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 79833,
+    "sha256": "b6ffceea4bbcb4bd5887b65faa099a87d66c003a59d494e039a01927ac4bef90"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "草津温泉　奈良屋の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "b6ffceea4bbcb4bd5887b65faa099a87d66c003a59d494e039a01927ac4bef90"
+}

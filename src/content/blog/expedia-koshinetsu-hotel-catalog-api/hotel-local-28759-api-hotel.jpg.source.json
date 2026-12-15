@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-28759-api-hotel",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "28759",
+  "hotelName": "日光中禅寺温泉　中禅寺金谷ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28759/28759.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 260,
+    "height": 260,
+    "fileSizeBytes": 37137,
+    "sha256": "7c97897e88c207c5ac8c5b01a2d7d47d9db959786a3172dfefe9588ed78e4e2f"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "日光中禅寺温泉　中禅寺金谷ホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "7c97897e88c207c5ac8c5b01a2d7d47d9db959786a3172dfefe9588ed78e4e2f"
+}

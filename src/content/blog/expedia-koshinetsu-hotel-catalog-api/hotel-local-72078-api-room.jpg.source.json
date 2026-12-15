@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-72078-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "72078",
+  "hotelName": "岩室温泉　ゆもとや",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/72078/72078_han.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 424,
+    "height": 315,
+    "fileSizeBytes": 17965,
+    "sha256": "c9012390f8b9c78e2f86999f7f423fe4d05af72819317d74f2f234b35b0386ac"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "岩室温泉　ゆもとやの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "c9012390f8b9c78e2f86999f7f423fe4d05af72819317d74f2f234b35b0386ac"
+}

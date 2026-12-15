@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-32127-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "32127",
+  "hotelName": "四万温泉　温泉三昧の宿　四万たむら",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32127/32127_kan1.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 49843,
+    "sha256": "7b1688308f06d7181c385e23f5378d23f920026bb631836aa06f20820c6bd863"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "四万温泉　温泉三昧の宿　四万たむらの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "7b1688308f06d7181c385e23f5378d23f920026bb631836aa06f20820c6bd863"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-32185-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "32185",
+  "hotelName": "野沢温泉　野沢グランドホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/32185/32185_to.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 333,
+    "fileSizeBytes": 27938,
+    "sha256": "3d714ac7c2319fcfdbb658c3ca35a9c5d516ab284f5b7e61a7a29767179a7c3a"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "野沢温泉　野沢グランドホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "3d714ac7c2319fcfdbb658c3ca35a9c5d516ab284f5b7e61a7a29767179a7c3a"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-52880-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "52880",
+  "hotelName": "越後湯沢温泉　湯沢東映ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/52880/52880_ky.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 70406,
+    "sha256": "613ec9e0878fbb54d29375faca5873eb1cc70e2ae65759086387fa591f532c40"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "越後湯沢温泉　湯沢東映ホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "613ec9e0878fbb54d29375faca5873eb1cc70e2ae65759086387fa591f532c40"
+}

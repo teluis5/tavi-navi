@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-7105-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "7105",
+  "hotelName": "伊香保温泉　ホテル天坊",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7105/7105_heya.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 402,
+    "height": 402,
+    "fileSizeBytes": 55051,
+    "sha256": "1a3bdedc53d56e4cfd04587d166aaf97944d5969c8a91c14b10e12177d3bc9a5"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "伊香保温泉　ホテル天坊の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1a3bdedc53d56e4cfd04587d166aaf97944d5969c8a91c14b10e12177d3bc9a5"
+}

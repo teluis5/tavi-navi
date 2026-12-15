@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-31111-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "31111",
+  "hotelName": "富士河口湖温泉　湖南荘",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/31111/31111_h1.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 332,
+    "fileSizeBytes": 35497,
+    "sha256": "f99f534b728d89f81ff9af1cc89fa9a770e095f9af42af911168b53671a26311"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "富士河口湖温泉　湖南荘の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "f99f534b728d89f81ff9af1cc89fa9a770e095f9af42af911168b53671a26311"
+}

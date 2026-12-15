@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-9598-api-hotel",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "9598",
+  "hotelName": "草津温泉　草津ナウリゾートホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/9598/9598.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 2000,
+    "height": 1125,
+    "fileSizeBytes": 1681943,
+    "sha256": "4bc9318587fffe7021116700221c5c5bc82230475c07c6e4af7e59405593a2c8"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "草津温泉　草津ナウリゾートホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "4bc9318587fffe7021116700221c5c5bc82230475c07c6e4af7e59405593a2c8"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-7298-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "7298",
+  "hotelName": "河口湖温泉　富士レークホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7298/7298_ra.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 480,
+    "height": 320,
+    "fileSizeBytes": 78476,
+    "sha256": "1249b8f74addf4166190020eb11d17cfa2e9feb54bacba9b6aef731b74d1da4a"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "河口湖温泉　富士レークホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1249b8f74addf4166190020eb11d17cfa2e9feb54bacba9b6aef731b74d1da4a"
+}

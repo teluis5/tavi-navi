@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-7112-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "7112",
+  "hotelName": "扉温泉　明神館",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/7112/7112_heya.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 300,
+    "height": 224,
+    "fileSizeBytes": 24732,
+    "sha256": "1fe107d866a5542e2e458032b62ba4dbc2f679afa06c30ede2c78f5f257c90ec"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "扉温泉　明神館の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1fe107d866a5542e2e458032b62ba4dbc2f679afa06c30ede2c78f5f257c90ec"
+}

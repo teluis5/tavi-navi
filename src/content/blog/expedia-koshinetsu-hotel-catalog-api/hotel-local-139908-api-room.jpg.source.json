@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-139908-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "139908",
+  "hotelName": "草津温泉　湯畑草菴（そうあん）",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/139908/139908_kya1.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 84705,
+    "sha256": "6fc86f46c3e2cf6977e54c87f84a650e9d6df9f10eee19e1d4aa40bb51743040"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "草津温泉　湯畑草菴（そうあん）の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "6fc86f46c3e2cf6977e54c87f84a650e9d6df9f10eee19e1d4aa40bb51743040"
+}

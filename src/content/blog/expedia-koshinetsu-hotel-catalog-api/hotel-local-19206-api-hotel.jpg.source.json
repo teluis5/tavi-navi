@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-19206-api-hotel",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "19206",
+  "hotelName": "庭園と感動の宿　富士山温泉　ホテル鐘山苑",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/19206/19206.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 2000,
+    "height": 1342,
+    "fileSizeBytes": 3602679,
+    "sha256": "70f16b34e65f266d4c353325d58d5aedee114b2a3c6776917323f4fd7a54db98"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "庭園と感動の宿　富士山温泉　ホテル鐘山苑の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "70f16b34e65f266d4c353325d58d5aedee114b2a3c6776917323f4fd7a54db98"
+}

@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-28440-api-hotel",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "hotelImageUrl",
+  "hotelNo": "28440",
+  "hotelName": "鬼怒川金谷ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28440/28440.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 3500,
+    "height": 2334,
+    "fileSizeBytes": 4902068,
+    "sha256": "96aca605e120060fca9010eeb9a2a48c214e4ae4cbafe5bbaff2a11b7d4f60f5"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "鬼怒川金谷ホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "96aca605e120060fca9010eeb9a2a48c214e4ae4cbafe5bbaff2a11b7d4f60f5"
+}

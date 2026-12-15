@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-28760-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "28760",
+  "hotelName": "日光金谷ホテル",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28760/28760_kan.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 132905,
+    "sha256": "7c4a0eb4a67ffae22a4c924d422321874b0265f1afb9a58b88e782248075b477"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "日光金谷ホテルの施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "7c4a0eb4a67ffae22a4c924d422321874b0265f1afb9a58b88e782248075b477"
+}

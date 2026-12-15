@@ -1,0 +1,37 @@
+{
+  "assetId": "rakuten-travel-28606-api-room",
+  "creator": "楽天トラベル",
+  "sourceUrl": "https://openapi.rakuten.co.jp/engine/api/Travel/HotelDetailSearch/20260731",
+  "sourceMethod": "Rakuten Travel API",
+  "apiField": "roomImageUrl",
+  "hotelNo": "28606",
+  "hotelName": "伊香保温泉　福一",
+  "imageSourceUrl": "https://img.travel.rakuten.co.jp/share/HOTEL/28606/28606_heya.jpg",
+  "retrievedAt": "2026-12-15T18:15:26+09:00",
+  "specs": {
+    "width": 500,
+    "height": 500,
+    "fileSizeBytes": 69503,
+    "sha256": "1dc7008fc9c3e799e5b5aa0d3ddfc8248093ac7e4c76b1954cb1619f0635b120"
+  },
+  "rights": {
+    "licenseType": "user_authorized",
+    "commercialUse": true,
+    "creditRequired": true,
+    "creditNotice": "写真提供：楽天トラベル",
+    "authorizationBasis": "ユーザーによる楽天トラベルAPI写真の利用許諾"
+  },
+  "blogCredit": {
+    "requiredNotice": "写真提供：楽天トラベル",
+    "policyVerified": true,
+    "usageAuthorizationVerified": true,
+    "needsReview": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "伊香保温泉　福一の施設写真",
+      "credit": "楽天トラベル"
+    }
+  },
+  "sha256": "1dc7008fc9c3e799e5b5aa0d3ddfc8248093ac7e4c76b1954cb1619f0635b120"
+}
