@@ -1,0 +1,38 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information",
+  "sourceTitle": "新玉川温泉｜木造の大浴場",
+  "license": "Expedia Creator Toolbox property photo. Use to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "Downloaded from Expedia Creator Toolbox and resized to WebP.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-shintamagawa-onsen.jwt1RAc",
+  "sourceMethod": "Expedia Creator Toolbox",
+  "retrievedDate": "2026-12-15",
+  "termsAcceptedOn": "2026-12-15",
+  "termsAcceptanceBasis": "User confirmed in conversation",
+  "galleryPosition": 10,
+  "hotelOfficialSite": "https://www.shintamagawa.jp/",
+  "assetId": "expedia-shintamagawa-bath",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "新玉川温泉｜木造の大浴場",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "新玉川温泉"
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "fileSizeBytes": 571719,
+    "sha256": "f6c574aab7d4a1bc15a179d28e64ec72666be60157f5d69c5819c50ade75b06b"
+  },
+  "originalSha256": "f6c574aab7d4a1bc15a179d28e64ec72666be60157f5d69c5819c50ade75b06b",
+  "assetOriginal": "photos/expedia/akita/senboku/shintamagawa-onsen/bath.jpg"
+}
