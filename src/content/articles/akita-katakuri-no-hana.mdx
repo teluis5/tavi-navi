@@ -16,7 +16,7 @@ tags: ["秋田", "仙北市", "田沢湖", "温泉旅館", "湖畔の宿", "宿�
 import HotelPortalHub from '../../components/HotelPortalHub.astro';
 import ExpediaAffiliateButton from '../../components/ExpediaAffiliateButton.astro';
 import HotelGuidePhoto from '../../components/HotelGuidePhoto.astro';
-import ConclusionBox from '../../components/ConclusionBox.astro';
+import HotelAmenities from '../../components/HotelAmenities.astro';
 import hotels from '../../data/rakuten-hotels.json';
 import japanese from '../blog/akita-katakuri-no-hana/katakuri-japanese-10.jpg';
 import hiroen from '../blog/akita-katakuri-no-hana/katakuri-japanese-10-hiroen.jpg';
@@ -32,14 +32,32 @@ import lobby from '../blog/akita-katakuri-no-hana/katakuri-expedia-lakeside-spac
 
 export const hotel = hotels.find((item) => item.hotelNo === '162793');
 export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-katakuri-no-hana.yWFCl0C';
+export const rooms = [
+  { name: '和室10畳', capacity: 4, guests: '1〜4名' },
+  { name: '和室10畳＋広縁', capacity: 4, guests: '1〜3名' },
+  { name: '和洋室ツイン', capacity: 4, guests: '1〜4名' },
+  { name: '和洋室ローベッドツイン', capacity: 3, guests: '1〜3名' },
+];
 
 「湖畔浪漫の宿 かたくりの花」は、**全14室が田沢湖向き**。夕暮れは貸切風呂で、朝は部屋の窓辺で、移り変わる湖の色を楽しめます。
 
-<ConclusionBox title="宿選びの決め手">
-- **天然温泉**は大浴場と男女別露天風呂。湖を望む無料の貸切風呂は温泉ではありません。
-- **田沢湖駅からの無料送迎**は最終17:15。前日までに予約を。
-- **個室で食事をしたいなら**、隣の「花心亭しらはま」も候補です。
-</ConclusionBox>
+<HotelAmenities
+  items={[
+    { icon: 'roomStyle', label: '客室', value: '和室・和洋室', detail: '全室禁煙' },
+    { icon: 'capacity', label: '1室の定員', value: '最大' + Math.max(...rooms.map(room => room.capacity)) + '名', detail: '客室タイプによる' },
+    { icon: 'largeBath', label: '大浴場', value: '天然温泉', detail: '内風呂あり' },
+    { icon: 'privateBath', label: '貸切露天風呂', value: '無料・30分制', detail: '温泉ではありません', caution: true },
+    { icon: 'shuttle', label: '田沢湖駅送迎', value: '無料・最終17:15', detail: '前日までに要予約' },
+    { icon: 'parking', label: '駐車場', value: '無料', detail: '屋外・予約不要' },
+  ]}
+  comparison={{ title: '客室別の定員とバス・トイレ', planLabel: '楽天の一例', rooms }}
+>
+
+**全室トイレ付き・客室風呂なし**。広縁付き和室は定員4名ですが、このプランでは3名までです。
+
+[宿の公式定員](https://katakurinohana.com/)と[楽天トラベル「秋田得旅」2食付きプラン](https://hotel.travel.rakuten.co.jp/hotelinfo/plan/162793?f_camp_id=&f_teikei=groupkw)の比較（2026年12月15日確認）。
+
+</HotelAmenities>
 
 ## 1泊2食付きの料金
 
@@ -58,7 +76,7 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-kat
 
 ## 和室と和洋室、どの部屋を選ぶ？
 
-4タイプともトイレ付きで、**客室にバスルームはありません**。ベッドと布団に分かれて4人で泊まるなら、和洋室ツインが向いています。
+**4人で1室**なら、全員が布団で眠る「和室10畳」か、ベッドも使える「和洋室ツイン」が候補です。
 
 <HotelGuidePhoto src={japanese} alt="和室10畳の座卓と、畳の上に置かれた窓際の椅子" caption="和室10畳｜布団で最大4名・全5室" />
 
@@ -110,7 +128,7 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-kat
 
 ## 田沢湖駅からの無料送迎
 
-行きは田沢湖駅のロータリー、帰りは宿のフロントに集合します。
+送迎は**前日までに予約**。行きは田沢湖駅のロータリー、帰りは宿のフロントに集合します。
 
 | 出発場所 | 出発時刻 |
 | --- | --- |
@@ -118,7 +136,7 @@ export const expediaUrl = 'https://www.expedia.com/affiliates/senboku-hotels-kat
 | 宿発 | 8:45・9:45 |
 | 宿発（冬季） | 8:40・9:40 |
 
-路線バスなら「公園入口」で下車。車の場合は宿の無料駐車場を利用できます。
+路線バスなら「公園入口」で下車。車は正面玄関前か、建物横の春山第一駐車場に停められます。
 
 ## かたくりの花の空室・料金
 

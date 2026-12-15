@@ -1,0 +1,192 @@
+---
+const icons = {
+  roomStyle: 'M2 19v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8M4 9V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M12 5v4M2 16h20M2 13h20',
+  capacity: 'M5.5 8a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0M2 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1M16 4.7a3.5 3.5 0 0 1 0 6.6M18 14.5c2.5.6 4 2.4 4 5.5',
+  largeBath: 'M6.5 11C8.5 8 4 7 6.7 3.5M12 11c2.8-3-2.5-4.5.2-9M17.5 11c2-3-2.5-4 .2-7.5M5 13.2c-6.9 2.5-2.5 7 7 7s13.9-4.5 7-7M7 15.4c2.5 1.7 7.5 1.7 10 0',
+  privateBath: 'M9 6h6q2 0 2 2v3q0 2-2 2H9q-2 0-2-2V8q0-2 2-2ZM9 6V4a3 3 0 0 1 6 0v2M2 15.5h20m-19 0 1.5 3.2A2.3 2.3 0 0 0 6.6 20h10.8a2.3 2.3 0 0 0 2.1-1.3l1.5-3.2M6 20v1.5M18 20v1.5',
+  shuttle: 'M7 2h10a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3ZM4 6h16M4 13h16M12 6v7M7 16h1M16 16h1M7 19v2m10-2v2M2 8v3M22 8v3',
+  parking: 'M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4ZM9.5 17V7H13a3.2 3.2 0 0 1 0 6.4H9.5',
+};
+
+interface Props {
+  items: {
+    icon: keyof typeof icons;
+    label: string;
+    value: string;
+    detail?: string;
+    caution?: boolean;
+  }[];
+  comparison?: {
+    title: string;
+    planLabel: string;
+    rooms: { name: string; capacity: number; guests: string }[];
+  };
+}
+
+const { items, comparison } = Astro.props;
+---
+
+<section class="hotel-amenities" aria-label="客室・設備とアクセス">
+  <dl>
+    {items.map(({ icon, label, value, detail, caution }) => (
+      <div>
+        <dt>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icons[icon]} /></svg>
+          {label}
+        </dt>
+        <dd>
+          {value}
+          {detail && <span class:list={{ caution }}>{detail}</span>}
+        </dd>
+      </div>
+    ))}
+  </dl>
+  {comparison && (
+    <details>
+      <summary>
+        {comparison.title}
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+      </summary>
+      <table aria-label="客室別の公式定員とプランで予約できる人数">
+        <thead>
+          <tr>
+            <th scope="col">客室タイプ</th>
+            <th scope="col">公式定員</th>
+            <th scope="col">{comparison.planLabel}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {comparison.rooms.map(({ name, capacity, guests }) => (
+            <tr>
+              <th scope="row">{name}</th>
+              <td>最大{capacity}名</td>
+              <td>{guests}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <div class="room-notes"><slot /></div>
+    </details>
+  )}
+</section>
+
+<style>
+  .hotel-amenities {
+    --accent: var(--color-primary-dark, #03699b);
+    --rule: #dce5ea;
+    --muted: #465967;
+    --gap: 16px;
+    margin-block: var(--gap) 24px;
+    color: #192e40;
+    line-height: 1.6;
+    font-variant-numeric: tabular-nums;
+    container-type: inline-size;
+  }
+  .hotel-amenities dl {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 24px;
+    margin: 0;
+  }
+  dl > div {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+  dt, summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--accent);
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  svg {
+    flex: none;
+    width: 24px;
+    height: 24px;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+  }
+  dd {
+    margin: 8px 0 0;
+    font-size: 1.125rem;
+    line-height: 1.5;
+    font-weight: 700;
+  }
+  dd span {
+    display: block;
+    font-size: .9375rem;
+    font-weight: 400;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  dd .caution { color: #8b471b; }
+  details { margin-top: var(--gap); }
+  summary {
+    list-style: none;
+    cursor: pointer;
+    justify-content: space-between;
+    padding: 12px var(--gap);
+    background: #eef7fb;
+    border-radius: var(--radius-lg, 8px);
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:focus-visible, .room-notes :global(a:focus-visible) {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+  }
+  details[open] summary svg { transform: rotate(180deg); }
+  .hotel-amenities details table {
+    width: 100%;
+    margin: 8px 0 var(--gap);
+    border-collapse: collapse;
+    font-size: .9375rem;
+  }
+  .hotel-amenities table :is(th, td) {
+    background: transparent;
+    text-align: right;
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+    padding: 12px 0 12px 8px;
+    white-space: nowrap;
+  }
+  .hotel-amenities table th:first-child {
+    white-space: normal;
+    text-align: left;
+    padding-left: 0;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+  .hotel-amenities thead th {
+    position: static;
+    box-shadow: none;
+    font-size: .875rem;
+    color: var(--muted);
+  }
+  .hotel-amenities tbody th { font-weight: 400; }
+  .hotel-amenities tbody td:last-child { font-weight: 700; }
+  .room-notes :global(p) { margin-block: 8px; }
+  .room-notes :global(a) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  @container (max-width: 600px) {
+    .hotel-amenities dl {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: var(--gap);
+    }
+    dd { font-size: 1.0625rem; }
+    dd span { font-size: .875rem; }
+  }
+  @container (max-width: 320px) {
+    .hotel-amenities dl { column-gap: 12px; }
+    dt { gap: 4px; font-size: .9375rem; }
+    dd { font-size: 1rem; }
+    summary { padding-inline: 8px; font-size: .9375rem; }
+    .hotel-amenities table :is(th, td) { font-size: .875rem; padding-left: 4px; }
+  }
+  @container (max-width: 265px) {
+    .hotel-amenities dl { grid-template-columns: 1fr; }
+    .hotel-amenities table :is(th, td) { white-space: normal; }
+  }
+</style>
