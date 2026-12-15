@@ -1,0 +1,39 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information",
+  "sourceTitle": "新玉川温泉｜食事会場",
+  "license": "Expedia Creator Toolbox property photo. Use to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "Downloaded from Expedia Creator Toolbox and resized to WebP.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-shintamagawa-onsen.jwt1RAc",
+  "sourceMethod": "Expedia Creator Toolbox",
+  "retrievedDate": "2026-12-15",
+  "termsAcceptedOn": "2026-12-15",
+  "termsAcceptanceBasis": "User confirmed in conversation",
+  "galleryPosition": 39,
+  "hotelOfficialSite": "https://www.shintamagawa.jp/",
+  "assetId": "expedia-shintamagawa-dining-room",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "新玉川温泉｜食事会場",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "新玉川温泉"
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "fileSizeBytes": 442784,
+    "sha256": "1c337c73efa0586dc7d3eb12ebb5444ce29772dffa40edf19035acd908a9e127"
+  },
+  "originalSha256": "1c337c73efa0586dc7d3eb12ebb5444ce29772dffa40edf19035acd908a9e127",
+  "assetOriginal": "photos/expedia/akita/senboku/shintamagawa-onsen/dining-room.jpg",
+  "sha256": "f562107cf365c53aedb6a22a7eda44d99dccdc22832a18a9e67460a1a0f765c9"
+}

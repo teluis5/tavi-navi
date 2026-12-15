@@ -1,0 +1,39 @@
+{
+  "creator": "Expedia",
+  "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information",
+  "sourceTitle": "新玉川温泉｜源泉50％の気泡湯と並ぶ浴槽",
+  "license": "Expedia Creator Toolbox property photo. Use to refer audiences to book the same property via an Expedia Group site.",
+  "termsUrl": "https://creator.expediagroup.com/lp/b/affhub/affiliate?siteid=2055&locale=en-us",
+  "usageGuidanceUrl": "https://help.creator.expediagroup.com/hc/en-us/articles/19734900423703-Can-I-use-Expedia-Group-s-property-images-within-my-content-blog-posts-social-media",
+  "derivative": "Downloaded from Expedia Creator Toolbox and resized to WebP.",
+  "creditText": "",
+  "creditRequired": false,
+  "affiliateUrl": "https://www.expedia.com/affiliates/senboku-hotels-shintamagawa-onsen.jwt1RAc",
+  "sourceMethod": "Expedia Creator Toolbox",
+  "retrievedDate": "2026-12-15",
+  "termsAcceptedOn": "2026-12-15",
+  "termsAcceptanceBasis": "User confirmed in conversation",
+  "galleryPosition": 40,
+  "hotelOfficialSite": "https://www.shintamagawa.jp/",
+  "assetId": "expedia-shintamagawa-bubbling-bath",
+  "provider": {
+    "id": "expedia",
+    "nameJa": "Expedia",
+    "sourceUrl": "https://www.expedia.com/Senboku-Hotels-Shintamagawa-Onsen.h15761269.Hotel-Information"
+  },
+  "subject": {
+    "titleJa": "新玉川温泉｜源泉50％の気泡湯と並ぶ浴槽",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "hotel": "新玉川温泉"
+  },
+  "specs": {
+    "width": 3000,
+    "height": 2000,
+    "fileSizeBytes": 448771,
+    "sha256": "c32a91c5d97e38300f6d3c21897906bdef187f15ea026a846fb8190198cb70a9"
+  },
+  "originalSha256": "c32a91c5d97e38300f6d3c21897906bdef187f15ea026a846fb8190198cb70a9",
+  "assetOriginal": "photos/expedia/akita/senboku/shintamagawa-onsen/bubbling-bath.jpg",
+  "visualMatchReference": "https://www.shintamagawa.jp/care/images/img_bigBath04.jpg"
+}
