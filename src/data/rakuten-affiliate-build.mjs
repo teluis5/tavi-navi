@@ -21,7 +21,7 @@ export default function rakutenAffiliateIds() {
           for (const entry of readdirSync(folder, { withFileTypes: true })) {
             const path = join(folder, entry.name);
             if (entry.isDirectory()) visit(path);
-            else if (entry.isFile() && /\.(html|json)$/i.test(entry.name)) {
+            else if (entry.isFile() && /\.(html|json|js|mjs)$/i.test(entry.name)) {
               const original = readFileSync(path, 'utf8');
               const updated = original
                 .replace(/(hb\.afl\.rakuten\.co\.jp\/(?:hgc|ichiba)\/)[0-9a-f]{8}(?:\.[0-9a-f]{8}){3}/gi, (_, prefix) => prefix + linkId)
