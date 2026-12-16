@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1503",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1503",
+    "titleJa": "新玉川温泉の露天風呂",
+    "titleEn": "Open-Air Bath at Shin-Tamagawa Onsen",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "all_year",
+    "genre": "温泉・宿泊施設",
+    "rawTitleJa": "09新玉川温泉",
+    "months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonalHighlight": "summer_nature",
+    "sceneType": "onsen",
+    "environment": "semi_outdoor",
+    "primaryEntities": [
+      "露天風呂",
+      "ヒノキ風呂",
+      "木造湯屋",
+      "日本庭園"
+    ],
+    "tags": [
+      "新玉川温泉",
+      "仙北市",
+      "秋田県",
+      "露天風呂",
+      "温泉宿",
+      "秘湯",
+      "源泉かけ流し",
+      "リラクゼーション",
+      "和風建築"
+    ],
+    "tagsEn": [
+      "Shin-Tamagawa Onsen",
+      "Semboku",
+      "Akita",
+      "hot spring",
+      "rotenburo",
+      "open-air bath",
+      "wooden bath",
+      "onsen resort"
+    ]
+  },
+  "specs": {
+    "width": 8256,
+    "height": 5504,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 16592485,
+    "sha256": "54415f02d865746fb79789dbdf0f17ee973ececfc1cdd2337d85dee7147195e9",
+    "filename": "09新玉川温泉.jpg",
+    "originalFilename": "09新玉川温泉.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "新玉川温泉の露天風呂（秋田県）- 夕暮れ時のやわらかな灯りに包まれる、新玉川温泉の心地よい木の温もりあふれる開放的な露天風呂。",
+      "caption": "夕暮れ時のやわらかな灯りに包まれる、新玉川温泉の心地よい木の温もりあふれる開放的な露天風呂。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "© 秋田県観光連盟",
+      "creditShort": "秋田県観光連盟",
+      "credits": [
+        "秋田県観光連盟"
+      ]
+    },
+    "en": {
+      "alt": "Open-Air Bath at Shin-Tamagawa Onsen - A tranquil open-air hot spring bath framed in natural wood, beautifully illuminated against the evening forest at Shin-Tamagawa Onsen.",
+      "caption": "A tranquil open-air hot spring bath framed in natural wood, beautifully illuminated against the evening forest at Shin-Tamagawa Onsen. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "© Akita Prefecture Tourism Federation",
+      "creditShort": "Akita Prefecture Tourism Federation",
+      "credits": [
+        "Akita Prefecture Tourism Federation"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-09T19:09:23+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/09新玉川温泉.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 49190,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "夕暮れ時のやわらかな灯りに包まれる、新玉川温泉の心地よい木の温もりあふれる開放的な露天風呂。",
+    "descriptionEn": "A tranquil open-air hot spring bath framed in natural wood, beautifully illuminated against the evening forest at Shin-Tamagawa Onsen.",
+    "timeOfDay": "sunset",
+    "weather": "sunny",
+    "composition": "wide_landscape",
+    "focalPosition": "center",
+    "textSafeArea": [
+      "top",
+      "left"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "luxury",
+      "nostalgic"
+    ],
+    "appealScore": 5,
+    "bestRole": "hero",
+    "isHeroReady": true,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "秋田の極上温泉特集",
+      "名湯・秘湯宿ガイド",
+      "癒やしの湯治旅プラン",
+      "大人の贅沢温泉ステイ"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": null,
+    "requiredNoticeOrigin": null,
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "クレジットは任意だが、表記する場合は規約の指定名称を使用。使用目的ごとの申請が必要。完成後の制作過程デジタルデータの消去条件も確認。©の追加は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/09新玉川温泉.jpg",
+    "sizeBytes": 16592485,
+    "modifiedTimeNs": 1794218961295000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  }
+}

@@ -1,0 +1,104 @@
+---
+import CourseBudget from './CourseBudget.astro';
+import { shintamagawa } from '../data/shintamagawa';
+import { findTransportFare } from '../utils/transportFares';
+import courseBudgets from '../data/course-budget-estimates.json';
+
+interface Props { summerRoom?: number | null }
+const { summerRoom } = Astro.props;
+const { eTicket, rate } = shintamagawa;
+const estimate = courseBudgets['akita-dokokanibyun-shintamagawa-onsen'];
+const bus = findTransportFare('ugokotsu-tazawako-shintamagawa-winter-2026');
+const number = (amount: number) => amount.toLocaleString('ja-JP');
+const tickets = [
+  {
+    key: 'regular', label: '新幹線eチケット', detail: '通常期の指定席',
+    cost: eTicket.oneWay * 2,
+    note: '東京〜田沢湖、こまち普通車指定席。通常期の片道' + number(eTicket.oneWay) + '円×2。乗車時期により変動。',
+  },
+  {
+    key: 'points', label: 'どこかにビューーン！', detail: 'JRE POINT利用',
+    cost: number(estimate.shinkansenPoints) + ' pt',
+    note: '東京発で田沢湖駅が行き先に決まった場合の往復。列車は選べません。',
+  },
+];
+---
+<section id="trip-budget" class="trip-prices">
+  <fieldset>
+    <legend>東京からの新幹線を選んで旅費を比べる</legend>
+    <div class="options">
+      {tickets.map(ticket => (
+        <label>
+          <input type="radio" name="rail-fare" value={ticket.key} checked={ticket.key === 'regular'} />
+          <span>{ticket.label}<small>{ticket.detail}</small></span>
+        </label>
+      ))}
+    </div>
+  </fieldset>
+  <div aria-live="polite">
+    {tickets.map(ticket => (
+      <div data-ticket={ticket.key}>
+        <div data-lodging-only="shin">
+          <CourseBudget
+            id={ticket.key === 'regular' ? 'course-budget' : 'course-budget-points'}
+            title="新玉川温泉に泊まる1泊2日の予算"
+            variant="ticket"
+            personLabel="大人2名1室・1泊2食の例"
+            shinkansen={ticket.cost}
+            shinkansenNote={ticket.note}
+            hotel={rate.min + rate.bathTax}
+            hotelNote={rate.room + '、' + rate.plan + 'の掲載下限＋入湯税' + rate.bathTax + '円。日付未指定、' + rate.checked + '確認。'}
+            localTransit={bus ? bus.amountYen * 2 : '要確認'}
+            fareValidFrom={bus?.validFrom}
+            fareValidUntil={bus?.validUntil}
+            localTransitNote={bus ? '田沢湖駅前〜新玉川温泉、冬季片道' + number(bus.amountYen) + '円×2（' + bus.validUntil + 'まで）。' : '旅行日のバス運賃をご確認ください。'}
+            meals={estimate.mealsAndExperiencesYen}
+            mealsNote="2日分の昼食や現地での体験に充てる予算例。"
+            showTotalNote={false}
+          />
+        </div>
+        <div data-lodging-only="tama" hidden>
+          <CourseBudget
+            id={ticket.key === 'regular' ? 'course-budget-tama' : 'course-budget-tama-points'}
+            title="玉川温泉に泊まる1泊2日の予算（夏季）"
+            variant="ticket"
+            shinkansen={ticket.cost}
+            shinkansenNote={ticket.note}
+            hotel={summerRoom ?? '要確認'}
+            hotelNote="1泊2食付き・平日2名1室の1人あたり目安"
+            localTransit="要確認"
+            localTransitNote="田沢湖駅前〜玉川温泉の夏季往復運賃は羽後交通でご確認ください。"
+            meals={estimate.mealsAndExperiencesYen}
+            showTotalNote={false}
+          />
+        </div>
+      </div>
+    ))}
+  </div>
+  <p data-lodging-only="shin"><a href={shintamagawa.hotel + '#rates'}>宿泊料金の内訳とほかの部屋の料金を見る</a></p>
+  <p class="sources"><a href={eTicket.url}>えきねっとの価格表（PDF）</a> ／ <a href="https://dokokani-eki-net.com/">どこかにビューーン！の利用条件</a>（{eTicket.checked}確認）</p>
+</section>
+<style>
+  .trip-prices fieldset { padding: 0; border: 0; margin: 2rem 0 0; min-width: 0; }
+  .trip-prices legend { font-size: 1rem; color: #163548; font-weight: bold; margin-bottom: .7rem; }
+  .options { display: grid; grid-template-columns: 1fr 1.13fr; gap: .45rem; }
+  .options label { cursor: pointer; position: relative; }
+  .options label > span {
+    display: grid; justify-items: center; align-content: center; height: 100%; padding: .64rem .22rem;
+    border: 1px solid #aac6d0; border-radius: 8px; color: #075775; text-align: center;
+    font-size: clamp(.75rem,3.6vw,1rem); font-weight: 700; line-height: 1.6;
+  }
+  .options small { font-weight: 500; font-size: .78rem; }
+  .options input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+  .options input:checked + span { color: white; background: #075775; border-color: #075775; }
+  .options input:focus-visible + span { outline: 3px solid #b46706; outline-offset: 2px; }
+  .trip-prices:has(input[value="regular"]:checked) [data-ticket="points"],
+  .trip-prices:has(input[value="points"]:checked) [data-ticket="regular"] { display: none; }
+  .trip-prices .sources { font-size: .85rem; }
+  @media (max-width: 640px) {
+    .trip-prices :global(.budget-table .budget-col-category) { width: 68%; padding: .75rem .55rem; }
+    .trip-prices :global(.budget-table .budget-col-amount) { width: 32%; padding: .75rem .25rem; }
+    .trip-prices :global(.budget-table .item-note-text) { font-size: .8rem; color: #475569; line-height: 1.55; }
+    .trip-prices :global(.budget-table .amount-value) { font-size: clamp(.8rem, 3.7vw, .95rem); }
+  }
+</style>

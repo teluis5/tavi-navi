@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "2.0",
+  "assetId": "akita_1444",
+  "provider": {
+    "id": "akita_tourism_federation",
+    "nameJa": "一般社団法人 秋田県観光連盟",
+    "nameEn": "Akita Prefecture Tourism Federation",
+    "libraryName": "あきたファン フォトギャラリー",
+    "sourceUrl": "https://akita-fun.jp/photo_gallery"
+  },
+  "subject": {
+    "photoId": "1444",
+    "titleJa": "新玉川温泉のフロント・ロビー",
+    "titleEn": "Lobby and Reception of Shin-Tamagawa Onsen",
+    "prefecture": "秋田県",
+    "city": "仙北市",
+    "cityEn": "仙北 City",
+    "season": "all_year",
+    "genre": "温泉・宿泊施設",
+    "rawTitleJa": "03新玉川温泉",
+    "months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonalHighlight": "none",
+    "sceneType": "facility",
+    "environment": "indoor",
+    "primaryEntities": [
+      "フロントカウンター",
+      "ロビー",
+      "フローリング",
+      "受付"
+    ],
+    "tags": [
+      "新玉川温泉",
+      "秋田県",
+      "仙北市",
+      "温泉宿",
+      "ロビー",
+      "フロント",
+      "館内設備",
+      "湯治"
+    ],
+    "tagsEn": [
+      "Shin Tamagawa Onsen",
+      "Akita",
+      "Semboku",
+      "hotel lobby",
+      "reception",
+      "onsen resort"
+    ]
+  },
+  "specs": {
+    "width": 8256,
+    "height": 5504,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 12240673,
+    "sha256": "ba93ca69aa058776965a930f7310b39673a68c321c5a29949dc40f5ab92f9d02",
+    "filename": "03新玉川温泉.jpg",
+    "originalFilename": "03新玉川温泉.jpg"
+  },
+  "policy": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "i18n": {
+    "ja": {
+      "alt": "新玉川温泉のフロント・ロビー（秋田県）- 木の温もりに満ちた新玉川温泉の広々としたフロントロビー。柔らかな照明と開放的な空間が、湯治や観光に訪れた宿泊客を優しく迎え入れます。",
+      "caption": "木の温もりに満ちた新玉川温泉の広々としたフロントロビー。柔らかな照明と開放的な空間が、湯治や観光に訪れた宿泊客を優しく迎え入れます。（写真提供：一般社団法人 秋田県観光連盟「あきたファン」）",
+      "credit": "© 秋田県観光連盟",
+      "creditShort": "秋田県観光連盟",
+      "credits": [
+        "秋田県観光連盟"
+      ]
+    },
+    "en": {
+      "alt": "Lobby and Reception of Shin-Tamagawa Onsen - The spacious, wood-accented lobby and reception of Shin-Tamagawa Onsen, offering a calm and welcoming atmosphere for guests arriving for hot spring retreats.",
+      "caption": "The spacious, wood-accented lobby and reception of Shin-Tamagawa Onsen, offering a calm and welcoming atmosphere for guests arriving for hot spring retreats. (Photo courtesy of Akita Prefecture Tourism Federation (Akita Fun))",
+      "credit": "© Akita Prefecture Tourism Federation",
+      "creditShort": "Akita Prefecture Tourism Federation",
+      "credits": [
+        "Akita Prefecture Tourism Federation"
+      ]
+    }
+  },
+  "downloadedAt": "2026-11-09T18:29:01+0900",
+  "aiProxy": {
+    "path": "ai_thumbs/03新玉川温泉.webp",
+    "format": "webp",
+    "width": 768,
+    "height": 512,
+    "fileSizeBytes": 26098,
+    "targetMaxTokens": 258
+  },
+  "visual": {
+    "schemaSubVersion": "2.1",
+    "descriptionJa": "木の温もりに満ちた新玉川温泉の広々としたフロントロビー。柔らかな照明と開放的な空間が、湯治や観光に訪れた宿泊客を優しく迎え入れます。",
+    "descriptionEn": "The spacious, wood-accented lobby and reception of Shin-Tamagawa Onsen, offering a calm and welcoming atmosphere for guests arriving for hot spring retreats.",
+    "timeOfDay": "indoor",
+    "weather": "indoor",
+    "composition": "interior",
+    "focalPosition": "right",
+    "textSafeArea": [
+      "top",
+      "left",
+      "bottom"
+    ],
+    "satoriTemplate": "bottom_slim",
+    "hasPeople": false,
+    "peopleStyle": "none",
+    "dominantColor": "warm",
+    "mood": [
+      "serene",
+      "luxury"
+    ],
+    "appealScore": 3,
+    "bestRole": "sub_info",
+    "isHeroReady": false,
+    "suitableFor": [
+      "solo",
+      "couple",
+      "senior",
+      "inbound"
+    ],
+    "bestFor": [
+      "館内施設・チェックイン紹介",
+      "新玉川温泉の宿泊体験記",
+      "仙北市エリアの湯治宿ガイド"
+    ]
+  },
+  "blogCredit": {
+    "schemaVersion": "1.0",
+    "credit": {
+      "ja": {
+        "text": "秋田県観光連盟",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      },
+      "en": {
+        "text": "Akita Prefecture",
+        "modifiedText": null,
+        "sourceUrl": "https://akita-fun.jp/photo_gallery"
+      }
+    },
+    "license": null,
+    "licenseUrl": null,
+    "sourceUrlKind": "provider",
+    "requiredNotice": null,
+    "requiredNoticeOrigin": null,
+    "requiredLink": null,
+    "derivative": null,
+    "termsUrl": "https://akita-fun.jp/%E7%A7%8B%E7%94%B0%E7%9C%8C%E8%A6%B3%E5%85%89%E5%86%99%E7%9C%9F%E7%B4%A0%E6%9D%90%E9%9B%86%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84.pdf",
+    "termsUrlEn": null,
+    "policyId": "akita_fan",
+    "policyVerifiedAt": "2026-12-10",
+    "creditRequirement": "optional_with_specified_names",
+    "policyNotes": "クレジットは任意だが、表記する場合は規約の指定名称を使用。使用目的ごとの申請が必要。完成後の制作過程デジタルデータの消去条件も確認。©の追加は未確認。",
+    "policyVerified": true,
+    "usageAuthorizationVerified": false,
+    "needsReview": true
+  },
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/03新玉川温泉.jpg",
+    "sizeBytes": 12240673,
+    "modifiedTimeNs": 1794216539711000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  }
+}

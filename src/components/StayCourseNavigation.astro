@@ -20,6 +20,7 @@ const pages = [
   { key: 'course', label: '1泊2日の旅程', icon: 'heroicons:map' },
 ] as const;
 const sections = isHotel ? [
+  ['stay-day', '宿の一日', 'heroicons:clock'],
   ['baths', '温泉', 'M6 11c2-3-2-4 0-7m6 7c2-3-2-5 0-9m6 9c2-3-2-4 0-7M5 13c-7 3-2 8 7 8s14-5 7-8M7 16q5 3 10 0'],
   ['rooms', '客室', 'M2 20v-8q0-2 2-2h16q2 0 2 2v8M4 10V6q0-2 2-2h12q2 0 2 2v4M12 4v6M2 16h20'],
   ['dinner', '食事', 'M3 12h18a9 8 0 0 1-18 0ZM8 21h8M8 9l12-6M10 9l12-2'],
@@ -273,7 +274,8 @@ const schema = {
       z-index: 95;
       inset: auto 0 0;
       padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-      grid-template-columns: repeat(5, minmax(0, 1fr));
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(0, 1fr);
       border-top: 1px solid #cddfe7;
       box-shadow: 0 -4px 16px #0b324010;
     }
@@ -294,6 +296,7 @@ const schema = {
     .stay-course .section-bar a:last-child[aria-current] { box-shadow: inset 0 4px #f5d58a; }
     .stay-course .page-switch a { font-size: .875rem; gap: 4px; }
     @media (max-width: 360px) {
+      .stay-course[data-page="hotel"] .section-bar a { font-size: .75rem; }
       .stay-course .page-switch a { font-size: .8125rem; }
     }
   }

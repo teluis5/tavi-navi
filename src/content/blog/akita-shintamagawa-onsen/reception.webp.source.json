@@ -1,0 +1,45 @@
+{
+  "creator": "一般社団法人 秋田県観光連盟",
+  "sourceUrl": "https://akita-fun.jp/photo_gallery",
+  "sourceTitle": "新玉川温泉のフロント・ロビー",
+  "license": {
+    "commercialUse": true,
+    "purposeConstraint": "tourism_pr_only",
+    "allowedProjects": [
+      "tavi-navi",
+      "DeepJapan",
+      "teluis",
+      "yomilee"
+    ],
+    "creditRequired": true,
+    "maxPerArticle": null,
+    "modification": "crop_and_resize_only",
+    "redistributionAllowed": false
+  },
+  "creditText": "秋田県観光連盟",
+  "creditRequired": true,
+  "userConfirmedUsage": {
+    "scope": "tavi-navi commercial website publication",
+    "confirmedOn": "2026-12-13",
+    "basis": "ユーザーが既存アセットについて利用承認取得済みと確認",
+    "imageRelativePath": "akita/03新玉川温泉.jpg",
+    "sizeBytes": 12240673,
+    "modifiedTimeNs": 1794216539711000000,
+    "limitations": "写真ごとの提供元条件・クレジット・加工・第三者権利・掲載後報告は維持する"
+  },
+  "usageAuthorizationVerified": true,
+  "derivative": "Resized to WebP for tavi-navi.",
+  "sha256": "f2dcf8db328c250cdc6e2bce1635cbc23f8c79e5bcdd948c80b6c7d7b118c143",
+  "originalSha256": "ba93ca69aa058776965a930f7310b39673a68c321c5a29949dc40f5ab92f9d02",
+  "specs": {
+    "width": 8256,
+    "height": 5504,
+    "orientation": "landscape",
+    "aspectRatio": "3:2",
+    "fileSizeBytes": 12240673,
+    "sha256": "ba93ca69aa058776965a930f7310b39673a68c321c5a29949dc40f5ab92f9d02",
+    "filename": "03新玉川温泉.jpg",
+    "originalFilename": "03新玉川温泉.jpg"
+  },
+  "assetOriginal": "photos/akita/03新玉川温泉.jpg"
+}

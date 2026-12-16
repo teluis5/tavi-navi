@@ -3,15 +3,31 @@
     color: inherit;
     padding: 0;
     border-radius: 0;
-    font-weight: 600;
-    background: linear-gradient(transparent 62%, var(--shintamagawa-marker-color, #f5d58a) 62%);
+    font-weight: 700;
+    background: linear-gradient(transparent 62%, #ffe08a 62%);
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
   }
 
-  .prose .shintamagawa-water {
-    --shintamagawa-marker-color: #82dfad;
+  .prose .shin-shortcuts {
+    display: grid;
+    grid-template-columns: 1fr 1.18fr 1fr;
+    gap: .4rem;
   }
+  .prose .shin-shortcuts a {
+    display: grid;
+    min-height: 46px;
+    place-items: center;
+    color: #075775;
+    border: 1px solid #b2cdd6;
+    border-radius: 8px;
+    font-size: clamp(.8rem, 3.6vw, .96rem);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .prose .shin-shortcuts a:first-child { color: white; background: #075775; }
+  .prose .shin-garden img { width: 100%; height: auto; border-radius: 10px; margin-bottom: .4rem; }
+  .prose .shin-garden figcaption { font-size: .875rem; color: #475569; }
 
   .prose .shintamagawa-underline {
     text-decoration: underline;

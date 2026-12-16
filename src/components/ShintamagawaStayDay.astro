@@ -1,0 +1,130 @@
+---
+import reception from '../content/blog/akita-shintamagawa-onsen/reception.webp';
+import dining from '../content/blog/akita-shintamagawa-onsen/dining-room.webp';
+import room from '../content/blog/akita-shintamagawa-onsen/room-example.webp';
+import steam from '../content/blog/akita-shintamagawa-onsen/box-steam.webp';
+import buffet from '../content/blog/akita-shintamagawa-onsen/buffet.webp';
+import night from '../content/blog/akita-shintamagawa-onsen/night-bath.webp';
+import bath from '../content/blog/akita-shintamagawa-onsen/bath.webp';
+import cooking from '../content/blog/akita-shintamagawa-onsen/cooking.webp';
+import lobby from '../content/blog/akita-shintamagawa-onsen/lobby.webp';
+import { shintamagawa } from '../data/shintamagawa';
+
+const chapters = [
+  {
+    id: 'stay-arrival', label: '到着・昼食', scenes: [
+      {
+        time: '12:19', title: '山あいの宿に到着', photo: reception, credit: true,
+        alt: '玄関から光が差し込む新玉川温泉のフロント',
+        text: '田沢湖駅前を11時15分に出るバスで、宿の玄関先へ。ふたりで貸切風呂に入りたいなら、到着時にフロントで空き時間を聞いておきましょう。',
+        href: '#private-baths', link: '貸切浴場と屋内岩盤浴',
+      },
+      {
+        time: '12:30', title: 'まずは館内でお昼ごはん', photo: dining,
+        alt: '丸い照明の下に木のテーブルが並ぶ「ぶなの四季」',
+        text: 'お昼は単品メニューから好きなものを。通常の最終入場は13時です。食後はロビーで、午後に入りたいお風呂を選びながらひと休み。',
+        href: 'https://www.shintamagawa.jp/meal/#lunch', link: '宿公式の昼食メニュー',
+      },
+    ],
+  },
+  {
+    id: 'stay-evening', label: '夕方・夜', scenes: [
+      {
+        time: '15:00', title: '部屋で荷物をほどく', photo: room,
+        alt: 'ベッドが2台並び、ソファを備えた洋室の一例',
+        text: '洋室なら、湯上がりにそのままベッドでごろり。足を伸ばして畳でもくつろぎたいふたりには、和室ツインもあります。',
+        href: '#rooms', link: '寝具と広さで部屋を選ぶ',
+      },
+      {
+        time: '16:00', title: '木箱の中で蒸気浴', photo: steam,
+        alt: '首を出すくぼみがある木のふたが並ぶ箱蒸湯',
+        text: '青森ヒバの大浴場には、湯船の脇に木の箱がずらり。ふたから顔を出すと、源泉から立つ蒸気が首から下を包みます。',
+        href: '#baths', link: '濃さを選べる強酸性の湯へ',
+      },
+      {
+        time: '18:00', title: '秋田の味を少しずつ', photo: buffet, wide: true,
+        alt: '小鉢や大皿が並ぶ新玉川温泉のビュッフェ台の一例',
+        text: '夕食は「ぶなの四季」で。きりたんぽ鍋に比内地鶏の鉄板焼き、箸休めにはいぶりがっこ。日替わりの料理も楽しみです。',
+        href: '#dinner', link: '夕食の料理と営業時間',
+      },
+      {
+        time: '20:00', title: '夜の庭を眺める露天風呂', photo: night, credit: true, wide: true,
+        alt: '夕闇の庭と、木の柱や湯面を照らす暖色の灯り。新玉川温泉の露天風呂',
+        text: '食後は部屋でのんびりしてから、外の空気が心地よい露天風呂へ。木の天井まであめ色に染まる夜は、緑の庭が広がる昼間とはまた違う趣です。',
+        href: '#garden-bath', link: '昼の露天風呂も見てみる',
+      },
+    ],
+  },
+  {
+    id: 'stay-morning', label: '翌朝・出発', scenes: [
+      {
+        time: '06:00', title: '朝食前に、もうひと風呂', photo: bath, wide: true,
+        alt: '高い窓から入る光と青森ヒバの柱が湯面に映る大浴場',
+        text: '朝4時から開く大浴場は、日帰り入浴が始まる10時までは宿泊者の時間。太い梁を見上げながら、昨日気に入った湯船へ。露天風呂は朝7時からです。',
+      },
+      {
+        time: '07:30', title: '朝はあきたこまち', photo: cooking,
+        alt: '朝食ビュッフェでオムレツを焼く様子の一例',
+        text: 'お風呂のあとは、朝食ビュッフェへ。あきたこまちに合わせるおかずを選んで、食後には岩泉ヨーグルトも。',
+        href: '#breakfast', link: '朝食の最終入場時間',
+      },
+      {
+        time: '10:00', title: 'チェックアウト', photo: lobby,
+        alt: 'ひじ掛け椅子とテーブルが並ぶ新玉川温泉のロビー',
+        text: '11時10分のバスで山を下りると、田沢湖駅前には12時14分着。14時台のこまちなら、駅前で比内地鶏の親子丼や稲庭うどんを味わう時間も取れます。',
+        href: shintamagawa.course + '#lodging-return', link: '帰りのバスとこまちを確認',
+      },
+    ],
+  },
+];
+---
+<div class="stay-story">
+  <nav aria-label="宿で過ごす時間を選ぶ">
+    {chapters.map(chapter => <a href={'#' + chapter.id}>{chapter.label}</a>)}
+  </nav>
+  {chapters.map(chapter => (
+    <div class="chapter" id={chapter.id}>
+      {chapter.scenes.map(scene => (
+        <figure class:list={['scene', { panorama: 'wide' in scene && scene.wide }]}>
+          <img src={scene.photo.src} width={scene.photo.width} height={scene.photo.height}
+            alt={scene.alt} loading="lazy" decoding="async" />
+          <figcaption>
+            <div class="moment">
+              <time datetime={scene.time}>{scene.time}</time>
+              <strong>{scene.title}</strong>
+            </div>
+            <p>{scene.text}</p>
+            {'href' in scene && scene.href && <a href={scene.href}>{scene.link}<span aria-hidden="true"> ›</span></a>}
+            {'credit' in scene && scene.credit && <small>写真提供　秋田県観光連盟</small>}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  ))}
+</div>
+<style>
+  .stay-story { --ink: #075775; margin-block: 1rem 2rem; }
+  .stay-story nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: .3rem; }
+  .stay-story a { color: var(--ink); font-size: .9rem; font-weight: 700; text-underline-offset: .22em; }
+  .stay-story nav a {
+    display: grid; place-items: center; min-height: 44px; text-decoration: none;
+    border-bottom: 2px solid #75aabb; background: #eef7f8; border-radius: 6px 6px 0 0;
+  }
+  .stay-story nav a:hover { background: #d5edf2; }
+  .chapter { display: grid; gap: 1.5rem; margin-top: 1.5rem; }
+  .stay-story .scene { margin: 0; min-width: 0; }
+  .scene img { display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; margin: 0; border-radius: 10px; }
+  .scene figcaption { margin: 0; text-align: left; color: #32485a; line-height: 1.75; }
+  .scene small { display: block; margin-top: .2rem; color: #536779; text-align: right; font-size: .75rem; }
+  .scene .moment { display: flex; align-items: baseline; column-gap: .8rem; flex-wrap: wrap; margin-top: .7rem; }
+  .moment time { color: var(--ink); font-size: 1.4rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.4; }
+  .moment strong { font-size: 1.05rem; font-weight: 750; color: #163548; background: linear-gradient(transparent 65%,#ffe39a 65%); }
+  .scene figcaption p { margin: .4rem 0 0; font-size: 1rem; line-height: 1.8; }
+  .scene a { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; }
+  .chapter + .chapter { border-top: 1px solid #ccdee1; padding-top: 1.5rem; }
+  @media (min-width: 720px) {
+    .chapter { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .panorama { grid-column: 1 / -1; }
+    .panorama img { aspect-ratio: 2/1; }
+  }
+</style>

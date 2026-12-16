@@ -1,0 +1,38 @@
+---
+interface Props { outbound: boolean; validUntil: string }
+const { outbound, validUntil } = Astro.props;
+const rides = outbound ? [
+  { name: 'こまち3号', from: '東京', dep: '7:32', to: '田沢湖', arr: '10:25', url: 'https://timetables.jreast.co.jp/2612/train/110/111131.html' },
+  { name: '路線バス', from: '田沢湖駅前', dep: '11:15', to: '新玉川温泉', arr: '12:19' },
+] : [
+  { name: '路線バス', from: '新玉川温泉', dep: '11:10', to: '田沢湖駅前', arr: '12:14' },
+  { name: 'こまち24号', from: '田沢湖', dep: '14:08', to: '東京', arr: '17:04', url: 'https://timetables.jreast.co.jp/2612/train/030/033891.html' },
+];
+const bus = rides[outbound ? 1 : 0];
+---
+<aside class="winter-ride" data-ride-example data-valid-until={validUntil} data-dep={bus.dep} data-arr={bus.arr}>
+  <strong>{outbound ? '宿で昼食をとるなら' : '駅前で昼食をとって東京へ'}</strong>
+  <div class="season">冬の乗り継ぎ例（2026年12月）</div>
+  {rides.map((ride, i) => (
+    <>
+      {i === 1 && <div class="change">田沢湖で{outbound ? '50分' : '1時間54分'}</div>}
+      <div class="leg">
+        <span>{ride.from}<b>{ride.dep} 発</b></span>
+        <a href={ride.url ?? 'https://www.shintamagawa.jp/access/pdf/2026.12.1_bus_timetable.pdf'}>{ride.name}<span aria-hidden="true">→</span></a>
+        <span>{ride.to}<b>{ride.arr} 着</b></span>
+      </div>
+    </>
+  ))}
+  <div class="note">{outbound ? '駅前で食べるなら最終バスは12:35発、宿に13:39着。' : 'こまち24号は時刻が変わる日があります。列車名をタップして旅行日の時刻を確認できます。'}</div>
+</aside>
+<style>
+  .winter-ride { margin-block: .5rem 1rem; padding: .85rem; background: #f1f8fa; border-radius: .65rem; color: #244557; line-height: 1.55; }
+  .winter-ride strong { font-size: 1rem; color: #143d54; }
+  .season, .note { font-size: .8rem; color: #405969; }
+  .note { margin-top: .6rem; }
+  .leg { display: grid; grid-template-columns: 1fr 1.07fr 1fr; text-align: center; align-items: center; margin-top: .6rem; font-size: .83rem; }
+  .leg b, .leg a span { display: block; color: #075775; font-size: 1.04rem; font-variant-numeric: tabular-nums; }
+  .leg a { color: #075775; font-size: .79rem; text-underline-offset: 3px; min-height: 44px; }
+  .change { border-block: 1px solid #c1dce3; margin-top: .5rem; padding: .23rem; font-size: .8rem; text-align: center; font-weight: 700; }
+  @media (max-width: 380px) { .winter-ride { padding: .6rem .25rem; } .leg { font-size: .78rem; } }
+</style>
