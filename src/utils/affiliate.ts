@@ -4,10 +4,13 @@ import rakutenPhotoApi from '../data/rakuten-photo-api.json';
  * 旅行アフィリエイトリンク生成ユーティリティ（楽天トラベル / Yahoo!トラベル / じゃらんnet）
  */
 
-export const RAKUTEN_AFFILIATE_ID = import.meta.env.RAKUTEN_AFFILIATE_ID;
-export const RAKUTEN_RENTACAR_AFFILIATE_ID = import.meta.env.RAKUTEN_AFFILIATE_ID;
+export const RAKUTEN_AFFILIATE_ID = import.meta.env.RAKUTEN_TRAVEL_AFFILIATE_ID;
+if (!/^[0-9a-f]{8}(?:\.[0-9a-f]{8}){3}$/i.test(RAKUTEN_AFFILIATE_ID || '')) {
+  throw new Error('RAKUTEN_TRAVEL_AFFILIATE_ID is missing or invalid in .env');
+}
+export const RAKUTEN_RENTACAR_AFFILIATE_ID = import.meta.env.RAKUTEN_TRAVEL_AFFILIATE_ID;
 export const RAKUTEN_RENTACAR_AFFILIATE_URL =
-  `https://hb.afl.rakuten.co.jp/hgc/${import.meta.env.RAKUTEN_AFFILIATE_ID}/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9`;
+  `https://hb.afl.rakuten.co.jp/hgc/${import.meta.env.RAKUTEN_TRAVEL_AFFILIATE_ID}/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fcars%2F&link_type=hybrid_url&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6Imh5YnJpZF91cmwiLCJjb2wiOjF9`;
 export const VALUECOMMERCE_SID = '3787762';
 export const VC_PID_YAHOO = '892747331';
 export const VC_PID_JALAN = '892747339';
@@ -222,6 +225,8 @@ export function buildBudgetRentacarUrl(options?: { station?: string; pref?: stri
  *   - keyword: 検索キーワード（施設番号やエリアURLがない場合のフォールバック）
  */
 export function buildRakutenTravelUrl(options: { hotelNo?: string | number; areaUrl?: string; keyword?: string }): string {
+  // Keep already-issued Rakuten affiliate URLs unchanged.
+  if (!options.hotelNo && options.areaUrl && /^https:\/\/hb\.afl\.rakuten\.co\.jp\//i.test(options.areaUrl)) return options.areaUrl;
   let targetUrl = '';
 
   if (options.hotelNo) {
