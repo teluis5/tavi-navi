@@ -36,7 +36,7 @@ const chapters = [
         href: '#rooms', link: '寝具と広さで部屋を選ぶ',
       },
       {
-        time: '16:00', title: '木箱の中で蒸気浴', photo: steam,
+        id: 'stay-steam', time: '16:00', title: '木箱の中で蒸気浴', photo: steam,
         alt: '首を出すくぼみがある木のふたが並ぶ箱蒸湯',
         text: '青森ヒバの大浴場には、湯船の脇に木の箱がずらり。ふたから顔を出すと、源泉から立つ蒸気が首から下を包みます。',
         href: '#baths', link: '濃さを選べる強酸性の湯へ',
@@ -48,7 +48,7 @@ const chapters = [
         href: '#dinner', link: '夕食の料理と営業時間',
       },
       {
-        time: '20:00', title: '夜の庭を眺める露天風呂', photo: night, credit: true, wide: true,
+        id: 'stay-night', time: '20:00', title: '夜の庭を眺める露天風呂', photo: night, credit: true, wide: true,
         alt: '夕闇の庭と、木の柱や湯面を照らす暖色の灯り。新玉川温泉の露天風呂',
         text: '食後は部屋でのんびりしてから、外の空気が心地よい露天風呂へ。木の天井まであめ色に染まる夜は、緑の庭が広がる昼間とはまた違う趣です。',
         href: '#garden-bath', link: '昼の露天風呂も見てみる',
@@ -80,12 +80,16 @@ const chapters = [
 ---
 <div class="stay-story">
   <nav aria-label="宿で過ごす時間を選ぶ">
-    {chapters.map(chapter => <a href={'#' + chapter.id}>{chapter.label}</a>)}
+    {[{href:'#stay-steam', src:steam, label:'16時　箱蒸湯'}, {href:'#stay-night', src:night, label:'20時　夜の露天'}, {href:'#stay-morning', src:bath, label:'翌朝6時　朝風呂'}].map(item => (
+      <a href={item.href}><img src={item.src.src} width={item.src.width} height={item.src.height} alt="" loading="lazy" /><span>{item.label}</span></a>
+    ))}
   </nav>
+  <small class="thumbnail-credit">夜の露天風呂の写真提供　秋田県観光連盟</small>
+  <a href="#stay-arrival" class="read-order">到着から順に読む ›</a>
   {chapters.map(chapter => (
     <div class="chapter" id={chapter.id}>
       {chapter.scenes.map(scene => (
-        <figure class:list={['scene', { panorama: 'wide' in scene && scene.wide }]}>
+        <figure id={'id' in scene ? scene.id : undefined} class:list={['scene', { panorama: 'wide' in scene && scene.wide }]}>
           <img src={scene.photo.src} width={scene.photo.width} height={scene.photo.height}
             alt={scene.alt} loading="lazy" decoding="async" />
           <figcaption>
@@ -95,6 +99,7 @@ const chapters = [
             </div>
             <p>{scene.text}</p>
             {'href' in scene && scene.href && <a href={scene.href}>{scene.link}<span aria-hidden="true"> ›</span></a>}
+            {scene.time === '18:00' && <a href="https://www.shintamagawa.jp/meal/#dinner">宿公式できりたんぽ鍋を見る ›</a>}
             {'credit' in scene && scene.credit && <small>写真提供　秋田県観光連盟</small>}
           </figcaption>
         </figure>
@@ -111,6 +116,11 @@ const chapters = [
     border-bottom: 2px solid #75aabb; background: #eef7f8; border-radius: 6px 6px 0 0;
   }
   .stay-story nav a:hover { background: #d5edf2; }
+  .stay-story nav a { display: block; overflow: hidden; line-height: 1.4; text-align: center; font-size: .8rem; }
+  .stay-story nav img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; margin: 0; }
+  .stay-story nav span { display: block; padding: .5rem .15rem; }
+  .thumbnail-credit { display: block; text-align: right; color: #536779; font-size: .7rem; }
+  .stay-story .read-order { display: inline-block; padding: .65rem 0; }
   .chapter { display: grid; gap: 1.5rem; margin-top: 1.5rem; }
   .stay-story .scene { margin: 0; min-width: 0; }
   .scene img { display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; margin: 0; border-radius: 10px; }

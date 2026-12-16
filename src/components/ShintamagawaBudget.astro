@@ -43,7 +43,7 @@ const tickets = [
             id={ticket.key === 'regular' ? 'course-budget' : 'course-budget-points'}
             title="新玉川温泉に泊まる1泊2日の予算"
             variant="ticket"
-            personLabel="大人2名1室・1泊2食の例"
+            personLabel="B館ツイン・大人2名1室・1泊2食／1人分の例"
             shinkansen={ticket.cost}
             shinkansenNote={ticket.note}
             hotel={rate.min + rate.bathTax}
@@ -78,6 +78,19 @@ const tickets = [
   <p data-lodging-only="shin"><a href={shintamagawa.hotel + '#rates'}>宿泊料金の内訳とほかの部屋の料金を見る</a></p>
   <p class="sources"><a href={eTicket.url}>えきねっとの価格表（PDF）</a> ／ <a href="https://dokokani-eki-net.com/">どこかにビューーン！の利用条件</a>（{eTicket.checked}確認）</p>
 </section>
+<script>
+  const options = document.querySelectorAll<HTMLInputElement>('input[name="rail-fare"]');
+  try {
+    const saved = sessionStorage.getItem('shintamagawa-rail-fare');
+    if (saved === 'regular' || saved === 'points') {
+      const target = document.querySelector<HTMLInputElement>('input[name="rail-fare"][value="' + saved + '"]');
+      if (target) target.checked = true;
+    }
+    options.forEach(input => input.addEventListener('change', () => {
+      if (input.checked) sessionStorage.setItem('shintamagawa-rail-fare', input.value);
+    }));
+  } catch { /* storage may be disabled */ }
+</script>
 <style>
   .trip-prices fieldset { padding: 0; border: 0; margin: 2rem 0 0; min-width: 0; }
   .trip-prices legend { font-size: 1rem; color: #163548; font-weight: bold; margin-bottom: .7rem; }

@@ -14,6 +14,11 @@
     const header = document.querySelector<HTMLElement>('.site-header');
     const outbound = document.querySelector<HTMLElement>('#lodging-outbound');
     const returning = document.querySelector<HTMLElement>('#lodging-return');
+    const guideLink = document.querySelector<HTMLAnchorElement>('[data-lodging-guide]');
+    const guideLabel = guideLink?.querySelector<HTMLElement>('[data-lodging-guide-label]');
+    const defaultGuideHref = guideLink?.getAttribute('href');
+    const defaultGuideLabel = guideLabel?.textContent;
+    const winterDrivingNote = outbound?.querySelector<HTMLElement>('.transit-specs-list');
     let selected = '';
     const notes = [outbound, returning].map((step) => {
       const timetable = step?.querySelector<HTMLElement>('.timetable');
@@ -46,22 +51,28 @@
       const before = choice.getBoundingClientRect();
       const keepPosition = selected && before.top < window.innerHeight && before.bottom > 0;
       selected = next;
-      if (name) name.textContent = next === 'tama' ? '玉川温泉' : '新玉川温泉';
+      const isTama = next === 'tama';
+      const lodging = isTama ? '玉川温泉' : '新玉川温泉';
+      if (name) name.textContent = lodging;
+      if (guideLink && guideLabel && defaultGuideHref && defaultGuideLabel) {
+        guideLink.setAttribute('href', isTama ? '#lodging-choice' : defaultGuideHref);
+        guideLabel.textContent = isTama ? '玉川温泉の宿情報を見る' : defaultGuideLabel;
+      }
+      if (winterDrivingNote) winterDrivingNote.hidden = isTama;
       document.querySelectorAll<HTMLElement>('[data-lodging-only]').forEach((el) => {
         el.hidden = el.dataset.lodgingOnly !== next;
       });
       notes.forEach((item) => {
         if (!item) return;
-        const isTama = next === 'tama';
         item.timetable.setAttribute('aria-hidden', String(isTama));
         item.timetable.inert = isTama;
         item.note.setAttribute('aria-hidden', String(!isTama));
         item.note.inert = !isTama;
       });
       const outboundTitle = outbound?.querySelector<HTMLElement>('.transit-method-title');
-      if (outboundTitle) outboundTitle.textContent = `田沢湖駅前 → ${next === 'tama' ? '玉川温泉' : '新玉川温泉'}（バス）`;
+      if (outboundTitle) outboundTitle.textContent = `田沢湖駅前 → ${lodging}（バス）`;
       const returnRoute = returning?.querySelector<HTMLElement>('.transit-route-flow');
-      if (returnRoute) returnRoute.textContent = `${next === 'tama' ? '玉川温泉' : '新玉川温泉'} → 田沢湖駅前`;
+      if (returnRoute) returnRoute.textContent = `${lodging} → 田沢湖駅前`;
       if (keepPosition) {
         const shift = choice.getBoundingClientRect().top - before.top;
         if (Math.abs(shift) > 1) window.scrollBy({ top: shift, behavior: 'instant' });
@@ -79,6 +90,7 @@
 <style is:global>
   [data-lodging-only][hidden], .lodging-selection-bar[hidden] { display: none !important; }
   .lodging-transit-options > [aria-hidden="true"] { display: none; }
+  #lodging-outbound .transit-specs-list[hidden] { display: none; }
   #lodging-choice { scroll-margin-top: 4px; }
   @media (max-width: 767px) {
     #lodging-choice .swipe-tab-btn { min-height: 44px; font-size: .875rem; padding-inline: 16px; }

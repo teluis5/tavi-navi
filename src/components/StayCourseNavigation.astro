@@ -53,8 +53,8 @@ const schema = {
 <div class="stay-course" data-page={page} data-other={isHotel ? trip.course : trip.hotel}>
   <nav class="page-switch" aria-label={`${trip.name}の宿と旅程`}>
     {pages.map(({ key, label, icon }) => (
-      <a href={trip[key]} aria-current={page === key ? 'page' : undefined}>
-        <Icon name={icon} size={20} aria-hidden="true" />{label}
+      <a href={trip[key]} data-lodging-guide={!isHotel && key === 'hotel' ? '' : undefined} aria-current={page === key ? 'page' : undefined}>
+        <Icon name={icon} size={20} aria-hidden="true" /><span data-lodging-guide-label={!isHotel && key === 'hotel' ? '' : undefined}>{!isHotel && key === 'hotel' ? '新玉川温泉を写真で見る' : label}</span>
       </a>
     ))}
   </nav>
