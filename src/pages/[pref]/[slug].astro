@@ -467,9 +467,11 @@ if (props.pageType === 'article') {
       a => [a.dataset.tocLink, a.closest('li')!]));
     const outline = document.querySelectorAll<HTMLElement>('.e-article .prose :is(h2[id], .day-header-banner)');
     let previousDay = '';
+    let previousHeading: HTMLElement | undefined;
     let index = 0;
     for (const el of outline) {
       if (el.matches('h2')) {
+        previousHeading = el;
         const item = original.get(el.id);
         if (item) toc.append(item);
         const dayLabel = el.textContent?.trim().normalize('NFKC') || '';
@@ -481,7 +483,15 @@ if (props.pageType === 'article') {
       if (!el.id) el.id = 'course-day-' + index;
       const label = document.documentElement.lang.startsWith('en') ? 'Day ' + num : num + '日目';
       const jump = document.createElement('a');
-      jump.href = '#' + el.id;
+      // If an existing day heading touches the timeline, use it as the target on both layouts.
+      const timeline = el.closest('.tavinavi-timeline-wide');
+      const heading = previousDay === num && previousHeading && timeline?.previousElementSibling === previousHeading
+        && timeline.querySelector('.day-header-banner') === el ? previousHeading : undefined;
+      if (heading) {
+        el.classList.add('has-day-heading');
+        heading.classList.add('course-day-heading');
+      }
+      jump.href = '#' + (heading?.id || el.id);
       jump.textContent = label;
       dayNav.append(jump);
       if (previousDay !== num) {
@@ -722,6 +732,14 @@ if (props.pageType === 'article') {
     min-height: 0;
   }
   .course-days { display: none; }
+  .e-article :global(h2.course-day-heading) { scroll-margin-top: 108px; margin-bottom: 12px; }
+  .e-article :global(.has-day-heading .day-number-pill) { display: none; }
+  .e-article :global(.day-header-banner.has-day-heading) {
+    padding-bottom: 0;
+    margin-bottom: 1rem;
+    border: none;
+  }
+  .e-article :global(.has-day-heading .day-title-text) { font-weight: 500; color: #475569; }
   .e-sidebar-toc-box {
     overflow-y: auto;
     max-height: 45vh;
