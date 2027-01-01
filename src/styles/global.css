@@ -247,6 +247,17 @@ tbody td:first-child {
 	background-color: #fafafa;
 }
 
+.prose :is(h2, h3, .day-title-text) { text-wrap: balance; }
+.lake-depths :is(th, td) { padding: 0.75rem 0.5rem; vertical-align: middle; word-break: normal; }
+.lake-depths tr > :first-child { white-space: nowrap; width: 1%; text-align: center; }
+.lake-depths tr > :last-child { white-space: nowrap; width: 1%; text-align: right; font-variant-numeric: tabular-nums; }
+.lake-depths tbody :is(th, td) { background: transparent; font-size: 1rem; }
+.lake-depths th[scope="row"] span { display: block; font-size: 0.875rem; font-weight: 400; color: #475569; }
+.lake-depths tbody td:last-child { font-weight: 700; }
+@media (max-width: 440px) {
+  .lake-depths :is(th, td) { padding-inline: 0.35rem; }
+}
+
 /* 楽天アフィリエイトウィジェット表示の最適化 */
 table:has(a[href*="rakuten.co.jp"]) {
 	border: none !important;
