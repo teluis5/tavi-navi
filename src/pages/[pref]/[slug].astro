@@ -212,15 +212,16 @@ if (props.pageType === 'article') {
               height="630"
             />
             {((heroPhotoMetadata && heroPhotoMetadata.creditRequired !== false) || article.data.heroImageCredit) && (
-              <figcaption class="e-hero-credit">
+              <div class="e-hero-credit">
                 {heroPhotoMetadata ? (
                   <PhotoCredit metadata={heroPhotoMetadata} />
                 ) : article.data.heroImageCreditUrl ? (
                   <a href={article.data.heroImageCreditUrl} target="_blank" rel="noopener noreferrer">{article.data.heroImageCredit}</a>
                 ) : article.data.heroImageCredit}
-              </figcaption>
+              </div>
             )}
           </div>
+          {article.data.heroImageCaption && <figcaption class="e-photo-note">{article.data.heroImageCaption}</figcaption>}
         </figure>
       )}
 
@@ -261,12 +262,11 @@ if (props.pageType === 'article') {
       <aside class="e-sidebar" aria-label="目次とサイトメニュー">
         <div class="e-sidebar-container">
           <!-- 上部：目次エリア -->
-          <div class="e-sidebar-toc-box">
+          <div class="e-sidebar-toc-box" hidden={!tocHeadings.length}>
             <div class="e-sidebar-heading">
               <span class="e-sidebar-heading-text">目次</span>
             </div>
-            {tocHeadings.length > 0 ? (
-              <nav class="e-toc-nav" aria-label="この記事の目次">
+            <nav class="e-toc-nav" aria-label="この記事の目次">
                 <ul>
                   {tocHeadings.map((h) => (
                     <li class={`e-toc-item depth-${h.depth}`}>
@@ -276,10 +276,7 @@ if (props.pageType === 'article') {
                     </li>
                   ))}
                 </ul>
-              </nav>
-            ) : (
-              <p class="e-toc-empty">この記事には見出しがありません。</p>
-            )}
+            </nav>
           </div>
 
           <!-- 下部：サイトメニューエリア（サイト案内は固定、その下をスクロール可能） -->
@@ -352,6 +349,7 @@ if (props.pageType === 'article') {
 
       <!-- メイン本文カラム -->
       <article class="e-article google-anno-skip">
+        <nav class="course-days" aria-label="日別の行程" hidden></nav>
         <div class="prose google-anno-skip">
           <ContentComponent articleMeta={{ data: article.data, heroImage, prefName, hubHref }} />
         </div>
@@ -459,6 +457,51 @@ if (props.pageType === 'article') {
 ) : null}
 
 <script>
+  // The MDX outline omits headings rendered by TravelTimeline. Merge them in
+  // document order and keep existing hand-written day headings and deep links.
+  const toc = document.querySelector('.e-sidebar-toc-box ul');
+  const dayNav = document.querySelector<HTMLElement>('.course-days');
+  const banners = document.querySelectorAll<HTMLElement>('.e-article .day-header-banner');
+  if (toc && dayNav && banners.length > 1) {
+    const original = new Map(Array.from(toc.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'),
+      a => [a.dataset.tocLink, a.closest('li')!]));
+    const outline = document.querySelectorAll<HTMLElement>('.e-article .prose :is(h2[id], .day-header-banner)');
+    let previousDay = '';
+    let index = 0;
+    for (const el of outline) {
+      if (el.matches('h2')) {
+        const item = original.get(el.id);
+        if (item) toc.append(item);
+        const dayLabel = el.textContent?.trim().normalize('NFKC') || '';
+        previousDay = dayLabel.match(/^(\d+)日目/)?.[1] || dayLabel.match(/^DAY\s*(\d+)\b/i)?.[1] || '';
+        continue;
+      }
+      index++;
+      const num = el.dataset.day || String(index);
+      if (!el.id) el.id = 'course-day-' + index;
+      const label = document.documentElement.lang.startsWith('en') ? 'Day ' + num : num + '日目';
+      const jump = document.createElement('a');
+      jump.href = '#' + el.id;
+      jump.textContent = label;
+      dayNav.append(jump);
+      if (previousDay !== num) {
+        const link = document.createElement('a');
+        link.className = 'e-toc-link';
+        link.href = jump.getAttribute('href')!;
+        link.dataset.tocLink = el.id;
+        const sameDay = Array.from(original.values()).some(li => li.textContent?.trim().startsWith(label));
+        const name = el.querySelector('.day-title-text')?.textContent?.trim() || '';
+        link.textContent = (sameDay ? '行程 ' : '') + label + (name ? '｜' + name : '');
+        const item = document.createElement('li');
+        item.className = 'e-toc-item depth-2';
+        item.append(link);
+        toc.append(item);
+      }
+      previousDay = '';
+    }
+    dayNav.hidden = false;
+    toc.closest<HTMLElement>('.e-sidebar-toc-box')!.hidden = false;
+  }
   const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'));
   const targets = links
     .map((link) => {
@@ -540,7 +583,7 @@ if (props.pageType === 'article') {
   .e-hero-img-wrap img {
     display: block;
     width: 100%;
-    height: clamp(320px, 52vw, 620px);
+    height: clamp(300px, 40vw, 480px);
     object-fit: cover;
     border-radius: 0;
   }
@@ -549,6 +592,17 @@ if (props.pageType === 'article') {
       height: auto;
       object-fit: contain;
     }
+  }
+  .e-photo-note {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    background: #f8fafc;
+    color: #334155;
+    padding: 8px max(1.25rem, (100% - 1140px) / 2);
+    font-size: .875rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
   }
   .e-hero-credit {
     position: absolute;
@@ -563,7 +617,8 @@ if (props.pageType === 'article') {
     border-radius: 4px;
     letter-spacing: 0.01em;
     font-weight: 400;
-    white-space: nowrap;
+    max-width: calc(100% - 1.8rem);
+    overflow-wrap: anywhere;
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
     backdrop-filter: blur(4px);
   }
@@ -584,6 +639,7 @@ if (props.pageType === 'article') {
     border-bottom: 1px solid #e2e8f0;
   }
   .e-title {
+    text-wrap: balance;
     margin: 0 0 0.5rem;
     font-size: 2.05rem;
     font-weight: 900;
@@ -665,7 +721,10 @@ if (props.pageType === 'article') {
     height: 100%;
     min-height: 0;
   }
+  .course-days { display: none; }
   .e-sidebar-toc-box {
+    overflow-y: auto;
+    max-height: 45vh;
     flex-shrink: 0;
     margin-bottom: 1.5rem;
   }
@@ -738,7 +797,7 @@ if (props.pageType === 'article') {
     padding: 0;
     border-left: 1px solid #e2e8f0;
   }
-  .e-toc-link {
+  .e-toc-nav :global(.e-toc-link) {
     display: block;
     padding: 0.4rem 0 0.4rem 0.9rem;
     margin-left: -1px;
@@ -754,18 +813,14 @@ if (props.pageType === 'article') {
     font-size: 0.78rem;
     color: #64748b;
   }
-  .e-toc-link:hover,
-  .e-toc-link.is-active {
+  .e-toc-nav :global(.e-toc-link:hover),
+  .e-toc-nav :global(.e-toc-link.is-active) {
     color: #0284c7;
     border-left-color: #0284c7;
     font-weight: 700;
     text-decoration: none;
   }
-  .e-toc-empty {
-    font-size: 0.82rem;
-    color: #64748b;
-    margin: 0;
-  }
+
 
   .menu-group {
     margin-bottom: 1.25rem;
@@ -887,6 +942,8 @@ if (props.pageType === 'article') {
     }
   }
   @media (max-width: 767px) {
+    .course-days:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .course-days :global(a) { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; background: #e0f2fe; color: #075985; border-radius: 8px; font-weight: 700; }
     .e-sidebar {
       display: none;
     }

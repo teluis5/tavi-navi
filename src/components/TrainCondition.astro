@@ -1,13 +1,19 @@
 ---
 interface Props { text: string; title?: string }
 const { text, title = 'このコースの注意点' } = Astro.props;
+// Keep authored breaks. Split long notes only at sentence boundaries.
+const notes = text.split(/\r?\n/).flatMap(line => line.length > 65 ? line.split(/(?<=。)/u) : [line])
+  .map(line => line.trim()).filter(Boolean);
 ---
 <aside class="train-condition" aria-label={title}>
   <strong>{title}</strong>
-  <p>{text}</p>
+  {notes.length > 1 ? <ul>{notes.map(note => <li>{note}</li>)}</ul> : <p>{text}</p>}
 </aside>
 <style>
   .train-condition { margin: 20px 0 28px; padding: 16px 20px; border-left: 4px solid #b34f23; background: #fff5ed; border-radius: 4px; color: #473021; }
   .train-condition strong { color: #963a16; font-size: .9rem; }
-  .train-condition p { margin: 6px 0 0; font-size: 1rem; font-weight: 700; line-height: 1.7; white-space: pre-line; }
+  .train-condition :is(p, ul) { margin: 8px 0 0; font-size: 1rem; font-weight: 400; line-height: 1.7; }
+  .train-condition ul { padding-left: 1.25em; }
+  .train-condition ul li { margin: 0; }
+  .train-condition li + li { margin-top: 8px; }
 </style>

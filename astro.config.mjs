@@ -51,12 +51,39 @@ function optimizePublishedImages() {
 						return null;
 					}
 				}
+				// Astro may discard the original when the same import also uses an image transform.
+				// Resolve only an exact name + source hash, including URLs in the comparison gallery.
+				const assetDir = path.join(root, '_astro');
+				const assets = new Set(await fs.promises.readdir(assetDir));
+				const replacements = new Map();
+				async function resolveGalleryImages(html) {
+					const urls = new Set(html.match(/\/_astro\/[^/"'<>?\s]+?\.(?:webp|png|jpe?g)(?=["'<\s?&\\])/gi));
+					for (const url of urls) {
+						let name;
+						try { name = decodeURIComponent(url.slice(8)); } catch { continue; }
+						if (assets.has(name) || !/\.[\w-]{8}\.\w+$/.test(name)) continue;
+						if (!replacements.has(name)) {
+							const prefix = path.parse(name).name + '_';
+							let best = '', width = 0;
+							for (const file of assets) {
+								if (!file.startsWith(prefix) || !/^[\w-]+\.webp$/.test(file.slice(prefix.length))) continue;
+								const meta = await sharp(path.join(assetDir, file)).metadata();
+								if (meta.width && meta.width > width) { best = file; width = meta.width; }
+							}
+							replacements.set(name, best);
+						}
+						const found = replacements.get(name);
+						if (found) html = html.replaceAll(url, '/_astro/' + encodeURIComponent(found));
+					}
+					return html;
+				}
 				async function visit(folder) {
 					for (const entry of await fs.promises.readdir(folder, { withFileTypes: true })) {
 						const file = path.join(folder, entry.name);
 						if (entry.isDirectory()) { if (entry.name !== '_optimized') await visit(file); continue; }
 						if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
-						const html = await fs.promises.readFile(file, 'utf8');
+						const raw = await fs.promises.readFile(file, 'utf8');
+						const html = await resolveGalleryImages(raw);
 						let next = '', last = 0;
 						for (const match of html.matchAll(/<img\b[^>]*>/gi)) {
 							const tag = match[0];
@@ -68,7 +95,7 @@ function optimizePublishedImages() {
 							next += html.slice(last, match.index) + tag.replace(src[0], ` src=${src[1]}${optimized}${src[1]}`);
 							last = match.index + tag.length;
 						}
-						if (last) await fs.promises.writeFile(file, next + html.slice(last));
+						if (last || html !== raw) await fs.promises.writeFile(file, next + html.slice(last));
 					}
 				}
 				await visit(root);
